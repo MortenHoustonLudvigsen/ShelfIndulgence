@@ -1,0 +1,363 @@
+{
+ "name": "Mercedes Lackey",
+ "authorSort": "Lackey, Mercedes",
+ "primaryGenre": "Epic Fantasy",
+ "description": "Epic and urban fantasy, from the Heralds and Companions of Valdemar to the Elemental Masters' magical retellings of fairy tales.",
+ "genres": [
+  "Epic Fantasy",
+  "Fantasy",
+  "Urban Fantasy",
+  "Science Fiction"
+ ],
+ "seriesCount": 19,
+ "seriesPages": 18,
+ "booksTotal": 133,
+ "booksOwned": 10,
+ "thumbnailAsset": "mercedes-lackey/stacks/lackey-valdemar-1.png",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+ "canvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+ "series": [
+  {
+   "name": "Valdemar, Part 1 (1987–1993)",
+   "firstYear": 1987,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/0fa80bf3-dd17-406c-9f04-a9ea470e77d0",
+   "canvasId": "0fa80bf3-dd17-406c-9f04-a9ea470e77d0",
+   "booksTotal": 12,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-lackey-valdemar-1.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-valdemar-1.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-valdemar-1-arrows-of-the-queen.jpg",
+    "mercedes-lackey/covers/lackey-valdemar-1-arrow-s-flight.jpg",
+    "mercedes-lackey/covers/lackey-valdemar-1-arrow-s-fall.jpg"
+   ]
+  },
+  {
+   "name": "Diana Tregarde",
+   "firstYear": 1989,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/bca0d788-6669-4fad-9ea7-d0653fa01f71",
+   "canvasId": "bca0d788-6669-4fad-9ea7-d0653fa01f71",
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-lackey-diana-tregarde.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-diana-tregarde.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-diana-tregarde-burning-water.jpg",
+    "mercedes-lackey/covers/lackey-diana-tregarde-children-of-the-night.jpg",
+    "mercedes-lackey/covers/lackey-diana-tregarde-jinx-high.jpg"
+   ]
+  },
+  {
+   "name": "Bedlam's Bard",
+   "firstYear": 1990,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/d6391f93-68bf-49ef-b7d5-c749118a5b90",
+   "canvasId": "d6391f93-68bf-49ef-b7d5-c749118a5b90",
+   "booksTotal": 8,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-lackey-bedlams-bard.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-bedlams-bard.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-bedlams-bard-knight-of-ghosts-and-shadows.jpg",
+    "mercedes-lackey/covers/lackey-bedlams-bard-summoned-to-tourney.jpg",
+    "mercedes-lackey/covers/lackey-bedlams-bard-bedlam-boyz.jpg"
+   ]
+  },
+  {
+   "name": "Bardic Voices",
+   "firstYear": 1991,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/91601486-6699-4e12-8e63-763e9c22fda7",
+   "canvasId": "91601486-6699-4e12-8e63-763e9c22fda7",
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-lackey-bardic-voices.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-bardic-voices.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-bardic-voices-the-lark-and-the-wren.jpg",
+    "mercedes-lackey/covers/lackey-bardic-voices-the-robin-the-kestrel.jpg",
+    "mercedes-lackey/covers/lackey-bardic-voices-a-cast-of-corbies.jpg"
+   ]
+  },
+  {
+   "name": "The Halfblood Chronicles",
+   "firstYear": 1991,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/491a7fcf-67c7-4f4c-8c36-e08e7c21d56c",
+   "canvasId": "491a7fcf-67c7-4f4c-8c36-e08e7c21d56c",
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-lackey-halfblood.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-halfblood.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-halfblood-the-elvenbane.jpg",
+    "mercedes-lackey/covers/lackey-halfblood-elvenblood.jpg",
+    "mercedes-lackey/covers/lackey-halfblood-elvenborn.jpg"
+   ]
+  },
+  {
+   "name": "Shorter Series: The Bard's Tale, Jennifer Talldeer and One Dozen Daughters",
+   "firstYear": 1992,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/e01a82c8-1c29-48dc-a1b7-65ea1c8105b8",
+   "canvasId": "e01a82c8-1c29-48dc-a1b7-65ea1c8105b8",
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-lackey-shorter.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-shorter.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-shorter-castle-of-deception.jpg",
+    "mercedes-lackey/covers/lackey-shorter-fortress-of-frost-and-fire.jpg",
+    "mercedes-lackey/covers/lackey-shorter-prison-of-souls.jpg"
+   ]
+  },
+  {
+   "name": "The SERRAted Edge",
+   "firstYear": 1992,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/26e107a0-e437-4f1a-9a9c-57f26ba02c0e",
+   "canvasId": "26e107a0-e437-4f1a-9a9c-57f26ba02c0e",
+   "booksTotal": 7,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-lackey-serrated-edge.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-serrated-edge.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-serrated-edge-born-to-run.jpg",
+    "mercedes-lackey/covers/lackey-serrated-edge-wheels-of-fire.jpg",
+    "mercedes-lackey/covers/lackey-serrated-edge-when-the-bough-breaks.jpg"
+   ]
+  },
+  {
+   "name": "The Ship Who... (Brain & Brawn)",
+   "firstYear": 1992,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/24f0a5e0-1da9-40f2-8817-75236e867e7e",
+   "canvasId": "24f0a5e0-1da9-40f2-8817-75236e867e7e",
+   "booksTotal": 2,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": "asset:stack-lackey-brain-brawn.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-brain-brawn.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-brain-brawn-searched.jpg",
+    "mercedes-lackey/covers/lackey-brain-brawn-dared.jpg"
+   ],
+   "external": "Anne McCaffrey shelf page (shared series)"
+  },
+  {
+   "name": "Valdemar, Part 2 (1994–2003)",
+   "firstYear": 1994,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/3cbccc67-3038-4382-b1ae-b7b3a151fcf1",
+   "canvasId": "3cbccc67-3038-4382-b1ae-b7b3a151fcf1",
+   "booksTotal": 14,
+   "booksOwned": 4,
+   "coverStack": {
+    "asset": "asset:stack-lackey-valdemar-2.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-valdemar-2.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-valdemar-2-the-black-gryphon.jpg",
+    "mercedes-lackey/covers/lackey-valdemar-2-storm-warning.jpg",
+    "mercedes-lackey/covers/lackey-valdemar-2-the-white-gryphon.jpg"
+   ]
+  },
+  {
+   "name": "The Elemental Masters",
+   "firstYear": 1995,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/9994981b-adce-4f7e-9bc9-3f7c46ef1c7c",
+   "canvasId": "9994981b-adce-4f7e-9bc9-3f7c46ef1c7c",
+   "booksTotal": 19,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-lackey-elemental-masters.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-elemental-masters.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-elemental-masters-the-fire-rose.jpg",
+    "mercedes-lackey/covers/lackey-elemental-masters-the-serpent-s-shadow.jpg",
+    "mercedes-lackey/covers/lackey-elemental-masters-the-gates-of-sleep.jpg"
+   ]
+  },
+  {
+   "name": "Heirs of Alexandria",
+   "firstYear": 2002,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/68cad0b8-a953-4eb3-9dce-75e05ab411f3",
+   "canvasId": "68cad0b8-a953-4eb3-9dce-75e05ab411f3",
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-lackey-heirs-of-alexandria.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-heirs-of-alexandria.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-heirs-of-alexandria-the-shadow-of-the-lion.jpg",
+    "mercedes-lackey/covers/lackey-heirs-of-alexandria-this-rough-magic.jpg",
+    "mercedes-lackey/covers/lackey-heirs-of-alexandria-much-fall-of-blood.jpg"
+   ]
+  },
+  {
+   "name": "Dragon Jousters",
+   "firstYear": 2003,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/eb76923b-51e9-4af5-80fa-7876f092d8cf",
+   "canvasId": "eb76923b-51e9-4af5-80fa-7876f092d8cf",
+   "booksTotal": 4,
+   "booksOwned": 4,
+   "coverStack": {
+    "asset": "asset:stack-lackey-dragon-jousters.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-dragon-jousters.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-dragon-jousters-joust.jpg",
+    "mercedes-lackey/covers/lackey-dragon-jousters-alta.jpg",
+    "mercedes-lackey/covers/lackey-dragon-jousters-sanctuary.jpg"
+   ]
+  },
+  {
+   "name": "The Obsidian Universe",
+   "firstYear": 2003,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/84980203-093e-46f7-94df-a44683bb35b2",
+   "canvasId": "84980203-093e-46f7-94df-a44683bb35b2",
+   "booksTotal": 8,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-lackey-obsidian.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-obsidian.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-obsidian-the-outstretched-shadow.jpg",
+    "mercedes-lackey/covers/lackey-obsidian-to-light-a-candle.jpg",
+    "mercedes-lackey/covers/lackey-obsidian-when-darkness-falls.jpg"
+   ]
+  },
+  {
+   "name": "Doubled Edge (Elizabethan Elves)",
+   "firstYear": 2004,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/f63ca919-118f-4482-aa34-5a3de1f68f78",
+   "canvasId": "f63ca919-118f-4482-aa34-5a3de1f68f78",
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-lackey-doubled-edge.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-doubled-edge.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-doubled-edge-this-scepter-d-isle.jpg",
+    "mercedes-lackey/covers/lackey-doubled-edge-ill-met-by-moonlight.jpg",
+    "mercedes-lackey/covers/lackey-doubled-edge-by-slanderous-tongues.jpg"
+   ]
+  },
+  {
+   "name": "Five Hundred Kingdoms",
+   "firstYear": 2004,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/cddf48f5-dfc8-4ddf-9dee-e55e1d18621f",
+   "canvasId": "cddf48f5-dfc8-4ddf-9dee-e55e1d18621f",
+   "booksTotal": 6,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-lackey-500-kingdoms.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-500-kingdoms.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-500-kingdoms-the-fairy-godmother.jpg",
+    "mercedes-lackey/covers/lackey-500-kingdoms-one-good-knight.jpg",
+    "mercedes-lackey/covers/lackey-500-kingdoms-fortune-s-fool.jpg"
+   ]
+  },
+  {
+   "name": "Valdemar, Part 3 (2008–2024)",
+   "firstYear": 2008,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/cf07cfa5-795d-4818-90ae-38bef65e3de2",
+   "canvasId": "cf07cfa5-795d-4818-90ae-38bef65e3de2",
+   "booksTotal": 16,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": "asset:stack-lackey-valdemar-3.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-valdemar-3.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-valdemar-3-foundation.jpg",
+    "mercedes-lackey/covers/lackey-valdemar-3-intrigues.jpg",
+    "mercedes-lackey/covers/lackey-valdemar-3-changes.jpg"
+   ]
+  },
+  {
+   "name": "Shadow Grail",
+   "firstYear": 2010,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/6d85fa5d-cad3-4467-9ec7-b443a3daad36",
+   "canvasId": "6d85fa5d-cad3-4467-9ec7-b443a3daad36",
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-lackey-shadow-grail.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-shadow-grail.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-shadow-grail-legacies.jpg",
+    "mercedes-lackey/covers/lackey-shadow-grail-conspiracies.jpg",
+    "mercedes-lackey/covers/lackey-shadow-grail-sacrifices.jpg"
+   ]
+  },
+  {
+   "name": "The Secret World Chronicle",
+   "firstYear": 2011,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/6221f8f0-46a0-4cfc-837c-b4ad04b04d09",
+   "canvasId": "6221f8f0-46a0-4cfc-837c-b4ad04b04d09",
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-lackey-secret-world.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-secret-world.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-secret-world-invasion.jpg",
+    "mercedes-lackey/covers/lackey-secret-world-world-divided.jpg",
+    "mercedes-lackey/covers/lackey-secret-world-revolution.jpg"
+   ]
+  },
+  {
+   "name": "Hunter",
+   "firstYear": 2015,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/9c0d3316-152a-4846-9cc4-04c479a781ff",
+   "canvasId": "9c0d3316-152a-4846-9cc4-04c479a781ff",
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-lackey-hunter.png",
+    "assetCanvasId": "f1379eb9-7243-4cdc-8c9d-ec0bf4b9ad5d",
+    "file": "mercedes-lackey/stacks/lackey-hunter.png"
+   },
+   "covers": [
+    "mercedes-lackey/covers/lackey-hunter-hunter.jpg",
+    "mercedes-lackey/covers/lackey-hunter-elite.jpg",
+    "mercedes-lackey/covers/lackey-hunter-apex.jpg"
+   ]
+  }
+ ]
+}

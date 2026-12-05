@@ -1,0 +1,112 @@
+{
+ "name": "Alastair Mayer",
+ "authorSort": "Mayer, Alastair",
+ "primaryGenre": "Science Fiction",
+ "description": "Writes the T-Space books, an optimistic future of mysteriously terraformed planets: archaeological adventures with Hannibal Carson and pilot Jackie Roberts, the first missions to Alpha Centauri, and the settling of new worlds.",
+ "genres": [
+  "Science Fiction"
+ ],
+ "seriesCount": 5,
+ "seriesPages": 0,
+ "booksTotal": 17,
+ "booksOwned": 16,
+ "thumbnailAsset": "alastair-mayer/stacks/alastair-mayer-jasoncurtis.png",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/9ce8f0c6-bac1-4f5f-ad2f-e818128fe118",
+ "canvasId": "9ce8f0c6-bac1-4f5f-ad2f-e818128fe118",
+ "note": "Series canvases were not built (the static site replaces them); series url points to the author page canvas, which is still a stub. Static-site data: /workspace/library/alastair-mayer/series/*.json",
+ "series": [
+  {
+   "name": "Jason Curtis",
+   "slug": "jason-curtis",
+   "firstYear": 2010,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/9ce8f0c6-bac1-4f5f-ad2f-e818128fe118",
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 2,
+   "coverStack": {
+    "asset": null,
+    "file": "alastair-mayer/stacks/alastair-mayer-jasoncurtis.png",
+    "path": "alastair-mayer/stacks/alastair-mayer-jasoncurtis.png"
+   },
+   "covers": [
+    "alastair-mayer/covers/jasoncurtis-1-into-the-fire.jpg",
+    "alastair-mayer/covers/jasoncurtis-2-renee.jpg",
+    "alastair-mayer/covers/jasoncurtis-3-steppenwolf.jpg"
+   ]
+  },
+  {
+   "name": "Carson & Roberts: Archeological Adventure in T-Space",
+   "slug": "carson-roberts-archeological-adventure-in-t-space",
+   "firstYear": 2011,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/9ce8f0c6-bac1-4f5f-ad2f-e818128fe118",
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 5,
+   "coverStack": {
+    "asset": null,
+    "file": "alastair-mayer/stacks/alastair-mayer-carson.png",
+    "path": "alastair-mayer/stacks/alastair-mayer-carson.png"
+   },
+   "covers": [
+    "alastair-mayer/covers/carson-1-the-chara-talisman.jpg",
+    "alastair-mayer/covers/carson-2-the-reticuli-deception.jpg",
+    "alastair-mayer/covers/carson-3-the-eridani-convergence.jpg"
+   ]
+  },
+  {
+   "name": "T-Space: Alpha Centauri",
+   "slug": "t-space-alpha-centauri",
+   "firstYear": 2016,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/9ce8f0c6-bac1-4f5f-ad2f-e818128fe118",
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 5,
+   "coverStack": {
+    "asset": null,
+    "file": "alastair-mayer/stacks/alastair-mayer-alphacen.png",
+    "path": "alastair-mayer/stacks/alastair-mayer-alphacen.png"
+   },
+   "covers": [
+    "alastair-mayer/covers/alphacen-1-alpha-centauri-first-landing.jpg",
+    "alastair-mayer/covers/alphacen-2-alpha-centauri-sawyer-s-world.jpg",
+    "alastair-mayer/covers/alphacen-3-alpha-centauri-the-return.jpg"
+   ]
+  },
+  {
+   "name": "Kakuloa",
+   "slug": "kakuloa",
+   "firstYear": 2019,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/9ce8f0c6-bac1-4f5f-ad2f-e818128fe118",
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 2,
+   "coverStack": {
+    "asset": null,
+    "file": "alastair-mayer/stacks/alastair-mayer-kakuloa.png",
+    "path": "alastair-mayer/stacks/alastair-mayer-kakuloa.png"
+   },
+   "covers": [
+    "alastair-mayer/covers/kakuloa-1-kakuloa-a-rising-tide.jpg",
+    "alastair-mayer/covers/kakuloa-2-kakuloa-the-downhill-slide.jpg"
+   ]
+  },
+  {
+   "name": "Delta Pavonis",
+   "slug": "delta-pavonis",
+   "firstYear": 2021,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/9ce8f0c6-bac1-4f5f-ad2f-e818128fe118",
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 2,
+   "coverStack": {
+    "asset": null,
+    "file": "alastair-mayer/stacks/alastair-mayer-deltapav.png",
+    "path": "alastair-mayer/stacks/alastair-mayer-deltapav.png"
+   },
+   "covers": [
+    "alastair-mayer/covers/deltapav-1-delta-pavonis-discovery.jpg",
+    "alastair-mayer/covers/deltapav-2-delta-pavonis-expansion.jpg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "series": "The Captive's War",
+ "author": "James S. A. Corey",
+ "authorSlug": "james-s-a-corey",
+ "genre": "Space Opera",
+ "description": "An alien empire abducts the brightest minds of a human world, and a group of captive scientists must survive and resist from the inside.",
+ "firstYear": 2024,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Mercy of Gods",
+   "year": 2024,
+   "firstEditionDate": "August 2024",
+   "publisher": "Orbit (US) hardcover",
+   "coauthor": null,
+   "coverArtist": "Daniel Dociu",
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "On the planet Anjiin, a team of researchers is caught up in an invasion by the Carryx, an ancient alien empire that conquers worlds and takes the most useful people as captives. Dafyd Alkhor and his colleagues are carried off to the Carryx homeworld and must prove their worth to survive. The first book of The Captive's War.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B0CN6NCV7P",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "james-s-a-corey/covers/the-captive-s-war/01-the-mercy-of-gods.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "The Faith of Beasts",
+   "year": 2026,
+   "firstEditionDate": "April 2026",
+   "publisher": "Orbit (US) hardcover",
+   "coauthor": null,
+   "coverArtist": "Daniel Dociu",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The second book of The Captive's War, continuing the story of the human captives of the Carryx empire after the events of The Mercy of Gods, as the war the Carryx are waging against their own ancient enemy grows.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B0FF4544D7",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "james-s-a-corey/covers/the-captive-s-war/02-the-faith-of-beasts.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?73730",
+  "https://www.goodreads.com/series/337839-the-captive-s-war",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

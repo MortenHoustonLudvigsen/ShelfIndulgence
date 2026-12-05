@@ -1,0 +1,58 @@
+{
+ "name": "Robert Shea",
+ "authorSort": "Shea, Robert",
+ "primaryGenre": "Historical Fiction",
+ "description": "Co-author of the cult conspiracy classic Illuminatus!, who went on to write historical adventures set in medieval Japan and the Mediterranean.",
+ "genres": [
+  "Historical Fiction",
+  "Science Fantasy"
+ ],
+ "seriesCount": 3,
+ "seriesPages": 3,
+ "booksTotal": 7,
+ "booksOwned": 3,
+ "thumbnailAsset": "robert-shea/stacks/shea-illuminatus.png",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/e0661134-af71-4180-bd8b-84ee1e2486c1",
+ "canvasId": "e0661134-af71-4180-bd8b-84ee1e2486c1",
+ "series": [
+  {
+   "name": "The Illuminatus! Trilogy",
+   "firstYear": 1975,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/4e7c14f9-ffa8-40e1-8632-4ff07b4b1f70",
+   "canvasId": "4e7c14f9-ffa8-40e1-8632-4ff07b4b1f70",
+   "booksTotal": 3,
+   "booksOwned": 3,
+   "coverStack": {
+    "asset": "asset:stack-shea-illuminatus.png",
+    "assetCanvasId": "e0661134-af71-4180-bd8b-84ee1e2486c1",
+    "file": "robert-shea/stacks/shea-illuminatus.png"
+   }
+  },
+  {
+   "name": "Shike",
+   "firstYear": 1981,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/b0c497ac-4638-48d1-a182-bacd8477bf75",
+   "canvasId": "b0c497ac-4638-48d1-a182-bacd8477bf75",
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-shea-shike.png",
+    "assetCanvasId": "e0661134-af71-4180-bd8b-84ee1e2486c1",
+    "file": "robert-shea/stacks/shea-shike.png"
+   }
+  },
+  {
+   "name": "The Saracen",
+   "firstYear": 1989,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/36c12f23-a10c-4bb7-9533-4a17299f8e7a",
+   "canvasId": "36c12f23-a10c-4bb7-9533-4a17299f8e7a",
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-shea-saracen.png",
+    "assetCanvasId": "e0661134-af71-4180-bd8b-84ee1e2486c1",
+    "file": "robert-shea/stacks/shea-saracen.png"
+   }
+  }
+ ]
+}

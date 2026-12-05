@@ -1,0 +1,61 @@
+{
+ "series": "Flood",
+ "slug": "flood",
+ "author": "Stephen Baxter",
+ "authorSlug": "stephen-baxter",
+ "genre": "Science Fiction",
+ "description": "Rising water floods the planet year after year until even the mountains are gone, and a few people decide how to live through it, and what comes next.",
+ "firstYear": 2008,
+ "years": "2008–2009",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Flood",
+   "year": 2008,
+   "firstEditionDate": "July 2008",
+   "publisher": "Gollancz hardcover",
+   "coauthor": null,
+   "coverArtist": "blacksheep Design",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In 2016 the Thames Barrier fails and London is swamped, but the water keeps rising, year after year, and drowns more and more of the planet. A cast of survivors, including hostages freed after years in captivity, tries to live through it. A near-future disaster novel.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B002KS3AIO",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverFile": "stephen-baxter/covers/flood/01-flood.jpg",
+   "coverSource": "early-edition scan (Amazon image of an ISFDB ISBN)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Ark",
+   "year": 2009,
+   "firstEditionDate": "August 2009",
+   "publisher": "Gollancz hardcover",
+   "coauthor": null,
+   "coverArtist": "Blacksheep",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The year is 2052 and the water has covered the highest land. In America, a project to build a starship for a few hundred survivors is under way, while wars are fought over who goes. A sequel set at the end of the world and the start of an interstellar voyage.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B003L784LG",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverFile": "stephen-baxter/covers/flood/02-ark.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "stephen-baxter/stacks/flood.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?Stephen_Baxter",
+  "https://www.isfdb.org (title pages: first editions, publishers, cover artists)",
+  "https://www.goodreads.com (series lists, cover scans)",
+  "https://openlibrary.org (cover scans, descriptions)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

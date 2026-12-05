@@ -1,0 +1,61 @@
+{
+ "series": "Greg Bear: Single-Book Series",
+ "slug": "bear-single-book-series",
+ "author": "Greg Bear",
+ "authorSlug": "greg-bear",
+ "genre": "Science Fiction",
+ "description": "Two licensed one-off novels set in other writers' universes: a Star Trek: The Original Series novel and a Star Wars: Episode I novel.",
+ "firstYear": 1984,
+ "years": "1984–2000",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Star Trek: Corona",
+   "year": 1984,
+   "firstEditionDate": "April 1984",
+   "publisher": "Pocket Books paperback",
+   "coauthor": null,
+   "coverArtist": "Marilena Maiocco",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Greg Bear's only Star Trek novel, a 1984 Pocket Books original featuring the crew of the original series Enterprise. I could not find a reliable plot summary, so this entry says only where it sits.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/0671958925",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (print edition ISBN)",
+   "coverFile": "greg-bear/covers/bear-single-book-series/01-star-trek-corona.jpg",
+   "coverSource": "generated typographic cover (tools/make_cover.py)",
+   "coverGenerated": true
+  },
+  {
+   "n": "2",
+   "title": "Star Wars: Rogue Planet",
+   "year": 2000,
+   "firstEditionDate": "May 2000",
+   "publisher": "Del Rey hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Set before The Phantom Menace: Obi-Wan Kenobi must help his headstrong young apprentice Anakin Skywalker, who still bears the scars of slavery. Their search for a way forward takes them to a living planet where ships are grown rather than built.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B00513D47M",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (Kindle store search match)",
+   "coverFile": "greg-bear/covers/bear-single-book-series/02-star-wars-rogue-planet.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "greg-bear/stacks/bear-single-book-series.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?Greg_Bear",
+  "https://www.isfdb.org (title pages: first editions, publishers, cover artists)",
+  "https://www.goodreads.com (series lists, cover scans)",
+  "https://openlibrary.org (cover scans, descriptions)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

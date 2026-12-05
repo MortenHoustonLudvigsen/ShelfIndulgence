@@ -1,0 +1,71 @@
+{
+ "series": "Heorot",
+ "author": "Larry Niven",
+ "authorSlug": "larry-niven",
+ "coAuthorSlugs": [],
+ "genre": "Science Fiction",
+ "description": "Colonists on the paradise world of Avalon discover a deadly predator, and their children face new dangers. With Jerry Pournelle and Steven Barnes.",
+ "firstYear": 1987,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Legacy of Heorot",
+   "year": "1987",
+   "publisher": "Gollancz hardcover",
+   "firstEditionDate": "May 1987",
+   "coauthor": "Steven Barnes, Jerry Pournelle",
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Colonists on the planet Avalon think they have found paradise, until a predator appears that they cannot understand. With Jerry Pournelle and Steven Barnes.",
+   "group": null,
+   "coverFile": "larry-niven/covers/heorot/01-the-legacy-of-heorot.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B000GRA4KI",
+   "amazonUrlType": "dp"
+  },
+  {
+   "n": "2",
+   "title": "Beowulf's Children",
+   "year": "1995",
+   "publisher": "Tor hardcover",
+   "firstEditionDate": "November 1995",
+   "coauthor": "Steven Barnes, Jerry Pournelle",
+   "translator": null,
+   "coverArtist": "Michael Whelan",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The colonists' children have grown up on Avalon and want to explore the mainland, where new dangers wait. With Jerry Pournelle and Steven Barnes.",
+   "group": null,
+   "coverFile": "larry-niven/covers/heorot/02-beowulf-s-children.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0812524969",
+   "amazonUrlType": "dp"
+  },
+  {
+   "n": "3",
+   "title": "Starborn & Godsons",
+   "year": "2020",
+   "publisher": "Baen Books hardcover",
+   "firstEditionDate": "April 2020",
+   "coauthor": "Steven Barnes, Jerry Pournelle",
+   "translator": null,
+   "coverArtist": "Kurt Miller",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A new generation on Avalon faces a crisis when the long-awaited second colony ship arrives. With Jerry Pournelle and Steven Barnes.",
+   "group": null,
+   "coverFile": "larry-niven/covers/heorot/03-starborn-godsons.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1982124482",
+   "amazonUrlType": "dp"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?799",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/6444c3b6-be91-4153-8c09-59249c83661b"
+ ],
+ "slug": "heorot"
+}

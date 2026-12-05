@@ -1,0 +1,79 @@
+{
+ "name": "Arthur C. Clarke",
+ "authorSort": "Clarke, Arthur C.",
+ "primaryGenre": "Hard Science Fiction",
+ "description": "Master of hard science fiction, best known for 2001: A Space Odyssey, Rendezvous with Rama and Childhood's End.",
+ "genres": [
+  "Hard Science Fiction",
+  "Science Fiction"
+ ],
+ "seriesCount": 3,
+ "seriesPages": 3,
+ "booksTotal": 11,
+ "booksOwned": 0,
+ "thumbnailAsset": "arthur-c-clarke/stacks/space-odyssey.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "Space Odyssey",
+   "slug": "space-odyssey",
+   "firstYear": 1968,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "arthur-c-clarke/stacks/space-odyssey.png",
+    "path": "arthur-c-clarke/stacks/space-odyssey.png"
+   },
+   "covers": [
+    "arthur-c-clarke/covers/space-odyssey-1-2001-a-space-odyssey.jpg",
+    "arthur-c-clarke/covers/space-odyssey-2-2010-odyssey-two.jpg",
+    "arthur-c-clarke/covers/space-odyssey-3-2061-odyssey-three.jpg"
+   ]
+  },
+  {
+   "name": "Rama",
+   "slug": "rama",
+   "firstYear": 1973,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "arthur-c-clarke/stacks/rama.png",
+    "path": "arthur-c-clarke/stacks/rama.png"
+   },
+   "covers": [
+    "arthur-c-clarke/covers/rama-1-rendezvous-with-rama.jpg",
+    "arthur-c-clarke/covers/rama-2-rama-ii.jpg",
+    "arthur-c-clarke/covers/rama-3-the-garden-of-rama.jpg"
+   ]
+  },
+  {
+   "name": "A Time Odyssey",
+   "slug": "a-time-odyssey",
+   "firstYear": 2003,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "arthur-c-clarke/stacks/a-time-odyssey.png",
+    "path": "arthur-c-clarke/stacks/a-time-odyssey.png"
+   },
+   "covers": [
+    "arthur-c-clarke/covers/a-time-odyssey-1-time-s-eye.jpg",
+    "arthur-c-clarke/covers/a-time-odyssey-2-sunstorm.jpg",
+    "arthur-c-clarke/covers/a-time-odyssey-3-firstborn.jpg"
+   ]
+  }
+ ]
+}

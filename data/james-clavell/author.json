@@ -1,0 +1,18 @@
+{
+ "name": "James Clavell",
+ "slug": "james-clavell",
+ "authorSort": "Clavell, James",
+ "primaryGenre": "Historical Fiction",
+ "description": "Australian-born British-American novelist and screenwriter (1921-1994), best known for the Asian Saga, six huge historical novels about Westerners in Asia, from King Rat and Shōgun to Noble House.",
+ "about": [
+  "The Asian Saga is listed in publication order; the books are numbered the way the publishers do, which is not the order of their historical settings (Shōgun is set in 1600, Tai-Pan in 1841, Gai-Jin in 1862, King Rat in 1945, Noble House in 1963 and Whirlwind in 1979).",
+  "Left out: the short chapbooks and screenplays."
+ ],
+ "standalones": [
+  "The Children's Story (1981)",
+  "Thrump-O-Moto (1986)"
+ ],
+ "series": [
+  "the-asian-saga"
+ ]
+}

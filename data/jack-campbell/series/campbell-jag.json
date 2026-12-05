@@ -1,0 +1,80 @@
+{
+ "series": "JAG in Space (as John G. Hemry)",
+ "author": "Jack Campbell",
+ "authorSlug": "jack-campbell",
+ "genre": "Military Science Fiction",
+ "description": "As John G. Hemry: courtroom drama aboard a space warship, following junior officer Paul Sinclair.",
+ "firstYear": 2003,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "A Just Determination",
+   "year": 2003,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Written as John G. Hemry. Fresh from the Academy, Ensign Paul Sinclair joins the warship USS Michaelson, which guards US space. A decision by his captain puts him at the center of a court-martial.",
+   "coverFile": "jack-campbell/covers/campbell-jag/01-a-just-determination.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=A+Just+Determination+John+G.+Hemry&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "Burden of Proof",
+   "year": 2004,
+   "publisher": "Ace",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Lieutenant Paul Sinclair becomes involved in an investigation into an accident aboard the Michaelson. He has to prove what really happened, whatever it costs him.",
+   "coverFile": "jack-campbell/covers/campbell-jag/02-burden-of-proof.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Burden+of+Proof+John+G.+Hemry&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "3",
+   "title": "Rule of Evidence",
+   "year": 2005,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "At the edge of South Asian Alliance territory, the Michaelson conducts maneuvers when a crisis erupts. Sinclair's legal training is put to the test once more.",
+   "coverFile": "jack-campbell/covers/campbell-jag/03-rule-of-evidence.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Rule+of+Evidence+John+G.+Hemry&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "4",
+   "title": "Against All Enemies",
+   "year": 2005,
+   "publisher": "Ace",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Someone aboard the Michaelson is selling secrets. Sinclair, now the ship's legal officer, must find the traitor while balancing duty and honor.",
+   "coverFile": "jack-campbell/covers/campbell-jag/04-against-all-enemies.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Against+All+Enemies+John+G.+Hemry&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

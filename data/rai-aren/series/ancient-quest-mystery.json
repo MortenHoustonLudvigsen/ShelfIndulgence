@@ -1,0 +1,60 @@
+{
+ "series": "Ancient Quest Mystery",
+ "slug": "ancient-quest-mystery",
+ "author": "Rai Aren",
+ "authorSlug": "rai-aren",
+ "genre": "Thriller",
+ "description": "Two stand-alone treasure hunts with a supernatural twist, led by the adventurer Rick Braeden, in the Amazon and the caves of Ecuador.",
+ "firstYear": 2013,
+ "years": "2013–2021",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Lost City of Gold",
+   "year": 2013,
+   "firstEditionDate": "2013",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Reckless treasure-hunter Rick Braeden goes deep into the uncharted Amazon in search of the fabled Lost City of Gold, hoping it will put him in the history books. An archaeological adventure with a supernatural twist.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B00CR0GVUO",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked)",
+   "coverFile": "rai-aren/covers/ancient-quest-mystery/01-lost-city-of-gold.jpg",
+   "coverSource": "Amazon product image of the Kindle/print edition (not necessarily the first edition)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "The Lost Metal Library",
+   "year": 2021,
+   "firstEditionDate": "2021",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Rick Braeden goes after a hidden cave system in Ecuador's rainforest, the Tayos Caves, said to hold one of the greatest discoveries of all time. He hopes to prove himself, and the caves hold secrets both ancient and deadly.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0951FPYLL",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked)",
+   "coverFile": "rai-aren/covers/ancient-quest-mystery/02-the-lost-metal-library.jpg",
+   "coverSource": "Amazon product image of the Kindle/print edition (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "rai-aren/stacks/ancient-quest-mystery.png",
+ "sources": [
+  "https://raiaren.com/books/",
+  "https://www.fantasticfiction.com/a/rai-aren/",
+  "https://www.amazon.com (product pages)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

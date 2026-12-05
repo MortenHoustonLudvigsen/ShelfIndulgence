@@ -1,0 +1,98 @@
+{
+ "name": "David Brin",
+ "authorSort": "Brin, David",
+ "primaryGenre": "Hard Science Fiction",
+ "description": "American astrophysicist and hard-SF author, best known for the Uplift saga (Startide Rising and The Uplift War both won the Hugo), where humans raise dolphins and chimps to sapience in a galaxy of ancient alien clans. He also wrote The Postman, Earth, Kiln People and Existence.",
+ "genres": [
+  "Hard Science Fiction",
+  "Space Opera",
+  "Science Fiction"
+ ],
+ "seriesCount": 4,
+ "seriesPages": 4,
+ "booksTotal": 10,
+ "booksOwned": 2,
+ "thumbnailAsset": "david-brin/stacks/uplift-original-trilogy.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "Uplift: The Original Trilogy",
+   "slug": "uplift-original-trilogy",
+   "firstYear": 1980,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-brin/stacks/uplift-original-trilogy.png",
+    "path": "david-brin/stacks/uplift-original-trilogy.png"
+   },
+   "covers": [
+    "david-brin/covers/uplift-original-trilogy-1-sundiver.jpg",
+    "david-brin/covers/uplift-original-trilogy-2-startide-rising.jpg",
+    "david-brin/covers/uplift-original-trilogy-3-the-uplift-war.jpg"
+   ]
+  },
+  {
+   "name": "Brin: Single-Book Series",
+   "slug": "brin-single-book-series",
+   "firstYear": 1985,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-brin/stacks/brin-single-book-series.png",
+    "path": "david-brin/stacks/brin-single-book-series.png"
+   },
+   "covers": [
+    "david-brin/covers/brin-single-book-series-1-the-postman.jpg",
+    "david-brin/covers/brin-single-book-series-2-existence.jpg"
+   ]
+  },
+  {
+   "name": "Uplift: The Storm Trilogy",
+   "slug": "uplift-storm-trilogy",
+   "firstYear": 1995,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-brin/stacks/uplift-storm-trilogy.png",
+    "path": "david-brin/stacks/uplift-storm-trilogy.png"
+   },
+   "covers": [
+    "david-brin/covers/uplift-storm-trilogy-1-brightness-reef.jpg",
+    "david-brin/covers/uplift-storm-trilogy-2-infinity-s-shore.jpg",
+    "david-brin/covers/uplift-storm-trilogy-3-heaven-s-reach.jpg"
+   ]
+  },
+  {
+   "name": "High Horizon",
+   "slug": "high-horizon",
+   "firstYear": 2021,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-brin/stacks/high-horizon.png",
+    "path": "david-brin/stacks/high-horizon.png"
+   },
+   "covers": [
+    "david-brin/covers/high-horizon-1-colony-high.jpg",
+    "david-brin/covers/high-horizon-2-castaways-of-new-mojave.jpg"
+   ]
+  }
+ ]
+}

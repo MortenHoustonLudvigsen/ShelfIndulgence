@@ -1,0 +1,54 @@
+{
+ "series": "The Martian Race (Viktor & Julia)",
+ "author": "Gregory Benford",
+ "authorSlug": "gregory-benford",
+ "coAuthorSlugs": [],
+ "genre": "Hard Science Fiction",
+ "description": "A private race to Mars, and the discoveries Viktor and Julia make there and beyond.",
+ "firstYear": 1999,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Martian Race",
+   "year": "1999",
+   "publisher": "Aspect hardcover",
+   "firstEditionDate": "December 1999",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Steve Youll",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Four astronauts set out to win a prize for being first to reach Mars and come back, and make a discovery that changes their plans.",
+   "group": null,
+   "coverFile": "gregory-benford/covers/the-martian-race-viktor-julia/01-the-martian-race.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1857239997",
+   "amazonUrlType": "dp"
+  },
+  {
+   "n": "2",
+   "title": "The Sunborn",
+   "year": "2005",
+   "publisher": "Aspect hardcover",
+   "firstEditionDate": "March 2005",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Don Dixon",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Viktor and Julia, now living on Mars, travel to Pluto where they find a strange life form.",
+   "group": null,
+   "coverFile": "gregory-benford/covers/the-martian-race-viktor-julia/02-the-sunborn.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0446611581",
+   "amazonUrlType": "dp"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?15931",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/6a077db2-1fc9-479c-9946-cebc2fb51910"
+ ],
+ "slug": "the-martian-race-viktor-julia"
+}

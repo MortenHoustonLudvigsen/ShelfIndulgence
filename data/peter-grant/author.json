@@ -1,0 +1,22 @@
+{
+ "name": "Peter Grant",
+ "slug": "peter-grant",
+ "authorSort": "Grant, Peter",
+ "primaryGenre": "Military Science Fiction",
+ "description": "South African-born, Tennessee-based author of old-school military SF (the Maxwell Saga, the Laredo War and Cochrane's Company) and of Westerns and a Viking fantasy.",
+ "about": [
+  "Western series are included in full: the Ames Archives and Annals of Ash. Short stories and the anthologies he contributed to are left out.",
+  "The Laredo War is planned as a trilogy; the third book, Knife to the Hilt, is not yet published."
+ ],
+ "standalones": [
+  "King's Champion (2017, fantasy)",
+  "Taghri's Prize (2019, fantasy)"
+ ],
+ "series": [
+  "the-maxwell-saga",
+  "the-laredo-war",
+  "ames-archives",
+  "cochranes-company",
+  "annals-of-ash"
+ ]
+}

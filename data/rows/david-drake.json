@@ -1,0 +1,299 @@
+{
+ "name": "David Drake",
+ "authorSort": "Drake, David",
+ "primaryGenre": "Military Science Fiction",
+ "description": "American military and fantasy author (1945-2023), a Vietnam veteran, best known for Hammer's Slammers, the RCN space-navy series, and the Lord of the Isles fantasies. He also lent his name to co-written series such as The General.",
+ "genres": [
+  "Military Science Fiction",
+  "Science Fiction Thriller",
+  "Science Fiction",
+  "Space Opera",
+  "Epic Fantasy",
+  "Fantasy"
+ ],
+ "seriesCount": 14,
+ "seriesPages": 14,
+ "booksTotal": 73,
+ "booksOwned": 2,
+ "thumbnailAsset": "david-drake/stacks/hammers-slammers.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "Hammer's Slammers",
+   "slug": "hammers-slammers",
+   "firstYear": 1979,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 11,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-drake/stacks/hammers-slammers.png",
+    "path": "david-drake/stacks/hammers-slammers.png"
+   },
+   "covers": [
+    "david-drake/covers/hammers-slammers-1-hammer-s-slammers.jpg",
+    "david-drake/covers/hammers-slammers-2-cross-the-stars.jpg",
+    "david-drake/covers/hammers-slammers-3-at-any-price.jpg"
+   ]
+  },
+  {
+   "name": "Tom Kelly",
+   "slug": "tom-kelly",
+   "firstYear": 1983,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-drake/stacks/tom-kelly.png",
+    "path": "david-drake/stacks/tom-kelly.png"
+   },
+   "covers": [
+    "david-drake/covers/tom-kelly-1-skyripper.jpg",
+    "david-drake/covers/tom-kelly-2-fortress.jpg"
+   ]
+  },
+  {
+   "name": "Crisis of Empire",
+   "slug": "crisis-of-empire",
+   "firstYear": 1988,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-drake/stacks/crisis-of-empire.png",
+    "path": "david-drake/stacks/crisis-of-empire.png"
+   },
+   "covers": [
+    "david-drake/covers/crisis-of-empire-1-an-honorable-defense.jpg",
+    "david-drake/covers/crisis-of-empire-2-cluster-command.jpg",
+    "david-drake/covers/crisis-of-empire-3-the-war-machine.jpg"
+   ]
+  },
+  {
+   "name": "David Drake: Single-Book Series",
+   "slug": "david-drake-single-book-series",
+   "firstYear": 1988,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-drake/stacks/david-drake-single-book-series.png",
+    "path": "david-drake/stacks/david-drake-single-book-series.png"
+   },
+   "covers": [
+    "david-drake/covers/david-drake-single-book-series-1-the-sea-hag.jpg",
+    "david-drake/covers/david-drake-single-book-series-2-dagger.jpg",
+    "david-drake/covers/david-drake-single-book-series-3-explorers-in-hell.jpg"
+   ]
+  },
+  {
+   "name": "Northworld",
+   "slug": "northworld",
+   "firstYear": 1990,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-drake/stacks/northworld.png",
+    "path": "david-drake/stacks/northworld.png"
+   },
+   "covers": [
+    "david-drake/covers/northworld-1-northworld.jpg",
+    "david-drake/covers/northworld-2-vengeance.jpg",
+    "david-drake/covers/northworld-3-justice.jpg"
+   ]
+  },
+  {
+   "name": "Venus (Keeps)",
+   "slug": "venus",
+   "firstYear": 1990,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-drake/stacks/venus.png",
+    "path": "david-drake/stacks/venus.png"
+   },
+   "covers": [
+    "david-drake/covers/venus-1-surface-action.jpg",
+    "david-drake/covers/venus-2-the-jungle.jpg"
+   ]
+  },
+  {
+   "name": "The General (Raj Whitehall)",
+   "slug": "the-general",
+   "firstYear": 1991,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 10,
+   "booksOwned": 2,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-drake/stacks/the-general.png",
+    "path": "david-drake/stacks/the-general.png"
+   },
+   "covers": [
+    "david-drake/covers/the-general-1-the-forge.jpg",
+    "david-drake/covers/the-general-2-the-hammer.jpg",
+    "david-drake/covers/the-general-3-the-anvil.jpg"
+   ]
+  },
+  {
+   "name": "The Reaches",
+   "slug": "the-reaches",
+   "firstYear": 1994,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-drake/stacks/the-reaches.png",
+    "path": "david-drake/stacks/the-reaches.png"
+   },
+   "covers": [
+    "david-drake/covers/the-reaches-1-igniting-the-reaches.jpg",
+    "david-drake/covers/the-reaches-2-through-the-breach.jpg",
+    "david-drake/covers/the-reaches-3-fireships.jpg"
+   ]
+  },
+  {
+   "name": "ARC Riders",
+   "slug": "arc-riders",
+   "firstYear": 1995,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-drake/stacks/arc-riders.png",
+    "path": "david-drake/stacks/arc-riders.png"
+   },
+   "covers": [
+    "david-drake/covers/arc-riders-1-arc-riders.jpg",
+    "david-drake/covers/arc-riders-2-the-fourth-rome.jpg"
+   ]
+  },
+  {
+   "name": "Lord of the Isles",
+   "slug": "lord-of-the-isles",
+   "firstYear": 1997,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 9,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-drake/stacks/lord-of-the-isles.png",
+    "path": "david-drake/stacks/lord-of-the-isles.png"
+   },
+   "covers": [
+    "david-drake/covers/lord-of-the-isles-1-lord-of-the-isles.jpg",
+    "david-drake/covers/lord-of-the-isles-2-queen-of-demons.jpg",
+    "david-drake/covers/lord-of-the-isles-3-servant-of-the-dragon.jpg"
+   ]
+  },
+  {
+   "name": "RCN (Leary and Mundy)",
+   "slug": "rcn",
+   "firstYear": 1998,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 13,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-drake/stacks/rcn.png",
+    "path": "david-drake/stacks/rcn.png"
+   },
+   "covers": [
+    "david-drake/covers/rcn-1-with-the-lightnings.jpg",
+    "david-drake/covers/rcn-2-lt-leary-commanding.jpg",
+    "david-drake/covers/rcn-3-the-far-side-of-the-stars.jpg"
+   ]
+  },
+  {
+   "name": "The Books of the Elements",
+   "slug": "the-books-of-the-elements",
+   "firstYear": 2010,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-drake/stacks/the-books-of-the-elements.png",
+    "path": "david-drake/stacks/the-books-of-the-elements.png"
+   },
+   "covers": [
+    "david-drake/covers/the-books-of-the-elements-1-the-legions-of-fire.jpg",
+    "david-drake/covers/the-books-of-the-elements-2-out-of-the-waters.jpg",
+    "david-drake/covers/the-books-of-the-elements-3-monsters-of-the-earth.jpg"
+   ]
+  },
+  {
+   "name": "The Citizen",
+   "slug": "the-citizen",
+   "firstYear": 2011,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-drake/stacks/the-citizen.png",
+    "path": "david-drake/stacks/the-citizen.png"
+   },
+   "covers": [
+    "david-drake/covers/the-citizen-1-into-the-hinterlands.jpg",
+    "david-drake/covers/the-citizen-2-into-the-maelstrom.jpg"
+   ]
+  },
+  {
+   "name": "Time of Heroes",
+   "slug": "time-of-heroes",
+   "firstYear": 2017,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-drake/stacks/time-of-heroes.png",
+    "path": "david-drake/stacks/time-of-heroes.png"
+   },
+   "covers": [
+    "david-drake/covers/time-of-heroes-1-the-spark.jpg",
+    "david-drake/covers/time-of-heroes-2-the-storm.jpg",
+    "david-drake/covers/time-of-heroes-3-the-serpent.jpg"
+   ]
+  }
+ ]
+}

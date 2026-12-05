@@ -1,0 +1,53 @@
+{
+ "series": "Hidden Sanctuary",
+ "author": "Jenny Schwartz",
+ "authorSlug": "jenny-schwartz",
+ "genre": "Science Fiction",
+ "description": "More sorcerers and their Houses in Reality, following Uncertain Sanctuary.",
+ "firstYear": 2022,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Any House in a Storm",
+   "year": "2022",
+   "publisher": "",
+   "edition": "",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "Zelia, a secret human sorcerer disguised as a goblin traveller, roams Reality with her House. A sequel series to Uncertain Sanctuary.",
+   "summaryWritten": false,
+   "coverFile": "jenny-schwartz/covers/hidden-sanctuary/01-any-house-in-a-storm.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Any+House+in+a+Storm+Jenny+Schwartz&i=digital-text"
+  },
+  {
+   "n": "2",
+   "title": "A House By Any Other Name",
+   "year": "2024",
+   "publisher": "",
+   "edition": "",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "Raisa, a diplomat of the Union of Worlds, is drawn into an investigation involving a sorcerer's House. It is book 2 of Hidden Sanctuary, first published in 2024.",
+   "summaryWritten": true,
+   "coverFile": "jenny-schwartz/covers/hidden-sanctuary/02-a-house-by-any-other-name.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=A+House+By+Any+Other+Name+Jenny+Schwartz&i=digital-text"
+  }
+ ],
+ "sources": [
+  "ISFDB (https://www.isfdb.org) for series lists, first editions and cover artists",
+  "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
+  "https://www.goodreads.com/author/list/1330145.Jenny_Schwartz",
+  "Ownership: Kindle library (amazon.com) as of 5 December 2026"
+ ]
+}
