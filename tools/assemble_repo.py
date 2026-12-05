@@ -124,7 +124,7 @@ def main():
                 print(f"skip {a}: unreadable author.json"); continue
             if not meta.get("name"):
                 print(f"skip {a}: author.json has no name"); continue
-            if not glob.glob(str(adir / "series" / "*.json")):
+            if not glob.glob(str(adir / "series" / "*.json")) and not meta.get("standalones"):
                 print(f"skip {a}: no series JSON (incomplete)"); continue
             authors.append(a)
             (DATA / a / "series").mkdir(parents=True)
