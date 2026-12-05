@@ -1,0 +1,38 @@
+{
+ "name": "James Clavell",
+ "authorSort": "Clavell, James",
+ "primaryGenre": "Historical Fiction",
+ "description": "Australian-born British-American novelist and screenwriter (1921-1994), best known for the Asian Saga, six huge historical novels about Westerners in Asia, from King Rat and Shōgun to Noble House.",
+ "genres": [
+  "Historical Fiction"
+ ],
+ "seriesCount": 1,
+ "seriesPages": 1,
+ "booksTotal": 6,
+ "booksOwned": 1,
+ "thumbnailAsset": "james-clavell/stacks/the-asian-saga.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "The Asian Saga",
+   "slug": "the-asian-saga",
+   "firstYear": 1962,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 6,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "james-clavell/stacks/the-asian-saga.png",
+    "path": "james-clavell/stacks/the-asian-saga.png"
+   },
+   "covers": [
+    "james-clavell/covers/the-asian-saga-1-king-rat.jpg",
+    "james-clavell/covers/the-asian-saga-2-tai-pan.jpg",
+    "james-clavell/covers/the-asian-saga-3-sh-gun.jpg"
+   ]
+  }
+ ]
+}

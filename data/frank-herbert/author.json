@@ -1,0 +1,23 @@
+{
+ "name": "Frank Herbert",
+ "authorSort": "Herbert, Frank",
+ "primaryGenre": "Science Fiction",
+ "description": "Author of Dune, the landmark novel of the desert planet Arrakis and its spice, and five sequels. Brian Herbert and Kevin J. Anderson's continuation and prequel novels are folded into the Dune series page. He also wrote the Pandora books with Bill Ransom and the ConSentiency novels about saboteur Jorj X. McKie.",
+ "standalones": [
+  "The Dragon in the Sea (1956)",
+  "The Green Brain (1966)",
+  "The Eyes of Heisenberg (1966)",
+  "The Santaroga Barrier (1968)",
+  "Soul Catcher (1972)",
+  "Hellstrom's Hive (1973)",
+  "The White Plague (1982)",
+  "The Heaven Makers (1968)",
+  "Direct Descent (1980)",
+  "Man of Two Worlds (1986, with Brian Herbert)"
+ ],
+ "series": [
+  "dune",
+  "the-pandora-sequence",
+  "the-consentiency-jorj-x-mckie"
+ ]
+}

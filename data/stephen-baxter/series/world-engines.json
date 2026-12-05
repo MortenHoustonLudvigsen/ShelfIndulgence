@@ -1,0 +1,61 @@
+{
+ "series": "World Engines",
+ "slug": "world-engines",
+ "author": "Stephen Baxter",
+ "authorSlug": "stephen-baxter",
+ "genre": "Hard Science Fiction",
+ "description": "A hard-SF climate-change saga, set against the birth of the solar system, of vast machines that remake worlds and the parallel Earths whose people are caught up in them.",
+ "firstYear": 2019,
+ "years": "2019–2020",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Destroyer",
+   "year": 2019,
+   "firstEditionDate": "September 2019",
+   "publisher": "Gollancz hardcover",
+   "coauthor": null,
+   "coverArtist": "Shutterstock",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In the 21st century, a strange object called the Kernel is detected coming from high above the solar system, as climate crises worsen. A sleeper will wake in 2570. A hard-SF saga set against the birth of the solar system.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0868C689L",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverFile": "stephen-baxter/covers/world-engines/01-destroyer.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Creator",
+   "year": 2020,
+   "firstEditionDate": "August 2020",
+   "publisher": "Gollancz hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The combined crews of a crashed Russian ship, a British expeditionary force and some travellers from the future are stranded on an alternate Earth. All come from parallel universes with different histories. Together they must survive and work out why they are there.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/s?k=Creator+Stephen+Baxter&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "coverFile": "stephen-baxter/covers/world-engines/02-creator.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "stephen-baxter/stacks/world-engines.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?Stephen_Baxter",
+  "https://www.isfdb.org (title pages: first editions, publishers, cover artists)",
+  "https://www.goodreads.com (series lists, cover scans)",
+  "https://openlibrary.org (cover scans, descriptions)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

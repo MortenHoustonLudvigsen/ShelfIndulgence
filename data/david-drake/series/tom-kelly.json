@@ -1,0 +1,61 @@
+{
+ "series": "Tom Kelly",
+ "slug": "tom-kelly",
+ "author": "David Drake",
+ "authorSlug": "david-drake",
+ "genre": "Science Fiction Thriller",
+ "description": "Cold-war technothrillers about the spy Tom Kelly, with alien menaces and Soviet plots; Baen later collected both as the omnibus Loose Cannon.",
+ "firstYear": 1983,
+ "years": "1983–1987",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Skyripper",
+   "year": 1983,
+   "firstEditionDate": "1983",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Spy Tom Kelly has to secure Soviet intelligence about an alien attack on humanity, together with American laser technology, to save the world. A cold-war technothriller with an alien threat, and the first of the two Tom Kelly books.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/0523485441",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked)",
+   "coverFile": "david-drake/covers/tom-kelly/01-skyripper.jpg",
+   "coverSource": "Open Library scan of an edition",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Fortress",
+   "year": 1987,
+   "firstEditionDate": "1987",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In an alternate past, Tom Kelly confronts Soviet and alien forces who are trying to turn President Kennedy's space station against Earth and the United States. The second Tom Kelly technothriller, later collected with Skyripper as Loose Cannon.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/s?k=Fortress+David+Drake&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle-store search URL (no single-book product page verified)",
+   "coverFile": "david-drake/covers/tom-kelly/02-fortress.jpg",
+   "coverSource": "Open Library scan of an edition",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "david-drake/stacks/tom-kelly.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?David_Drake",
+  "https://en.wikipedia.org/wiki/David_Drake_bibliography",
+  "https://www.amazon.com (product pages, publisher descriptions)",
+  "https://openlibrary.org (cover scans)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

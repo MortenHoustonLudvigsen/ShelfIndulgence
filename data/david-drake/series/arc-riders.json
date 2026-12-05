@@ -1,0 +1,61 @@
+{
+ "series": "ARC Riders",
+ "slug": "arc-riders",
+ "author": "David Drake",
+ "authorSlug": "david-drake",
+ "genre": "Science Fiction",
+ "description": "The ARC Riders are an elite time-travelling force that guard history against Revisionists who want to change it. Written with Janet Morris.",
+ "firstYear": 1995,
+ "years": "1995–1996",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "ARC Riders",
+   "year": 1995,
+   "firstEditionDate": "1995",
+   "publisher": null,
+   "coauthor": "Janet Morris",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "After the collapse of the USSR, a Soviet scientific team experiments with time travel in the hope of rewriting history to build a Russian superpower. The ARC Riders, an elite time-travelling force, are sent to stop them. Co-written with Janet Morris.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B004ZH1LSY",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked)",
+   "coverFile": "david-drake/covers/arc-riders/01-arc-riders.jpg",
+   "coverSource": "Amazon product image of the Kindle/print edition (not necessarily the first edition)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "The Fourth Rome",
+   "year": 1996,
+   "firstEditionDate": "1996",
+   "publisher": null,
+   "coauthor": "Janet Morris",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The ARC Riders pursue the Revisionists into the past, where changes to history threaten to hand control of the world to the wrong side. Co-written with Janet Morris.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/0446601535",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked)",
+   "coverFile": "david-drake/covers/arc-riders/02-the-fourth-rome.jpg",
+   "coverSource": "Amazon product image of the Kindle/print edition (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "david-drake/stacks/arc-riders.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?David_Drake",
+  "https://en.wikipedia.org/wiki/David_Drake_bibliography",
+  "https://www.amazon.com (product pages, publisher descriptions)",
+  "https://openlibrary.org (cover scans)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

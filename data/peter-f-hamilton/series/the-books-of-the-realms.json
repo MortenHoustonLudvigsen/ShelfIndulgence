@@ -1,0 +1,72 @@
+{
+ "series": "The Books of the Realms",
+ "author": "Peter F. Hamilton",
+ "authorSlug": "peter-f-hamilton",
+ "genre": "Fantasy",
+ "description": "Illustrated children's fantasy, also called the Queen of Dreams trilogy, about Taggie, who learns she is heir to a magical realm.",
+ "firstYear": 2014,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Queen of Dreams",
+   "year": 2014,
+   "firstEditionDate": "January 2014",
+   "publisher": "Doubleday (UK) hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Taggie and her sister Jemima are on holiday on their father's farm when Jemima sees a white squirrel wearing glasses. Their father is captured and taken away, and Taggie learns that he is a prince of a magical realm and she is heir to it. A children's fantasy.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/0857533819",
+   "amazonSource": "verified amazon.com product page (print edition ISBN)",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "peter-f-hamilton/covers/the-books-of-the-realms/01-the-queen-of-dreams.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "2",
+   "title": "The Hunting of the Princes",
+   "year": 2016,
+   "firstEditionDate": "July 2016",
+   "publisher": "Macmillan Children's Books trade paperback",
+   "coauthor": null,
+   "coverArtist": "Rohan Eason",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Taggie is training to become the Queen of Dreams when the princes of the realms start disappearing, and she must find them.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B01CYBCGIG",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "peter-f-hamilton/covers/the-books-of-the-realms/02-the-hunting-of-the-princes.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "3",
+   "title": "A Voyage Through Air",
+   "year": 2017,
+   "firstEditionDate": "July 2017",
+   "publisher": "Macmillan Children's Books trade paperback",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "War is coming, and every realm has sided with the War Emperor to fight the Karrak invaders except Taggie. With an unusual band of allies, she takes a voyage through the air to save the realms.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B01MSYCXHM",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "peter-f-hamilton/covers/the-books-of-the-realms/03-a-voyage-through-air.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?35789",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

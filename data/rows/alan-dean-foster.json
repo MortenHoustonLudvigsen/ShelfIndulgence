@@ -1,0 +1,290 @@
+{
+ "name": "Alan Dean Foster",
+ "authorSort": "Foster, Alan Dean",
+ "primaryGenre": "Science Fiction",
+ "description": "Science fiction set in the Humanx Commonwealth, including Pip and Flinx, the comic fantasy of Spellsinger, and a long run of film novelizations from Star Wars to Alien.",
+ "genres": [
+  "Science Fiction",
+  "Comic Fantasy",
+  "Fantasy",
+  "Military Science Fiction",
+  "Cyberpunk"
+ ],
+ "seriesCount": 15,
+ "booksTotal": 82,
+ "booksOwned": 3,
+ "thumbnailAsset": "thumbs/alan-dean-foster.jpg",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/1b92413f-daa7-4b8e-a236-9382cf81fb48",
+ "canvasId": "1b92413f-daa7-4b8e-a236-9382cf81fb48",
+ "series": [
+  {
+   "name": "Pip & Flinx",
+   "slug": "pip-flinx",
+   "firstYear": 1972,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 15,
+   "booksOwned": 0,
+   "coverStack": "alan-dean-foster/stacks/pip-flinx.png",
+   "covers": [
+    "alan-dean-foster/covers/flinx-the-tar-aiym-krang.jpg",
+    "alan-dean-foster/covers/flinx-bloodhype.jpg",
+    "alan-dean-foster/covers/flinx-orphan-star.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "1972–2017",
+   "seriesJson": "alan-dean-foster/series/pip-flinx.json"
+  },
+  {
+   "name": "Icerigger Trilogy",
+   "slug": "icerigger-trilogy",
+   "firstYear": 1974,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": "alan-dean-foster/stacks/icerigger-trilogy.png",
+   "covers": [
+    "alan-dean-foster/covers/icerigger-icerigger.jpg",
+    "alan-dean-foster/covers/icerigger-mission-to-moulokin.jpg",
+    "alan-dean-foster/covers/icerigger-the-deluge-drivers.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "1974–1987",
+   "seriesJson": "alan-dean-foster/series/icerigger-trilogy.json"
+  },
+  {
+   "name": "Star Trek Log",
+   "slug": "star-trek-log",
+   "firstYear": 1974,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 10,
+   "booksOwned": 0,
+   "coverStack": "alan-dean-foster/stacks/star-trek-log.png",
+   "covers": [
+    "alan-dean-foster/covers/stlog-star-trek-log-one.jpg",
+    "alan-dean-foster/covers/stlog-star-trek-log-two.jpg",
+    "alan-dean-foster/covers/stlog-star-trek-log-three.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "1974–1978",
+   "seriesJson": "alan-dean-foster/series/star-trek-log.json"
+  },
+  {
+   "name": "Humanx Commonwealth Novels",
+   "slug": "humanx-commonwealth-novels",
+   "firstYear": 1975,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 8,
+   "booksOwned": 0,
+   "coverStack": "alan-dean-foster/stacks/humanx-commonwealth-novels.png",
+   "covers": [
+    "alan-dean-foster/covers/humanx-midworld.jpg",
+    "alan-dean-foster/covers/humanx-cachalot.jpg",
+    "alan-dean-foster/covers/humanx-nor-crystal-tears.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "1975–2008",
+   "seriesJson": "alan-dean-foster/series/humanx-commonwealth-novels.json"
+  },
+  {
+   "name": "Star Wars Novels",
+   "slug": "star-wars-novels",
+   "firstYear": 1976,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": "alan-dean-foster/stacks/star-wars-novels.png",
+   "covers": [
+    "alan-dean-foster/covers/starwars-star-wars-from-the-adventures-of-luke-skywalker.jpg",
+    "alan-dean-foster/covers/starwars-splinter-of-the-minds-eye.jpg",
+    "alan-dean-foster/covers/starwars-the-approaching-storm.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "1976–2015",
+   "seriesJson": "alan-dean-foster/series/star-wars-novels.json"
+  },
+  {
+   "name": "Alien Novelizations",
+   "slug": "alien-novelizations",
+   "firstYear": 1979,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": "alan-dean-foster/stacks/alien-novelizations.png",
+   "covers": [
+    "alan-dean-foster/covers/alien-alien.jpg",
+    "alan-dean-foster/covers/alien-aliens.jpg",
+    "alan-dean-foster/covers/alien-alien-3.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "1979–2017",
+   "seriesJson": "alan-dean-foster/series/alien-novelizations.json"
+  },
+  {
+   "name": "Alan Dean Foster: Other Tie-ins and Single-Book Series",
+   "slug": "alan-dean-foster-other-tie-ins-and-single-book-series",
+   "firstYear": 1982,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 8,
+   "booksOwned": 0,
+   "coverStack": "alan-dean-foster/stacks/alan-dean-foster-other-tie-ins-and-single-book-series.png",
+   "covers": [
+    "alan-dean-foster/covers/foster-single-the-thing.jpg",
+    "alan-dean-foster/covers/foster-single-alien-nation.jpg",
+    "alan-dean-foster/covers/foster-single-the-mocking-program.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "1982–2020",
+   "seriesJson": "alan-dean-foster/series/alan-dean-foster-other-tie-ins-and-single-book-series.json"
+  },
+  {
+   "name": "Spellsinger",
+   "slug": "spellsinger",
+   "firstYear": 1983,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 8,
+   "booksOwned": 0,
+   "coverStack": "alan-dean-foster/stacks/spellsinger.png",
+   "covers": [
+    "alan-dean-foster/covers/spellsinger-spellsinger.jpg",
+    "alan-dean-foster/covers/spellsinger-the-hour-of-the-gate.jpg",
+    "alan-dean-foster/covers/spellsinger-the-day-of-the-dissonance.jpg"
+   ],
+   "genre": "Comic Fantasy",
+   "years": "1983–1994",
+   "seriesJson": "alan-dean-foster/series/spellsinger.json"
+  },
+  {
+   "name": "The Damned",
+   "slug": "the-damned",
+   "firstYear": 1991,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": "alan-dean-foster/stacks/the-damned.png",
+   "covers": [
+    "alan-dean-foster/covers/damned-a-call-to-arms.jpg",
+    "alan-dean-foster/covers/damned-the-false-mirror.jpg",
+    "alan-dean-foster/covers/damned-the-spoils-of-war.jpg"
+   ],
+   "genre": "Military Science Fiction",
+   "years": "1991–1993",
+   "seriesJson": "alan-dean-foster/series/the-damned.json"
+  },
+  {
+   "name": "Dinotopia",
+   "slug": "dinotopia",
+   "firstYear": 1996,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": "alan-dean-foster/stacks/dinotopia.png",
+   "covers": [
+    "alan-dean-foster/covers/dinotopia-dinotopia-lost.jpg",
+    "alan-dean-foster/covers/dinotopia-the-hand-of-dinotopia.jpg"
+   ],
+   "genre": "Fantasy",
+   "years": "1996–1999",
+   "seriesJson": "alan-dean-foster/series/dinotopia.json"
+  },
+  {
+   "name": "Journeys of the Catechist",
+   "slug": "journeys-of-the-catechist",
+   "firstYear": 1998,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": "alan-dean-foster/stacks/journeys-of-the-catechist.png",
+   "covers": [
+    "alan-dean-foster/covers/catechist-carnivores-of-light-and-darkness.jpg",
+    "alan-dean-foster/covers/catechist-into-the-thinking-kingdoms.jpg",
+    "alan-dean-foster/covers/catechist-a-triumph-of-souls.jpg"
+   ],
+   "genre": "Fantasy",
+   "years": "1998–2000",
+   "seriesJson": "alan-dean-foster/series/journeys-of-the-catechist.json"
+  },
+  {
+   "name": "The Founding of the Commonwealth",
+   "slug": "the-founding-of-the-commonwealth",
+   "firstYear": 1999,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": "alan-dean-foster/stacks/the-founding-of-the-commonwealth.png",
+   "covers": [
+    "alan-dean-foster/covers/founding-phylogenesis.jpg",
+    "alan-dean-foster/covers/founding-dirge.jpg",
+    "alan-dean-foster/covers/founding-diuturnitys-dawn.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "1999–2002",
+   "seriesJson": "alan-dean-foster/series/the-founding-of-the-commonwealth.json"
+  },
+  {
+   "name": "The Taken Trilogy",
+   "slug": "the-taken-trilogy",
+   "firstYear": 2004,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": "alan-dean-foster/stacks/the-taken-trilogy.png",
+   "covers": [
+    "alan-dean-foster/covers/taken-lost-and-found.jpg",
+    "alan-dean-foster/covers/taken-the-light-years-beneath-my-feet.jpg",
+    "alan-dean-foster/covers/taken-the-candle-of-distant-earth.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "2004–2006",
+   "seriesJson": "alan-dean-foster/series/the-taken-trilogy.json"
+  },
+  {
+   "name": "Transformers",
+   "slug": "transformers",
+   "firstYear": 2007,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": "alan-dean-foster/stacks/transformers.png",
+   "covers": [
+    "alan-dean-foster/covers/transformers-transformers.jpg",
+    "alan-dean-foster/covers/transformers-revenge-of-the-fallen.jpg",
+    "alan-dean-foster/covers/transformers-ghosts-of-yesterday.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "2007–2009",
+   "seriesJson": "alan-dean-foster/series/transformers.json"
+  },
+  {
+   "name": "The Tipping Point Trilogy",
+   "slug": "the-tipping-point-trilogy",
+   "firstYear": 2010,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 3,
+   "coverStack": "alan-dean-foster/stacks/the-tipping-point-trilogy.png",
+   "covers": [
+    "alan-dean-foster/covers/tipping-the-human-blend.jpg",
+    "alan-dean-foster/covers/tipping-body-inc.jpg",
+    "alan-dean-foster/covers/tipping-the-sum-of-her-parts.jpg"
+   ],
+   "genre": "Cyberpunk",
+   "years": "2010–2012",
+   "seriesJson": "alan-dean-foster/series/the-tipping-point-trilogy.json"
+  }
+ ]
+}

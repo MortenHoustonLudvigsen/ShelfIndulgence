@@ -1,0 +1,71 @@
+{
+ "series": "The Mote in God's Eye (Moties)",
+ "author": "Larry Niven",
+ "authorSlug": "larry-niven",
+ "coAuthorSlugs": [],
+ "genre": "Science Fiction",
+ "description": "Humanity's first contact with the brilliant, friendly and dangerous aliens of the Mote. Written with Jerry Pournelle.",
+ "firstYear": 1974,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Mote in God's Eye",
+   "year": "1974",
+   "publisher": "Simon & Schuster hardcover",
+   "firstEditionDate": "November 1974",
+   "coauthor": "Jerry Pournelle",
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In the year 3017, a human starship makes first contact with the aliens of the Mote, who are friendly, clever and hiding a terrible secret.",
+   "group": null,
+   "coverFile": "larry-niven/covers/the-mote-in-god-s-eye-moties/01-the-mote-in-god-s-eye.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B004YDL2CY",
+   "amazonUrlType": "dp"
+  },
+  {
+   "n": "2",
+   "title": "The Gripping Hand",
+   "year": "1993",
+   "publisher": "Pocket Books hardcover",
+   "firstEditionDate": "February 1993",
+   "coauthor": "Jerry Pournelle",
+   "translator": null,
+   "coverArtist": "Lee MacLeod",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Twenty-five years later, the blockade around the Mote is failing, and the veterans of first contact must decide what to do about the Moties.",
+   "group": null,
+   "coverFile": "larry-niven/covers/the-mote-in-god-s-eye-moties/02-the-gripping-hand.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0671795740",
+   "amazonUrlType": "dp"
+  },
+  {
+   "n": "3",
+   "title": "Outies",
+   "year": "2011",
+   "publisher": "New Brookland Press trade paperback",
+   "firstEditionDate": "March 2011",
+   "coauthor": "J. R. Pournelle",
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A human expedition investigates the Moties who settled on a distant colony world. Written by Jennifer R. Pournelle.",
+   "group": null,
+   "coverFile": "larry-niven/covers/the-mote-in-god-s-eye-moties/03-outies.jpg",
+   "amazonUrl": "https://www.amazon.com/s?k=Outies+Larry+Niven&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?736",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/66db2834-a284-4044-b9b8-606befa3a4e4"
+ ],
+ "slug": "the-mote-in-god-s-eye-moties"
+}

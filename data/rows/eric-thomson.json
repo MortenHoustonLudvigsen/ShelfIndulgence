@@ -1,0 +1,124 @@
+{
+ "name": "Eric Thomson",
+ "authorSort": "Thomson, Eric",
+ "primaryGenre": "Military Science Fiction",
+ "description": "Military science fiction in a shared future: Siobhan Dunmoore's starship commands, Decker's War, the Ghost Squadron black-ops Marines, the Constabulary Casefiles and the fall of an empire in Ashes of Empire.",
+ "genres": [
+  "Military Science Fiction",
+  "Science Fiction"
+ ],
+ "seriesCount": 6,
+ "booksTotal": 34,
+ "booksOwned": 16,
+ "thumbnailAsset": "thumbs/eric-thomson.jpg",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/467f409e-50e4-4320-af91-50f9023f8eec",
+ "canvasId": "467f409e-50e4-4320-af91-50f9023f8eec",
+ "series": [
+  {
+   "name": "Decker's War",
+   "slug": "deckers-war",
+   "firstYear": 2014,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 6,
+   "booksOwned": 0,
+   "coverStack": "eric-thomson/stacks/deckers-war.png",
+   "covers": [
+    "eric-thomson/covers/decker-death-comes-but-once.jpg",
+    "eric-thomson/covers/decker-cold-comfort.jpg",
+    "eric-thomson/covers/decker-fatal-blade.jpg"
+   ],
+   "genre": "Military Science Fiction",
+   "years": "2014–2018",
+   "seriesJson": "eric-thomson/series/deckers-war.json"
+  },
+  {
+   "name": "Siobhan Dunmoore",
+   "slug": "siobhan-dunmoore",
+   "firstYear": 2014,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 10,
+   "booksOwned": 9,
+   "coverStack": "eric-thomson/stacks/siobhan-dunmoore.png",
+   "covers": [
+    "eric-thomson/covers/dunmoore-no-honor-in-death.jpg",
+    "eric-thomson/covers/dunmoore-the-path-of-duty.jpg",
+    "eric-thomson/covers/dunmoore-like-stars-in-heaven.jpg"
+   ],
+   "genre": "Military Science Fiction",
+   "years": "2014–2026",
+   "seriesJson": "eric-thomson/series/siobhan-dunmoore.json"
+  },
+  {
+   "name": "Constabulary Casefiles",
+   "slug": "constabulary-casefiles",
+   "firstYear": 2017,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": "eric-thomson/stacks/constabulary-casefiles.png",
+   "covers": [
+    "eric-thomson/covers/constabulary-the-warriors-knife.jpg",
+    "eric-thomson/covers/constabulary-a-colonial-murder.jpg",
+    "eric-thomson/covers/constabulary-the-dirty-and-the-dead.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "2017–2026",
+   "seriesJson": "eric-thomson/series/constabulary-casefiles.json"
+  },
+  {
+   "name": "Ashes of Empire",
+   "slug": "ashes-of-empire",
+   "firstYear": 2018,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 7,
+   "booksOwned": 7,
+   "coverStack": "eric-thomson/stacks/ashes-of-empire.png",
+   "covers": [
+    "eric-thomson/covers/ashes-imperial-sunset.jpg",
+    "eric-thomson/covers/ashes-imperial-twilight.jpg",
+    "eric-thomson/covers/ashes-imperial-night.jpg"
+   ],
+   "genre": "Military Science Fiction",
+   "years": "2018–2025",
+   "seriesJson": "eric-thomson/series/ashes-of-empire.json"
+  },
+  {
+   "name": "Ghost Squadron",
+   "slug": "ghost-squadron",
+   "firstYear": 2019,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": "eric-thomson/stacks/ghost-squadron.png",
+   "covers": [
+    "eric-thomson/covers/ghostsq-we-dare.jpg",
+    "eric-thomson/covers/ghostsq-deadly-intent.jpg",
+    "eric-thomson/covers/ghostsq-die-like-the-rest.jpg"
+   ],
+   "genre": "Military Science Fiction",
+   "years": "2019–2024",
+   "seriesJson": "eric-thomson/series/ghost-squadron.json"
+  },
+  {
+   "name": "Eric Thomson: Single-Book Series",
+   "slug": "eric-thomson-single-book-series",
+   "firstYear": 2026,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 1,
+   "booksOwned": 0,
+   "coverStack": "eric-thomson/stacks/eric-thomson-single-book-series.png",
+   "covers": [
+    "eric-thomson/covers/thomson-single-coins-for-the-dead.jpg"
+   ],
+   "genre": "Military Science Fiction",
+   "years": "2026",
+   "seriesJson": "eric-thomson/series/eric-thomson-single-book-series.json"
+  }
+ ]
+}

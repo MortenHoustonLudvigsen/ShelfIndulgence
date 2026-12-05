@@ -1,0 +1,109 @@
+{
+ "series": "The Hitchhiker's Guide to the Galaxy",
+ "slug": "hitchhikers-guide-to-the-galaxy",
+ "author": "Douglas Adams",
+ "authorSlug": "douglas-adams",
+ "genre": "Science Fiction",
+ "description": "The five-book 'trilogy' that began as a BBC radio comedy: Arthur Dent's escape from the destruction of Earth and tour of a very silly universe.",
+ "pageTitle": "Douglas Adams: The Hitchhiker's Guide to the Galaxy",
+ "summary": "Douglas Adams's The Hitchhiker's Guide to the Galaxy, with covers, short summaries and whether I own them.",
+ "firstYear": 1979,
+ "years": "1979–1992",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Hitchhiker's Guide to the Galaxy",
+   "year": 1979,
+   "date": "October 1979",
+   "publisher": "Pan Books (UK first edition)",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Moments before Earth is demolished to make way for a hyperspace bypass, Arthur Dent is whisked off by his friend Ford Prefect, a researcher for the titular guidebook. What follows is a madcap tour of the galaxy with a very odd crew. It grew out of Adams's BBC radio comedy.",
+   "summaryWritten": true,
+   "summarySource": "Paraphrased from Wikipedia and ISFDB descriptions",
+   "coverFile": "douglas-adams/covers/hitchhikers-guide-to-the-galaxy/01-the-hitchhiker-s-guide-to-the-galaxy.jpg",
+   "amazonUrl": "https://www.amazon.com/s?k=The+Hitchhiker%27s+Guide+to+the+Galaxy+Douglas+Adams&i=digital-text"
+  },
+  {
+   "n": "2",
+   "title": "The Restaurant at the End of the Universe",
+   "year": 1980,
+   "date": "October 1980",
+   "publisher": "Pan Books (UK first edition)",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Arthur and Ford fall in with Zaphod Beeblebrox, and the group hops around a galaxy of absurdities, including a restaurant that serves dinner while the universe ends. Zaphod's odd quest to find the person who really rules the universe drives the plot. The book continues the comedy of the radio series.",
+   "summaryWritten": true,
+   "summarySource": "Paraphrased from Wikipedia and ISFDB descriptions",
+   "coverFile": "douglas-adams/covers/hitchhikers-guide-to-the-galaxy/02-the-restaurant-at-the-end-of-the-universe.jpg",
+   "amazonUrl": "https://www.amazon.com/s?k=The+Restaurant+at+the+End+of+the+Universe+Douglas+Adams&i=digital-text"
+  },
+  {
+   "n": "3",
+   "title": "Life, the Universe and Everything",
+   "year": 1982,
+   "date": "August 1982",
+   "publisher": "Pan Books (UK first edition)",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Stranded in prehistoric Earth's past, Arthur and Ford are swept up in a scheme involving cricket-obsessed robots from the planet Krikkit, who want to wipe out the rest of the universe. Slartibartfast and an unlikely crew try to stop them. The third book is a looser, plot-heavy romp.",
+   "summaryWritten": true,
+   "summarySource": "Paraphrased from Wikipedia and ISFDB descriptions",
+   "coverFile": "douglas-adams/covers/hitchhikers-guide-to-the-galaxy/03-life-the-universe-and-everything.jpg",
+   "amazonUrl": "https://www.amazon.com/s?k=Life%2C+the+Universe+and+Everything+Douglas+Adams&i=digital-text"
+  },
+  {
+   "n": "4",
+   "title": "So Long, and Thanks for All the Fish",
+   "year": 1984,
+   "date": "November 1984",
+   "publisher": "Pan Books (UK first edition)",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Arthur finally makes it home to an Earth that is mysteriously back, and finds a quieter, stranger story about a young woman named Fenchurch. A gentler instalment that largely sidesteps the galactic romp, and answers the question of what happened to the dolphins.",
+   "summaryWritten": true,
+   "summarySource": "Paraphrased from Wikipedia and ISFDB descriptions",
+   "coverFile": "douglas-adams/covers/hitchhikers-guide-to-the-galaxy/04-so-long-and-thanks-for-all-the-fish.jpg",
+   "amazonUrl": "https://www.amazon.com/s?k=So+Long%2C+and+Thanks+for+All+the+Fish+Douglas+Adams&i=digital-text"
+  },
+  {
+   "n": "5",
+   "title": "Mostly Harmless",
+   "year": 1992,
+   "date": "October 1992",
+   "publisher": "William Heinemann (UK first edition)",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Arthur has found a quiet life, until it is upended again and he is drawn back toward Earth's alternate fates. The final book in Adams's series is darker and more melancholy, as the Guide itself has changed hands.",
+   "summaryWritten": true,
+   "summarySource": "Paraphrased from Wikipedia and ISFDB descriptions",
+   "coverFile": "douglas-adams/covers/hitchhikers-guide-to-the-galaxy/05-mostly-harmless.jpg",
+   "amazonUrl": "https://www.amazon.com/s?k=Mostly+Harmless+Douglas+Adams&i=digital-text"
+  }
+ ],
+ "extras": [],
+ "ownershipNote": "None of these are in my Kindle library (amazon.com), as of 5 December 2026.",
+ "notes": [
+  {
+   "heading": "About this list",
+   "text": "The five Hitchhiker's novels are Douglas Adams's complete series. The sixth book, And Another Thing... (2009), was written by Eoin Colfer with permission from Adams's estate, and is not included here. Book order and dates are from the Internet Speculative Fiction Database (https://www.isfdb.org/cgi-bin/ea.cgi?Douglas+Adams); covers are Open Library scans of mass-market editions, not necessarily the first edition. Summaries are short, spoiler-light paraphrases."
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?Douglas+Adams",
+  "https://en.wikipedia.org/wiki/Douglas_Adams",
+  "https://openlibrary.org"
+ ],
+ "coverStack": "douglas-adams/stacks/hitchhikers-guide-to-the-galaxy.png"
+}

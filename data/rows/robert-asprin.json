@@ -1,0 +1,179 @@
+{
+ "name": "Robert Asprin",
+ "authorSort": "Asprin, Robert",
+ "primaryGenre": "Comic Fantasy",
+ "description": "American comic-fantasy author best known for the Myth Adventures series, continued with Jody Lynn Nye, plus Phule's Company and the Thieves' World shared-world anthologies he edited.",
+ "genres": [
+  "Comic Fantasy",
+  "Science Fiction",
+  "Fantasy",
+  "Military Science Fiction",
+  "Urban Fantasy"
+ ],
+ "seriesCount": 8,
+ "seriesPages": 8,
+ "booksTotal": 54,
+ "booksOwned": 1,
+ "thumbnailAsset": "robert-asprin/stacks/asprin-single-book-series.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "Asprin: Single-Book Series",
+   "slug": "asprin-single-book-series",
+   "firstYear": 1977,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 1,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "robert-asprin/stacks/asprin-single-book-series.png",
+    "path": "robert-asprin/stacks/asprin-single-book-series.png"
+   },
+   "covers": [
+    "robert-asprin/covers/asprin-single-book-series-1-the-cold-cash-war.jpg"
+   ]
+  },
+  {
+   "name": "Myth Adventures",
+   "slug": "myth-adventures",
+   "firstYear": 1978,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 21,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "robert-asprin/stacks/myth-adventures.png",
+    "path": "robert-asprin/stacks/myth-adventures.png"
+   },
+   "covers": [
+    "robert-asprin/covers/myth-adventures-1-another-fine-myth.jpg",
+    "robert-asprin/covers/myth-adventures-2-myth-conceptions.jpg",
+    "robert-asprin/covers/myth-adventures-3-myth-directions.jpg"
+   ]
+  },
+  {
+   "name": "Thieves' World",
+   "slug": "thieves-world",
+   "firstYear": 1979,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 12,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "robert-asprin/stacks/thieves-world.png",
+    "path": "robert-asprin/stacks/thieves-world.png"
+   },
+   "covers": [
+    "robert-asprin/covers/thieves-world-1-thieves-world.jpg",
+    "robert-asprin/covers/thieves-world-2-tales-from-the-vulgar-unicorn.jpg",
+    "robert-asprin/covers/thieves-world-3-shadows-of-sanctuary.jpg"
+   ]
+  },
+  {
+   "name": "Duncan & Mallory",
+   "slug": "duncan-and-mallory",
+   "firstYear": 1986,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "robert-asprin/stacks/duncan-and-mallory.png",
+    "path": "robert-asprin/stacks/duncan-and-mallory.png"
+   },
+   "covers": [
+    "robert-asprin/covers/duncan-and-mallory-1-duncan-and-mallory.jpg",
+    "robert-asprin/covers/duncan-and-mallory-2-the-bar-none-ranch.jpg",
+    "robert-asprin/covers/duncan-and-mallory-3-the-raiders.jpg"
+   ]
+  },
+  {
+   "name": "Phule's Company",
+   "slug": "phules-company",
+   "firstYear": 1990,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 6,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "robert-asprin/stacks/phules-company.png",
+    "path": "robert-asprin/stacks/phules-company.png"
+   },
+   "covers": [
+    "robert-asprin/covers/phules-company-1-phule-s-company.jpg",
+    "robert-asprin/covers/phules-company-2-phule-s-paradise.jpg",
+    "robert-asprin/covers/phules-company-3-a-phule-and-his-money.jpg"
+   ]
+  },
+  {
+   "name": "Time Scout",
+   "slug": "time-scout",
+   "firstYear": 1995,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "robert-asprin/stacks/time-scout.png",
+    "path": "robert-asprin/stacks/time-scout.png"
+   },
+   "covers": [
+    "robert-asprin/covers/time-scout-1-time-scout.jpg",
+    "robert-asprin/covers/time-scout-2-wagers-of-sin.jpg",
+    "robert-asprin/covers/time-scout-3-ripping-time.jpg"
+   ]
+  },
+  {
+   "name": "Wartorn",
+   "slug": "wartorn",
+   "firstYear": 2005,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "robert-asprin/stacks/wartorn.png",
+    "path": "robert-asprin/stacks/wartorn.png"
+   },
+   "covers": [
+    "robert-asprin/covers/wartorn-1-resurrection.jpg",
+    "robert-asprin/covers/wartorn-2-obliteration.jpg"
+   ]
+  },
+  {
+   "name": "Griffen McCandles (Dragons)",
+   "slug": "griffen-mccandles",
+   "firstYear": 2008,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "robert-asprin/stacks/griffen-mccandles.png",
+    "path": "robert-asprin/stacks/griffen-mccandles.png"
+   },
+   "covers": [
+    "robert-asprin/covers/griffen-mccandles-1-dragons-wild.jpg",
+    "robert-asprin/covers/griffen-mccandles-2-dragons-luck.jpg",
+    "robert-asprin/covers/griffen-mccandles-3-dragons-deal.jpg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "series": "Wanderers",
+ "slug": "wanderers",
+ "author": "David Collins",
+ "authorSlug": "david-collins",
+ "genre": "Science Fiction",
+ "description": "An engineer and a mysterious young woman join a crew searching for an ancient alien race that disappeared 100,000 years ago.",
+ "firstYear": 2025,
+ "years": "2025",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Girl Who Dropped In",
+   "year": 2025,
+   "firstEditionDate": "2025",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Daniel Baker, an engineer about to move into a cabin he has bought, meets Sue Glitch, a self-described clueless tourist who has literally dropped into his life. Almost everything about her story is not quite right.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0FMSC8VJK",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked)",
+   "coverFile": "david-collins/covers/wanderers/01-the-girl-who-dropped-in.jpg",
+   "coverSource": "Amazon product image of the Kindle/print edition (not necessarily the first edition)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "The Girl Who Fought Back",
+   "year": 2025,
+   "firstEditionDate": "2025",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Daniel, Sue and their friends set out on a new adventure after finding a clue to the location of the missing alien race that predates all the known species. They need new crew for a trip that takes months each way.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0G5134N3H",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked)",
+   "coverFile": "david-collins/covers/wanderers/02-the-girl-who-fought-back.jpg",
+   "coverSource": "Amazon product image of the Kindle/print edition (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "david-collins/stacks/wanderers.png",
+ "sources": [
+  "https://www.amazon.com (series and product pages)",
+  "https://www.goodreads.com/series/404964-the-artifact",
+  "https://www.fantasticfiction.com/c/david-collins/",
+  "https://www.booknotification.com/authors/david-collins/",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

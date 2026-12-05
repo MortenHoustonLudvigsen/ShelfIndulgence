@@ -1,0 +1,104 @@
+{
+ "series": "Vigilante",
+ "slug": "vigilante",
+ "author": "Terry Mixon",
+ "authorSlug": "terry-mixon",
+ "genre": "Military Science Fiction",
+ "description": "Left for dead by pirates, a young man becomes a mercenary captain to hunt down the people who killed his family. With Glynn Stewart.",
+ "pageTitle": "Vigilante: Reading Order",
+ "summary": "Glynn Stewart and Terry Mixon's Vigilante series in publication order, with covers, short summaries and which ones I own.",
+ "firstYear": 2017,
+ "years": "2017–2019",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Heart of Vengeance",
+   "year": 2017,
+   "date": "August 2017",
+   "publisher": "Faolan's Pen Publishing ebook",
+   "coauthor": "Glynn Stewart",
+   "coverArtist": "Jeff Brown Graphics",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Pirates seize his family's freighter and leave Brad Mantruso for dead in space. Rescued by a Fleet ship, he reinvents himself with a ship, a gun and one goal: revenge on the people responsible.",
+   "coverFile": "terry-mixon/covers/vigilante/01-heart-of-vengeance.jpg",
+   "group": null,
+   "amazonUrl": "https://www.amazon.com/s?k=Heart+of+Vengeance+Terry+Mixon&i=digital-text"
+  },
+  {
+   "n": "2",
+   "title": "Oath of Vengeance",
+   "year": 2017,
+   "date": "November 2017",
+   "publisher": "Faolan's Pen Publishing ebook",
+   "coauthor": "Glynn Stewart",
+   "coverArtist": "Jeff Brown Graphics",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Now the mercenary captain Brad Madrid, he has spent years preparing to go after his family's killer. A new contract pulls him back into conflict with the pirates, and his new career brings duties he cannot ignore.",
+   "coverFile": "terry-mixon/covers/vigilante/02-oath-of-vengeance.jpg",
+   "group": null,
+   "amazonUrl": "https://www.amazon.com/s?k=Oath+of+Vengeance+Terry+Mixon&i=digital-text"
+  },
+  {
+   "n": "3",
+   "title": "Bound by Law",
+   "year": 2018,
+   "date": "June 2018",
+   "publisher": "Faolan's Pen Publishing ebook",
+   "coauthor": "Glynn Stewart",
+   "coverArtist": "Jeff Brown",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "After a quiet spell in the Solar System, pirate attacks are rising again. When the Cadre ambushes a medical convoy guarded by Brad's Vikings Mercenary Company, they are flying modern warships they should never have been able to get.",
+   "coverFile": "terry-mixon/covers/vigilante/03-bound-by-law.jpg",
+   "group": null,
+   "amazonUrl": "https://www.amazon.com/s?k=Bound+by+Law+Terry+Mixon&i=digital-text"
+  },
+  {
+   "n": "4",
+   "title": "Bound by Honor",
+   "year": 2018,
+   "date": "November 2018",
+   "publisher": "Faolan's Pen Publishing trade paperback",
+   "coauthor": "Glynn Stewart",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Brad and the Vikings are drawn back into the war against a resurgent Cadre, fighting from the clouds of Venus to the ice of Ceres, while his Agency contact Kate Falcone disappears with evidence of treason.",
+   "coverFile": "terry-mixon/covers/vigilante/04-bound-by-honor.jpg",
+   "group": null,
+   "amazonUrl": "https://www.amazon.com/s?k=Bound+by+Honor+Terry+Mixon&i=digital-text"
+  },
+  {
+   "n": "5",
+   "title": "Bound by Blood",
+   "year": 2019,
+   "date": "April 2019",
+   "publisher": "Faolan's Pen Publishing trade paperback",
+   "coauthor": "Glynn Stewart",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "With the President dead and the outer colonies in revolt, a pirate known as the Phoenix declares himself ruler of the Outer Worlds. Brad, imprisoned because of his link to the Phoenix, is released and sent to fight him.",
+   "coverFile": "terry-mixon/covers/vigilante/05-bound-by-blood.jpg",
+   "group": null,
+   "amazonUrl": "https://www.amazon.com/s?k=Bound+by+Blood+Terry+Mixon&i=digital-text"
+  }
+ ],
+ "extras": [],
+ "ownershipNote": "None of the 5 are in my Kindle library (amazon.com), as of 5 December 2026.",
+ "notes": [
+  {
+   "heading": "About this list",
+   "text": "Co-written with Glynn Stewart and published by his Faolan's Pen Publishing; the first three appeared first as ebooks, the last two as trade paperbacks. Covers are by Jeff Brown Graphics where ISFDB credits them. Dates and editions are from the Internet Speculative Fiction Database (https://www.isfdb.org/cgi-bin/pe.cgi?48967); covers are the official art from the author's site (https://www.terrymixon.com/book-series/vigilante/). Summaries are short, spoiler-light paraphrases of the author's book descriptions. No published map exists for this series."
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?48967",
+  "https://www.terrymixon.com/book-series/vigilante/"
+ ],
+ "coverStack": "terry-mixon/stacks/vigilante.png",
+ "canvasId": "adbe03ee-5f9c-4509-8272-c4a271db725f"
+}

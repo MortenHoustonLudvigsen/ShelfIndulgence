@@ -1,0 +1,37 @@
+{
+ "name": "Helen Dale",
+ "authorSort": "Dale, Helen",
+ "primaryGenre": "Alternate History",
+ "description": "Australian writer and lawyer, born Helen Darville, who wrote the alternate-history duology Kingdom of the Wicked, set in a Roman Empire that never fell.",
+ "genres": [
+  "Alternate History"
+ ],
+ "seriesCount": 1,
+ "seriesPages": 1,
+ "booksTotal": 2,
+ "booksOwned": 2,
+ "thumbnailAsset": "helen-dale/stacks/kingdom-of-the-wicked.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "Kingdom of the Wicked",
+   "slug": "kingdom-of-the-wicked",
+   "firstYear": 2017,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 2,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "helen-dale/stacks/kingdom-of-the-wicked.png",
+    "path": "helen-dale/stacks/kingdom-of-the-wicked.png"
+   },
+   "covers": [
+    "helen-dale/covers/kingdom-of-the-wicked-1-rules.jpg",
+    "helen-dale/covers/kingdom-of-the-wicked-2-order.jpg"
+   ]
+  }
+ ]
+}

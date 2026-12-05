@@ -1,0 +1,61 @@
+{
+ "series": "The Citizen",
+ "slug": "the-citizen",
+ "author": "David Drake",
+ "authorSlug": "david-drake",
+ "genre": "Military Science Fiction",
+ "description": "A young noble from a family fallen on hard times is sent to the frontier of empire, in a military space adventure written with the biologist John Lambshead.",
+ "firstYear": 2011,
+ "years": "2011–2015",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Into the Hinterlands",
+   "year": 2011,
+   "firstEditionDate": "2011",
+   "publisher": "Baen",
+   "coauthor": "John Lambshead",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Allen Allenson, heir of a noble family that has fallen on hard times, is given a mission to oust the power-hungry Terrans from a wild star sector. He learns the job in the crucible of war. Written with the biologist John Lambshead.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B00APAI2RS",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked)",
+   "coverFile": "david-drake/covers/the-citizen/01-into-the-hinterlands.jpg",
+   "coverSource": "Amazon product image of the Kindle/print edition (not necessarily the first edition)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Into the Maelstrom",
+   "year": 2015,
+   "firstEditionDate": "2015",
+   "publisher": "Baen",
+   "coauthor": "John Lambshead",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The Cutter Stream colonies are at peace, as long as everyone behaves. When they do not, a young and unproven man is sent to deal with the situation. Sequel to Into the Hinterlands, written with John Lambshead.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B00TE7PV7C",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked)",
+   "coverFile": "david-drake/covers/the-citizen/02-into-the-maelstrom.jpg",
+   "coverSource": "Amazon product image of the Kindle/print edition (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "david-drake/stacks/the-citizen.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?David_Drake",
+  "https://en.wikipedia.org/wiki/David_Drake_bibliography",
+  "https://www.amazon.com (product pages, publisher descriptions)",
+  "https://openlibrary.org (cover scans)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

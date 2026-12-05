@@ -1,0 +1,61 @@
+{
+ "series": "High Horizon",
+ "slug": "high-horizon",
+ "author": "David Brin",
+ "authorSlug": "david-brin",
+ "genre": "Science Fiction",
+ "description": "A young-adult science-fiction adventure: a California high school and the land around it are moved by an alien 'gift' to a jungle world, and the stranded teenagers must survive and find out why. The second book was co-written with Jeff Carlson.",
+ "firstYear": 2021,
+ "years": "2021",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Colony High",
+   "year": 2021,
+   "firstEditionDate": "February 2021",
+   "publisher": "1632, Inc. ebook",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Rumour says the Math Club has an alien hidden in a basement, which junior Mark Bamford finds ridiculous until black vans from a secretive corporation start prowling Twenty-Nine Palms. Mark and his friend Alexandra investigate, and humanity's 'gift' for helping the alien turns out to be a big one. A young-adult adventure that grew out of Brin's earlier story Sky Horizon.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0DN6SJSKX",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverFile": "david-brin/covers/high-horizon/01-colony-high.jpg",
+   "coverSource": "early-edition scan (Amazon image of an ISFDB ISBN)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Castaways of New Mojave",
+   "year": 2021,
+   "firstEditionDate": "August 2021",
+   "publisher": "1632, Inc. trade paperback",
+   "coauthor": "Jeff Carlson",
+   "coverArtist": "Patrick Farley",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Teens and teachers from a California high school have been moved to a jungle world many light-years from home, where parasites attack, food is unknown and the water is running out. As rumours of strange tool-users spread, rival groups of students compete for control. The sequel to Colony High, written with Jeff Carlson.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0DN6T2995",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverFile": "david-brin/covers/high-horizon/02-castaways-of-new-mojave.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "david-brin/stacks/high-horizon.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?David_Brin",
+  "https://www.isfdb.org (title pages: first editions, publishers, cover artists)",
+  "https://www.goodreads.com (series lists, cover scans)",
+  "https://openlibrary.org (cover scans, descriptions)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

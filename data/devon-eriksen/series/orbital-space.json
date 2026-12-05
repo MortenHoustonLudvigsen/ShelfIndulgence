@@ -1,0 +1,40 @@
+{
+ "series": "Orbital Space",
+ "slug": "orbital-space",
+ "author": "Devon Eriksen",
+ "authorSlug": "devon-eriksen",
+ "genre": "Hard Science Fiction",
+ "description": "Hard science fiction set in the outer solar system, about a miner, a stolen ship and a ruthless heiress. The series is planned to be four books; the second, Box of Trouble, has not yet been published.",
+ "firstYear": 2023,
+ "years": "2023",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Theft of Fire",
+   "year": 2023,
+   "firstEditionDate": "2023",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "At the frozen edge of the solar system lies a hidden treasure that could mean fortune or destruction for a very odd group of people, but only if they survive each other first. A hard-science-fiction adventure about a miner, a ship and a wealthy heiress, and a Prometheus Award finalist.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0CJHQ4LZN",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked)",
+   "coverFile": "devon-eriksen/covers/orbital-space/01-theft-of-fire.jpg",
+   "coverSource": "Amazon product image of the Kindle/print edition (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "devon-eriksen/stacks/orbital-space.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?Devon_Eriksen",
+  "https://devoneriksen.com/pages/faq",
+  "https://www.amazon.com (product page)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

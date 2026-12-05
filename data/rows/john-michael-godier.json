@@ -1,0 +1,37 @@
+{
+ "name": "John Michael Godier",
+ "authorSort": "Godier, John Michael",
+ "primaryGenre": "Science Fiction",
+ "description": "American science-fiction author and presenter of the Event Horizon YouTube channel about space and science, who writes the Salvagers series of space-salvage adventures.",
+ "genres": [
+  "Science Fiction"
+ ],
+ "seriesCount": 1,
+ "seriesPages": 1,
+ "booksTotal": 2,
+ "booksOwned": 2,
+ "thumbnailAsset": "john-michael-godier/stacks/the-salvagers.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "The Salvagers",
+   "slug": "the-salvagers",
+   "firstYear": 2013,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 2,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-michael-godier/stacks/the-salvagers.png",
+    "path": "john-michael-godier/stacks/the-salvagers.png"
+   },
+   "covers": [
+    "john-michael-godier/covers/the-salvagers-0-rescue-at-io.jpg",
+    "john-michael-godier/covers/the-salvagers-1-the-salvagers.jpg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "series": "Shike",
+ "author": "Robert Shea",
+ "authorSlug": "robert-shea",
+ "coAuthorSlugs": [],
+ "genre": "Historical Fiction",
+ "description": "A warrior monk of a secret order in 12th- and 13th-century Japan, during clan wars and the Mongol invasion.",
+ "firstYear": 1981,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Shike: Time of the Dragons",
+   "year": "1981",
+   "publisher": "Jove paperback",
+   "firstEditionDate": "1981",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In medieval Japan, a warrior monk of the secret Zinja order and a noblewoman are caught up in the wars of rival clans.",
+   "group": null,
+   "coverFile": "robert-shea/covers/shike/01-shike-time-of-the-dragons.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0515048747",
+   "amazonUrlType": "dp"
+  },
+  {
+   "n": "2",
+   "title": "Shike: Last of the Zinja",
+   "year": "1981",
+   "publisher": "Jove paperback",
+   "firstEditionDate": "1981",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The warrior monk Jebu faces the Mongol invasion of Japan.",
+   "group": null,
+   "coverFile": "robert-shea/covers/shike/02-shike-last-of-the-zinja.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0515059447",
+   "amazonUrlType": "dp"
+  }
+ ],
+ "sources": [
+  "https://openlibrary.org/works/OL3809602W",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/b0c497ac-4638-48d1-a182-bacd8477bf75"
+ ],
+ "slug": "shike"
+}

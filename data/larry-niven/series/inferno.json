@@ -1,0 +1,54 @@
+{
+ "series": "Inferno",
+ "author": "Larry Niven",
+ "authorSlug": "larry-niven",
+ "coAuthorSlugs": [],
+ "genre": "Fantasy",
+ "description": "A science fiction writer wakes in Dante's Hell and tries to find a way out. Written with Jerry Pournelle.",
+ "firstYear": 1976,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Inferno",
+   "year": "1976",
+   "publisher": "Pocket Books paperback",
+   "firstEditionDate": "May 1976",
+   "coauthor": "Jerry Pournelle",
+   "translator": null,
+   "coverArtist": "Harry Bennett",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A science fiction writer dies at a convention and wakes up in Dante's Hell, where a guide offers to lead him out. With Jerry Pournelle.",
+   "group": null,
+   "coverFile": "larry-niven/covers/inferno/01-inferno.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0765355949",
+   "amazonUrlType": "dp"
+  },
+  {
+   "n": "2",
+   "title": "Escape from Hell",
+   "year": "2009",
+   "publisher": "Tor ebook",
+   "firstEditionDate": "January 2009",
+   "coauthor": "Jerry Pournelle",
+   "translator": null,
+   "coverArtist": "Stephan Martiniere",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The writer goes back into Hell to help others escape, now with a better idea of how Hell works. With Jerry Pournelle.",
+   "group": null,
+   "coverFile": "larry-niven/covers/inferno/02-escape-from-hell.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/076535540X",
+   "amazonUrlType": "dp"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?25498",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/c2fc4e16-10bf-4130-8196-5f932cc67d36"
+ ],
+ "slug": "inferno"
+}

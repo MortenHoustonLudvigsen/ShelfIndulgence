@@ -1,0 +1,36 @@
+{
+ "name": "Devon Eriksen",
+ "authorSort": "Eriksen, Devon",
+ "primaryGenre": "Hard Science Fiction",
+ "description": "Retired software engineer whose debut hard-SF novel Theft of Fire (2023) was a Prometheus Award finalist; Orbital Space is planned as a four-book series.",
+ "genres": [
+  "Hard Science Fiction"
+ ],
+ "seriesCount": 1,
+ "seriesPages": 1,
+ "booksTotal": 1,
+ "booksOwned": 1,
+ "thumbnailAsset": "devon-eriksen/stacks/orbital-space.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "Orbital Space",
+   "slug": "orbital-space",
+   "firstYear": 2023,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 1,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "devon-eriksen/stacks/orbital-space.png",
+    "path": "devon-eriksen/stacks/orbital-space.png"
+   },
+   "covers": [
+    "devon-eriksen/covers/orbital-space-1-theft-of-fire.jpg"
+   ]
+  }
+ ]
+}

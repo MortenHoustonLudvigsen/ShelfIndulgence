@@ -1,0 +1,38 @@
+{
+ "name": "Greg Bear",
+ "slug": "greg-bear",
+ "authorSort": "Bear, Greg",
+ "primaryGenre": "Hard Science Fiction",
+ "description": "American hard-SF author (1951-2022), winner of two Hugos and five Nebulas, known for Blood Music, the Eon sequence, The Forge of God and Darwin's Radio, with fantasy, Halo and Foundation work alongside.",
+ "about": [
+  "The Second Foundation Trilogy is a shared series: Foundation's Fear is by Gregory Benford, Foundation and Chaos by Bear and Foundation's Triumph by David Brin. It is listed here in full because Bear's book is the middle one, and also appears on Gregory Benford's page.",
+  "Heads (1990), a novella set in the Queen of Angels world, and the Halo novella Rebirth are left out. The Mongoliad books were written by a collaborative team with Bear as one of the authors.",
+  "Left out: short stories, collections and omnibus editions, anthologies he edited, non-fiction and the unrelated standalone novels (see the list)."
+ ],
+ "standalones": [
+  "Hegira (1979)",
+  "Psychlone (1979)",
+  "Beyond Heaven's River (1980)",
+  "Strength of Stones (1981)",
+  "Blood Music (1985)",
+  "Dinosaur Summer (1998)",
+  "Vitals (2002)",
+  "Dead Lines (2004)",
+  "City at the End of Time (2008)",
+  "Hull Zero Three (2010)",
+  "The Unfinished Land (2021)"
+ ],
+ "series": [
+  "bear-single-book-series",
+  "songs-of-earth-and-power",
+  "the-way",
+  "the-forge-of-god",
+  "queen-of-angels",
+  "second-foundation-trilogy",
+  "darwin",
+  "quantum-logic",
+  "forerunner-saga",
+  "the-foreworld-saga",
+  "the-war-dogs"
+ ]
+}

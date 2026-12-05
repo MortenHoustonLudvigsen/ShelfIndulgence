@@ -1,0 +1,59 @@
+{
+ "name": "Thomas Harlan",
+ "authorSort": "Harlan, Thomas",
+ "primaryGenre": "Fantasy",
+ "description": "American author of the Oath of Empire, an alternate-history fantasy of a Roman Empire that never fell, and of In the Time of the Sixth Sun, a far-future space opera in a Mexica-descended empire.",
+ "genres": [
+  "Fantasy",
+  "Space Opera"
+ ],
+ "seriesCount": 2,
+ "seriesPages": 2,
+ "booksTotal": 7,
+ "booksOwned": 1,
+ "thumbnailAsset": "thomas-harlan/stacks/the-oath-of-empire.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "The Oath of Empire",
+   "slug": "the-oath-of-empire",
+   "firstYear": 1999,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "thomas-harlan/stacks/the-oath-of-empire.png",
+    "path": "thomas-harlan/stacks/the-oath-of-empire.png"
+   },
+   "covers": [
+    "thomas-harlan/covers/the-oath-of-empire-1-the-shadow-of-ararat.jpg",
+    "thomas-harlan/covers/the-oath-of-empire-2-the-gate-of-fire.jpg",
+    "thomas-harlan/covers/the-oath-of-empire-3-the-storm-of-heaven.jpg"
+   ]
+  },
+  {
+   "name": "In the Time of the Sixth Sun",
+   "slug": "in-the-time-of-the-sixth-sun",
+   "firstYear": 2003,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "thomas-harlan/stacks/in-the-time-of-the-sixth-sun.png",
+    "path": "thomas-harlan/stacks/in-the-time-of-the-sixth-sun.png"
+   },
+   "covers": [
+    "thomas-harlan/covers/in-the-time-of-the-sixth-sun-1-wasteland-of-flint.jpg",
+    "thomas-harlan/covers/in-the-time-of-the-sixth-sun-2-house-of-reeds.jpg",
+    "thomas-harlan/covers/in-the-time-of-the-sixth-sun-3-land-of-the-dead.jpg"
+   ]
+  }
+ ]
+}

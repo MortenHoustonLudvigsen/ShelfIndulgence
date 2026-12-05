@@ -1,0 +1,190 @@
+{
+ "name": "Peter F. Hamilton",
+ "authorSort": "Hamilton, Peter F.",
+ "primaryGenre": "Space Opera",
+ "description": "British author of huge, inventive space operas: the Night's Dawn trilogy, the Commonwealth books with their wormhole-linked worlds, and the Salvation Sequence. He began with the near-future Greg Mandel thrillers.",
+ "genres": [
+  "Space Opera",
+  "Science Fiction",
+  "Fantasy"
+ ],
+ "seriesCount": 9,
+ "seriesPages": 0,
+ "booksTotal": 26,
+ "booksOwned": 7,
+ "thumbnailAsset": "peter-f-hamilton/stacks/peter-f-hamilton-mandel.png",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/e39e274d-ef35-4ca3-87ba-65e476c12091",
+ "canvasId": "e39e274d-ef35-4ca3-87ba-65e476c12091",
+ "note": "Series canvases were not built (the static site replaces them); series url points to the author page canvas, which is still a stub. Static-site data: /workspace/library/peter-f-hamilton/series/*.json",
+ "series": [
+  {
+   "name": "Greg Mandel",
+   "slug": "greg-mandel",
+   "firstYear": 1993,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/e39e274d-ef35-4ca3-87ba-65e476c12091",
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "file": "peter-f-hamilton/stacks/peter-f-hamilton-mandel.png",
+    "path": "peter-f-hamilton/stacks/peter-f-hamilton-mandel.png"
+   },
+   "covers": [
+    "peter-f-hamilton/covers/mandel-1-mindstar-rising.jpg",
+    "peter-f-hamilton/covers/mandel-2-a-quantum-murder.jpg",
+    "peter-f-hamilton/covers/mandel-3-the-nano-flower.jpg"
+   ]
+  },
+  {
+   "name": "The Night's Dawn Trilogy",
+   "slug": "the-night-s-dawn-trilogy",
+   "firstYear": 1996,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/e39e274d-ef35-4ca3-87ba-65e476c12091",
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "peter-f-hamilton/stacks/peter-f-hamilton-nightsdawn.png",
+    "path": "peter-f-hamilton/stacks/peter-f-hamilton-nightsdawn.png"
+   },
+   "covers": [
+    "peter-f-hamilton/covers/nightsdawn-1-the-reality-dysfunction.jpg",
+    "peter-f-hamilton/covers/nightsdawn-2-the-neutronium-alchemist.jpg",
+    "peter-f-hamilton/covers/nightsdawn-3-the-naked-god.jpg"
+   ]
+  },
+  {
+   "name": "The Commonwealth Saga",
+   "slug": "the-commonwealth-saga",
+   "firstYear": 2002,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/e39e274d-ef35-4ca3-87ba-65e476c12091",
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "peter-f-hamilton/stacks/peter-f-hamilton-commonwealth.png",
+    "path": "peter-f-hamilton/stacks/peter-f-hamilton-commonwealth.png"
+   },
+   "covers": [
+    "peter-f-hamilton/covers/commonwealth-0-misspent-youth.jpg",
+    "peter-f-hamilton/covers/commonwealth-1-pandora-s-star.jpg",
+    "peter-f-hamilton/covers/commonwealth-2-judas-unchained.jpg"
+   ]
+  },
+  {
+   "name": "The Void Trilogy",
+   "slug": "the-void-trilogy",
+   "firstYear": 2007,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/e39e274d-ef35-4ca3-87ba-65e476c12091",
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "file": "peter-f-hamilton/stacks/peter-f-hamilton-void.png",
+    "path": "peter-f-hamilton/stacks/peter-f-hamilton-void.png"
+   },
+   "covers": [
+    "peter-f-hamilton/covers/void-1-the-dreaming-void.jpg",
+    "peter-f-hamilton/covers/void-2-the-temporal-void.jpg",
+    "peter-f-hamilton/covers/void-3-the-evolutionary-void.jpg"
+   ]
+  },
+  {
+   "name": "The Books of the Realms",
+   "slug": "the-books-of-the-realms",
+   "firstYear": 2014,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/e39e274d-ef35-4ca3-87ba-65e476c12091",
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "peter-f-hamilton/stacks/peter-f-hamilton-realms.png",
+    "path": "peter-f-hamilton/stacks/peter-f-hamilton-realms.png"
+   },
+   "covers": [
+    "peter-f-hamilton/covers/realms-1-the-queen-of-dreams.jpg",
+    "peter-f-hamilton/covers/realms-2-the-hunting-of-the-princes.jpg",
+    "peter-f-hamilton/covers/realms-3-a-voyage-through-air.jpg"
+   ]
+  },
+  {
+   "name": "The Chronicle of the Fallers",
+   "slug": "the-chronicle-of-the-fallers",
+   "firstYear": 2014,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/e39e274d-ef35-4ca3-87ba-65e476c12091",
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 2,
+   "coverStack": {
+    "asset": null,
+    "file": "peter-f-hamilton/stacks/peter-f-hamilton-fallers.png",
+    "path": "peter-f-hamilton/stacks/peter-f-hamilton-fallers.png"
+   },
+   "covers": [
+    "peter-f-hamilton/covers/fallers-1-the-abyss-beyond-dreams.jpg",
+    "peter-f-hamilton/covers/fallers-2-night-without-stars.jpg"
+   ]
+  },
+  {
+   "name": "The Salvation Sequence",
+   "slug": "the-salvation-sequence",
+   "firstYear": 2018,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/e39e274d-ef35-4ca3-87ba-65e476c12091",
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 3,
+   "coverStack": {
+    "asset": null,
+    "file": "peter-f-hamilton/stacks/peter-f-hamilton-salvation.png",
+    "path": "peter-f-hamilton/stacks/peter-f-hamilton-salvation.png"
+   },
+   "covers": [
+    "peter-f-hamilton/covers/salvation-1-salvation.jpg",
+    "peter-f-hamilton/covers/salvation-2-salvation-lost.jpg",
+    "peter-f-hamilton/covers/salvation-3-the-saints-of-salvation.jpg"
+   ]
+  },
+  {
+   "name": "The Arkship Trilogy",
+   "slug": "the-arkship-trilogy",
+   "firstYear": 2021,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/e39e274d-ef35-4ca3-87ba-65e476c12091",
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "peter-f-hamilton/stacks/peter-f-hamilton-arkship.png",
+    "path": "peter-f-hamilton/stacks/peter-f-hamilton-arkship.png"
+   },
+   "covers": [
+    "peter-f-hamilton/covers/arkship-1-a-hole-in-the-sky.jpg",
+    "peter-f-hamilton/covers/arkship-2-the-captain-s-daughter.jpg",
+    "peter-f-hamilton/covers/arkship-3-queens-of-an-alien-sun.jpg"
+   ]
+  },
+  {
+   "name": "Exodus",
+   "slug": "exodus",
+   "firstYear": 2024,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/e39e274d-ef35-4ca3-87ba-65e476c12091",
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "peter-f-hamilton/stacks/peter-f-hamilton-exodus.png",
+    "path": "peter-f-hamilton/stacks/peter-f-hamilton-exodus.png"
+   },
+   "covers": [
+    "peter-f-hamilton/covers/exodus-1-the-archimedes-engine.jpg",
+    "peter-f-hamilton/covers/exodus-2-the-helium-sea.jpg"
+   ]
+  }
+ ]
+}

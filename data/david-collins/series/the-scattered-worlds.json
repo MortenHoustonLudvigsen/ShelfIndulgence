@@ -1,0 +1,61 @@
+{
+ "series": "The Scattered Worlds",
+ "slug": "the-scattered-worlds",
+ "author": "David Collins",
+ "authorSlug": "david-collins",
+ "genre": "Science Fiction",
+ "description": "An alien weapons test blends thousands of planets together at random, and the people stranded on the pieces have to survive and work together.",
+ "firstYear": 2025,
+ "years": "2025–2026",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Scattered Worlds",
+   "year": 2025,
+   "firstEditionDate": "2025",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "An alien race's weapons test goes disastrously wrong, creating thousands of scattered worlds as if someone had blended them and pieced them back together at random. Jake Anderson, on his way to a night class, crashes into an impossible landscape.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0F6D89WBG",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked)",
+   "coverFile": "david-collins/covers/the-scattered-worlds/01-the-scattered-worlds.jpg",
+   "coverSource": "Amazon product image of the Kindle/print edition (not necessarily the first edition)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Donuts and Dinosaurs",
+   "year": 2026,
+   "firstEditionDate": "2026",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The malfunctioning alien weapons test has swapped sections of thousands of planets at random. Scott Walker and Sara Jones find themselves on a new world, where they meet stranded members of a six-legged centaur-like species and, after a rocky start, join forces.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0H4WNF7FW",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked)",
+   "coverFile": "david-collins/covers/the-scattered-worlds/02-donuts-and-dinosaurs.jpg",
+   "coverSource": "Amazon product image of the Kindle/print edition (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "david-collins/stacks/the-scattered-worlds.png",
+ "sources": [
+  "https://www.amazon.com (series and product pages)",
+  "https://www.goodreads.com/series/404964-the-artifact",
+  "https://www.fantasticfiction.com/c/david-collins/",
+  "https://www.booknotification.com/authors/david-collins/",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

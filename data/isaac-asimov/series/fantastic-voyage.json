@@ -1,0 +1,54 @@
+{
+ "series": "Fantastic Voyage",
+ "author": "Isaac Asimov",
+ "authorSlug": "isaac-asimov",
+ "coAuthorSlugs": [],
+ "genre": "Science Fiction",
+ "description": "A submarine crew shrunk to microscopic size travels through the human body, first from the film script and then in Asimov's own sequel.",
+ "firstYear": 1966,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Fantastic Voyage",
+   "year": "1966",
+   "publisher": "Houghton Mifflin hardcover",
+   "firstEditionDate": "March 1966",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Dale Hennesy",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A submarine crew is shrunk to microscopic size and injected into the bloodstream of a dying scientist to destroy a blood clot in his brain. Based on the 1966 film script.",
+   "group": null,
+   "coverFile": "isaac-asimov/covers/fantastic-voyage/01-fantastic-voyage.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B000NRZ73A",
+   "amazonUrlType": "dp"
+  },
+  {
+   "n": "2",
+   "title": "Fantastic Voyage II: Destination Brain",
+   "year": "1987",
+   "publisher": "Doubleday hardcover",
+   "firstEditionDate": "September 1987",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Ron Miller",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "An American scientist is taken to the Soviet Union and miniaturized for a journey into the brain of a comatose colleague, in Asimov's own new take on the idea.",
+   "group": null,
+   "coverFile": "isaac-asimov/covers/fantastic-voyage/02-fantastic-voyage-ii-destination-brain.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0385239262",
+   "amazonUrlType": "dp"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?4377",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/d3903f8a-71f5-4ba9-8a3b-43e68ab78f3b"
+ ],
+ "slug": "fantastic-voyage"
+}

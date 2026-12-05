@@ -1,0 +1,106 @@
+{
+ "name": "Gary Gibson",
+ "authorSort": "Gibson, Gary",
+ "primaryGenre": "Science Fiction",
+ "description": "Scottish space opera and science fiction, from the Shoal Sequence's alien secrets to colonists on dangerous worlds.",
+ "genres": [
+  "Science Fiction",
+  "Space Opera"
+ ],
+ "seriesCount": 5,
+ "seriesPages": 5,
+ "booksTotal": 13,
+ "booksOwned": 3,
+ "thumbnailAsset": "gary-gibson/stacks/gibson-shoal.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "The Shoal Sequence",
+   "firstYear": 2007,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 3,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "gary-gibson/stacks/gibson-shoal.png"
+   },
+   "covers": [
+    "gary-gibson/covers/gibson-shoal-stealing-light.jpg",
+    "gary-gibson/covers/gibson-shoal-nova-war.jpg",
+    "gary-gibson/covers/gibson-shoal-empire-of-light.jpg"
+   ]
+  },
+  {
+   "name": "Final Days",
+   "firstYear": 2011,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "gary-gibson/stacks/gibson-final-days.png"
+   },
+   "covers": [
+    "gary-gibson/covers/gibson-final-days-final-days.jpg",
+    "gary-gibson/covers/gibson-final-days-the-thousand-emperors.jpg"
+   ]
+  },
+  {
+   "name": "The Apocalypse Duology",
+   "firstYear": 2014,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "gary-gibson/stacks/gibson-apocalypse.png"
+   },
+   "covers": [
+    "gary-gibson/covers/gibson-apocalypse-extinction-game.jpg",
+    "gary-gibson/covers/gibson-apocalypse-survival-game.jpg"
+   ]
+  },
+  {
+   "name": "Devil's Road",
+   "firstYear": 2020,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "gary-gibson/stacks/gibson-devils-road.png"
+   },
+   "covers": [
+    "gary-gibson/covers/gibson-devils-road-our-lady-of-holy-death-a-prequel-to-devil-s-road.jpg",
+    "gary-gibson/covers/gibson-devils-road-devil-s-road.jpg"
+   ]
+  },
+  {
+   "name": "Echogenesis",
+   "firstYear": 2021,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "gary-gibson/stacks/gibson-echogenesis.png"
+   },
+   "covers": [
+    "gary-gibson/covers/gibson-echogenesis-echogenesis.jpg",
+    "gary-gibson/covers/gibson-echogenesis-xenopraxis.jpg",
+    "gary-gibson/covers/gibson-echogenesis-echoterminus.jpg"
+   ]
+  }
+ ]
+}
