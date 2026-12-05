@@ -9,7 +9,7 @@
      "intro": "The wider science fiction shelf: classics, near-future thrillers and everything in between."},
     {"slug": "fantasy", "title": "Fantasy", "genres": ["Epic Fantasy", "Comic Fantasy", "Fantasy", "Urban Fantasy"],
      "intro": "Epic quests and sharp-witted comic fantasy."},
-    {"slug": "historical-other", "title": "Historical & Other", "genres": ["Historical Fiction", "Mystery", "Thriller"],
+    {"slug": "historical-other", "title": "Historical & Other", "genres": ["Historical Fiction", "Alternate History", "Philosophical Fiction", "Mystery", "Thriller"],
      "intro": "Historical fiction and the odd one out."}
   ],
   "fallback": {"slug": "other", "title": "Other", "intro": "Everything else."}
