@@ -1,0 +1,56 @@
+{
+ "name": "James S. A. Corey",
+ "authorSort": "Corey, James S. A.",
+ "primaryGenre": "Space Opera",
+ "description": "The pen name of Daniel Abraham and Ty Franck, authors of The Expanse, nine novels about a colonized solar system and what lies beyond it. Their new trilogy, The Captive's War, began in 2024.",
+ "genres": [
+  "Space Opera"
+ ],
+ "seriesCount": 2,
+ "seriesPages": 0,
+ "booksTotal": 12,
+ "booksOwned": 9,
+ "thumbnailAsset": "james-s-a-corey/stacks/james-s-a-corey-expanse.png",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/bd06ceac-c870-44fc-a10f-adc0ae99ee40",
+ "canvasId": "bd06ceac-c870-44fc-a10f-adc0ae99ee40",
+ "note": "Series canvases were not built (the static site replaces them); series url points to the author page canvas, which is still a stub. Static-site data: /workspace/library/james-s-a-corey/series/*.json",
+ "series": [
+  {
+   "name": "The Expanse",
+   "slug": "the-expanse",
+   "firstYear": 2011,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/bd06ceac-c870-44fc-a10f-adc0ae99ee40",
+   "canvasId": null,
+   "booksTotal": 10,
+   "booksOwned": 8,
+   "coverStack": {
+    "asset": null,
+    "file": "james-s-a-corey/stacks/james-s-a-corey-expanse.png",
+    "path": "james-s-a-corey/stacks/james-s-a-corey-expanse.png"
+   },
+   "covers": [
+    "james-s-a-corey/covers/expanse-1-leviathan-wakes.jpg",
+    "james-s-a-corey/covers/expanse-2-caliban-s-war.jpg",
+    "james-s-a-corey/covers/expanse-3-abaddon-s-gate.jpg"
+   ]
+  },
+  {
+   "name": "The Captive's War",
+   "slug": "the-captive-s-war",
+   "firstYear": 2024,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/bd06ceac-c870-44fc-a10f-adc0ae99ee40",
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "file": "james-s-a-corey/stacks/james-s-a-corey-captive.png",
+    "path": "james-s-a-corey/stacks/james-s-a-corey-captive.png"
+   },
+   "covers": [
+    "james-s-a-corey/covers/captive-1-the-mercy-of-gods.jpg",
+    "james-s-a-corey/covers/captive-2-the-faith-of-beasts.jpg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "series": "The Delphic Dame",
+ "author": "Jenny Schwartz",
+ "authorSlug": "jenny-schwartz",
+ "genre": "Science Fiction",
+ "description": "A witch and oracle on the run across federation space in her scout ship.",
+ "firstYear": 2023,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Salvage",
+   "year": "2023",
+   "publisher": "",
+   "edition": "",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "Cherry Pendit, a witch and oracle, salvages something that whispers warnings of danger on the galactic horizon. It is book 1 of The Delphic Dame, first published in 2023.",
+   "summaryWritten": true,
+   "coverFile": "jenny-schwartz/covers/the-delphic-dame/01-salvage.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Salvage+Jenny+Schwartz&i=digital-text"
+  },
+  {
+   "n": "2",
+   "title": "Scarper",
+   "year": "2023",
+   "publisher": "",
+   "edition": "",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "On the run across federation space with too many dangerous secrets aboard her scout ship, Cherry tries to outrun fate. It is book 2 of The Delphic Dame, first published in 2023.",
+   "summaryWritten": true,
+   "coverFile": "jenny-schwartz/covers/the-delphic-dame/02-scarper.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Scarper+Jenny+Schwartz&i=digital-text"
+  },
+  {
+   "n": "3",
+   "title": "Shield",
+   "year": "2023",
+   "publisher": "Viking",
+   "edition": "Viking hardcover",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "Cherry knows trouble is closing in and has to choose between running and protecting the people around her. The second Delphic Dame book; source descriptions online are muddled with an unrelated book, so this note stays brief.",
+   "summaryWritten": true,
+   "coverFile": "jenny-schwartz/covers/the-delphic-dame/03-shield.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Shield+Jenny+Schwartz&i=digital-text"
+  }
+ ],
+ "sources": [
+  "ISFDB (https://www.isfdb.org) for series lists, first editions and cover artists",
+  "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
+  "https://www.goodreads.com/author/list/1330145.Jenny_Schwartz",
+  "Ownership: Kindle library (amazon.com) as of 5 December 2026"
+ ]
+}

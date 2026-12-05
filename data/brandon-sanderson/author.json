@@ -1,0 +1,30 @@
+{
+ "name": "Brandon Sanderson",
+ "slug": "brandon-sanderson",
+ "authorSort": "Sanderson, Brandon",
+ "primaryGenre": "Epic Fantasy",
+ "description": "American epic-fantasy author of the interconnected Cosmere (Mistborn, The Stormlight Archive, Elantris, Warbreaker) and of Skyward, The Reckoners and the Alcatraz books; he also finished Robert Jordan's The Wheel of Time.",
+ "about": [
+  "The Wheel of Time books Sanderson completed (The Gathering Storm, Towers of Midnight, A Memory of Light) are listed on Robert Jordan's page, not here.",
+  "Short stories, deleted scenes, excerpts, omnibus editions, the Hoid's Storybook picture books and unpublished future volumes (Ghostbloods, Elantris 2 and 3, The Apocalypse Guard) are left out."
+ ],
+ "standalones": [
+  "Snapshot (2017)",
+  "The Frugal Wizard's Handbook for Surviving Medieval England (2023)"
+ ],
+ "series": [
+  "elantris",
+  "mistborn-original-trilogy",
+  "alcatraz-versus-the-evil-librarians",
+  "cosmere-standalones",
+  "the-stormlight-archive",
+  "infinity-blade",
+  "mistborn-wax-and-wayne",
+  "legion",
+  "the-reckoners",
+  "sanderson-single-book-series",
+  "white-sand",
+  "skyward",
+  "dark-one"
+ ]
+}

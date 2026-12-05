@@ -1,0 +1,122 @@
+{
+ "name": "Ryk Brown",
+ "authorSort": "Brown, Ryk",
+ "primaryGenre": "Space Opera",
+ "description": "Space opera, above all the long-running Frontiers Saga about Captain Nathan Scott and the starship Aurora, plus the newer Astra Nullus and Leviathan series.",
+ "genres": [
+  "Space Opera"
+ ],
+ "seriesCount": 6,
+ "booksTotal": 51,
+ "booksOwned": 15,
+ "thumbnailAsset": "thumbs/ryk-brown.jpg",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/b753a6e5-79cc-4f0c-bf1c-114e2b1e1192",
+ "canvasId": "b753a6e5-79cc-4f0c-bf1c-114e2b1e1192",
+ "series": [
+  {
+   "name": "The Frontiers Saga (Part 1)",
+   "slug": "the-frontiers-saga-part-1",
+   "firstYear": 2012,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 15,
+   "booksOwned": 15,
+   "coverStack": "ryk-brown/stacks/the-frontiers-saga-part-1.png",
+   "covers": [
+    "ryk-brown/covers/fs1-aurora-cv-01.jpg",
+    "ryk-brown/covers/fs1-the-rings-of-haven.jpg",
+    "ryk-brown/covers/fs1-the-legend-of-corinair.jpg"
+   ],
+   "genre": "Space Opera",
+   "years": "2012–2015",
+   "seriesJson": "ryk-brown/series/the-frontiers-saga-part-1.json"
+  },
+  {
+   "name": "The Frontiers Saga: Rogue Castes (Part 2)",
+   "slug": "the-frontiers-saga-rogue-castes-part-2",
+   "firstYear": 2016,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 15,
+   "booksOwned": 0,
+   "coverStack": "ryk-brown/stacks/the-frontiers-saga-rogue-castes-part-2.png",
+   "covers": [
+    "ryk-brown/covers/fs2-escalation.jpg",
+    "ryk-brown/covers/fs2-rescue.jpg",
+    "ryk-brown/covers/fs2-resurrection.jpg"
+   ],
+   "genre": "Space Opera",
+   "years": "2016–2020",
+   "seriesJson": "ryk-brown/series/the-frontiers-saga-rogue-castes-part-2.json"
+  },
+  {
+   "name": "Ryk Brown: Single-Book Series",
+   "slug": "ryk-brown-single-book-series",
+   "firstYear": 2021,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 1,
+   "booksOwned": 0,
+   "coverStack": "ryk-brown/stacks/ryk-brown-single-book-series.png",
+   "covers": [
+    "ryk-brown/covers/brown-single-fall-of-the-core.jpg"
+   ],
+   "genre": "Space Opera",
+   "years": "2021",
+   "seriesJson": "ryk-brown/series/ryk-brown-single-book-series.json"
+  },
+  {
+   "name": "The Frontiers Saga: Fringe Worlds (Part 3)",
+   "slug": "the-frontiers-saga-fringe-worlds-part-3",
+   "firstYear": 2021,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 15,
+   "booksOwned": 0,
+   "coverStack": "ryk-brown/stacks/the-frontiers-saga-fringe-worlds-part-3.png",
+   "covers": [
+    "ryk-brown/covers/fs3-aurora-ev-01.jpg",
+    "ryk-brown/covers/fs3-no-risk-too-great.jpg",
+    "ryk-brown/covers/fs3-liberty-and-truth-peace-and-prosperity.jpg"
+   ],
+   "genre": "Space Opera",
+   "years": "2021–2025",
+   "seriesJson": "ryk-brown/series/the-frontiers-saga-fringe-worlds-part-3.json"
+  },
+  {
+   "name": "Astra Nullus",
+   "slug": "astra-nullus",
+   "firstYear": 2025,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": "ryk-brown/stacks/astra-nullus.png",
+   "covers": [
+    "ryk-brown/covers/astranullus-deeper.jpg",
+    "ryk-brown/covers/astranullus-higher.jpg",
+    "ryk-brown/covers/astranullus-when-many-become-one.jpg"
+   ],
+   "genre": "Space Opera",
+   "years": "2025–2026",
+   "seriesJson": "ryk-brown/series/astra-nullus.json"
+  },
+  {
+   "name": "Leviathan",
+   "slug": "leviathan",
+   "firstYear": 2026,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": "ryk-brown/stacks/leviathan.png",
+   "covers": [
+    "ryk-brown/covers/leviathan-rise-of-the-alpha.jpg",
+    "ryk-brown/covers/leviathan-desperation.jpg"
+   ],
+   "genre": "Space Opera",
+   "years": "2026",
+   "seriesJson": "ryk-brown/series/leviathan.json"
+  }
+ ]
+}

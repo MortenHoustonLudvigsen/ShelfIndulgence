@@ -1,0 +1,42 @@
+{
+ "series": "Vinge: Single-Book Series",
+ "slug": "vinge-single-book-series",
+ "author": "Vernor Vinge",
+ "authorSlug": "vernor-vinge",
+ "genre": "Science Fiction",
+ "description": "Series with a single novel so far: Tatja Grimm's World (published first as Grimm's World).",
+ "firstYear": 1969,
+ "years": "1969",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Grimm's World",
+   "year": 1969,
+   "firstEditionDate": "October 1969",
+   "publisher": "Berkley Medallion paperback",
+   "coauthor": null,
+   "coverArtist": "Paul Lehr",
+   "owned": false,
+   "ownedNote": null,
+   "subseries": "Tatja Grimm",
+   "summary": "Vinge's first novel: Tatja Grimm is a girl from a stone-age world who quickly realises she is different from the people around her. Her thirst for knowledge draws her to explore the strange world she lives on. Later revised and republished as Tatja Grimm's World.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B001OLRMXW",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverFile": "vernor-vinge/covers/vinge-single-book-series/01-grimm-s-world.jpg",
+   "coverSource": "Open Library scan of an edition",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "vernor-vinge/stacks/vinge-single-book-series.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?Vernor_Vinge",
+  "https://www.isfdb.org (title pages: first editions, publishers, cover artists)",
+  "https://www.goodreads.com (series lists, cover scans)",
+  "https://openlibrary.org (cover scans, descriptions)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

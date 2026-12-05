@@ -1,0 +1,72 @@
+{
+ "series": "The Pathfinder Trilogy",
+ "author": "Orson Scott Card",
+ "authorSlug": "orson-scott-card",
+ "genre": "Science Fiction",
+ "description": "Rigg, who can see the paths of people from the past, discovers that his world is split into walled regions, each with its own strange history.",
+ "firstYear": 2010,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Pathfinder",
+   "year": 2010,
+   "firstEditionDate": "November 2010",
+   "publisher": "Simon Pulse hardcover",
+   "coauthor": null,
+   "coverArtist": "Sammy Yuen, Jr.",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Rigg, a teenager who can see the paths of people's pasts, is sent on a journey after his father's death, joining with another teenager whose power lets them change the past. The first Pathfinder book.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B003UYUOZ4",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-pathfinder-trilogy/01-pathfinder.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "Ruins",
+   "year": 2012,
+   "firstEditionDate": "October 2012",
+   "publisher": "Simon Pulse hardcover",
+   "coauthor": null,
+   "coverArtist": "Sammy Yuen, Jr.",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Rigg and his friends cross the Wall into a dangerous neighboring wallfold, where they learn more about the colony's past and a threat from the future.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B0055OGSJ8",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-pathfinder-trilogy/02-ruins.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "3",
+   "title": "Visitors",
+   "year": 2014,
+   "firstEditionDate": "November 2014",
+   "publisher": "Simon Pulse ebook",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The conclusion of the Pathfinder trilogy: Rigg and his friends travel through time to stop the destruction of their world by visitors from Earth.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B008CF42W2",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-pathfinder-trilogy/03-visitors.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?32396",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

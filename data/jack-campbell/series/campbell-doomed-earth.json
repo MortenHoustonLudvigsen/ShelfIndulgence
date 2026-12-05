@@ -1,0 +1,48 @@
+{
+ "series": "The Doomed Earth",
+ "author": "Jack Campbell",
+ "authorSlug": "jack-campbell",
+ "genre": "Science Fiction",
+ "description": "A time-travel duology: a soldier is sent back to stop Earth's destruction in 2180.",
+ "firstYear": 2024,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "In Our Stars",
+   "year": 2024,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Earth is destroyed in 2180, and Lieutenant Selene Genji is sent back in time to stop it. She has one last chance to save the world.",
+   "coverFile": "jack-campbell/covers/campbell-doomed-earth/01-in-our-stars.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=In+Our+Stars+Jack+Campbell&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "Destiny's Way",
+   "year": 2025,
+   "publisher": "Ace",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Selene Genji is hurled into the past to save a world that does not want her help. She has to find allies in an era that sees her as a threat.",
+   "coverFile": "jack-campbell/covers/campbell-doomed-earth/02-destiny-s-way.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Destiny%27s+Way+Jack+Campbell&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

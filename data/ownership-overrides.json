@@ -1,0 +1,4 @@
+{
+  "_comment": "Manual ownership toggles from the site (Mark owned / Mark not owned). The build and any Kindle refresh apply these last, so they always win over Kindle-derived owned flags. Keys are author-slug/series-slug/<book n or title-slug>. Each value is an object: owned (true or false), date (YYYY-MM-DD), and issue (GitHub issue number or null).",
+  "overrides": {}
+}

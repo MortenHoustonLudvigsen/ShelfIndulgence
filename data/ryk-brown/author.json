@@ -1,0 +1,17 @@
+{
+ "name": "Ryk Brown",
+ "authorSort": "Brown, Ryk",
+ "primaryGenre": "Space Opera",
+ "description": "Space opera, above all the long-running Frontiers Saga about Captain Nathan Scott and the starship Aurora, plus the newer Astra Nullus and Leviathan series.",
+ "standalones": [
+  "Arrival (2016)"
+ ],
+ "series": [
+  "the-frontiers-saga-part-1",
+  "the-frontiers-saga-rogue-castes-part-2",
+  "ryk-brown-single-book-series",
+  "the-frontiers-saga-fringe-worlds-part-3",
+  "astra-nullus",
+  "leviathan"
+ ]
+}

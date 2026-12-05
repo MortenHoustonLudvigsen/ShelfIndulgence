@@ -1,0 +1,53 @@
+{
+ "series": "Exiles",
+ "author": "Melanie Rawn",
+ "authorSlug": "melanie-rawn",
+ "genre": "Epic Fantasy",
+ "description": "On a world where women rule and magic runs in old bloodlines, two sisters from a fallen family are caught in a struggle between mages and the powers that fear them.",
+ "firstYear": 1994,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Ruins of Ambrai",
+   "year": 1994,
+   "firstEditionDate": "November 1994",
+   "publisher": "DAW Books ( DAW Collectors #966) hardcover",
+   "coauthor": null,
+   "coverArtist": "Michael Whelan",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "On the planet Lenfell, home to the Mageborn, three sisters are separated in childhood by a war between two rival schools of magic and grow up on opposite sides of the conflict.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B01N4VSVVB",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "melanie-rawn/covers/exiles/01-the-ruins-of-ambrai.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "The Mageborn Traitor",
+   "year": 1997,
+   "firstEditionDate": "March 1997",
+   "publisher": "DAW Books ( DAW Collectors #1051) hardcover",
+   "coauthor": null,
+   "coverArtist": "Michael Whelan",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The divided Mageborn family is drawn into open conflict as Glenin and her sisters take sides in the battle over Lenfell's future. The second book of the unfinished Exiles trilogy.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B01N3BTPIL",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "melanie-rawn/covers/exiles/02-the-mageborn-traitor.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?5161",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

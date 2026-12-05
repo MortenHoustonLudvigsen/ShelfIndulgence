@@ -1,0 +1,71 @@
+{
+ "series": "The Copenhagen Protocols",
+ "author": "R. S. Brynin",
+ "authorSlug": "r-s-brynin",
+ "coAuthorSlugs": [],
+ "genre": "Science Fiction Thriller",
+ "description": "A three-part fictional 'documentary' about a long-term plan for Islamic domination, set in Denmark, Israel, Britain and the United States between 2001 and 2080.",
+ "firstYear": 2025,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Copenhagen Protocols: Book One",
+   "year": "2025",
+   "publisher": "Independently published paperback and ebook",
+   "firstEditionDate": "January 2025",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Two women come across a document setting out a long-term plan for Islamic expansion, the start of a fictional 'documentary' that runs from 2001 to 2080 across Denmark, Israel, Britain and the United States.",
+   "group": null,
+   "coverFile": "r-s-brynin/covers/the-copenhagen-protocols/01-the-copenhagen-protocols-book-one.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B0DW13VXZW",
+   "amazonUrlType": "dp"
+  },
+  {
+   "n": "2",
+   "title": "The Copenhagen Protocols: Book Two",
+   "year": "2025",
+   "publisher": "Independently published paperback and ebook",
+   "firstEditionDate": "February 2025",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Over the following decades the plan advances in Europe and America, where separate Muslim institutions begin to reshape public life.",
+   "group": null,
+   "coverFile": "r-s-brynin/covers/the-copenhagen-protocols/02-the-copenhagen-protocols-book-two.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B0D14VMT66",
+   "amazonUrlType": "dp"
+  },
+  {
+   "n": "3",
+   "title": "The Copenhagen Protocols: Book Three",
+   "year": "2025",
+   "publisher": "Independently published paperback and ebook",
+   "firstEditionDate": "February 2025",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "In the final part, running up to 2080, the West comes close to losing before the plan is finally defeated.",
+   "group": null,
+   "coverFile": "r-s-brynin/covers/the-copenhagen-protocols/03-the-copenhagen-protocols-book-three.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B0DXQCHM93",
+   "amazonUrlType": "dp"
+  }
+ ],
+ "sources": [
+  "https://www.brynin.com/?page_id=417",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/75271cdc-d140-4353-9363-e646ebd04d0c"
+ ],
+ "slug": "the-copenhagen-protocols"
+}

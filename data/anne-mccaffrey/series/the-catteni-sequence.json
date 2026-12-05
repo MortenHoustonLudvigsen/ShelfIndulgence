@@ -1,0 +1,90 @@
+{
+ "series": "The Catteni Sequence",
+ "slug": "the-catteni-sequence",
+ "author": "Anne McCaffrey",
+ "authorSlug": "anne-mccaffrey",
+ "genre": "Science Fiction",
+ "description": "Humans abducted by the alien Catteni are dumped on an unexplored planet and fight to survive and win back Earth's freedom.",
+ "pageTitle": "The Catteni Sequence: Reading Order",
+ "summary": "Anne McCaffrey's Freedom novels in publication order, with first-edition covers, short summaries and which ones I own.",
+ "firstYear": 1995,
+ "years": "1995–2002",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Freedom's Landing",
+   "year": 1995,
+   "date": "May 1995",
+   "publisher": "Ace/Putnam hardcover",
+   "coauthor": null,
+   "coverArtist": "Romas",
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Kristin Bjornsen's normal life ends when alien ships appear over Denver and humans are taken as slaves. Dumped on an unexplored planet with other captives and a renegade Catteni named Zainal, she starts the fight for freedom.",
+   "coverFile": "anne-mccaffrey/covers/the-catteni-sequence/01-freedom-s-landing.jpg",
+   "group": null,
+   "amazonUrl": "https://www.amazon.com/s?k=Freedom%27s+Landing+Anne+McCaffrey&i=digital-text"
+  },
+  {
+   "n": "2",
+   "title": "Freedom's Choice",
+   "year": 1997,
+   "date": "January 1997",
+   "publisher": "Bantam Press hardcover",
+   "coauthor": null,
+   "coverArtist": "Peter Elson",
+   "owned": true,
+   "ownedNote": null,
+   "summary": "The captives on the planet Botany build their new colony and dig into the mystery of who made their world, while looking for a way to strike back at the Catteni.",
+   "coverFile": "anne-mccaffrey/covers/the-catteni-sequence/02-freedom-s-choice.jpg",
+   "group": null,
+   "amazonUrl": "https://www.amazon.com/s?k=Freedom%27s+Choice+Anne+McCaffrey&i=digital-text"
+  },
+  {
+   "n": "3",
+   "title": "Freedom's Challenge",
+   "year": 1998,
+   "date": "1998",
+   "publisher": "Bantam Press hardcover",
+   "coauthor": null,
+   "coverArtist": "Peter Elson",
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Kris, Zainal and the colonists of Botany take the fight to the Eosi, the masters behind the Catteni, with Earth's freedom at stake.",
+   "coverFile": "anne-mccaffrey/covers/the-catteni-sequence/03-freedom-s-challenge.jpg",
+   "group": null,
+   "amazonUrl": "https://www.amazon.com/s?k=Freedom%27s+Challenge+Anne+McCaffrey&i=digital-text"
+  },
+  {
+   "n": "4",
+   "title": "Freedom's Ransom",
+   "year": 2002,
+   "date": "May 2002",
+   "publisher": "Bantam Press hardcover",
+   "coauthor": null,
+   "coverArtist": "Fred Gambino",
+   "owned": true,
+   "ownedNote": null,
+   "summary": "With the Eosi gone, the colonists of Botany and a battered Earth need everything from communications parts to dental equipment, much of it looted by the Catteni and sold on the market world Barevi. Kris Bjornsen and Zainal lead a trading mission to buy it back, paying with what Botany can grow and make, including coffee, and the trip takes them back to Earth as well.",
+   "coverFile": "anne-mccaffrey/covers/the-catteni-sequence/04-freedom-s-ransom.jpg",
+   "group": null,
+   "summarySource": "Publishers Weekly, Kirkus Reviews",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Freedom%27s+Ransom+Anne+McCaffrey&i=digital-text"
+  }
+ ],
+ "extras": [],
+ "ownershipNote": "All 4 owned on Kindle (amazon.com), as of 5 December 2026.",
+ "notes": [
+  {
+   "heading": "About this list",
+   "text": "Also called the Freedom series. The 1970 short story The Thorns of Barevi is an early piece set in the same universe and is not listed as a book here. Dates, first editions and cover artists are from the Internet Speculative Fiction Database (https://www.isfdb.org/cgi-bin/pe.cgi?4282); Freedom's Landing first appeared as an audiobook, so the first print edition (Ace/Putnam hardcover) is shown. Cover scans are from Open Library. Summaries are short, spoiler-light paraphrases of the publisher's descriptions. No published map of Botany was found, so this page has none."
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?4282"
+ ],
+ "coverStack": "anne-mccaffrey/stacks/the-catteni-sequence.png",
+ "canvasId": "0b061d72-0982-4e52-b49a-20af1d32d858"
+}

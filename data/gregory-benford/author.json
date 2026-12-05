@@ -1,0 +1,21 @@
+{
+ "name": "Gregory Benford",
+ "authorSort": "Benford, Gregory",
+ "primaryGenre": "Hard Science Fiction",
+ "description": "Hard science fiction by a working physicist, from the Galactic Center saga of humans against machine civilizations to sequels to Asimov and Clarke.",
+ "standalones": [
+  "Timescape (1980)",
+  "Artifact (1985)",
+  "Cosm (1998)",
+  "Eater (2000)",
+  "The Berlin Project (2017)"
+ ],
+ "series": [
+  "against-the-fall-of-night",
+  "jupiter-project",
+  "galactic-center-saga",
+  "second-foundation-trilogy",
+  "the-martian-race-viktor-julia",
+  "bowl-of-heaven"
+ ]
+}

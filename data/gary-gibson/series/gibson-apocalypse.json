@@ -1,0 +1,48 @@
+{
+ "series": "The Apocalypse Duology",
+ "author": "Gary Gibson",
+ "authorSlug": "gary-gibson",
+ "genre": "Science Fiction",
+ "description": "Survivors from alternate Earths explore worlds where humanity died out.",
+ "firstYear": 2014,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Extinction Game",
+   "year": 2014,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Jerry Beche should be dead: he was the last man alive on a desolate Earth until he was rescued. He is trained with other survivors from alternate Earths to explore worlds where humanity died out, and begins to doubt what he has been told.",
+   "coverFile": "gary-gibson/covers/gibson-apocalypse/01-extinction-game.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Extinction+Game+Gary+Gibson&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "Survival Game",
+   "year": 2016,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Katya, a scientist working on a secret project on alternate worlds for the Russian Empire, is blackmailed into dangerous work. She has to find out whether her world will be the next to fall.",
+   "coverFile": "gary-gibson/covers/gibson-apocalypse/02-survival-game.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Survival+Game+Gary+Gibson&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "series": "The Worthing Saga",
+ "author": "Orson Scott Card",
+ "authorSlug": "orson-scott-card",
+ "genre": "Science Fiction",
+ "description": "In an empire built on the drug somec, which lets the rich sleep through the centuries, the telepath Jason Worthing founds a new world.",
+ "firstYear": 1979,
+ "maps": [],
+ "books": [
+  {
+   "n": "",
+   "title": "Capitol",
+   "year": "",
+   "firstEditionDate": null,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A collection of linked stories set in the empire of Capitol, where the drug somec allows the rich to sleep for years and live for centuries, and the consequences it brings. Later revised into The Worthing Saga.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Capitol+Orson+Scott+Card&i=digital-text",
+   "amazonSource": "search URL (no product page verified)",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-worthing-saga/01-capitol.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "",
+   "title": "Hot Sleep",
+   "year": 1979,
+   "firstEditionDate": "April 1979",
+   "publisher": "Baronet Publishing Co. ( A Baronet/Analog Book ) trade paperback",
+   "coauthor": null,
+   "coverArtist": "Gray Morrow",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Card's first novel: the telepath Jason Worthing leads a colony ship that flees the decaying empire of Capitol and founds a new world. Later revised as part of The Worthing Chronicle.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/0894370545",
+   "amazonSource": "verified amazon.com product page (print edition ISBN)",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-worthing-saga/02-hot-sleep.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "",
+   "title": "The Worthing Chronicle",
+   "year": 1983,
+   "firstEditionDate": "July 1983",
+   "publisher": "Ace Science Fiction Books paperback",
+   "coauthor": null,
+   "coverArtist": "Don Maitz",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "After fifteen thousand years in suspended sleep, Jason Worthing wakes to see what has become of the colony he founded, where people no longer know pain. A rewritten version of Hot Sleep and Capitol.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Worthing+Chronicle+Orson+Scott+Card&i=digital-text",
+   "amazonSource": "search URL (no product page verified)",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-worthing-saga/03-the-worthing-chronicle.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?309",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

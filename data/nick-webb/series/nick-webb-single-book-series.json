@@ -1,0 +1,33 @@
+{
+ "series": "Nick Webb: Single-Book Series",
+ "author": "Nick Webb",
+ "authorSlug": "nick-webb",
+ "genre": "Science Fiction",
+ "description": "First books of new series that have only one volume so far: Downloaded to the Stars.",
+ "firstYear": 2026,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Download Station",
+   "year": 2026,
+   "firstEditionDate": "2026",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A humorous space adventure. Software engineer and amateur stand-up comic George Hall is sentenced to have his mind become a space station's operating system, and with a crew of quirky ships he uncovers the plot behind it.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Download+Station+Nick+Webb&i=digital-text",
+   "amazonSource": "search URL (no product page verified)",
+   "coverGenerated": false,
+   "group": "Downloaded to the Stars",
+   "coverFile": "nick-webb/covers/nick-webb-single-book-series/01-download-station.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  }
+ ],
+ "sources": [
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}
