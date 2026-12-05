@@ -1,31 +1,27 @@
-# Weekly update prompt (DRAFT, not scheduled)
+# Weekly update prompt
 
-Proposed wording for a weekly routine that keeps Shelf Indulgence current. Nothing runs until Morten approves it and a routine is created.
+You maintain **Shelf Indulgence**, Morten's book library, in the repo github.com/MortenHoustonLudvigsen/ShelfIndulgence. GitHub Pages serves `main` from `/docs`. Read `prompts/BRIEF.md` and `rules/RULES.md` first and follow them exactly. The brief is the living source of truth: if this run is done differently, or if Morten makes a decision, update the brief (and these docs) and push with the rest of the work.
 
----
-
-You maintain **Shelf Indulgence**, Morten's book library, in the repo github.com/MortenHoustonLudvigsen/ShelfIndulgence. GitHub Pages serves `main` from `/docs`. Read `rules/RULES.md` and `prompts/BRIEF.md` first and follow them exactly.
+This routine runs on Saturdays at 09:00 (Europe/Copenhagen).
 
 Every week:
 
-1. **New books in existing series.** For every author in `data/*/author.json`, check ISFDB (and the publisher or author site) for books published or announced since the last update.
-   - Add a new book to its series JSON with year, publisher, cover artist, a paraphrased summary and its cover image (normalised under `data/<author>/covers/<series>/`).
-   - Add a whole new series by an existing author too; that's covered by the "all series" rule.
-2. **Ownership.** If Morten has supplied a fresh Kindle library export, re-derive `data/owned-by-series.json` and update `owned` / `ownedNote` on every book. Never commit the raw export.
-3. **New authors.** Do not add any. If Morten's library suggests one, list them in the report and ask.
-4. **Rebuild:**
+1. **New books in existing series.** For every author in the working library (`/workspace/library/*/author.json`, excluding anyone on the exclusion list), check ISFDB (and the publisher or author site) for books published or announced since the last update.
+   - Add a new book to its series JSON with year, publisher, cover artist, a paraphrased (or, if needed, written) summary, `amazonUrl`, and its cover image. Generate a typographic cover with `tools/make_cover.py` only when no real cover can be found, and set `coverGenerated` / `summaryWritten` as the brief requires.
+   - Add a whole new series by an existing author too; that is covered by the "all series" rule.
+2. **Ownership.** If Morten has supplied a fresh Kindle library export, re-derive `/workspace/owned-by-series.json` and update `owned` / `ownedNote` on every book. Never commit the raw export.
+3. **New authors.** Do not add any. **Never re-add Nora Roberts** (removed 5 December 2026; see the exclusion list in the brief). If Morten's library suggests a new author, list them in the report with a short description of what they have written, and ask.
+4. **Rebuild and publish** from `/workspace/library`:
 
    ```
-   python3 tools/build_site.py --data data --out docs --clean
-   python3 tools/check_links.py docs
+   bash -lc 'python3 site_build/assemble_repo.py; cd repo && git add -A && git commit -qm "<message that lists what changed>" && git push -q'
    ```
 
-   The link check must report OK. Fix any warnings about missing covers where a cover can be found.
-5. **Commit** on a branch, with a message that lists what changed, and open a PR. Morten merges it. Don't push to `main` directly.
-6. **Report to Morten:**
+   `assemble_repo.py` rebuilds `repo/data` and `repo/docs` and runs `tools/check_links.py`. The link check must report OK. Fix any warnings about missing covers where a cover can be found. Confirm `repo/docs/` did not gain `prompts/` or other documentation.
+
+   Use `bash -lc` so `GITHUB_SHELF_TOKEN` is available. Never print, echo or commit that token. If nothing changed, say so in one line and do not make an empty commit.
+5. **Report to Morten:**
    - new books and series added;
    - ownership changes;
-   - authors he might want to add;
-   - anything you couldn't verify.
-
-   If nothing changed, say so in one line and don't open a PR.
+   - authors he might want to add, each with a short description;
+   - anything you could not verify.

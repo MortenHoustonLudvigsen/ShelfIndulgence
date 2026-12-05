@@ -1,53 +1,141 @@
-# Morten's library: how to build author + series pages (read fully)
+# Shelf Indulgence
 
-Structure (3 levels), all private canvases in store-68bb1765-1768-4c7d-8394-c77531ee9b78:
-1. Main page "My Library" canvas 870180e5-8bc2-473e-b473-c3638d6fffec — DO NOT EDIT IT. A single final pass adds author rows later.
-2. One author page per author: like Anne McCaffrey's, canvas e607fcf2-e4ce-47d7-8396-5a812cc8b744 (ReadCanvas it and copy its structure/style exactly). It has a "My Library" back link, and ALL the author's series as compact fully-clickable rows (<a target="_top"> + goTo handler, same as existing pages) grouped by genre, sorted by series name ignoring leading "The". Each row: small cover, series name, a 1–2 sentence spoiler-free description, book count, owned count, years.
-3. One series page per series: like the Pern page 47ba3414-0f09-4333-b07c-94654276edbb and e.g. The Ship Who... 24f0a5e0-1da9-40f2-8817-75236e867e7e. "My Library › Author" breadcrumb at the top; maps ONLY if a real published map exists (never invent one); ALL books in publication/series order with first-edition cover (earliest scan you can find, noted), year, edition/publisher, co-author, cover artist if known, green OWNED / outlined NOT OWNED badge, short spoiler-light summary PARAPHRASED from publisher/Open Library/author site (never verbatim jacket copy, never invented facts); a "Which ones I own" table; sources note. Max 20 images per canvas → use cover sheets: reuse /workspace/author-series/make_sheets.py approach.
+This brief is the living source of truth for Morten's book library. Read it fully before changing data, the site, or the weekly check. Whenever Morten makes a decision, or whenever the work is done differently from what this brief says, update this brief (and `rules/RULES.md` and `prompts/weekly-update.md` as needed) to match, then assemble, commit and push. Do not leave it stale.
 
-Rules:
-- ALL series by each author are added, not just owned ones (Morten's rule). Fold tiny related sub-series into the parent page where ISFDB groups them; put an author's one-book "series" on a single "<Author>: Single-Book Series" page if needed. Skip anthologies where they only contributed a story, and skip standalones (non-series novels), but you may list an author's standalones briefly on their author page in a small "Standalone novels" text list (no pages).
-- Ownership: Morten's Kindle library (amazon.com) is mapped in /workspace/owned-by-series.json and /workspace/amazon-library-clean.csv (title→series). Match carefully (omnibus editions count for the books they contain; note it).
-- Sources: ISFDB (isfdb.org) for series lists/first editions/cover artists, Wikipedia, Open Library, publisher and author sites, Goodreads.
-- Main-page row: when an author is done, write /workspace/library/rows/<author-slug>.json with:
-  {"name":"First Last","authorSort":"Last, First","primaryGenre":"<genre they wrote the MOST books in>","description":"1–2 sentences on their books","genres":[...],"seriesCount":N,"booksTotal":N,"booksOwned":N,"thumbnailAsset":"<asset id/url usable on the main page, or a local jpg path under /workspace/library/thumbs/>","url":"<author page URL>","canvasId":"..."}
-  Use genre labels consistent with existing ones: Science Fiction, Military Science Fiction, Space Opera, Hard Science Fiction, Science Fantasy, Epic Fantasy, Comic Fantasy, Urban Fantasy, Romance, Erotica, Cyberpunk, Historical Fiction, Science Fiction Thriller, Fantasy.
-- Very prolific authors (e.g. Nora Roberts, Mercedes Lackey, Alan Dean Foster, David Weber, Terry Pratchett): still cover every series, but keep summaries short; group huge universes sensibly (e.g. Discworld sub-series, Valdemar sub-series, Humanx Commonwealth) with one page per sub-series where it helps; if a single series exceeds what one page holds well, split it into parts.
-- Verify every canvas with ReadCanvas. Keep notes/data under /workspace/library/<author-slug>/.
+## What it is
 
-## UPDATE (Dec 5, 13:11): the main page now lists series under each author
-The row JSON MUST also include "series": [ {"name":..., "firstYear": <year the series' first book was first published>, "url": "<series page URL>", "canvasId":..., "booksTotal":N, "booksOwned":N, "coverStack": "<the SAME stacked-cover image used for this series on the author page: its asset reference and a local file path under /workspace/library/<author-slug>/stacks/>"} ], sorted by firstYear ascending. Keep the stacked-cover PNG files on disk so the main page can re-upload them.
+**Shelf Indulgence** is a simple static HTML site: no frames, no JavaScript, no `target` attributes. GitHub Pages serves `main` `/docs` of the public repo [MortenHoustonLudvigsen/ShelfIndulgence](https://github.com/MortenHoustonLudvigsen/ShelfIndulgence) at https://mortenhoustonludvigsen.github.io/ShelfIndulgence/. Every page has `noindex` (and `robots.txt` disallows crawlers).
 
-## RENAME (Dec 5, 13:18): the main page is now called "Shelf Indulgence"
-Anywhere the text says "My Library" (back links, breadcrumbs like "My Library › Author"), use "Shelf Indulgence" instead. Same URL.
+Links are plain relative `<a href>` that open in the **same tab**. The whole row (or card) is the link; clicking anywhere on it navigates. Never use `target`, `on*` handlers, iframes, scripts, `grokbot://` URLs, or canvas / cursor.com links.
 
-## LINKS (Dec 5, 13:30): the navigation method every page must use
-Every in-library link (back link, breadcrumb, author row, series row/card) is an `<a href={absolute https://cursor.com/canvas/... URL} target="_top" onClick={(e) => goTo(url, e)}>` with EXACTLY this handler (copy verbatim, it is already on all existing pages):
+Data is stored as JSON plus image files. A script builds the site. Prompts, rules and other documentation live in the repo (`prompts/`, `rules/`, `README.md`) but are **not** part of the generated site and must never be copied into `docs/`. The raw Amazon Kindle export CSV never goes in the public repo (it is gitignored).
+
+Work happens on the box under `/workspace/library/`. `site_build/assemble_repo.py` copies the data into `repo/data/` (rewriting image paths to be relative to `data/`), copies the tools, builds `repo/docs/` and runs the link checker. Then commit and push from `repo/`. In the public repo the same data lives under `data/`, the generator under `tools/`, and this brief under `prompts/`.
+
+## Three levels
+
+1. **Main page** (`index.html`), titled Shelf Indulgence. Keep it compact. Authors are grouped into sections by **primary genre** (the genre they write in most) and, within each genre, sorted by **surname** (`authorSort`, "Last, First"). Under each author, their series are listed in order of the first book's publication year (oldest first), each with the stacked-cover image, the first year, and an owned/total count.
+2. **Author page** (`authors/<author-slug>.html`). Breadcrumb: Shelf Indulgence › Author. Lists every series, each with a short spoiler-free description, the stacked-cover image, book count, owned count and years. Series are grouped by that series' genre and, within a group, sorted by first-book year, then by title ignoring a leading "The", "A" or "An". Standalone novels may appear as a short text list only (no pages).
+3. **Series page** (`series/<author-slug>/<series-slug>.html`). Breadcrumb: Shelf Indulgence › Author › Series. Lists every book in publication or series order (the order of the `books` array). For each book: first-edition cover (earliest scan available, noted as such), year, edition or publisher, co-author, cover artist if known, OWNED / NOT OWNED badge, a short spoiler-light paraphrased blurb, and an Amazon link. A "Which ones I own" table and a sources note sit at the end. A map appears only where a real published map exists (for example Pern). Never invent or generate a map. Credit the source, and keep a full-resolution copy that a plain link opens.
+
+## Authors
+
+- **Ask Morten before adding a new author.** Give each candidate a short description of what they have written, so he remembers them. Do not add anyone on your own initiative.
+- **Once an author is on the site, include all of their series**, not just the ones Morten owns. Fold tiny related sub-series into the parent series where ISFDB groups them. Gather one-book "series" on a single "<Author>: Single-Book Series" page if needed. Skip anthologies the author only contributed a story to, and skip standalone (non-series) novels, except for the optional text list on the author page.
+- Very prolific authors (for example Mercedes Lackey, Alan Dean Foster, David Weber, Terry Pratchett) still get every series, with shorter summaries. Group huge universes sensibly (Discworld, Valdemar, Humanx Commonwealth and similar), and split a series across pages if it is too big for one.
+- **Exclusion list — do not add or re-add these authors:**
+  - **Nora Roberts** — removed at Morten's request on 5 December 2026. Her data is set aside on the box under `/workspace/library/_removed/nora-roberts/` and must stay out of the public repo. The weekly check must not put her back.
+- Usual genre labels: Science Fiction, Military Science Fiction, Space Opera, Hard Science Fiction, Science Fantasy, Epic Fantasy, Comic Fantasy, Urban Fantasy, Romance, Erotica, Cyberpunk, Historical Fiction, Science Fiction Thriller, Fantasy. Use a consistent label; add a new one only when none of these fit.
+
+## Covers, blurbs and Amazon links
+
+- **Cover.** Prefer a real first-edition cover scan. If none can be found, generate a simple typographic cover with `tools/make_cover.py` (on the box: `/workspace/library/tools/make_cover.py`): title, author, series and number, a genre-appropriate colour palette, 2:3 at 600×900. Save it as the book's `coverFile` and set `"coverGenerated": true`. The site marks a generated cover only with a subtle tooltip.
+- **Blurb.** Every book gets a short spoiler-light summary, **paraphrased, never quoted** from jacket copy, and never invented. If no adequate blurb exists, write 2–4 sentences yourself, grounded in real information about that book (Wikipedia, ISFDB notes, reviews, Goodreads descriptions, the author's site). If nothing is known beyond title and series, say honestly where the book sits in the series. Set `"summaryWritten": true` and record the sources in `summarySource` when you have them.
+- **Amazon link (`amazonUrl`) on every book.** Use a verified amazon.com product page (`https://www.amazon.com/dp/<ASIN>`) where the ASIN is known (including from Kindle library data). Otherwise use the Kindle search fallback: `https://www.amazon.com/s?k=<url-encoded title + author>&i=digital-text`. Series pages show it as a plain "Amazon" link per book.
+
+## Ownership
+
+Ownership comes from Morten's Amazon Kindle library, mapped in `/workspace/owned-by-series.json` (copied to `data/owned-by-series.json` in the repo). Match titles carefully. An omnibus counts for the books it contains; note that in `ownedNote` when it applies. Never commit the raw purchase export.
+
+## Sources
+
+Usual sources for series lists, first editions, cover artists and facts: ISFDB (isfdb.org), Wikipedia, Open Library, publisher and author sites, Goodreads. Every series page carries a sources note.
+
+## Data format
+
+On the box, each author lives in `/workspace/library/<author-slug>/`:
+
 ```
-function goTo(url: string, e: MouseEvent<HTMLAnchorElement>) {
-  // LINKS method (see /workspace/library/BRIEF.md): same tab first; a new browser tab if the page frame blocks top navigation.
-  if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-  e.preventDefault();
-  try {
-    (window.top ?? window).location.href = url;
-    return;
-  } catch {
-    // sandboxed frame without top navigation: fall through to a new tab
-  }
-  const opened = window.open(url, "_blank");
-  if (opened) opened.opener = null;
+<author-slug>/author.json
+<author-slug>/series/<series-slug>.json
+<author-slug>/covers/          individual cover images
+<author-slug>/stacks/          stacked-cover PNGs used on the main and author pages
+<author-slug>/maps/            full-resolution published maps, when any exist
+```
+
+Main-page extras: `/workspace/library/rows/<author-slug>.json` (optional fallback for author fields such as description and primary genre). The site build also composes a stack from up to three cover files when a series has no `coverStack` yet.
+
+`author.json`:
+
+```json
+{
+  "name": "Anne McCaffrey",
+  "slug": "anne-mccaffrey",
+  "authorSort": "McCaffrey, Anne",
+  "primaryGenre": "Science Fiction",
+  "description": "One or two sentences on their books.",
+  "about": ["Optional longer notes for the author page."],
+  "standalones": [],
+  "series": ["dragonriders-of-pern"]
 }
 ```
-Never navigate the page's own frame (`window.location.href` inside the frame), never use grokbot:// or relative URLs, and don't use LinkButton/TextLink for in-library links.
-Why: the page runs in a frame served with CSP `sandbox allow-scripts` (seen in the compiled canvas bundle), so top navigation may be refused; the old fallback then loaded cursor.com inside the frame. On Android, cursor.com is a verified App Link for the Grok Bot app (cursor.com/.well-known/assetlinks.json, package ai.x.grok.bot, handle_all_urls), so Android itself hands cursor.com links to the app; no page code can override that. Morten has to switch it off on the phone (see the parent's report).
 
-## MAIN PAGE build (Dec 5): see /workspace/library/MAIN_PAGE.md
-Row JSON per series may give "covers": [up to 3 local cover files, first book first] instead of (or as well as) "coverStack"; build_main.py composes the stacked image itself and writes it to the coverStack path. The current author pages show a single first cover per series, not a stack.
+`series` is a list of series slugs in first-book-year order. Extra keys (for example leftover `canvasId`) are ignored.
 
-## LINKS follow-up (Dec 5, 13:40): same-tab navigation is blocked by the host frame
-Morten confirmed the goTo handler opens series/author pages in a NEW tab: the top-navigation attempt throws inside a click handler (so the frame has neither allow-top-navigation nor allow-top-navigation-by-user-activation) and window.open succeeds (allow-popups is granted). A plain <a target="_top"> click, location.assign/replace and window.open(url,"_top") hit the same sandbox check, and the kit has no navigation message to the host. Keep using the goTo handler above unchanged: it tries the same tab first, so it will switch to same-tab by itself if the host ever grants top navigation.
+`series/<series-slug>.json` (extra keys such as `pageTitle`, `summary`, `years`, `notes`, `extras`, `ownershipNote`, `coverStack` are allowed and used where present):
 
-## STATIC SITE (Dec 5, 13:35): ALSO save structured data
-The library is moving to a static HTML site on GitHub Pages, generated from data. Keep building the canvases as now, but ALSO, for every series, save /workspace/library/<author-slug>/series/<series-slug>.json:
-{"series":..., "author":..., "authorSlug":..., "genre":..., "description":..., "firstYear":N, "maps":[{"title","file","credit"}], "books":[{"n","title","year","publisher","coauthor","coverArtist","owned":bool,"ownedNote","summary","coverFile":"<local image path of the individual cover>"}], "sources":[...]}
-Plus /workspace/library/<author-slug>/author.json: {name, authorSort, primaryGenre, description, standalones:[...], series:[series-slugs in firstYear order]}. Keep every individual cover image file locally (not only the sheets).
+```json
+{
+  "series": "Dragonriders of Pern",
+  "slug": "dragonriders-of-pern",
+  "author": "Anne McCaffrey",
+  "authorSlug": "anne-mccaffrey",
+  "genre": "Science Fantasy",
+  "description": "One or two spoiler-free sentences.",
+  "firstYear": 1968,
+  "maps": [{"title": "Map of Pern", "file": "<path>", "credit": "…", "caption": "…"}],
+  "books": [{
+    "n": "1",
+    "title": "Dragonflight",
+    "year": 1968,
+    "publisher": "Ballantine",
+    "coauthor": null,
+    "coverArtist": "John Schoenherr",
+    "owned": true,
+    "ownedNote": null,
+    "summary": "Paraphrased spoiler-light blurb.",
+    "coverFile": "<path to the individual cover>",
+    "amazonUrl": "https://www.amazon.com/dp/…",
+    "coverGenerated": false,
+    "summaryWritten": false
+  }],
+  "sources": ["https://www.isfdb.org/…"]
+}
+```
+
+Image paths may be absolute on the box, or relative to the data root in the repo. `coverStack` may be a path string or an object with a `path` / `file` field.
+
+`rows/<author-slug>.json` is optional. When present it should include `name`, `authorSort`, `primaryGenre`, `description`, and `series`: an array of `{ "name", "firstYear", "booksTotal", "booksOwned", "coverStack", "covers" }` sorted by `firstYear`. `covers` is up to three local cover files, first book first, used to compose a stack.
+
+## Build and publish
+
+On the box:
+
+- `site_build/build_site.py` generates the site from the JSON and images (`--data`, `--out`, `--clean`, `--date` for the footer). It resizes covers to 320 px WebP, makes map previews plus a full-resolution copy, and composes a cover stack when one is missing. It warns about missing covers or maps.
+- `site_build/check_links.py` confirms that every internal `href` / `src` resolves and that there are no frames, scripts, `target` attributes, `on*` handlers, or canvas links.
+- `site_build/stacks.py` composes the fanned three-cover stack.
+- `tools/make_cover.py` generates typographic stand-in covers.
+- `site_build/assemble_repo.py` refreshes `repo/data` and `repo/docs` and runs the link checker. It does not run git, and it never copies the Amazon CSV or anything into `docs/` except the generated site (including `.nojekyll`).
+
+After editing data or this documentation, publish with:
+
+```
+cd /workspace/library
+bash -lc 'python3 site_build/assemble_repo.py; cd repo && git add -A && git commit -qm "<message>" && git push -q'
+```
+
+`bash -lc` is required so the GitHub token in the environment variable `GITHUB_SHELF_TOKEN` is available. **Never print, echo or commit that token.** Mention only the variable name if you need to refer to it. The token cannot change GitHub Pages settings; those stay as Morten set them (`main`, `/docs`).
+
+Check after a build that `repo/docs/` still contains only the generated site, not `prompts/` or `rules/`.
+
+## Weekly update
+
+A weekly routine runs on Saturdays at 09:00 (Europe/Copenhagen). It must:
+
+1. Check every author already on the site for new books (and for new series by those authors). Update the JSON, covers, blurbs and Amazon links as usual.
+2. Refresh owned marks if a fresh Kindle export is available. Never commit the raw export.
+3. Not add new authors. If the library suggests one, list them in the report with a short description and ask. Never re-add anyone on the exclusion list.
+4. Assemble, link-check, commit and push (same publish flow as above).
+5. Report to Morten: new books and series, ownership changes, authors he might want to add, and anything that could not be verified. If nothing changed, say so in one line and do not make an empty commit.
+
+Follow `prompts/weekly-update.md` for the step-by-step wording. If the weekly work is done differently from this brief, update the brief and that prompt before or as you push.
