@@ -1,0 +1,30 @@
+{
+ "name": "Robert Asprin",
+ "slug": "robert-asprin",
+ "authorSort": "Asprin, Robert",
+ "primaryGenre": "Comic Fantasy",
+ "description": "American comic-fantasy author best known for the Myth Adventures series, continued with Jody Lynn Nye, plus Phule's Company and the Thieves' World shared-world anthologies he edited.",
+ "about": [
+  "Thieves' World is included as a shared-world anthology series Asprin edited: books 1-12 (1979 to 1989); books 13 and 14 (2002, 2004) were edited by Lynn Abbey alone and are left out.",
+  "Myth Adventures lists every numbered book; books 13 to 19 were co-written with Jody Lynn Nye, and books 20 and 21 were written by Nye alone under the Robert Asprin's name.",
+  "Left out: the Myth Adventures graphic adaptations, Duncan & Mallory continuations by other writers, Heroes in Hell, and short stories."
+ ],
+ "standalones": [
+  "The Bug Wars (1979)",
+  "Tambu (1979)",
+  "Mirror Friend, Mirror Foe (1979, with George Takei)",
+  "License Invoked (2001, with Jody Lynn Nye)",
+  "For King & Country (2002, with Jody Lynn Nye)",
+  "E.G.O.D.Z. (2003, with Jody Lynn Nye)"
+ ],
+ "series": [
+  "asprin-single-book-series",
+  "myth-adventures",
+  "thieves-world",
+  "duncan-and-mallory",
+  "phules-company",
+  "time-scout",
+  "wartorn",
+  "griffen-mccandles"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "series": "Second Foundation Trilogy",
+ "author": "Gregory Benford",
+ "authorSlug": "gregory-benford",
+ "coAuthorSlugs": [],
+ "genre": "Science Fiction",
+ "description": "Three authorized sequels to Asimov's Foundation, by Gregory Benford, Greg Bear and David Brin.",
+ "firstYear": 1997,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Foundation's Fear",
+   "year": "1997",
+   "publisher": "HarperPrism hardcover",
+   "firstEditionDate": "March 1997",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Jean Targete",
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Hari Seldon becomes First Minister of the Empire and must defend his theory, while simulations of historical figures come to life in the computer networks.",
+   "group": null,
+   "coverFile": "gregory-benford/covers/second-foundation-trilogy/01-foundation-s-fear.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0613135563",
+   "amazonUrlType": "dp"
+  },
+  {
+   "n": "2",
+   "title": "Foundation and Chaos",
+   "year": "1998",
+   "publisher": "HarperPrism hardcover",
+   "firstEditionDate": "February 1998",
+   "coauthor": "Greg Bear",
+   "translator": null,
+   "coverArtist": "Jean Pierre Targete",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "During Seldon's trial, robot agents and human factions struggle over the future of psychohistory. By Greg Bear.",
+   "group": null,
+   "coverFile": "gregory-benford/covers/second-foundation-trilogy/02-foundation-and-chaos.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0061052426",
+   "amazonUrlType": "dp"
+  },
+  {
+   "n": "3",
+   "title": "Foundation's Triumph",
+   "year": "1999",
+   "publisher": "HarperPrism hardcover",
+   "firstEditionDate": "May 1999",
+   "coauthor": "David Brin",
+   "translator": null,
+   "coverArtist": "Jean Targete",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The aging Hari Seldon makes a last journey across the galaxy to test his life's work. By David Brin.",
+   "group": null,
+   "coverFile": "gregory-benford/covers/second-foundation-trilogy/03-foundation-s-triumph.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0061052418",
+   "amazonUrlType": "dp"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?3792",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/fffa002c-72c3-488b-bdc2-d10669248609"
+ ],
+ "slug": "second-foundation-trilogy"
+}

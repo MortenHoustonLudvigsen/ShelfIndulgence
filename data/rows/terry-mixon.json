@@ -1,0 +1,113 @@
+{
+ "name": "Terry Mixon",
+ "authorSort": "Mixon, Terry",
+ "primaryGenre": "Military Science Fiction",
+ "description": "Fast-paced military science fiction and space opera about lost empires, battered warships and ragtag crews, some co-written with J. N. Chaney and Glynn Stewart.",
+ "genres": [
+  "Military Science Fiction",
+  "Space Opera"
+ ],
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/ec2d1dfb-3c95-491d-9ab3-2001f10729ff",
+ "canvasId": "ec2d1dfb-3c95-491d-9ab3-2001f10729ff",
+ "thumbnailAsset": "/workspace/author-series/thumbs/eob.jpg",
+ "series": [
+  {
+   "name": "The Empire of Bones Saga",
+   "firstYear": 2014,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/4be4745f-a378-4358-9510-92070267b059",
+   "canvasId": "4be4745f-a378-4358-9510-92070267b059",
+   "booksTotal": 18,
+   "booksOwned": 15,
+   "coverStack": "terry-mixon/stacks/eob.png",
+   "covers": [
+    "/workspace/series-covers/empire-of-bones/raw/01-empire-of-bones.jpg",
+    "/workspace/series-covers/empire-of-bones/raw/02-veil-of-shadows.jpg",
+    "/workspace/series-covers/empire-of-bones/raw/03-command-decisions.jpg"
+   ],
+   "authorPageCover": "asset:eob.jpg",
+   "years": "2014–2025"
+  },
+  {
+   "name": "The Humanity Unlimited Saga",
+   "firstYear": 2015,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/c0671e3d-0cdb-475b-ae65-0e5a1af4d967",
+   "canvasId": "c0671e3d-0cdb-475b-ae65-0e5a1af4d967",
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": "terry-mixon/stacks/humanity.png",
+   "covers": [
+    "/workspace/author-series/mixon/covers/Liberty-Station-600x900-1.jpg",
+    "/workspace/author-series/mixon/covers/Freedom-Express-600x900-1.jpg",
+    "/workspace/author-series/mixon/covers/Tree-of-Liberty-600x900-1.jpg"
+   ],
+   "authorPageCover": "asset:humanity.jpg",
+   "years": "2015–2019"
+  },
+  {
+   "name": "Single-book series: Storm Divers and The Scorched Earth",
+   "firstYear": 2017,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/f991ad26-cb5a-4c3e-b5a0-f7855835bbf9",
+   "canvasId": "f991ad26-cb5a-4c3e-b5a0-f7855835bbf9",
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": "terry-mixon/stacks/standalone.png",
+   "covers": [
+    "/workspace/author-series/mixon/covers/Storm-Divers.jpg",
+    "/workspace/author-series/mixon/covers/Scorched-Earth.jpg"
+   ],
+   "authorPageCover": "asset:standalone.jpg",
+   "years": "2017"
+  },
+  {
+   "name": "Vigilante",
+   "firstYear": 2017,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/adbe03ee-5f9c-4509-8272-c4a271db725f",
+   "canvasId": "adbe03ee-5f9c-4509-8272-c4a271db725f",
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": "terry-mixon/stacks/vigilante.png",
+   "covers": [
+    "/workspace/author-series/mixon/covers/Heart-of-Vengeance-600x900-1.jpg",
+    "/workspace/author-series/mixon/covers/Oath-of-Vengeance-596x900-1.jpg",
+    "/workspace/author-series/mixon/covers/Bound-by-Law-600x900-1.jpg"
+   ],
+   "authorPageCover": "asset:vigilante.jpg",
+   "years": "2017–2019"
+  },
+  {
+   "name": "The Last Hunter",
+   "firstYear": 2022,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/ab5bce66-ea79-4488-be94-5e9def1ff0cb",
+   "canvasId": "ab5bce66-ea79-4488-be94-5e9def1ff0cb",
+   "booksTotal": 17,
+   "booksOwned": 0,
+   "coverStack": "terry-mixon/stacks/lasthunter.png",
+   "covers": [
+    "/workspace/author-series/mixon/covers/The-Last-Hunter-600x900-1.jpg",
+    "/workspace/author-series/mixon/covers/Bonds-of-Blood-600x900-1.jpg",
+    "/workspace/author-series/mixon/covers/Alpha-Strike-600x900-1.jpg"
+   ],
+   "authorPageCover": "asset:lasthunter.jpg",
+   "years": "2022–2026"
+  },
+  {
+   "name": "The Forgotten Ship",
+   "firstYear": 2025,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/daf19196-0876-488d-b172-633799182e03",
+   "canvasId": "daf19196-0876-488d-b172-633799182e03",
+   "booksTotal": 8,
+   "booksOwned": 0,
+   "coverStack": "terry-mixon/stacks/forgotten.png",
+   "covers": [
+    "/workspace/author-series/mixon/covers/The-Forgotten-Ship-Cover.jpg",
+    "/workspace/author-series/mixon/covers/Shadow-Relics-Cover-600x900-1.jpg",
+    "/workspace/author-series/mixon/covers/Those-Who-Came-Before-Cover-600x900-1.jpg"
+   ],
+   "authorPageCover": "asset:forgotten.jpg",
+   "years": "2025–2026"
+  }
+ ],
+ "seriesCount": 6,
+ "booksTotal": 54,
+ "booksOwned": 15
+}

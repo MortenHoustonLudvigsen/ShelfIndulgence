@@ -1,0 +1,71 @@
+{
+ "name": "A. G. Riddle",
+ "authorSort": "Riddle, A. G.",
+ "primaryGenre": "Science Fiction Thriller",
+ "description": "Science fiction thrillers about human origins, pandemics and the end of the world.",
+ "genres": [
+  "Science Fiction Thriller"
+ ],
+ "seriesCount": 3,
+ "seriesPages": 3,
+ "booksTotal": 8,
+ "booksOwned": 3,
+ "thumbnailAsset": "a-g-riddle/stacks/riddle-origin.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "The Origin Mystery",
+   "firstYear": 2013,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 3,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "a-g-riddle/stacks/riddle-origin.png"
+   },
+   "covers": [
+    "a-g-riddle/covers/riddle-origin-the-atlantis-gene.jpg",
+    "a-g-riddle/covers/riddle-origin-the-atlantis-plague.jpg",
+    "a-g-riddle/covers/riddle-origin-the-atlantis-world.jpg"
+   ]
+  },
+  {
+   "name": "The Extinction Files",
+   "firstYear": 2017,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "a-g-riddle/stacks/riddle-extinction.png"
+   },
+   "covers": [
+    "a-g-riddle/covers/riddle-extinction-pandemic.jpg",
+    "a-g-riddle/covers/riddle-extinction-genome.jpg"
+   ]
+  },
+  {
+   "name": "The Long Winter",
+   "firstYear": 2019,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "a-g-riddle/stacks/riddle-long-winter.png"
+   },
+   "covers": [
+    "a-g-riddle/covers/riddle-long-winter-winter-world.jpg",
+    "a-g-riddle/covers/riddle-long-winter-the-solar-war.jpg",
+    "a-g-riddle/covers/riddle-long-winter-the-lost-colony.jpg"
+   ]
+  }
+ ]
+}

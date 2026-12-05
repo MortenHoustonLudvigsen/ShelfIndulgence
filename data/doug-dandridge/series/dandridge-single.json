@@ -1,0 +1,32 @@
+{
+ "series": "Doug Dandridge: Single-Book Series",
+ "author": "Doug Dandridge",
+ "authorSlug": "doug-dandridge",
+ "genre": "Military Science Fiction",
+ "description": "Contact, the only Kinship War novel so far: a colony caught between human rivals and an alien fleet.",
+ "firstYear": 2019,
+ "maps": [],
+ "books": [
+  {
+   "n": "Kinship War 1",
+   "title": "Contact",
+   "year": 2019,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "A rare mineral makes the newly independent colony of Montana the target of everyone's ambitions. Then an alien fleet starts destroying human worlds, and the colony is caught in the middle. The first and so far only Kinship War novel.",
+   "coverFile": "doug-dandridge/covers/dandridge-single/01-contact.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Contact+Doug+Dandridge&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

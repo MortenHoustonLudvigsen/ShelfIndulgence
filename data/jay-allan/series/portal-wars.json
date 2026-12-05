@@ -1,0 +1,78 @@
+{
+ "series": "Portal Wars",
+ "author": "Jay Allan",
+ "authorSlug": "jay-allan",
+ "coAuthorSlugs": [],
+ "genre": "Military Science Fiction",
+ "description": "Soldiers fight an alien enemy that comes through portals, starting on the hellish world of Gehenna.",
+ "firstYear": 2013,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Gehenna Dawn",
+   "year": "2013",
+   "publisher": "System 7 Publishing trade paperback",
+   "firstEditionDate": "November 2013",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "New Hampshire farm boy Jake Taylor is conscripted for life and shipped through a portal to Erastus, a burning hell of a planet the soldiers call Gehenna. There, cybernetically enhanced troops fight an endless war against the bio-mechanical Machines of the alien Tegeri. Jake survives and rises through the ranks, until he discovers that everything he has been fighting for is a lie.",
+   "group": null,
+   "coverFile": "jay-allan/covers/portal-wars/01-gehenna-dawn.jpg",
+   "summaryOriginal": "Jake Taylor, a soldier sent to the hellish world of Gehenna, fights an endless war against alien invaders coming through a portal.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/061591697X",
+   "amazonUrlType": "dp"
+  },
+  {
+   "n": "2",
+   "title": "The Ten Thousand",
+   "year": "2014",
+   "publisher": "System 7 Publishing ebook",
+   "firstEditionDate": "September 2014",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Jake Taylor now knows the truth: Earth's totalitarian government started the war against the Tegeri to tighten its grip on humanity. He leads his veterans, at their heart the Ten Thousand, the first surgically enhanced super-soldiers, on the long road home to bring down the regime. On the planet Juno they face the Black Corps, a force built to destroy them, while an even older threat the Tegeri call the Darkness looms.",
+   "group": null,
+   "coverFile": "jay-allan/covers/portal-wars/02-the-ten-thousand.jpg",
+   "summaryOriginal": "The survivors of Gehenna face a long, hard journey through hostile territory.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B00NKYJB9Y",
+   "amazonUrlType": "dp"
+  },
+  {
+   "n": "3",
+   "title": "Homefront",
+   "year": "2016",
+   "publisher": "System 7 Publishing trade paperback",
+   "firstEditionDate": "February 2016",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The conclusion of the trilogy. After fighting from one portal world to the next, Jake Taylor's outnumbered cyborg army launches its invasion of Earth to overthrow the government that sent them to fight a dishonest war. On Earth, a hidden resistance waits to rise up and join them, but the rulers of UNGov would rather see the planet burn than give up power.",
+   "group": null,
+   "coverFile": "jay-allan/covers/portal-wars/03-homefront.jpg",
+   "summaryOriginal": "The war comes back to Earth, and Jake Taylor's fight continues at home.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/0692582347",
+   "amazonUrlType": "dp"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?39075",
+  "https://openlibrary.org",
+  "https://www.fantasticfiction.com/a/jay-allan/"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/b1ab66ac-34ee-49f8-b25e-8919e7cb67e0"
+ ],
+ "slug": "portal-wars"
+}

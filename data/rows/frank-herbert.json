@@ -1,0 +1,94 @@
+{
+ "name": "Frank Herbert",
+ "authorSort": "Herbert, Frank",
+ "primaryGenre": "Science Fiction",
+ "description": "Author of Dune, the landmark novel of the desert planet Arrakis and its spice, and five sequels. He also wrote the Pandora books with Bill Ransom and the ConSentiency novels about saboteur Jorj X. McKie.",
+ "genres": [
+  "Science Fiction"
+ ],
+ "seriesCount": 4,
+ "seriesPages": 0,
+ "booksTotal": 29,
+ "booksOwned": 8,
+ "thumbnailAsset": "frank-herbert/stacks/frank-herbert-dune.png",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/6588e7df-09b9-4d72-a6c8-04d8fefd5654",
+ "canvasId": "6588e7df-09b9-4d72-a6c8-04d8fefd5654",
+ "note": "Series canvases were not built (the static site replaces them); series url points to the author page canvas, which is still a stub. Static-site data: /workspace/library/frank-herbert/series/*.json",
+ "series": [
+  {
+   "name": "Dune",
+   "slug": "dune",
+   "firstYear": 1965,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/6588e7df-09b9-4d72-a6c8-04d8fefd5654",
+   "canvasId": null,
+   "booksTotal": 6,
+   "booksOwned": 6,
+   "coverStack": {
+    "asset": null,
+    "file": "frank-herbert/stacks/frank-herbert-dune.png",
+    "path": "frank-herbert/stacks/frank-herbert-dune.png"
+   },
+   "covers": [
+    "frank-herbert/covers/dune-1-dune.jpg",
+    "frank-herbert/covers/dune-2-dune-messiah.jpg",
+    "frank-herbert/covers/dune-3-children-of-dune.jpg"
+   ]
+  },
+  {
+   "name": "The Pandora Sequence",
+   "slug": "the-pandora-sequence",
+   "firstYear": 1966,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/6588e7df-09b9-4d72-a6c8-04d8fefd5654",
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "frank-herbert/stacks/frank-herbert-pandora.png",
+    "path": "frank-herbert/stacks/frank-herbert-pandora.png"
+   },
+   "covers": [
+    "frank-herbert/covers/pandora-1-destination-void.jpg",
+    "frank-herbert/covers/pandora-2-the-jesus-incident.jpg",
+    "frank-herbert/covers/pandora-3-the-lazarus-effect.jpg"
+   ]
+  },
+  {
+   "name": "The ConSentiency (Jorj X. McKie)",
+   "slug": "the-consentiency-jorj-x-mckie",
+   "firstYear": 1970,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/6588e7df-09b9-4d72-a6c8-04d8fefd5654",
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "frank-herbert/stacks/frank-herbert-consentiency.png",
+    "path": "frank-herbert/stacks/frank-herbert-consentiency.png"
+   },
+   "covers": [
+    "frank-herbert/covers/consentiency-1-whipping-star.jpg",
+    "frank-herbert/covers/consentiency-2-the-dosadi-experiment.jpg"
+   ]
+  },
+  {
+   "name": "Dune Expanded Universe (Brian Herbert and Kevin J. Anderson)",
+   "slug": "dune-expanded-universe-brian-herbert-and-kevin-j-anderson",
+   "firstYear": 1999,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/6588e7df-09b9-4d72-a6c8-04d8fefd5654",
+   "canvasId": null,
+   "booksTotal": 17,
+   "booksOwned": 2,
+   "coverStack": {
+    "asset": null,
+    "file": "frank-herbert/stacks/frank-herbert-duneexp.png",
+    "path": "frank-herbert/stacks/frank-herbert-duneexp.png"
+   },
+   "covers": [
+    "frank-herbert/covers/duneexp-1-house-atreides.jpg",
+    "frank-herbert/covers/duneexp-2-house-harkonnen.jpg",
+    "frank-herbert/covers/duneexp-3-house-corrino.jpg"
+   ]
+  }
+ ]
+}

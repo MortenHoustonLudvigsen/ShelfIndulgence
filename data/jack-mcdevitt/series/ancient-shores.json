@@ -1,0 +1,54 @@
+{
+ "series": "Ancient Shores",
+ "author": "Jack McDevitt",
+ "authorSlug": "jack-mcdevitt",
+ "genre": "Science Fiction",
+ "description": "A farmer in North Dakota digs up an alien sailboat, and the discovery of a working alien gateway shakes the world.",
+ "firstYear": 1996,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Ancient Shores",
+   "year": 1996,
+   "firstEditionDate": "April 1996",
+   "publisher": "HarperPrism hardcover",
+   "coauthor": null,
+   "coverArtist": "Jim Burns",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "North Dakota farmer Tom Lasker digs up a perfectly preserved boat made of an impossible material, buried far from any ocean. The discovery leads to an ancient alien artifact on a Sioux reservation that changes everything.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B00121SICI",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "jack-mcdevitt/covers/ancient-shores/01-ancient-shores.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "2",
+   "title": "Thunderbird",
+   "year": 2015,
+   "firstEditionDate": "December 2015",
+   "publisher": "Ace Books hardcover",
+   "coauthor": null,
+   "coverArtist": "Tony Mauro",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A working ten-thousand-year-old stargate on a Sioux reservation in North Dakota leads to mysterious worlds. As the US government and the Sioux disagree over what to do with it, explorers set out to learn where it leads.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B00U5KNXJU",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "jack-mcdevitt/covers/ancient-shores/02-thunderbird.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?40536",
+  "https://www.goodreads.com/series/161579-ancient-shores",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

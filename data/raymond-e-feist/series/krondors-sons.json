@@ -1,0 +1,61 @@
+{
+ "series": "Krondor's Sons",
+ "slug": "krondors-sons",
+ "author": "Raymond E. Feist",
+ "authorSlug": "raymond-e-feist",
+ "genre": "Epic Fantasy",
+ "description": "A generation after the Riftwar, Prince Arutha's sons Borric and Erland are drawn into court intrigue and a quest with the Isles' fate at stake.",
+ "firstYear": 1989,
+ "years": "1989–1992",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Prince of the Blood",
+   "year": 1989,
+   "firstEditionDate": "August 1989",
+   "publisher": "Doubleday Foundation hardcover",
+   "coauthor": null,
+   "coverArtist": "Kevin Eugene Johnson",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The twins Borric and Erland are carefree sons of Prince Arutha of Krondor, until their uncle the King, who has no male children, names Borric heir after Arutha. Their blissful youth ends and they are drawn into a plot that reaches as far as the empire of Kelewan.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B000XUDGIK",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverFile": "raymond-e-feist/covers/krondors-sons/01-prince-of-the-blood.jpg",
+   "coverSource": "early-edition scan (Amazon image of an ISFDB ISBN)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "The King's Buccaneer",
+   "year": 1992,
+   "firstEditionDate": "November 1992",
+   "publisher": "Doubleday Foundation hardcover",
+   "coauthor": null,
+   "coverArtist": "Don Maitz",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Years after the Riftwar, Nicholas, Arutha's youngest son, is intelligent but inexperienced. His father sends him and his irreverent squire Harry to Crydee to learn of life beyond privilege, but within weeks trouble finds them and Nicholas faces a threat from beyond the Kingdom.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B073TJS3GJ",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverFile": "raymond-e-feist/covers/krondors-sons/02-the-king-s-buccaneer.jpg",
+   "coverSource": "early-edition scan (Amazon image of an ISFDB ISBN)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "raymond-e-feist/stacks/krondors-sons.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?Raymond_E._Feist",
+  "https://www.isfdb.org (title pages: first editions, publishers, cover artists)",
+  "https://www.goodreads.com (series lists, cover scans)",
+  "https://openlibrary.org (cover scans, descriptions)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}
