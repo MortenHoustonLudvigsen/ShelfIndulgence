@@ -1,0 +1,48 @@
+{
+ "series": "The Extinction Files",
+ "author": "A. G. Riddle",
+ "authorSlug": "a-g-riddle",
+ "genre": "Science Fiction Thriller",
+ "description": "A pandemic hides a secret experiment that could change the human race.",
+ "firstYear": 2017,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Pandemic",
+   "year": 2017,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A deadly outbreak spreads around the world while the CDC and WHO race to contain it. The pandemic hides a darker secret, a scientific experiment that could change the human race.",
+   "coverFile": "a-g-riddle/covers/riddle-extinction/01-pandemic.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Pandemic+A.+G.+Riddle&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "Genome",
+   "year": 2017,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A code hidden in the human genome may reveal the secret of human existence and humanity's only hope of survival. The conclusion of the two-book series that began with Pandemic.",
+   "coverFile": "a-g-riddle/covers/riddle-extinction/02-genome.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Genome+A.+G.+Riddle&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

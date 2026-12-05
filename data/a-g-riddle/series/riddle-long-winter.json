@@ -1,0 +1,64 @@
+{
+ "series": "The Long Winter",
+ "author": "A. G. Riddle",
+ "authorSlug": "a-g-riddle",
+ "genre": "Science Fiction Thriller",
+ "description": "A new ice age threatens extinction, and its cause lies out in space.",
+ "firstYear": 2019,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Winter World",
+   "year": 2019,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In the near future a new ice age begins and humanity faces extinction. Scientists send probes to find the cause, and their discovery leads to a desperate mission into space.",
+   "coverFile": "a-g-riddle/covers/riddle-long-winter/01-winter-world.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Winter+World+A.+G.+Riddle&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "The Solar War",
+   "year": 2019,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The war against the grid that caused the Long Winter is not over. On a ruined Earth, humanity's last survivors fight against impossible odds.",
+   "coverFile": "a-g-riddle/covers/riddle-long-winter/02-the-solar-war.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Solar+War+A.+G.+Riddle&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "3",
+   "title": "The Lost Colony",
+   "year": 2019,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "On the new world Eos, the last survivors of the Long Winter face their greatest challenge. They race to unravel the deepest secrets of the grid. The trilogy's conclusion.",
+   "coverFile": "a-g-riddle/covers/riddle-long-winter/03-the-lost-colony.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Lost+Colony+A.+G.+Riddle&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}
