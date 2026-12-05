@@ -234,21 +234,6 @@
    "coverGenerated": false
   },
   {
-   "author": "Arthur C. Clarke",
-   "series": "Rama",
-   "book": "Rendezvous with Rama",
-   "year": 1973,
-   "genre": "Hard Science Fiction",
-   "desc": "In the 2130s a huge cylindrical alien starship passes through the Solar System, and a human crew goes inside to explore it. It won the Hugo, Locus and Nebula; Clarke later wrote the sequels with Gentry Lee.",
-   "because": "Larry Niven's Ringworld and Gregory Benford: a giant artifact, explored with scientific curiosity.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Rendezvous_with_Rama"
-   ],
-   "amazonUrl": "https://www.amazon.com/s?k=Rendezvous+with+Rama+Arthur+C.+Clarke&i=digital-text",
-   "coverFile": "recommendations/covers/rendezvous-with-rama.jpg",
-   "coverGenerated": false
-  },
-  {
    "author": "Robin Hobb",
    "series": "Realm of the Elderlings (Farseer)",
    "book": "Assassin's Apprentice",
