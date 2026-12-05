@@ -1,0 +1,126 @@
+{
+ "name": "Doug Dandridge",
+ "authorSort": "Dandridge, Doug",
+ "primaryGenre": "Military Science Fiction",
+ "description": "Big-fleet military science fiction, led by the long Exodus: Empires at War saga, plus the military fantasy of Refuge.",
+ "genres": [
+  "Military Science Fiction",
+  "Fantasy",
+  "Space Opera"
+ ],
+ "seriesCount": 6,
+ "seriesPages": 6,
+ "booksTotal": 37,
+ "booksOwned": 35,
+ "thumbnailAsset": "doug-dandridge/stacks/dandridge-deep-dark-well.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "The Deep Dark Well and Theocracy",
+   "firstYear": 2011,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 5,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "doug-dandridge/stacks/dandridge-deep-dark-well.png"
+   },
+   "covers": [
+    "doug-dandridge/covers/dandridge-deep-dark-well-the-deep-dark-well.jpg",
+    "doug-dandridge/covers/dandridge-deep-dark-well-to-well-and-back.jpg",
+    "doug-dandridge/covers/dandridge-deep-dark-well-deeper-and-darker.jpg"
+   ]
+  },
+  {
+   "name": "Exodus: Empires at War",
+   "firstYear": 2012,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 17,
+   "booksOwned": 17,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "doug-dandridge/stacks/dandridge-exodus-eaw.png"
+   },
+   "covers": [
+    "doug-dandridge/covers/dandridge-exodus-eaw-exodus-empires-at-war-1.jpg",
+    "doug-dandridge/covers/dandridge-exodus-eaw-exodus-empires-at-war-2.jpg",
+    "doug-dandridge/covers/dandridge-exodus-eaw-the-rising-storm.jpg"
+   ]
+  },
+  {
+   "name": "Refuge",
+   "firstYear": 2012,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 6,
+   "booksOwned": 5,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "doug-dandridge/stacks/dandridge-refuge.png"
+   },
+   "covers": [
+    "doug-dandridge/covers/dandridge-refuge-refuge-the-arrival-book-1.jpg",
+    "doug-dandridge/covers/dandridge-refuge-refuge-the-arrival-book-2.jpg",
+    "doug-dandridge/covers/dandridge-refuge-doppelganger.jpg"
+   ]
+  },
+  {
+   "name": "Exodus: Tales of the Empire",
+   "firstYear": 2014,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 2,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "doug-dandridge/stacks/dandridge-exodus-tales.png"
+   },
+   "covers": [
+    "doug-dandridge/covers/dandridge-exodus-tales-exploration-command.jpg",
+    "doug-dandridge/covers/dandridge-exodus-tales-beasts-of-the-frontier.jpg",
+    "doug-dandridge/covers/dandridge-exodus-tales-capitulum.jpg"
+   ]
+  },
+  {
+   "name": "Exodus: Machine War",
+   "firstYear": 2015,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 5,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "doug-dandridge/stacks/dandridge-exodus-machine-war.png"
+   },
+   "covers": [
+    "doug-dandridge/covers/dandridge-exodus-machine-war-supernova.jpg",
+    "doug-dandridge/covers/dandridge-exodus-machine-war-bolthole.jpg",
+    "doug-dandridge/covers/dandridge-exodus-machine-war-death-from-above.jpg"
+   ]
+  },
+  {
+   "name": "Doug Dandridge: Single-Book Series",
+   "firstYear": 2019,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 1,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "doug-dandridge/stacks/dandridge-single.png"
+   },
+   "covers": [
+    "doug-dandridge/covers/dandridge-single-contact.jpg"
+   ]
+  }
+ ]
+}

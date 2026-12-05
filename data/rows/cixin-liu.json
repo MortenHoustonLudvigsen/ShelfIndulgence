@@ -1,0 +1,31 @@
+{
+ "name": "Cixin Liu",
+ "authorSort": "Liu, Cixin",
+ "primaryGenre": "Hard Science Fiction",
+ "description": "China's best-known science fiction writer, author of the Three-Body Problem trilogy about humanity's first contact with an alien civilization.",
+ "genres": [
+  "Hard Science Fiction"
+ ],
+ "seriesCount": 1,
+ "seriesPages": 1,
+ "booksTotal": 3,
+ "booksOwned": 3,
+ "thumbnailAsset": "cixin-liu/stacks/liu-reep.png",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/9b6921c0-98df-41e9-8266-a20130435967",
+ "canvasId": "9b6921c0-98df-41e9-8266-a20130435967",
+ "series": [
+  {
+   "name": "Remembrance of Earth's Past (The Three-Body Problem)",
+   "firstYear": 2008,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/a79f8cae-1924-43b6-9fea-a5c9fa46af88",
+   "canvasId": "a79f8cae-1924-43b6-9fea-a5c9fa46af88",
+   "booksTotal": 3,
+   "booksOwned": 3,
+   "coverStack": {
+    "asset": "asset:stack-liu-reep.png",
+    "assetCanvasId": "9b6921c0-98df-41e9-8266-a20130435967",
+    "file": "cixin-liu/stacks/liu-reep.png"
+   }
+  }
+ ]
+}

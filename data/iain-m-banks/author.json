@@ -1,0 +1,14 @@
+{
+ "name": "Iain M. Banks",
+ "authorSort": "Banks, Iain M.",
+ "primaryGenre": "Space Opera",
+ "description": "Witty, sprawling space opera, above all the Culture novels about a post-scarcity civilization run by artificial Minds.",
+ "standalones": [
+  "Against a Dark Background (1993)",
+  "Feersum Endjinn (1994)",
+  "The Algebraist (2004)"
+ ],
+ "series": [
+  "the-culture"
+ ]
+}

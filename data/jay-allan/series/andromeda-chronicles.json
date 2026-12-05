@@ -1,0 +1,55 @@
+{
+ "series": "Andromeda Chronicles",
+ "author": "Jay Allan",
+ "authorSlug": "jay-allan",
+ "coAuthorSlugs": [],
+ "genre": "Military Science Fiction",
+ "description": "Side adventures in the Blood on the Stars universe, following the smuggler Andromeda Lafarge.",
+ "firstYear": 2019,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Andromeda Rising",
+   "year": "2019",
+   "publisher": "System 7 Publishing ebook",
+   "firstEditionDate": "March 2019",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Andromeda Lafarge is born into the Gut, the worst slum on the polluted Iron Belt world of Parsephon, and is determined to escape. She leaves for the dead worlds of the lost empire, prospecting for valuable imperial artifacts, and makes friends and enemies along the way. Blade and pistol in hand, she becomes a legend among the rough adventurers of the old-tech trade, and the scourge of the Badlands. A prequel series set in the Blood on the Stars universe.",
+   "group": null,
+   "coverFile": "jay-allan/covers/andromeda-chronicles/01-andromeda-rising.jpg",
+   "summaryOriginal": "A side story in the Blood on the Stars universe, following Andromeda Lafarge, a smuggler and adventurer in the Badlands.",
+   "summaryWritten": true
+  },
+  {
+   "n": "2",
+   "title": "Wings of Pegasus",
+   "year": "2019",
+   "publisher": " ebook",
+   "firstEditionDate": "July 2019",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Andi Lafarge and the crew of the Pegasus are among the best of the prospectors who hunt the Badlands for imperial relics, facing rival crews, ancient security systems and the Union's spy agency, Sector Nine. Their new job is a search for ancient technology that could decide the next Confederation-Union war. To find it they must reach a vast ocean world before Sector Nine does.",
+   "group": null,
+   "coverFile": "jay-allan/covers/andromeda-chronicles/02-wings-of-pegasus.jpg",
+   "summaryOriginal": "Andromeda Lafarge and her crew take on another dangerous job in the Badlands.",
+   "summaryWritten": true
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?53827",
+  "https://openlibrary.org",
+  "https://www.fantasticfiction.com/a/jay-allan/"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/d23396e9-e8a0-4c5c-81e0-9b26a3e232e7"
+ ],
+ "slug": "andromeda-chronicles"
+}

@@ -1,0 +1,110 @@
+{
+ "series": "Galactic Center Saga",
+ "author": "Gregory Benford",
+ "authorSlug": "gregory-benford",
+ "coAuthorSlugs": [],
+ "genre": "Hard Science Fiction",
+ "description": "Humanity's long struggle against machine civilizations, from first contact in the solar system to the galactic center.",
+ "firstYear": 1977,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "In the Ocean of Night",
+   "year": "1977",
+   "publisher": "The Dial Press/James Wade ( Quantum Science Fiction #2) hardcover",
+   "firstEditionDate": "October 1977",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Larry Kresek",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Astronaut Nigel Walmsley discovers an alien probe in the solar system, the first sign that humanity is not alone and may be in danger.",
+   "group": null,
+   "coverFile": "gregory-benford/covers/galactic-center-saga/01-in-the-ocean-of-night.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Across the Sea of Suns",
+   "year": "1984",
+   "publisher": "Timescape Books hardcover",
+   "firstEditionDate": "January 1984",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A ship of explorers travels to nearby stars, where they find evidence that mechanical intelligences are hunting organic life.",
+   "group": null,
+   "coverFile": "gregory-benford/covers/galactic-center-saga/02-across-the-sea-of-suns.jpg"
+  },
+  {
+   "n": "3",
+   "title": "Great Sky River",
+   "year": "1987",
+   "publisher": "Bantam Spectra hardcover",
+   "firstEditionDate": "December 1987",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Roger Bergendorf",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Far in the future, near the galactic center, the last humans flee across a world ruled by machine civilizations.",
+   "group": null,
+   "coverFile": "gregory-benford/covers/galactic-center-saga/03-great-sky-river.jpg"
+  },
+  {
+   "n": "4",
+   "title": "Tides of Light",
+   "year": "1989",
+   "publisher": "Bantam Spectra hardcover",
+   "firstEditionDate": "February 1989",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Roger Bergendorf",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The surviving humans of Family Bishop escape into space and meet a strange alien world near the galactic center.",
+   "group": null,
+   "coverFile": "gregory-benford/covers/galactic-center-saga/04-tides-of-light.jpg"
+  },
+  {
+   "n": "5",
+   "title": "Furious Gulf",
+   "year": "1994",
+   "publisher": "Bantam Spectra hardcover",
+   "firstEditionDate": "August 1994",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "John Dismukes",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The Bishops travel toward the black hole at the galactic center, where they find things beyond what they could imagine.",
+   "group": null,
+   "coverFile": "gregory-benford/covers/galactic-center-saga/05-furious-gulf.jpg"
+  },
+  {
+   "n": "6",
+   "title": "Sailing Bright Eternity",
+   "year": "1995",
+   "publisher": "Gollancz hardcover",
+   "firstEditionDate": "August 1995",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Bob Eggleton",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The final book of the saga brings the struggle between humans and machines to a close near the center of the galaxy.",
+   "group": null,
+   "coverFile": "gregory-benford/covers/galactic-center-saga/06-sailing-bright-eternity.jpg"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?247",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/4aea1361-55c7-433b-93b6-a01e8616c272"
+ ],
+ "slug": "galactic-center-saga"
+}

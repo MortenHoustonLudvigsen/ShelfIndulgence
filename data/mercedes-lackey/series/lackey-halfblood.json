@@ -1,0 +1,64 @@
+{
+ "series": "The Halfblood Chronicles",
+ "author": "Mercedes Lackey",
+ "authorSlug": "mercedes-lackey",
+ "genre": "Epic Fantasy",
+ "description": "Half-elven wizards and their dragon allies rise against elven lords who enslave humans. Co-written with Andre Norton.",
+ "firstYear": 1991,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Elvenbane",
+   "year": 1991,
+   "publisher": "Tor Books",
+   "coauthor": "Andre Norton",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Shana is the child of a forbidden union between an Elvenlord and a human slave, a halfbreed who should not exist. Raised in secret by dragons, she may be the Elvenbane of prophecy, destined to free humans from the elves' cruel rule. Co-written with Andre Norton.",
+   "coverFile": "mercedes-lackey/covers/lackey-halfblood/01-the-elvenbane.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Elvenbane+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "Elvenblood",
+   "year": 1995,
+   "publisher": null,
+   "coauthor": "Andre Norton",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "For centuries ruthless Elvenlords have ruled the world through magic. Shana and the other half-blood wizards, with their dragon allies, prepare for the struggle against them, while political rivalries among the elves create openings. Co-written with Andre Norton.",
+   "coverFile": "mercedes-lackey/covers/lackey-halfblood/02-elvenblood.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Elvenblood+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "3",
+   "title": "Elvenborn",
+   "year": 2002,
+   "publisher": null,
+   "coauthor": "Andre Norton",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Kyrtian, a reclusive young Elvenlord who treats his human workers kindly, is drawn into elven politics and war. What he learns about his family's past puts him on a collision course with the rebellion. Co-written with Andre Norton.",
+   "coverFile": "mercedes-lackey/covers/lackey-halfblood/03-elvenborn.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Elvenborn+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "series": "Fleet of Worlds",
+ "author": "Larry Niven",
+ "authorSlug": "larry-niven",
+ "coAuthorSlugs": [],
+ "genre": "Hard Science Fiction",
+ "description": "Prequels to Ringworld about the Puppeteers' moving Fleet of Worlds and the humans they raised as servants. Written with Edward M. Lerner.",
+ "firstYear": 2007,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Fleet of Worlds",
+   "year": "2007",
+   "publisher": "Tor ( A Sci Fi Essential Book ) hardcover",
+   "firstEditionDate": "October 2007",
+   "coauthor": "Edward M. Lerner",
+   "translator": null,
+   "coverArtist": "Stephan Martiniere",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Humans raised by the Puppeteers as servants begin to question where they came from. With Edward M. Lerner.",
+   "group": null,
+   "coverFile": "larry-niven/covers/fleet-of-worlds/01-fleet-of-worlds.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Juggler of Worlds",
+   "year": "2008",
+   "publisher": "Tor hardcover",
+   "firstEditionDate": "September 2008",
+   "coauthor": "Edward M. Lerner",
+   "translator": null,
+   "coverArtist": "Stephan Martiniere",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Sigmund Ausfaller, a paranoid agent of Earth, tries to work out what the Puppeteers are really up to. With Edward M. Lerner.",
+   "group": null,
+   "coverFile": "larry-niven/covers/fleet-of-worlds/02-juggler-of-worlds.jpg"
+  },
+  {
+   "n": "3",
+   "title": "Destroyer of Worlds",
+   "year": "2009",
+   "publisher": "Tor hardcover",
+   "firstEditionDate": "November 2009",
+   "coauthor": "Edward M. Lerner",
+   "translator": null,
+   "coverArtist": "Stephan Martiniere",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A threat from the galactic core faces both the Puppeteers and the human colony of New Terra. With Edward M. Lerner.",
+   "group": null,
+   "coverFile": "larry-niven/covers/fleet-of-worlds/03-destroyer-of-worlds.jpg"
+  },
+  {
+   "n": "4",
+   "title": "Betrayer of Worlds",
+   "year": "2010",
+   "publisher": "Tor hardcover",
+   "firstEditionDate": "October 2010",
+   "coauthor": "Edward M. Lerner",
+   "translator": null,
+   "coverArtist": "Stephan Martiniere",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Louis Wu, as a young man, gets pulled into the Puppeteers' schemes. With Edward M. Lerner.",
+   "group": null,
+   "coverFile": "larry-niven/covers/fleet-of-worlds/04-betrayer-of-worlds.jpg"
+  },
+  {
+   "n": "5",
+   "title": "Fate of Worlds: Return from the Ringworld",
+   "year": "2012",
+   "publisher": "Tor hardcover",
+   "firstEditionDate": "August 2012",
+   "coauthor": "Edward M. Lerner",
+   "translator": null,
+   "coverArtist": "Stephan Martiniere",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The story of the Fleet of Worlds comes to its end as the Puppeteers face a crisis linked to the Ringworld. With Edward M. Lerner.",
+   "group": null,
+   "coverFile": "larry-niven/covers/fleet-of-worlds/05-fate-of-worlds-return-from-the-ringworld.jpg"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?24500",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/4c8f2605-13a0-4794-afef-5b06c7f91d45"
+ ],
+ "slug": "fleet-of-worlds"
+}

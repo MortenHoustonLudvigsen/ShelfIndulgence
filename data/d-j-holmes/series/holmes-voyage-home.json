@@ -1,0 +1,48 @@
+{
+ "series": "Voyage Home Saga",
+ "author": "D. J. Holmes",
+ "authorSlug": "d-j-holmes",
+ "genre": "Military Science Fiction",
+ "description": "A woman abducted from Earth as a child returns to find humanity ruled by an alien race, and joins the fight to free it.",
+ "firstYear": 2017,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Voyage Home",
+   "year": 2017,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Sarah was abducted from Earth as a child, sold into slavery and forced to fly a pirate's ship. She longs to return home, not knowing that Earth itself is ruled by a ruthless alien race, the Elders.",
+   "coverFile": "d-j-holmes/covers/holmes-voyage-home/01-the-voyage-home.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Voyage+Home+D.+J.+Holmes&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "Voyage Into Darkness",
+   "year": 2018,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Earth has been liberated, but the Elder Empire will surely strike back. Humanity's best hope lies in allies waiting in unexplored space beyond the Elders' borders.",
+   "coverFile": "d-j-holmes/covers/holmes-voyage-home/02-voyage-into-darkness.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Voyage+Into+Darkness+D.+J.+Holmes&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

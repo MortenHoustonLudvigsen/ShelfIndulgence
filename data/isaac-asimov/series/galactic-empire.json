@@ -1,0 +1,65 @@
+{
+ "series": "Galactic Empire",
+ "author": "Isaac Asimov",
+ "authorSlug": "isaac-asimov",
+ "coAuthorSlugs": [],
+ "genre": "Science Fiction",
+ "description": "Three loosely linked novels set during the rise of the Galactic Empire, when Earth is a poor, half-forgotten world.",
+ "firstYear": 1950,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Pebble in the Sky",
+   "year": "1950",
+   "publisher": "Unicorn Press hardcover",
+   "firstEditionDate": "1950",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "A retired tailor from 1949 is thrown into the far future, where Earth is a poor, radioactive backwater of a vast Galactic Empire.",
+   "group": null,
+   "coverFile": "isaac-asimov/covers/galactic-empire/01-pebble-in-the-sky.jpg"
+  },
+  {
+   "n": "2",
+   "title": "The Stars, Like Dust",
+   "year": "1951",
+   "publisher": "Doubleday ( Doubleday Science Fiction ) hardcover",
+   "firstEditionDate": "1951",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Whitney Bender",
+   "owned": true,
+   "ownedNote": null,
+   "summary": "A young nobleman whose father has been executed flees across the tyrant-ruled Nebula Kingdoms in search of a rumored rebel world and a lost document.",
+   "group": null,
+   "coverFile": "isaac-asimov/covers/galactic-empire/02-the-stars-like-dust.jpg"
+  },
+  {
+   "n": "3",
+   "title": "The Currents of Space",
+   "year": "1952",
+   "publisher": "Doubleday ( Doubleday Science Fiction ) hardcover",
+   "firstEditionDate": "1952",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "George Guisti",
+   "owned": true,
+   "ownedNote": null,
+   "summary": "On a planet whose valuable fiber feeds the Empire, an amnesiac scientist holds a warning that the planet's sun may be in danger.",
+   "group": null,
+   "coverFile": "isaac-asimov/covers/galactic-empire/03-the-currents-of-space.jpg"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?570",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/cdb8aa07-4e64-4015-86d4-e31345a0ea9e"
+ ],
+ "slug": "galactic-empire"
+}

@@ -1,0 +1,31 @@
+{
+ "name": "Iain M. Banks",
+ "authorSort": "Banks, Iain M.",
+ "primaryGenre": "Space Opera",
+ "description": "Witty, sprawling space opera, above all the Culture novels about a post-scarcity civilization run by artificial Minds.",
+ "genres": [
+  "Space Opera"
+ ],
+ "seriesCount": 1,
+ "seriesPages": 1,
+ "booksTotal": 10,
+ "booksOwned": 3,
+ "thumbnailAsset": "iain-m-banks/stacks/banks-culture.png",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/81103bfe-15c6-479e-a2f9-54720fc23bbd",
+ "canvasId": "81103bfe-15c6-479e-a2f9-54720fc23bbd",
+ "series": [
+  {
+   "name": "The Culture",
+   "firstYear": 1987,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/29f32314-8914-42ed-8e53-2c24c06348db",
+   "canvasId": "29f32314-8914-42ed-8e53-2c24c06348db",
+   "booksTotal": 10,
+   "booksOwned": 3,
+   "coverStack": {
+    "asset": "asset:stack-banks-culture.png",
+    "assetCanvasId": "81103bfe-15c6-479e-a2f9-54720fc23bbd",
+    "file": "iain-m-banks/stacks/banks-culture.png"
+   }
+  }
+ ]
+}

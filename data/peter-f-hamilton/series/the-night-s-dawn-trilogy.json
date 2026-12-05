@@ -1,0 +1,72 @@
+{
+ "series": "The Night's Dawn Trilogy",
+ "author": "Peter F. Hamilton",
+ "authorSlug": "peter-f-hamilton",
+ "genre": "Space Opera",
+ "description": "In the 27th century, the souls of the dead return to possess the living, and the Confederation's worlds fall one by one.",
+ "firstYear": 1996,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Reality Dysfunction",
+   "year": 1996,
+   "firstEditionDate": "January 1996",
+   "publisher": "Macmillan UK hardcover",
+   "coauthor": null,
+   "coverArtist": "Jim Burns",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In the 27th century, humanity has spread across hundreds of worlds, split between the biotechnology of the Edenists and the Adamists who reject it. On the backwater colony Lalonde, a strange force begins to take over the colonists, and the souls of the dead start to return. The first Night's Dawn book.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B004VO4J0I",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "peter-f-hamilton/covers/the-night-s-dawn-trilogy/01-the-reality-dysfunction.jpg",
+   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "The Neutronium Alchemist",
+   "year": 1997,
+   "firstEditionDate": "October 1997",
+   "publisher": "Macmillan UK hardcover",
+   "coauthor": null,
+   "coverArtist": "Jim Burns",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The possessed are spreading across the Confederation, led by the reincarnated gangster Al Capone. Joshua Calvert is sent to find a scientist who made a doomsday weapon, the Alchemist.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B002O0Q6ZC",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "peter-f-hamilton/covers/the-night-s-dawn-trilogy/02-the-neutronium-alchemist.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "3",
+   "title": "The Naked God",
+   "year": 1999,
+   "firstEditionDate": "October 1999",
+   "publisher": "Macmillan UK hardcover",
+   "coauthor": null,
+   "coverArtist": "Jim Burns",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The conclusion of the Night's Dawn trilogy: as the possessed take whole planets out of the universe, Joshua Calvert sets out to find the mysterious Sleeping God, the only hope of saving humanity.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B001RTC100",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "peter-f-hamilton/covers/the-night-s-dawn-trilogy/03-the-naked-god.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?3225",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

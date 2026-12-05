@@ -1,0 +1,64 @@
+{
+ "series": "Hunter",
+ "author": "Mercedes Lackey",
+ "authorSlug": "mercedes-lackey",
+ "genre": "Urban Fantasy",
+ "description": "In a future overrun by monsters from the Otherworld, a young Hunter with a pack of magical hounds defends the last city.",
+ "firstYear": 2015,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Hunter",
+   "year": 2015,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "After the Diseray, the barriers between worlds fell and monsters from every mythology broke through. Joyeaux Charmand, a Hunter from a mountain monastery with a pack of magical Hounds, is summoned to Apex City, where Hunters are celebrities, and finds danger from people as well as monsters.",
+   "coverFile": "mercedes-lackey/covers/lackey-hunter/01-hunter.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Hunter+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "Elite",
+   "year": 2016,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Joy wants to live and Hunt in Apex City without a target on her back. Now one of the Elite, she is also secretly given a dangerous mission by her uncle, the city's Prefect, that may make that impossible.",
+   "coverFile": "mercedes-lackey/covers/lackey-hunter/02-elite.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Elite+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "3",
+   "title": "Apex",
+   "year": 2017,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In the latest clash, the army of monsters nearly wiped out the Elite Hunters. Apex City is safe for now, but inside its barriers Joy must fight a different kind of war against the city's hidden corruption. The end of the Hunter trilogy.",
+   "coverFile": "mercedes-lackey/covers/lackey-hunter/03-apex.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Apex+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

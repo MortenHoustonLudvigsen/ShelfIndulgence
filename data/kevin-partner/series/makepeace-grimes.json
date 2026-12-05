@@ -1,0 +1,53 @@
+{
+ "series": "Makepeace & Grimes",
+ "author": "Kevin Partner",
+ "authorSlug": "kevin-partner",
+ "genre": "Fantasy",
+ "description": "Gaslamp mysteries in Victorian London with Ichabod Grimes and his vampire partner.",
+ "firstYear": 2019,
+ "maps": [],
+ "books": [
+  {
+   "n": "",
+   "title": "The Last Watchman",
+   "year": "2019",
+   "publisher": "Trantor Press",
+   "edition": "Trantor Press kindle edition",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "generated typographic cover (no scan found)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "London, 1889: the guardians of the peace between vampires and humans are betrayed, and Ichabod Grimes is the only survivor. It belongs to Makepeace & Grimes, first published in 2019.",
+   "summaryWritten": true,
+   "coverFile": "kevin-partner/covers/makepeace-grimes/01-the-last-watchman.jpg",
+   "coverGenerated": true,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Last+Watchman+Kevin+Partner&i=digital-text"
+  },
+  {
+   "n": "1",
+   "title": "The Curse of Three",
+   "year": "2021",
+   "publisher": "Scribbleit Ltd",
+   "edition": "Scribbleit Ltd kindle edition",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "London, 1872: Ichabod Grimes and his vampire partner Makepeace investigate the disappearance of three children. It is book 1 of Makepeace & Grimes, first published in 2021.",
+   "summaryWritten": true,
+   "coverFile": "kevin-partner/covers/makepeace-grimes/02-the-curse-of-three.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Curse+of+Three+Kevin+Partner&i=digital-text"
+  }
+ ],
+ "sources": [
+  "ISFDB (https://www.isfdb.org) for series lists, first editions and cover artists",
+  "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
+  "https://www.goodreads.com/author/list/4595411.Kevin_Partner",
+  "Ownership: Kindle library (amazon.com) as of 5 December 2026"
+ ]
+}

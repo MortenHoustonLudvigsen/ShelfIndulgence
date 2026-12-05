@@ -1,0 +1,216 @@
+{
+ "name": "Terry Pratchett",
+ "authorSort": "Pratchett, Terry",
+ "primaryGenre": "Comic Fantasy",
+ "description": "Comic fantasy, above all the Discworld novels, plus the Bromeliad and Johnny Maxwell books for younger readers and The Long Earth with Stephen Baxter.",
+ "genres": [
+  "Comic Fantasy",
+  "Fantasy",
+  "Science Fiction"
+ ],
+ "seriesCount": 11,
+ "booksTotal": 54,
+ "booksOwned": 8,
+ "thumbnailAsset": "thumbs/terry-pratchett.jpg",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/ae2df978-e986-4f4b-8592-28852ada3549",
+ "canvasId": "ae2df978-e986-4f4b-8592-28852ada3549",
+ "series": [
+  {
+   "name": "Terry Pratchett: Single-Book Series",
+   "slug": "terry-pratchett-single-book-series",
+   "firstYear": 1971,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 1,
+   "coverStack": "terry-pratchett/stacks/terry-pratchett-single-book-series.png",
+   "covers": [
+    "terry-pratchett/covers/pratchett-single-the-carpet-people.jpg",
+    "terry-pratchett/covers/pratchett-single-good-omens.jpg"
+   ],
+   "genre": "Comic Fantasy",
+   "years": "1971–1990",
+   "seriesJson": "terry-pratchett/series/terry-pratchett-single-book-series.json"
+  },
+  {
+   "name": "Discworld: Rincewind and the Wizards",
+   "slug": "discworld-rincewind-and-the-wizards",
+   "firstYear": 1983,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 8,
+   "booksOwned": 0,
+   "coverStack": "terry-pratchett/stacks/discworld-rincewind-and-the-wizards.png",
+   "covers": [
+    "terry-pratchett/covers/dw-rincewind-the-colour-of-magic.jpg",
+    "terry-pratchett/covers/dw-rincewind-the-light-fantastic.jpg",
+    "terry-pratchett/covers/dw-rincewind-sourcery.jpg"
+   ],
+   "genre": "Comic Fantasy",
+   "years": "1983–2009",
+   "seriesJson": "terry-pratchett/series/discworld-rincewind-and-the-wizards.json"
+  },
+  {
+   "name": "Discworld: Death",
+   "slug": "discworld-death",
+   "firstYear": 1987,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 1,
+   "coverStack": "terry-pratchett/stacks/discworld-death.png",
+   "covers": [
+    "terry-pratchett/covers/dw-death-mort.jpg",
+    "terry-pratchett/covers/dw-death-reaper-man.jpg",
+    "terry-pratchett/covers/dw-death-soul-music.jpg"
+   ],
+   "genre": "Comic Fantasy",
+   "years": "1987–2001",
+   "seriesJson": "terry-pratchett/series/discworld-death.json"
+  },
+  {
+   "name": "Discworld: The Witches",
+   "slug": "discworld-the-witches",
+   "firstYear": 1987,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 6,
+   "booksOwned": 0,
+   "coverStack": "terry-pratchett/stacks/discworld-the-witches.png",
+   "covers": [
+    "terry-pratchett/covers/dw-witches-equal-rites.jpg",
+    "terry-pratchett/covers/dw-witches-wyrd-sisters.jpg",
+    "terry-pratchett/covers/dw-witches-witches-abroad.jpg"
+   ],
+   "genre": "Comic Fantasy",
+   "years": "1987–1998",
+   "seriesJson": "terry-pratchett/series/discworld-the-witches.json"
+  },
+  {
+   "name": "Discworld: Standalone Novels",
+   "slug": "discworld-standalone-novels",
+   "firstYear": 1989,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": "terry-pratchett/stacks/discworld-standalone-novels.png",
+   "covers": [
+    "terry-pratchett/covers/dw-standalone-pyramids.jpg",
+    "terry-pratchett/covers/dw-standalone-small-gods.jpg",
+    "terry-pratchett/covers/dw-standalone-the-amazing-maurice-and-his-educated-rodents.jpg"
+   ],
+   "genre": "Comic Fantasy",
+   "years": "1989–2003",
+   "seriesJson": "terry-pratchett/series/discworld-standalone-novels.json"
+  },
+  {
+   "name": "Discworld: The City Watch",
+   "slug": "discworld-the-city-watch",
+   "firstYear": 1989,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 8,
+   "booksOwned": 1,
+   "coverStack": "terry-pratchett/stacks/discworld-the-city-watch.png",
+   "covers": [
+    "terry-pratchett/covers/dw-watch-guards-guards.jpg",
+    "terry-pratchett/covers/dw-watch-men-at-arms.jpg",
+    "terry-pratchett/covers/dw-watch-feet-of-clay.jpg"
+   ],
+   "genre": "Comic Fantasy",
+   "years": "1989–2011",
+   "seriesJson": "terry-pratchett/series/discworld-the-city-watch.json"
+  },
+  {
+   "name": "The Bromeliad (Nomes)",
+   "slug": "the-bromeliad-nomes",
+   "firstYear": 1989,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": "terry-pratchett/stacks/the-bromeliad-nomes.png",
+   "covers": [
+    "terry-pratchett/covers/bromeliad-truckers.jpg",
+    "terry-pratchett/covers/bromeliad-diggers.jpg",
+    "terry-pratchett/covers/bromeliad-wings.jpg"
+   ],
+   "genre": "Fantasy",
+   "years": "1989–1990",
+   "seriesJson": "terry-pratchett/series/the-bromeliad-nomes.json"
+  },
+  {
+   "name": "Discworld: Moist von Lipwig and the Industrial Revolution",
+   "slug": "discworld-moist-von-lipwig-and-the-industrial-revolution",
+   "firstYear": 1990,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 1,
+   "coverStack": "terry-pratchett/stacks/discworld-moist-von-lipwig-and-the-industrial-revolution.png",
+   "covers": [
+    "terry-pratchett/covers/dw-industrial-moving-pictures.jpg",
+    "terry-pratchett/covers/dw-industrial-the-truth.jpg",
+    "terry-pratchett/covers/dw-industrial-going-postal.jpg"
+   ],
+   "genre": "Comic Fantasy",
+   "years": "1990–2013",
+   "seriesJson": "terry-pratchett/series/discworld-moist-von-lipwig-and-the-industrial-revolution.json"
+  },
+  {
+   "name": "Johnny Maxwell",
+   "slug": "johnny-maxwell",
+   "firstYear": 1992,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": "terry-pratchett/stacks/johnny-maxwell.png",
+   "covers": [
+    "terry-pratchett/covers/johnny-only-you-can-save-mankind.jpg",
+    "terry-pratchett/covers/johnny-johnny-and-the-dead.jpg",
+    "terry-pratchett/covers/johnny-johnny-and-the-bomb.jpg"
+   ],
+   "genre": "Fantasy",
+   "years": "1992–1996",
+   "seriesJson": "terry-pratchett/series/johnny-maxwell.json"
+  },
+  {
+   "name": "Discworld: Tiffany Aching",
+   "slug": "discworld-tiffany-aching",
+   "firstYear": 2003,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 1,
+   "coverStack": "terry-pratchett/stacks/discworld-tiffany-aching.png",
+   "covers": [
+    "terry-pratchett/covers/dw-tiffany-the-wee-free-men.jpg",
+    "terry-pratchett/covers/dw-tiffany-a-hat-full-of-sky.jpg",
+    "terry-pratchett/covers/dw-tiffany-wintersmith.jpg"
+   ],
+   "genre": "Comic Fantasy",
+   "years": "2003–2015",
+   "seriesJson": "terry-pratchett/series/discworld-tiffany-aching.json"
+  },
+  {
+   "name": "The Long Earth",
+   "slug": "the-long-earth",
+   "firstYear": 2012,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 3,
+   "coverStack": "terry-pratchett/stacks/the-long-earth.png",
+   "covers": [
+    "terry-pratchett/covers/longearth-the-long-earth.jpg",
+    "terry-pratchett/covers/longearth-the-long-war.jpg",
+    "terry-pratchett/covers/longearth-the-long-mars.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "2012–2016",
+   "seriesJson": "terry-pratchett/series/the-long-earth.json"
+  }
+ ]
+}
