@@ -4,7 +4,7 @@ Every rule Morten has set for the library. When a rule here and an older note di
 
 ## Name and structure
 1. The library is called **Shelf Indulgence**. Never "My Library", including back links and breadcrumbs.
-2. It is a simple **static HTML site**: no frames, no JavaScript, no `target` attributes. GitHub Pages serves `main` `/docs` of MortenHoustonLudvigsen/ShelfIndulgence at https://mortenhoustonludvigsen.github.io/ShelfIndulgence/.
+2. It is a simple **static HTML site**: no frames, no JavaScript, and no `target` attributes except on GitHub issue links (decision of 5 December 2026). GitHub Pages serves `main` `/docs` of MortenHoustonLudvigsen/ShelfIndulgence at https://mortenhoustonludvigsen.github.io/ShelfIndulgence/.
 3. It has **three levels**:
    - the main page (`index.html`);
    - one page per author (`authors/<author>.html`);
@@ -61,7 +61,7 @@ Every rule Morten has set for the library. When a rule here and an older note di
     - Usual sources: ISFDB, Wikipedia, Open Library, publisher and author sites, Goodreads.
 
 ## Links and publishing
-29. Every in-library link is a **plain relative `<a href>` that opens in the same tab**. No `target`, no JavaScript, no iframes, no `on*` handlers, no `grokbot://` URLs, and no canvas or cursor.com links. The whole row or card is the link. Remove / Restore / Delete permanently links are also plain `<a>` tags (they open a pre-filled GitHub issue in the same tab) and must never be nested inside another `<a>`.
+29. Every in-library link is a **plain relative `<a href>` that opens in the same tab**. No `target` (except as below), no JavaScript, no iframes, no `on*` handlers, no `grokbot://` URLs, and no canvas or cursor.com links. The whole row or card is the link. Remove / Restore / Delete permanently / Add author / Mark owned / Mark not owned links are also plain `<a>` tags and must never be nested inside another `<a>`. Exception (5 December 2026): those GitHub issue links open in a **new tab** (`target="_blank" rel="noopener"`). All other navigation stays in the same tab.
 30. The site is private in spirit. Every page has `<meta name="robots" content="noindex">`, and `robots.txt` disallows all.
 31. Every page footer shows the date the site was last updated.
 32. Prompts and documentation live in the repo (`prompts/`, `rules/`, `README.md`) but must not be copied into `docs/`.

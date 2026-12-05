@@ -177,7 +177,7 @@ def issue_link(verb, title, fields, css=None, text=None):
     css = css or verb
     text = text if text is not None else ISSUE_TEXT[verb]
     return (f'<a class="{css}" href="{esc(issue_url(title, verb, fields))}" '
-            f'title="{esc(title)}">{esc(text)}</a>')
+            f'target="_blank" rel="noopener" title="{esc(title)}">{esc(text)}</a>')
 
 def ownership_link(a, s, b):
     """Mark owned / Mark not owned: the desired new state goes in the shelf-own block."""

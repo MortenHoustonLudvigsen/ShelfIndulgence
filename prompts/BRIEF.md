@@ -4,9 +4,9 @@ This brief is the living source of truth for Morten's book library. Read it full
 
 ## What it is
 
-**Shelf Indulgence** is a simple static HTML site: no frames, no JavaScript, no `target` attributes. GitHub Pages serves `main` `/docs` of the public repo [MortenHoustonLudvigsen/ShelfIndulgence](https://github.com/MortenHoustonLudvigsen/ShelfIndulgence) at https://mortenhoustonludvigsen.github.io/ShelfIndulgence/. Every page has `noindex` (and `robots.txt` disallows crawlers).
+**Shelf Indulgence** is a simple static HTML site: no frames, no JavaScript, and no `target` attributes except on GitHub issue links (see the 5 December 2026 exception below). GitHub Pages serves `main` `/docs` of the public repo [MortenHoustonLudvigsen/ShelfIndulgence](https://github.com/MortenHoustonLudvigsen/ShelfIndulgence) at https://mortenhoustonludvigsen.github.io/ShelfIndulgence/. Every page has `noindex` (and `robots.txt` disallows crawlers).
 
-Links are plain relative `<a href>` that open in the **same tab**. The whole row (or card) is the link; clicking anywhere on it navigates. Never use `target`, `on*` handlers, iframes, scripts, `grokbot://` URLs, or canvas / cursor.com links.
+Links are plain relative `<a href>` that open in the **same tab**. The whole row (or card) is the link; clicking anywhere on it navigates. Never use `target` (except on GitHub issue links), `on*` handlers, iframes, scripts, `grokbot://` URLs, or canvas / cursor.com links.
 
 Data is stored as JSON plus image files. A script builds the site. Prompts, rules and other documentation live in the repo (`prompts/`, `rules/`, `README.md`) but are **not** part of the generated site and must never be copied into `docs/`. The raw Amazon Kindle export CSV never goes in the public repo (it is gitignored).
 
@@ -49,7 +49,7 @@ On the box the curated files live at `/workspace/library/tabs.json`, `/workspace
 
 ## Remove, restore, delete and add
 
-Decision of 5 December 2026. The site has no JavaScript and no `target` attributes. A small, muted **Remove** link sits on every author (genre-tab author block and author-page header), every series (author-page row and series-page header), every book (series-page row) and every recommendation (all three sections of the Recommendations tab). It is faintly visible on phones and appears on hover on a desktop. The link is a plain `<a>` and must never be nested inside another `<a>`: where a whole row is clickable, the row uses a stretched-link CSS trick and Remove sits beside it at a higher `z-index`. Clicking the row still navigates; clicking Remove opens GitHub in the same tab.
+Decision of 5 December 2026. The site has no JavaScript and no `target` attributes. A small, muted **Remove** link sits on every author (genre-tab author block and author-page header), every series (author-page row and series-page header), every book (series-page row) and every recommendation (all three sections of the Recommendations tab). It is faintly visible on phones and appears on hover on a desktop. The link is a plain `<a>` and must never be nested inside another `<a>`: where a whole row is clickable, the row uses a stretched-link CSS trick and Remove sits beside it at a higher `z-index`. Clicking the row still navigates; clicking Remove (or Restore, Delete permanently, Add author, Mark owned or Mark not owned) opens GitHub in a new tab.
 
 Each Remove link opens a pre-filled new-issue form:
 
@@ -74,6 +74,8 @@ The same pattern is used on the Archive tab, with two links per item:
 - **Delete permanently** — title `Delete permanently <type>: <name>`, label `delete`, fenced `shelf-delete` block. "Submit this issue to delete it permanently from Shelf Indulgence. This cannot be undone." A short warning is shown next to this link.
 
 **Flow** (the routine, after Morten submits the issue):
+
+At the start of each run the routine posts a "picked up issue #N" message in chat, then proceeds with the matching verb below.
 
 1. **Remove** — move the item into `data/archive/` (same JSON format, plus metadata: `type`, original location, `removedDate`, `reason`), add it to `exclusions.json` under `removed`, rebuild, push, and close the issue. Archived covers are stored at a modest size (about 320 px).
 2. **Restore** — move the item back from the archive to its original location, clear it from `exclusions.json` `removed`, rebuild, push, and close the issue.
@@ -214,7 +216,7 @@ Image paths may be absolute on the box, or relative to the data root in the repo
 On the box:
 
 - `site_build/build_site.py` generates the site from the JSON and images (`--data`, `--out`, `--clean`, `--date` for the footer). It resizes covers to 320 px WebP, makes map previews plus a full-resolution copy, and composes a cover stack when one is missing. It warns about missing covers or maps.
-- `site_build/check_links.py` confirms that every internal `href` / `src` resolves, that there are no frames, scripts, `target` attributes, `on*` handlers, or canvas links, and that Remove / Restore / Delete permanently / Add author GitHub issue URLs are well-formed (assignee, label `remove`/`restore`/`delete`/`add`/`ownership`, title and body). It expects the Archive tab on the shared tab bar.
+- `site_build/check_links.py` confirms that every internal `href` / `src` resolves, that there are no frames, scripts, unexpected `target` attributes, `on*` handlers, or canvas links, and that GitHub issue URLs are well-formed, with `target="_blank" rel="noopener"` (assignee, label `remove`/`restore`/`delete`/`add`/`ownership`, title and body). It expects the Archive tab on the shared tab bar.
 - `site_build/stacks.py` composes the fanned three-cover stack.
 - `site_build/shots.sh` takes headless-Chrome screenshots (Recommendations, a genre tab, an author and a series page, and the Archive; desktop and phone widths) into `/workspace/library/site_shots/`.
 - `tools/make_cover.py` generates typographic stand-in covers.
@@ -233,13 +235,23 @@ Check after a build that `repo/docs/` still contains only the generated site, no
 
 ## Weekly update
 
-A weekly routine runs on Saturdays at 09:00 (Europe/Copenhagen). It must:
+A weekly routine runs on Saturdays at 09:00 (Europe/Copenhagen). Follow `prompts/weekly-update.md` for the step-by-step wording. It must:
 
-1. Check every author already on the site for new books (and for new series by those authors). Update the JSON, covers, blurbs and Amazon links as usual.
-2. Refresh owned marks if a fresh Kindle export is available. Never commit the raw export. After applying the Kindle data, apply `ownership-overrides.json` last so manual toggles always win.
-3. Not add new authors to the library. If the library suggests one, list them in the report with a short description and ask. Honour `exclusions.json`: never re-add anyone or anything listed under `removed` or `permanent`. Romance stays out (books where romance is only a subplot may stay).
-4. **Refresh the Recommendations tab.** Section 1 is computed, so new books appear on their own. Review `recommendations.json`: drop picks Morten now owns (series in `unstarted` that gained owned books, new-author picks whose series he now owns), top up `unstarted` to about 10 to 15 and `newAuthors` to about 12 to 20 with verified picks (new picks need a cover, an Amazon link and sources), and keep the "because" reasons accurate. New-author picks are recommendations only.
-5. Assemble, link-check, commit and push (same publish flow as above).
-6. Report to Morten: new books and series, ownership changes, changes to the recommendations, authors he might want to add, and anything that could not be verified. If nothing changed, say so in one line and do not make an empty commit.
+1. Check every author already on the site for missing books in all their series and standalones (published, or officially announced with a release date; no rumours), including new series by those authors. Update the JSON, covers, blurbs and Amazon links as usual.
+2. Refresh owned marks if a fresh Kindle export is available. Never commit the raw export. After applying the Kindle data, apply `ownership-overrides.json` last so manual Mark owned / Mark not owned toggles always win over the Kindle data.
+3. Not add new authors to the library (only suggest them in Recommendations). If the library suggests one, list them in the report with a short description and ask. Honour `exclusions.json` and `data/archive/`: never re-add anyone or anything listed under `removed` or `permanent`. Romance-core books stay out (books where romance is only a subplot may stay).
+4. **Refresh the Recommendations tab.** "Next in series" is computed (next or unread books in started series). Review `recommendations.json`: drop picks Morten now owns, drop new-author picks whose author is now on the site, top up `unstarted` (unstarted series by site authors) and `newAuthors`, honour exclusions, and keep the "because" reasons accurate. New-author picks are recommendations only.
+5. If anything changed: add a dated line to the Decisions log below, `git pull --rebase`, assemble, commit `Weekly update <date>` and push (same publish flow as above). The link check must pass and the `data/` ls-tree count must not drop. Wait if another change is in progress. Never print `GITHUB_SHELF_TOKEN`.
+6. Report in chat: new books by series with dates, ownership changes, and recommendation changes. If nothing changed, stay silent (and do not make an empty commit).
 
-Follow `prompts/weekly-update.md` for the step-by-step wording. If the weekly work is done differently from this brief, update the brief and that prompt before or as you push.
+If the weekly work is done differently from this brief, update the brief and that prompt before or as you push.
+
+
+## Decisions log
+
+- **5 December 2026.** The weekly new-book check was rewritten to the seven-step procedure in `prompts/weekly-update.md`: check every site author's series and standalones for published or officially announced books; honour `exclusions.json` and `data/archive/`; refresh Kindle owned marks, then apply `ownership-overrides.json` last so a manual Mark owned / Mark not owned toggle always wins over the Kindle data; refresh Recommendations and drop picks whose author is already on the site; if anything changed, add a dated line here, pull `--rebase`, assemble, commit `Weekly update <date>` and push, waiting if another change is in progress; the link check must pass and the `data/` ls-tree count must not drop; report in chat, or stay silent if nothing changed. The *Shelf Indulgence remove requests* routine now posts a "picked up issue #N" chat message at the start of each run. Ownership overrides continue to win over the Kindle data, as specified under Ownership.
+
+## Issue links open in a new tab
+
+Decision of 5 December 2026: when a link creates a new GitHub issue (Remove, Restore, Delete permanently, Add author, Mark owned, Mark not owned), it must open in a **new tab** (`target="_blank" rel="noopener"`). This is the only exception to the same-tab rule. All other site navigation — tabs, author and series pages, Amazon links, source links, stretched-link rows — still opens in the same tab, with no `target` attribute. `check_links.py` requires `target="_blank" rel="noopener"` on well-formed issue URLs and still forbids `target` on every other link.
+- **5 December 2026.** Nora Roberts deleted permanently from the Archive via issue #2 (added to `permanent` exclusions; the weekly check must never re-add her).

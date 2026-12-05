@@ -2,7 +2,6 @@
   "_comment": "Honoured by the build: items listed here never appear on genre, author, series or Recommendations pages. 'removed' items live in data/archive/ (the Archive tab) and can be restored. 'permanent' items were deleted from the archive; the weekly check must never re-add them.",
   "removed": {
     "authors": [
-      "nora-roberts",
       "abby-weeks"
     ],
     "series": [
@@ -59,7 +58,9 @@
     "recommendations": []
   },
   "permanent": {
-    "authors": [],
+    "authors": [
+      "nora-roberts"
+    ],
     "series": [],
     "books": [],
     "recommendations": []

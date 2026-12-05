@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Check every internal href/src in /workspace/library/site resolves to a file, and that pages use
-no frames, scripts, target= attributes or absolute links back to cursor.com canvases.
+no frames, scripts, unexpected target= attributes or absolute links back to cursor.com canvases.
 
 External http(s) links are allowed. GitHub new-issue URLs (Remove / Restore / Delete permanently)
 must be well-formed: the ShelfIndulgence issues/new form, assigned to MortenHoustonLudvigsen,
@@ -23,7 +23,6 @@ class P(HTMLParser):
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag in ("iframe", "frame", "frameset", "script"): self.bad.append(f"<{tag}>")
-        if "target" in a: self.bad.append(f"target= on <{tag}>")
         if any(k.startswith("on") for k in a): self.bad.append(f"inline handler on <{tag}>")
         if "id" in a: self.ids.add(a["id"])
         if tag == "a":
@@ -31,7 +30,7 @@ class P(HTMLParser):
             self._a_depth += 1
         self._stack.append(tag)
         for k in ("href", "src"):
-            if a.get(k): self.refs.append((tag, a[k]))
+            if a.get(k): self.refs.append((tag, a[k], a.get("target") or "", a.get("rel") or ""))
     def handle_endtag(self, tag):
         # pop through to the matching tag if the HTML is tidy enough
         if tag == "a" and self._a_depth:
@@ -63,12 +62,20 @@ for f in sorted(SITE.rglob("*.html")):
 for f, p in parsed.items():
     rel = f.relative_to(SITE)
     for b in p.bad: errors.append(f"{rel}: {b}")
-    for tag, ref in p.refs:
+    for tag, ref, target, relattr in p.refs:
         u = urlparse(ref)
+        is_issue = (u.netloc == "github.com" and u.path.rstrip("/").endswith("/issues/new"))
+        if is_issue:
+            if target != "_blank":
+                errors.append(f"{rel}: issue link missing target=_blank")
+            if "noopener" not in relattr.split():
+                errors.append(f"{rel}: issue link missing rel=noopener")
+        elif target:
+            errors.append(f"{rel}: target= on <{tag}> {ref.split('?')[0]}")
         if u.scheme in ("http", "https", "mailto"):
             external.add(ref)
             if "cursor.com/canvas" in ref: errors.append(f"{rel}: links to a canvas {ref}")
-            if u.netloc == "github.com" and u.path.rstrip("/").endswith("/issues/new"):
+            if is_issue:
                 check_issue_url(rel, ref, errors)
             continue
         checked += 1
@@ -96,7 +103,7 @@ if tab_pages and (SITE / "archive.html") not in tab_pages: errors.append("archiv
 # orphans: html pages not linked from anywhere
 linked = set()
 for f, p in parsed.items():
-    for tag, ref in p.refs:
+    for tag, ref, target, relattr in p.refs:
         u = urlparse(ref)
         if not u.scheme and u.path: linked.add((f.parent / unquote(u.path)).resolve())
 orphans = [str(f.relative_to(SITE)) for f in parsed if f.name != "index.html" or f.parent != SITE if f.resolve() not in linked]
@@ -104,4 +111,4 @@ print(f"{pages} pages, {checked} internal links/images checked, {len(external)} 
 if orphans: print("orphan pages:", orphans)
 if errors:
     print(f"{len(errors)} problem(s):"); [print("  " + e) for e in errors[:200]]; sys.exit(1)
-print("OK: all internal links resolve; no frames, scripts or target attributes")
+print("OK: all internal links resolve; no frames, scripts or unexpected target attributes")
