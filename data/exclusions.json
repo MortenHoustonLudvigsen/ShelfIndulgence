@@ -14,7 +14,10 @@
   "permanent": {
     "authors": [
       "nora-roberts",
-      "abby-weeks"
+      "abby-weeks",
+      "george-macdonald-fraser",
+      "j-r-rain",
+      "denise-grover-swank"
     ],
     "series": [
       {
@@ -60,5 +63,10 @@
     ],
     "books": [],
     "recommendations": []
+  },
+  "_declined": {
+    "george-macdonald-fraser": "declined by Morten, round 2, 5 Dec 2026",
+    "j-r-rain": "declined by Morten, round 2, 5 Dec 2026",
+    "denise-grover-swank": "declined by Morten, round 2, 5 Dec 2026"
   }
 }

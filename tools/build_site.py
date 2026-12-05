@@ -408,7 +408,7 @@ def load():
             d["books"] = [b for b in (d.get("books") or []) if not book_excluded(aslug, s, b)]
             d["firstYear"] = as_int(d.get("firstYear")) or min([as_int(b.get("year")) or 9999 for b in d["books"]] or [9999])
             series.append(d)
-        if not series:
+        if not series and not a.get("standalones"):
             warnings.append(f"{aslug}: no series data, skipped"); continue
         a["seriesData"] = series
         authors.append(a)
@@ -540,6 +540,14 @@ def tabs_nav(current, tabs):
 def brand(lede=None):
     return f'<header class="hero"><h1>{SITE_TITLE}</h1>' + (f'<p class="lede">{esc(lede)}</p>' if lede else "") + "</header>"
 
+def author_meta(a, ss, to, tb, page=False):
+    """Stats line. Authors with no series (standalone novels only) show their standalone count instead."""
+    if ss:
+        return f"{len(ss)} series · I own {to} of the {tb} books" if page else f"{len(ss)} series · {to} of {tb} books owned"
+    st = a.get("standalones") or []
+    owned = sum(1 for x in st if "owned" in str(x).lower() and "not owned" not in str(x).lower())
+    return f"{len(st)} standalone novels, no series · {owned} owned" if not page else f"No series: {len(st)} standalone novels · I own {owned}"
+
 def author_block(a):
     ss = sorted(a["seriesData"], key=lambda s: (s["firstYear"], sort_key_title(s["series"])))
     tb = sum(counts(s)[0] for s in ss); to = sum(counts(s)[1] for s in ss)
@@ -547,14 +555,14 @@ def author_block(a):
     out = [f'<article class="author"><div class="author-head-row">'
            f'<a class="author-head" href="authors/{a["slug"]}.html">'
            f'<span class="name">{esc(a["name"])} <span class="chev">›</span></span>'
-           f'<span class="meta">{len(ss)} series · {to} of {tb} books owned</span>'
-           f'<span class="desc">{esc(a.get("description",""))}</span></a>{rm}</div>', '<div class="strip">']
+           f'<span class="meta">{author_meta(a, ss, to, tb)}</span>'
+           f'<span class="desc">{esc(a.get("description",""))}</span></a>{rm}</div>'] + (['<div class="strip">'] if ss else [])
     for s in ss:
         t, o = counts(s)
         out.append(f'<a class="card" href="series/{a["slug"]}/{s["slug"]}.html">{stack_html(a, s, "")}'
                    f'<span class="ctitle">{esc(s["series"])}</span>'
                    f'<span class="cmeta">{s["firstYear"]} · {o}/{t}</span>{bar(o, t)}</a>')
-    out.append("</div></article>")
+    out.append("</div></article>" if ss else "</article>")
     return "\n".join(out)
 
 def build_genre_tab(tab, tabs):
@@ -746,7 +754,7 @@ def build_author(a):
     out = [crumbs([(SITE_TITLE, "../index.html"), (a["name"], None)]),
            f'<header class="hero"><div class="hero-top"><h1>{esc(a["name"])}</h1>{rm}</div>'
            f'<p class="lede">{esc(a.get("description",""))}</p>'
-           f'<p class="stats">{len(ss)} series · I own {to} of the {tb} books</p></header>']
+           f'<p class="stats">{author_meta(a, ss, to, tb, page=True)}</p></header>']
     groups = {}
     for s in ss: groups.setdefault(s.get("genre") or a.get("primaryGenre") or "Other", []).append(s)
     for g in sorted(groups):

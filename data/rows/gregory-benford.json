@@ -10,7 +10,7 @@
  "seriesCount": 6,
  "seriesPages": 6,
  "booksTotal": 18,
- "booksOwned": 1,
+ "booksOwned": 3,
  "thumbnailAsset": "gregory-benford/stacks/benford-fallofnight.png",
  "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/7a56318a-88f6-402c-a1e7-052e645244f3",
  "canvasId": "7a56318a-88f6-402c-a1e7-052e645244f3",
@@ -60,7 +60,7 @@
    "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/fffa002c-72c3-488b-bdc2-d10669248609",
    "canvasId": "fffa002c-72c3-488b-bdc2-d10669248609",
    "booksTotal": 3,
-   "booksOwned": 1,
+   "booksOwned": 3,
    "coverStack": {
     "asset": "asset:stack-benford-secondfoundation.png",
     "assetCanvasId": "7a56318a-88f6-402c-a1e7-052e645244f3",
