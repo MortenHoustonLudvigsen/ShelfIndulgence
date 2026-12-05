@@ -23,9 +23,9 @@
    "summary": "A huge corporation builds a geothermal power station on the Juan de Fuca Ridge at the bottom of the Pacific, staffed by bio-engineered people who can survive the depths. The damaged crew find something else down there.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Starfish+Peter+Watts&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00M64A8EG",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverFile": "peter-watts/covers/rifters/01-starfish.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -44,9 +44,9 @@
    "summary": "A tidal wave kills thousands on the west coast of North America, and Lenie Clarke walks out of the ocean onto a crowded beach. Something she brought up from the deep is about to get loose.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Maelstrom+Peter+Watts&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/0812566793",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "peter-watts/covers/rifters/02-maelstrom.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -66,9 +66,9 @@
    "summary": "Five years after unleashing an apocalyptic microbe on the world, Lenie Clarke finds that the planet's DNA is turning on itself. The first half of the final Rifters book.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Behemoth%3A+%CE%B2-Max+Peter+Watts&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00M64A670",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverFile": "peter-watts/covers/rifters/03-behemoth-max.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -88,9 +88,9 @@
    "summary": "The second half of the final Rifters book, which brings the end of the world, and Lenie Clarke's war, to its conclusion.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Behemoth%3A+Seppuku+Peter+Watts&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/0765311720",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "peter-watts/covers/rifters/04-behemoth-seppuku.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -102,5 +102,6 @@
   "https://www.goodreads.com/series/43561",
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": "https://www.amazon.com/dp/B074CD88HS"
 }

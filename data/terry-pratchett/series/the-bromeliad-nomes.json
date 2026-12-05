@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "terry-pratchett/covers/the-bromeliad-nomes/01-truckers.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Truckers+Terry+Pratchett&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0552573337",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -67,5 +69,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?155",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

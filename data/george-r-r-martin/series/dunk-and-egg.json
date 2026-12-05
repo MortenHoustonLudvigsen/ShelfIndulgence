@@ -46,9 +46,9 @@
    "summary": "Ser Duncan the Tall and his squire Egg take service with a knight whose small holding is caught up in a quarrel over water. Old grudges are close to the surface.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Sworn+Sword+George+R.+R.+Martin&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0DTRYTD9T",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "george-r-r-martin/covers/dunk-and-egg/02-the-sworn-sword.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -68,9 +68,9 @@
    "summary": "Dunk and Egg attend a wedding tournament at which things are not as they seem, and old plots threaten the realm.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Mystery+Knight+George+R.+R.+Martin&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0DTRXKPK4",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "george-r-r-martin/covers/dunk-and-egg/03-the-mystery-knight.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -103,5 +103,6 @@
   "https://www.isfdb.org/cgi-bin/ea.cgi?George_R._R._Martin",
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

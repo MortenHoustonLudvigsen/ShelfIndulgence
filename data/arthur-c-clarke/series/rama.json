@@ -22,11 +22,12 @@
    "summary": "In the 2130s a huge, silent cylindrical object enters the Solar System, and a human crew is sent to explore it before it swings away. They find a sealed, mechanical world with no obvious inhabitants. A Hugo and Nebula winner built on scientific curiosity.",
    "summaryWritten": true,
    "summarySource": "written for this library from Wikipedia and ISFDB information (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Rendezvous+with+Rama+Arthur+C.+Clarke&i=digital-text",
-   "amazonUrlType": "search",
+   "amazonUrl": "https://www.amazon.com/dp/B0079MRDIE",
+   "amazonUrlType": "dp",
    "coverFile": "arthur-c-clarke/covers/rama/01-rendezvous-with-rama.jpg",
    "coverSource": "Open Library scan of an edition",
-   "coverGenerated": false
+   "coverGenerated": false,
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -40,11 +41,12 @@
    "summary": "A second Raman ship approaches decades later and a new international team is sent to explore it. This time the crew's personal rivalries matter as much as the alien machinery. The first of the sequels co-written with Gentry Lee.",
    "summaryWritten": true,
    "summarySource": "written for this library from Wikipedia and ISFDB information (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Rama+II+Arthur+C.+Clarke&i=digital-text",
-   "amazonUrlType": "search",
+   "amazonUrl": "https://www.amazon.com/dp/B00EEBKLLO",
+   "amazonUrlType": "dp",
    "coverFile": "arthur-c-clarke/covers/rama/02-rama-ii.jpg",
    "coverSource": "Open Library scan of an edition",
-   "coverGenerated": false
+   "coverGenerated": false,
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -58,11 +60,12 @@
    "summary": "Survivors of the Rama II mission remain aboard the ship as it carries them toward a larger destination. Life inside the vessel grows more complicated and the mystery deepens. Continues the story with Gentry Lee's more character-driven approach.",
    "summaryWritten": true,
    "summarySource": "written for this library from Wikipedia and ISFDB information (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Garden+of+Rama+Arthur+C.+Clarke&i=digital-text",
-   "amazonUrlType": "search",
+   "amazonUrl": "https://www.amazon.com/dp/B00EEBKLNC",
+   "amazonUrlType": "dp",
    "coverFile": "arthur-c-clarke/covers/rama/03-the-garden-of-rama.jpg",
    "coverSource": "Open Library scan of an edition",
-   "coverGenerated": false
+   "coverGenerated": false,
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -88,5 +91,6 @@
   "https://en.wikipedia.org/wiki/Arthur_C._Clarke",
   "https://openlibrary.org (cover scans)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026: none owned."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

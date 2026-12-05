@@ -20,8 +20,9 @@
    "coverFile": "mercedes-lackey/covers/lackey-shadow-grail/01-legacies.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Legacies+Mercedes+Lackey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/0765317613",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -36,8 +37,9 @@
    "coverFile": "mercedes-lackey/covers/lackey-shadow-grail/02-conspiracies.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Conspiracies+Mercedes+Lackey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/0765328232",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -68,13 +70,15 @@
    "coverFile": "mercedes-lackey/covers/lackey-shadow-grail/04-victories.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Victories+Mercedes+Lackey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/0765317648",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
   "https://www.goodreads.com (series lists, first-publication years, cover scans)",
   "Morten's Kindle library (amazon.com), 5 December 2026",
   "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-rogue-castes-part-2/01-escalation.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Escalation+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B01FUY9CLI",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -41,7 +43,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-rogue-castes-part-2/02-rescue.jpg",
    "coverGenerated": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Rescue+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B01M1GYHRE",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +63,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-rogue-castes-part-2/03-resurrection.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Resurrection+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B01MQVR9V7",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -95,7 +101,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-rogue-castes-part-2/05-balance.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Balance+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B072JCMDR3",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "6",
@@ -149,7 +157,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-rogue-castes-part-2/08-sanctuary.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Sanctuary+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B07BNVSVK1",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "9",
@@ -185,7 +195,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-rogue-castes-part-2/10-retaliation.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Retaliation+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B07JZFHTYB",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "11",
@@ -221,7 +233,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-rogue-castes-part-2/12-a-price-too-high.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=A+Price+Too+High+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B07S19DJS8",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "13",
@@ -239,7 +253,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-rogue-castes-part-2/13-return-of-the-corinari.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Return+of+the+Corinari+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B082T1DW9C",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "14",
@@ -275,7 +291,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-rogue-castes-part-2/15-into-the-serpent-s-lair.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Into+the+Serpent%27s+Lair+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B08KZK2BYX",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -283,5 +301,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?246730",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

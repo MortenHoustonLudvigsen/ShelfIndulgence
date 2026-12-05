@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "fred-hughes/covers/the-prince-of-britannia-saga/01-the-prince-awakens.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Prince+Awakens+Fred+Hughes&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0BK232YT2",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -41,7 +43,9 @@
    "summaryWritten": true,
    "coverFile": "fred-hughes/covers/the-prince-of-britannia-saga/02-prince-commander.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Prince+Commander+Fred+Hughes&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0BNDBHNMC",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +63,9 @@
    "summaryWritten": true,
    "coverFile": "fred-hughes/covers/the-prince-of-britannia-saga/03-prince-war-leader.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Prince+War+Leader+Fred+Hughes&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0BRMRHX97",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -113,7 +119,9 @@
    "summaryWritten": false,
    "coverFile": "fred-hughes/covers/the-prince-of-britannia-saga/06-prince-liberator.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Prince+Liberator+Fred+Hughes&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0C1TQ8639",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "7",
@@ -131,7 +139,9 @@
    "summaryWritten": true,
    "coverFile": "fred-hughes/covers/the-prince-of-britannia-saga/07-prince-conqueror.jpg",
    "coverGenerated": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Prince+Conqueror+Fred+Hughes&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0CRD7CL1V",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "8",
@@ -149,7 +159,9 @@
    "summaryWritten": true,
    "coverFile": "fred-hughes/covers/the-prince-of-britannia-saga/08-prince-dominator.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Prince+Dominator+Fred+Hughes&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0D19WN6HN",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "9",
@@ -175,5 +187,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.goodreads.com/author/list/22121494.Fred_Hughes",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

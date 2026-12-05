@@ -41,7 +41,9 @@
    "summaryWritten": true,
    "coverFile": "kevin-partner/covers/enemy-unseen/02-enemy-unbound.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Enemy+Unbound+Kevin+Partner&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0CR6RVF61",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +61,9 @@
    "summaryWritten": true,
    "coverFile": "kevin-partner/covers/enemy-unseen/03-enemy-unleashed.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Enemy+Unleashed+Kevin+Partner&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0CZ79GS6D",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -77,7 +81,9 @@
    "summaryWritten": true,
    "coverFile": "kevin-partner/covers/enemy-unseen/04-enemy-unmasked.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Enemy+Unmasked+Kevin+Partner&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0DJP97W65",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -85,5 +91,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.goodreads.com/author/list/4595411.Kevin_Partner",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

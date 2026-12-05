@@ -176,8 +176,9 @@
    "coverFile": "jay-allan/covers/blood-on-the-stars/09-invasion.jpg",
    "summaryOriginal": "A powerful enemy strikes the Confederation.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/dp/194645110X",
-   "amazonUrlType": "dp"
+   "amazonUrl": "https://www.amazon.com/s?k=Invasion+Jay+Allan+Blood+on+the+Stars&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "search URL (no product page found from non-Amazon sources)"
   },
   {
    "n": "10",
@@ -359,5 +360,6 @@
  "canvasUrls": [
   "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/a799ce71-9ba0-4aa2-ae62-e5b93ae679cc"
  ],
- "slug": "blood-on-the-stars"
+ "slug": "blood-on-the-stars",
+ "amazonSeriesUrl": "https://www.amazon.com/dp/B074C4R168"
 }

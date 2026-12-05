@@ -44,9 +44,9 @@
    "summary": "A year after an alien invasion left Earth with staggering losses, humanity has put the time to use, reverse engineering salvaged parts from its attacker.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Assault+John+Walker&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B07NSGBXLP",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "john-walker/covers/liberation-war/02-assault.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -86,9 +86,9 @@
    "summary": "Earth's resistance is far from ready to take on the true enemy, but it makes a bid to bring another race to its side.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Dark+Paths+John+Walker&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B07QGH6BC9",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "john-walker/covers/liberation-war/04-dark-paths.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -107,9 +107,9 @@
    "summary": "The Leviathan returns from gathering allies with disturbing intelligence: a secret world, hidden by the royal empire, seems to matter very much.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Arcane+World+John+Walker&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B07R6MQKPY",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "john-walker/covers/liberation-war/05-arcane-world.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -170,9 +170,9 @@
    "summary": "Nations stand on the verge of war, with a few loose ends left before battle. Captain Miller and the Leviathan crew join forces with an assassin.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Descent+John+Walker&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B07VWG7CZ3",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "john-walker/covers/liberation-war/08-descent.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -191,9 +191,9 @@
    "summary": "Violence comes to a head, and humanity stands beside its new allies on the verge of open warfare. The plan is to attack the empire's capital.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Shots+Fired+John+Walker&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B07XF11Z9F",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "john-walker/covers/liberation-war/09-shots-fired.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -212,9 +212,9 @@
    "summary": "It all comes down to this: the Leviathan joins the final battle against the royal empire in a fight that will shape the whole galaxy.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Battle+Royal+John+Walker&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B07YMY11QW",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "john-walker/covers/liberation-war/10-battle-royal.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -226,5 +226,6 @@
   "https://www.goodreads.com/series/271170",
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

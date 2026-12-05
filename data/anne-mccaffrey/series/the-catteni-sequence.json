@@ -24,7 +24,9 @@
    "summary": "Kristin Bjornsen's normal life ends when alien ships appear over Denver and humans are taken as slaves. Dumped on an unexplored planet with other captives and a renegade Catteni named Zainal, she starts the fight for freedom.",
    "coverFile": "anne-mccaffrey/covers/the-catteni-sequence/01-freedom-s-landing.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=Freedom%27s+Landing+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008KYWMU4",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -39,7 +41,9 @@
    "summary": "The captives on the planet Botany build their new colony and dig into the mystery of who made their world, while looking for a way to strike back at the Catteni.",
    "coverFile": "anne-mccaffrey/covers/the-catteni-sequence/02-freedom-s-choice.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=Freedom%27s+Choice+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008KYWJZM",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -54,7 +58,9 @@
    "summary": "Kris, Zainal and the colonists of Botany take the fight to the Eosi, the masters behind the Catteni, with Earth's freedom at stake.",
    "coverFile": "anne-mccaffrey/covers/the-catteni-sequence/03-freedom-s-challenge.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=Freedom%27s+Challenge+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008KYWGT6",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -71,7 +77,9 @@
    "group": null,
    "summarySource": "Publishers Weekly, Kirkus Reviews",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Freedom%27s+Ransom+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008KYWN94",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   }
  ],
  "extras": [],
@@ -86,5 +94,6 @@
   "https://www.isfdb.org/cgi-bin/pe.cgi?4282"
  ],
  "coverStack": "anne-mccaffrey/stacks/the-catteni-sequence.png",
- "canvasId": "0b061d72-0982-4e52-b49a-20af1d32d858"
+ "canvasId": "0b061d72-0982-4e52-b49a-20af1d32d858",
+ "amazonSeriesUrl": null
 }

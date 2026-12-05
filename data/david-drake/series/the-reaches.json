@@ -62,9 +62,9 @@
    "summary": "The final volume of the Reaches trilogy follows on from the expedition to the Mirror and the struggles of the Free State of Venus on the new frontier. It closes the story of Gregg, Ricimer and their companions.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Fireships+David+Drake&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no single-book product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/0441004172",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "david-drake/covers/the-reaches/03-fireships.jpg",
    "coverSource": "Open Library scan of an edition",
    "coverGenerated": false
@@ -77,5 +77,6 @@
   "https://www.amazon.com (product pages, publisher descriptions)",
   "https://openlibrary.org (cover scans)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

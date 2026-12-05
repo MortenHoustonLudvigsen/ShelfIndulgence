@@ -19,12 +19,13 @@
    "ownedNote": null,
    "summary": "Laz wakes up alone on an abandoned Earth and discovers he is a clone. He is a side-stepper, able to move his consciousness to parallel worlds, and must find out what happened to humanity.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Wakers+Orson+Scott+Card&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B08W76GDFP",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "orson-scott-card/covers/the-side-step-trilogy/01-wakers.jpg",
-   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -50,5 +51,6 @@
   "https://www.isfdb.org/cgi-bin/pe.cgi?65646",
   "https://www.goodreads.com/series/343154-the-side-step-trilogy",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

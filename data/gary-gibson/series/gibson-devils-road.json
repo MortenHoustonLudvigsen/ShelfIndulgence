@@ -20,8 +20,9 @@
    "coverFile": "gary-gibson/covers/gibson-devils-road/01-our-lady-of-holy-death-a-prequel-to-devil-s-road.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Our+Lady+of+Holy+Death%3A+A+Prequel+to+Devil%27s+Road+Gary+Gibson&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/B093VVGXVP",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "1",
@@ -44,5 +45,6 @@
   "https://www.goodreads.com (series lists, first-publication years, cover scans)",
   "Morten's Kindle library (amazon.com), 5 December 2026",
   "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "jenny-schwartz/covers/uncertain-sanctuary/01-the-house-that-walked-between-worlds.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+House+That+Walked+Between+Worlds+Jenny+Schwartz&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B083ZNMK34",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -67,5 +69,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.goodreads.com/author/list/1330145.Jenny_Schwartz",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

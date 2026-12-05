@@ -59,7 +59,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/deckers-war/03-fatal-blade.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Fatal+Blade+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B01G3XS9PU",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -77,7 +79,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/deckers-war/04-howling-stars.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Howling+Stars+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B01N1MW0XK",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "5",
@@ -95,7 +99,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/deckers-war/05-black-sword.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Black+Sword+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B074Q3J4QK",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "6",
@@ -121,5 +127,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?245163",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

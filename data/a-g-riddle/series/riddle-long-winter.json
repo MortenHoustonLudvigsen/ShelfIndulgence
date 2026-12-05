@@ -20,8 +20,9 @@
    "coverFile": "a-g-riddle/covers/riddle-long-winter/01-winter-world.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Winter+World+A.+G.+Riddle&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/B07N32K12H",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -36,8 +37,9 @@
    "coverFile": "a-g-riddle/covers/riddle-long-winter/02-the-solar-war.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Solar+War+A.+G.+Riddle&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/B0DWV54DLK",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -52,13 +54,15 @@
    "coverFile": "a-g-riddle/covers/riddle-long-winter/03-the-lost-colony.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Lost+Colony+A.+G.+Riddle&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/B07YVKHVCR",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked, 5 December 2026)"
   }
  ],
  "sources": [
   "https://www.goodreads.com (series lists, first-publication years, cover scans)",
   "Morten's Kindle library (amazon.com), 5 December 2026",
   "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
- ]
+ ],
+ "amazonSeriesUrl": "https://www.amazon.com/dp/B07PHMTC9C"
 }

@@ -40,11 +40,12 @@
    "summary": "A joint American-Soviet expedition sets out to Jupiter to find out what happened to the Discovery and its computer HAL. The mission uncovers more about the monolith and its makers.",
    "summaryWritten": true,
    "summarySource": "written for this library from Wikipedia and ISFDB information (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=2010%3A+Odyssey+Two+Arthur+C.+Clarke&i=digital-text",
-   "amazonUrlType": "search",
+   "amazonUrl": "https://www.amazon.com/dp/0345413970",
+   "amazonUrlType": "dp",
    "coverFile": "arthur-c-clarke/covers/space-odyssey/02-2010-odyssey-two.jpg",
    "coverSource": "Open Library scan of an edition",
-   "coverGenerated": false
+   "coverGenerated": false,
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -58,11 +59,12 @@
    "summary": "Halley's Comet returns in 2061 and a tourist spaceship heads for it, while events around Jupiter's moon Europa pull the story elsewhere. Another stage in humanity's relationship with the monolith.",
    "summaryWritten": true,
    "summarySource": "written for this library from Wikipedia and ISFDB information (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=2061%3A+Odyssey+Three+Arthur+C.+Clarke&i=digital-text",
-   "amazonUrlType": "search",
+   "amazonUrl": "https://www.amazon.com/dp/0586203192",
+   "amazonUrlType": "dp",
    "coverFile": "arthur-c-clarke/covers/space-odyssey/03-2061-odyssey-three.jpg",
    "coverSource": "generated with tools/make_cover.py",
-   "coverGenerated": true
+   "coverGenerated": true,
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -76,11 +78,12 @@
    "summary": "An astronaut frozen in space is revived a thousand years later in a very different Solar System. As he adjusts, humanity faces a final reckoning with the monoliths.",
    "summaryWritten": true,
    "summarySource": "written for this library from Wikipedia and ISFDB information (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=3001%3A+The+Final+Odyssey+Arthur+C.+Clarke&i=digital-text",
-   "amazonUrlType": "search",
+   "amazonUrl": "https://www.amazon.com/dp/0345438205",
+   "amazonUrlType": "dp",
    "coverFile": "arthur-c-clarke/covers/space-odyssey/04-3001-the-final-odyssey.jpg",
    "coverSource": "generated with tools/make_cover.py",
-   "coverGenerated": true
+   "coverGenerated": true,
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -88,5 +91,6 @@
   "https://en.wikipedia.org/wiki/Arthur_C._Clarke",
   "https://openlibrary.org (cover scans)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026: none owned."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

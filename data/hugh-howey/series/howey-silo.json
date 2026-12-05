@@ -36,8 +36,9 @@
    "coverFile": "hugh-howey/covers/howey-silo/02-shift.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Shift+Hugh+Howey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/B00B6Z6HI2",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -52,13 +53,15 @@
    "coverFile": "hugh-howey/covers/howey-silo/03-dust.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Dust+Hugh+Howey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/B0DWV1JSPB",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
   "https://www.goodreads.com (series lists, first-publication years, cover scans)",
   "Morten's Kindle library (amazon.com), 5 December 2026",
   "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

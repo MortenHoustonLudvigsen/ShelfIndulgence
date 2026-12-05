@@ -19,12 +19,13 @@
    "ownedNote": null,
    "summary": "Elu turns his back on his apprenticeship as a maskmaker to look for adventure, but a mask found in a forbidden barrow takes over his friend Thora, and only he can free her. A young-adult fantasy.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Maskmaker%27s+Apprentice+Nick+Webb&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0HHR2FW3H",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "nick-webb/covers/masks-of-terremar/01-the-maskmaker-s-apprentice.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -38,15 +39,17 @@
    "ownedNote": null,
    "summary": "The second Masks of Terremar novel, published in 2026, thirteen years after The Maskmaker's Apprentice. It continues the story of Elu and the magical masks of Terremar.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Wyvern%27s+Glory+Nick+Webb&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0HHQQ4BC5",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "nick-webb/covers/masks-of-terremar/02-the-wyvern-s-glory.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

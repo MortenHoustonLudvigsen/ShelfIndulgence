@@ -24,7 +24,9 @@
    "summary": "When an accident gives scientific proof of psychic powers, the world reacts with suspicion and fear. Linked stories follow the first Talents as they found a center where they can work openly.",
    "coverFile": "anne-mccaffrey/covers/the-talents-universe/01-to-ride-pegasus.jpg",
    "group": "Talents (Pegasus)",
-   "amazonUrl": "https://www.amazon.com/s?k=To+Ride+Pegasus+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0345916441",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -39,7 +41,9 @@
    "summary": "Rhyssa Owen runs the Parapsychic Center and is pressed to supply Talents for the space platform that will take humanity to the stars, when two remarkable young newcomers appear: street-smart Tirla and paralysed Peter Reidinger.",
    "coverFile": "anne-mccaffrey/covers/the-talents-universe/02-pegasus-in-flight.jpg",
    "group": "Talents (Pegasus)",
-   "amazonUrl": "https://www.amazon.com/s?k=Pegasus+in+Flight+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008KYWC5E",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -54,7 +58,9 @@
    "summary": "Humanity's push into space depends on the Talents, and Peter Reidinger's extraordinary power makes him central to it, and a target.",
    "coverFile": "anne-mccaffrey/covers/the-talents-universe/03-pegasus-in-space.jpg",
    "group": "Talents (Pegasus)",
-   "amazonUrl": "https://www.amazon.com/s?k=Pegasus+in+Space+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008KYWKFG",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "1",
@@ -69,7 +75,9 @@
    "summary": "The Rowan is one of the strongest Talents ever born, but she is alone, without family or love. Then a telepathic call for help comes from Jeff Raven, a Talent on a distant world facing an alien threat.",
    "coverFile": "anne-mccaffrey/covers/the-talents-universe/04-the-rowan.jpg",
    "group": "The Tower and the Hive",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Rowan+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008KYWED4",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -99,7 +107,9 @@
    "summary": "Damia's children inherited her telepathic power, but they will need more than Talent to face a new enemy: an insect-like alien race.",
    "coverFile": "anne-mccaffrey/covers/the-talents-universe/06-damia-s-children.jpg",
    "group": "The Tower and the Hive",
-   "amazonUrl": "https://www.amazon.com/s?k=Damia%27s+Children+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008KYWF42",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -114,7 +124,9 @@
    "summary": "The children of Damia and Afra Lyon use their family's powers to protect their worlds against the Hivers, an alien race bent on destruction.",
    "coverFile": "anne-mccaffrey/covers/the-talents-universe/07-lyon-s-pride.jpg",
    "group": "The Tower and the Hive",
-   "amazonUrl": "https://www.amazon.com/s?k=Lyon%27s+Pride+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0552139149",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "5",
@@ -131,7 +143,9 @@
    "group": "The Tower and the Hive",
    "summarySource": "Wikipedia, Kirkus Reviews, steelypips.org review",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Tower+and+the+Hive+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008KYWHU4",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   }
  ],
  "extras": [],
@@ -146,5 +160,6 @@
   "https://www.isfdb.org/cgi-bin/pe.cgi?700"
  ],
  "coverStack": "anne-mccaffrey/stacks/the-talents-universe.png",
- "canvasId": "13a23c80-46e6-4fd6-8078-6eb0651d5f1e"
+ "canvasId": "13a23c80-46e6-4fd6-8078-6eb0651d5f1e",
+ "amazonSeriesUrl": null
 }

@@ -41,7 +41,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/the-taken-trilogy/02-the-light-years-beneath-my-feet.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Light-Years+Beneath+My+Feet+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0345461304",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +61,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/the-taken-trilogy/03-the-candle-of-distant-earth.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Candle+of+Distant+Earth+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0345461312",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -67,5 +71,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?142",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

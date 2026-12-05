@@ -23,9 +23,9 @@
    "summary": "A short prequel to Made Things, first published as a special edition for guests and also on Tor.com.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Precious+Little+Things+Adrian+Tchaikovsky&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B081LWSS6D",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked, 5 December 2026)",
    "coverFile": "adrian-tchaikovsky/covers/made-things/01-precious-little-things.jpg",
    "coverSource": "Open Library scan of an edition",
    "coverGenerated": false
@@ -59,5 +59,6 @@
   "https://www.goodreads.com (series lists, cover scans)",
   "https://openlibrary.org (cover scans, descriptions)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

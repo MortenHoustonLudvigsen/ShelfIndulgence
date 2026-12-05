@@ -23,7 +23,9 @@
    "summaryWritten": false,
    "coverFile": "kevin-partner/covers/the-faerie-king-trilogy/01-myths-and-magic.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Myths+and+Magic+Kevin+Partner&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B07K3LQWBH",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -67,5 +69,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.goodreads.com/author/list/4595411.Kevin_Partner",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

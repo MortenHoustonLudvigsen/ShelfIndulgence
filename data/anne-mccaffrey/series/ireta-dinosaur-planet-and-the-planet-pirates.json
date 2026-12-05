@@ -39,7 +39,9 @@
    "summary": "The survivors of the Ireta expedition wake from cold sleep many years later and have to find out what happened while they slept. Published in the US as Dinosaur Planet Survivors.",
    "coverFile": "anne-mccaffrey/covers/ireta-dinosaur-planet-and-the-planet-pirates/02-the-survivors.jpg",
    "group": "Dinosaur Planet",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Survivors+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0708881297",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "1",
@@ -54,7 +56,9 @@
    "summary": "Sassinak was twelve when slavers raided her colony. She escapes, joins the Fleet and makes hunting the planet pirates her life's work.",
    "coverFile": "anne-mccaffrey/covers/ireta-dinosaur-planet-and-the-planet-pirates/03-sassinak.jpg",
    "group": "The Planet Pirates",
-   "amazonUrl": "https://www.amazon.com/s?k=Sassinak+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00APA4NJY",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -69,7 +73,9 @@
    "summary": "Healer Lunzie Mespil abandons a doomed starship expecting a short wait in cold sleep, and is rescued 62 years later. Her life becomes a series of such jumps through time.",
    "coverFile": "anne-mccaffrey/covers/ireta-dinosaur-planet-and-the-planet-pirates/04-the-death-of-sleep.jpg",
    "group": "The Planet Pirates",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Death+of+Sleep+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00APA1JK0",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -84,7 +90,9 @@
    "summary": "Sassinak meets her great-grandmother Lunzie, now almost the same biological age after years in cold sleep, and together they go after the powerful people behind the planet pirates.",
    "coverFile": "anne-mccaffrey/covers/ireta-dinosaur-planet-and-the-planet-pirates/05-generation-warriors.jpg",
    "group": "The Planet Pirates",
-   "amazonUrl": "https://www.amazon.com/s?k=Generation+Warriors+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/1857230337",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "extras": [],
@@ -99,5 +107,6 @@
   "https://www.isfdb.org/cgi-bin/pe.cgi?3075"
  ],
  "coverStack": "anne-mccaffrey/stacks/ireta-dinosaur-planet-and-the-planet-pirates.png",
- "canvasId": "de825da5-df6c-4e51-bdc8-24f9d6a77064"
+ "canvasId": "de825da5-df6c-4e51-bdc8-24f9d6a77064",
+ "amazonSeriesUrl": null
 }

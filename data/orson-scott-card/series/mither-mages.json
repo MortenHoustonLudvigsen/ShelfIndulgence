@@ -38,12 +38,13 @@
    "ownedNote": null,
    "summary": "Danny is now in high school while holding all the gates of the world, and the families of mages and the forces of Westil turn against him.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Gate+Thief+Orson+Scott+Card&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00AEC9JGA",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "orson-scott-card/covers/mither-mages/02-the-gate-thief.jpg",
-   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -57,17 +58,19 @@
    "ownedNote": null,
    "summary": "The conclusion of the Mither Mages trilogy: Danny, the first gate mage born on Earth in two thousand years, must face the powerful enemy from Westil and the other mage families.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Gatefather+Orson+Scott+Card&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00V34YIOG",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "orson-scott-card/covers/mither-mages/03-gatefather.jpg",
-   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [
   "https://www.isfdb.org/cgi-bin/pe.cgi?28504",
   "https://www.goodreads.com/series/53084-mither-mages",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

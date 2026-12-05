@@ -86,9 +86,9 @@
    "summary": "Jake Bayard meets a Homo habilis that should have been extinct for over a million years. Philip belongs to an elite extraterrestrial Institute and needs help leaving Earth, but he is also a liar and a schemer using the Traveler for his own ends. Out in the stars, Bayard uncovers a conspiracy built on ancient military technology.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Institute+Vaughn+Heppner&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0BGJQM3XJ",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "vaughn-heppner/covers/the-traveler/04-the-institute.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -128,9 +128,9 @@
    "summary": "Jake Bayard led tormented Neanderthals in a successful slave revolt on the planet Garm, but when the Corporation owners fled they took all the women with them. The Neanderthals now blame Bayard for their lack of mates, and the pressure is rising.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Science+of+Mu+Vaughn+Heppner&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0C5SBS39N",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "vaughn-heppner/covers/the-traveler/06-the-science-of-mu.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -141,5 +141,6 @@
   "https://www.isfdb.org/cgi-bin/ea.cgi?Vaughn_Heppner",
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

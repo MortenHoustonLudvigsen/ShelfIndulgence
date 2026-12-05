@@ -76,12 +76,13 @@
    "ownedNote": "Kindle",
    "summary": "Carson suspects that a peak on a planet at Alpha Centauri, thought to be an old volcano, is really an alien pyramid, and a man thought dead wakes up in a strange place with no answers. The book ties the Carson & Roberts books to Mayer's Alpha Centauri series.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Centauri+Surprise+Alastair+Mayer&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B07VVLQ8XN",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "alastair-mayer/covers/carson-roberts-archeological-adventure-in-t-space/04-the-centauri-surprise.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "5",
@@ -95,16 +96,18 @@
    "ownedNote": "Kindle",
    "summary": "Agent Jordan Burnside crosses a dense alien jungle under a green sky, full of venomous flying snakes and primitive intelligent aliens, to go undercover at a Velkaryan weapons factory, and Jackie Roberts flies in to meet him.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Pavonis+Insurgence+Alastair+Mayer&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B086BRDV8P",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "alastair-mayer/covers/carson-roberts-archeological-adventure-in-t-space/05-the-pavonis-insurgence.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [
   "https://www.isfdb.org/cgi-bin/pe.cgi?43385",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

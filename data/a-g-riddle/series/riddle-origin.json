@@ -20,8 +20,9 @@
    "coverFile": "a-g-riddle/covers/riddle-origin/01-the-atlantis-gene.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Atlantis+Gene+A.+G.+Riddle&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/B00C2WDD5I",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked, 5 December 2026)"
   },
   {
    "n": "2",
@@ -36,8 +37,9 @@
    "coverFile": "a-g-riddle/covers/riddle-origin/02-the-atlantis-plague.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Atlantis+Plague+A.+G.+Riddle&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/B00GR5JZHQ",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked, 5 December 2026)"
   },
   {
    "n": "3",
@@ -52,13 +54,15 @@
    "coverFile": "a-g-riddle/covers/riddle-origin/03-the-atlantis-world.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Atlantis+World+A.+G.+Riddle&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/B00JVUQ2H0",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked, 5 December 2026)"
   }
  ],
  "sources": [
   "https://www.goodreads.com (series lists, first-publication years, cover scans)",
   "Morten's Kindle library (amazon.com), 5 December 2026",
   "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
- ]
+ ],
+ "amazonSeriesUrl": "https://www.amazon.com/dp/B074C2XCDT"
 }

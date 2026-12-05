@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/gordian-division/01-the-gordian-protocol.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Gordian+Protocol+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0DM2BZJL4",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -41,7 +43,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/gordian-division/02-the-valkyrie-protocol.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Valkyrie+Protocol+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B08KH8HYRT",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -77,7 +81,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/gordian-division/04-the-weltall-file.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Weltall+File+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0BPKKBRXL",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "5",
@@ -95,7 +101,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/gordian-division/05-the-thermopylae-protocol.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Thermopylae+Protocol+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0D2BY99X8",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -103,5 +111,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?2243",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

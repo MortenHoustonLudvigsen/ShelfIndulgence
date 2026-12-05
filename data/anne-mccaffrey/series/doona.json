@@ -24,7 +24,9 @@
    "summary": "After a first contact ended in disaster, Earth banned contact with other intelligent races. Doona was approved for colonists as an empty world, but the survey was wrong: the cat-like Hrrubans already live there.",
    "coverFile": "anne-mccaffrey/covers/doona/01-decision-at-doona.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=Decision+at+Doona+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008PUELLG",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -39,7 +41,9 @@
    "summary": "More than twenty-five years after the Decision at Doona, the experiment in human and Hrruban coexistence is tested as the treaty between the two peoples comes up for renewal.",
    "coverFile": "anne-mccaffrey/covers/doona/02-crisis-on-doona.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=Crisis+on+Doona+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/1857231295",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -56,7 +60,9 @@
    "group": null,
    "summarySource": "Flayrah review; publisher description",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Treaty+at+Doona+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0441000894",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "extras": [],
@@ -71,5 +77,6 @@
   "https://www.isfdb.org/cgi-bin/pe.cgi?3070"
  ],
  "coverStack": "anne-mccaffrey/stacks/doona.png",
- "canvasId": "38f25a32-8c41-499b-a1ad-6d0516df5c7f"
+ "canvasId": "38f25a32-8c41-499b-a1ad-6d0516df5c7f",
+ "amazonSeriesUrl": null
 }

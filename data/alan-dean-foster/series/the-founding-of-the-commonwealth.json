@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/the-founding-of-the-commonwealth/01-phylogenesis.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Phylogenesis+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B000MAH7MM",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -41,7 +43,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/the-founding-of-the-commonwealth/02-dirge.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Dirge+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0345418638",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +63,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/the-founding-of-the-commonwealth/03-diuturnity-s-dawn.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Diuturnity%27s+Dawn+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0345418662",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -67,5 +73,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?142",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

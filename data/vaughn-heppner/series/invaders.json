@@ -23,9 +23,9 @@
    "summary": "The battle for Earth begins with a secret invasion by aliens from the brightest star in Carina, who are searching for the Starcore, the greatest device of the lost Polarions. Logan is captured in the Nevada desert and escapes into a larger fight.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Invaders+Vaughn+Heppner&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B01LYCUOHE",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "vaughn-heppner/covers/invaders/01-invaders.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -120,5 +120,6 @@
   "https://www.isfdb.org/cgi-bin/ea.cgi?Vaughn_Heppner",
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

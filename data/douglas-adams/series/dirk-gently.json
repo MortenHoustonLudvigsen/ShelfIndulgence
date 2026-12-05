@@ -41,7 +41,9 @@
    "summaryWritten": true,
    "summarySource": "Paraphrased from Wikipedia and ISFDB descriptions",
    "coverFile": "douglas-adams/covers/dirk-gently/02-the-long-dark-tea-time-of-the-soul.jpg",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Long+Dark+Tea-Time+of+the+Soul+Douglas+Adams&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0053PHCWG",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   }
  ],
  "extras": [],
@@ -57,5 +59,6 @@
   "https://en.wikipedia.org/wiki/Douglas_Adams",
   "https://openlibrary.org"
  ],
- "coverStack": "douglas-adams/stacks/dirk-gently.png"
+ "coverStack": "douglas-adams/stacks/dirk-gently.png",
+ "amazonSeriesUrl": null
 }

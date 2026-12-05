@@ -57,12 +57,13 @@
    "ownedNote": null,
    "summary": "For six years the solar system has been safe while the Kleese and the Strell fought for galactic dominance. Now the Kleese have won and turn back to humanity, and President Randle and General Mitchell look for a way to survive.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Rebellion+Raymond+L.+Weil&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00S9WR7BG",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "raymond-l-weil/covers/galactic-empire-wars/03-rebellion.jpg",
-   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)"
+   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "4",
@@ -95,12 +96,13 @@
    "ownedNote": null,
    "summary": "The final battle between humans and the Zaltule approaches, but the Arachnids have a secret weapon, and the former Kleese overlord Xatul plans a return to power.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Insurrection+Raymond+L.+Weil&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B01D4DW0MK",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "raymond-l-weil/covers/galactic-empire-wars/05-insurrection.jpg",
-   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)"
+   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "6",
@@ -114,16 +116,18 @@
    "ownedNote": null,
    "summary": "For thirty years there has been no sign of the Zaltule, the Kleese warrior caste driven from human space. Now they are back and more dangerous than ever. The last Galactic Empire Wars book.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Final+Conflict+Raymond+L.+Weil&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B07NJKYQM4",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "raymond-l-weil/covers/galactic-empire-wars/06-final-conflict.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [
   "https://www.goodreads.com/series/135783-galactic-empire-wars",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

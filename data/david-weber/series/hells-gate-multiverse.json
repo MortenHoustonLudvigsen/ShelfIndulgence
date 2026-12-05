@@ -59,7 +59,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/hells-gate-multiverse/03-the-road-to-hell.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Road+to+Hell+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/1476780676",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -67,5 +69,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?2243",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

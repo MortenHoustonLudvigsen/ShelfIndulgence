@@ -23,9 +23,9 @@
    "summary": "Retired Marine Seth Levy loses his corporate job, then a car accident changes everything: he wakes up marooned on an alien prison planet. To survive he must team up with a rebel and face genetically twisted predators and the planet itself.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Far+from+Home+John+Walker&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0BPHLHKZY",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "john-walker/covers/far-from-home/01-far-from-home.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -44,9 +44,9 @@
    "summary": "Seth Levy and his new friends have escaped the prison world, but there's barely time to breathe before a damaged ship calls for help. Elsewhere, a minister's daughter springs a trap on the Guild that goes badly wrong, and a new threat looms over the galaxy.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Corrupt+Stars+John+Walker&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0BSS9NG8H",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "john-walker/covers/far-from-home/02-corrupt-stars.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -65,9 +65,9 @@
    "summary": "Seth and his crew need information that might lead them to the rebellion, and a small, out-of-the-way planet is their best lead. They find a world in chaos, invaders preying on civilians, and have to risk everything to save lives while an Olarin Primus keeps hunting them.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Sounds+of+the+Hunt+John+Walker&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0BW4KDNP4",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "john-walker/covers/far-from-home/03-sounds-of-the-hunt.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -86,9 +86,9 @@
    "summary": "Violence strikes at the heart of one of the Guild's hidden fortresses, and suspicion threatens a balance that has lasted over a decade. The Olarin Empire waits to take advantage, while Seth and his crew follow their one lead toward the resistance, another prison world.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Night+Demons+John+Walker&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0BYVX7CW7",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "john-walker/covers/far-from-home/04-night-demons.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -107,9 +107,9 @@
    "summary": "The galaxy stands on the threshold of chaos as the two largest factions face off, and Seth Levy's ragtag crew is caught in the middle. After a daring prison-world rescue they have a chance to pick a side, but it may save civilization or send it spiraling.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Internal+Corrosion+John+Walker&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0C2R6411W",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "john-walker/covers/far-from-home/05-internal-corrosion.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -149,9 +149,9 @@
    "summary": "After everything he has survived since being abducted from Earth, Seth Levy faces a final confrontation with the power to save the galaxy or plunge it into generations of darkness. A Guild fleet has mustered for one chance to end the war before it begins.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Choice+of+a+Lifetime+John+Walker&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0C8X7L4JH",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "john-walker/covers/far-from-home/07-choice-of-a-lifetime.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -162,5 +162,6 @@
   "https://www.isfdb.org/cgi-bin/ea.cgi?John_Walker",
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

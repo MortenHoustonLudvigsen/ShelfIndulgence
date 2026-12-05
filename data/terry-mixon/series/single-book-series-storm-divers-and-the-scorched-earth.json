@@ -24,7 +24,9 @@
    "summary": "Adam Hale dives his small ship into the storms of Jupiter to forget the tragedy that ended his military career, until a spy arrives looking for her missing partner, Adam's brother, and for revenge on Adam.",
    "coverFile": "terry-mixon/covers/single-book-series-storm-divers-and-the-scorched-earth/01-storm-divers.jpg",
    "group": "The Fractured Republic Saga",
-   "amazonUrl": "https://www.amazon.com/s?k=Storm+Divers+Terry+Mixon&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B01KIL75OY",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "1",
@@ -55,5 +57,6 @@
   "https://www.terrymixon.com"
  ],
  "coverStack": "terry-mixon/stacks/single-book-series-storm-divers-and-the-scorched-earth.png",
- "canvasId": "f991ad26-cb5a-4c3e-b5a0-f7855835bbf9"
+ "canvasId": "f991ad26-cb5a-4c3e-b5a0-f7855835bbf9",
+ "amazonSeriesUrl": null
 }

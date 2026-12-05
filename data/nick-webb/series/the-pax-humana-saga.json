@@ -57,12 +57,13 @@
    "ownedNote": null,
    "summary": "The Corsican Empire rules the Thousand Worlds by force, and has held Earth for forty years. When his captain is killed in battle, young pilot Jacob Mercer tells a lie that puts him in command of the USS Phoenix, the newest ship of Earth's rebel fleet. The first Pax Humana novel.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Terran+Gambit+Nick+Webb&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00J49965S",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": "The Pax Humana Saga",
    "coverFile": "nick-webb/covers/the-pax-humana-saga/03-the-terran-gambit.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -76,12 +77,13 @@
    "ownedNote": null,
    "summary": "Captain Mercer and the Phoenix barely escape an imperial ambush at Liberty Station and limp to Destiny, a frontier world overrun by pirate gangs, where Mercer must find materials to repair his failing engines.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Chains+of+Destiny+Nick+Webb&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00KLD82QA",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": "The Pax Humana Saga",
    "coverFile": "nick-webb/covers/the-pax-humana-saga/04-chains-of-destiny.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -114,12 +116,13 @@
    "ownedNote": null,
    "summary": "Twelve years after Into the Void, Webb returned to the series in 2026. Mercer and the Phoenix take the war against the Corsican Empire in a new direction.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Sons+of+Oberon+Nick+Webb&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0FF3MTYG8",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": "The Pax Humana Saga",
    "coverFile": "nick-webb/covers/the-pax-humana-saga/06-the-sons-of-oberon.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "5",
@@ -152,16 +155,18 @@
    "ownedNote": null,
    "summary": "As the Empire's picobots spread through the Thousand Worlds, Mercer learns of a secret imperial fleet and sets out to seize it. The latest Pax Humana book so far.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Heirs+of+Humanity+Nick+Webb&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0H78FCPYN",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": "The Pax Humana Saga",
    "coverFile": "nick-webb/covers/the-pax-humana-saga/08-the-heirs-of-humanity.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [
   "https://www.goodreads.com/series/123717-the-pax-humana-saga",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

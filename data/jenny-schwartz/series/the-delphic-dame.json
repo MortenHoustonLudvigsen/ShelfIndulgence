@@ -41,7 +41,9 @@
    "summaryWritten": true,
    "coverFile": "jenny-schwartz/covers/the-delphic-dame/02-scarper.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Scarper+Jenny+Schwartz&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0C7K18BPP",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +61,9 @@
    "summaryWritten": true,
    "coverFile": "jenny-schwartz/covers/the-delphic-dame/03-shield.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Shield+Jenny+Schwartz&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0CH7JTZND",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -67,5 +71,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.goodreads.com/author/list/1330145.Jenny_Schwartz",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

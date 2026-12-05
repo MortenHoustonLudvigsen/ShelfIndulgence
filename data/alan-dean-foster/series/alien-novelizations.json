@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/alien-novelizations/01-alien.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Alien+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00F8EYW66",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked, 5 December 2026)"
   },
   {
    "n": "2",
@@ -41,7 +43,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/alien-novelizations/02-aliens.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Aliens+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00FUZPQ9K",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked, 5 December 2026)"
   },
   {
    "n": "3",
@@ -59,7 +63,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/alien-novelizations/03-alien-3.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Alien+3+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00GQA26DM",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked, 5 December 2026)"
   },
   {
    "n": "",
@@ -77,7 +83,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/alien-novelizations/04-alien-covenant.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Alien%3A+Covenant+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B01N9J0M2I",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked, 5 December 2026)"
   },
   {
    "n": "",
@@ -95,7 +103,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/alien-novelizations/05-alien-covenant-origins.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Alien%3A+Covenant+%E2%80%93+Origins+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/1785654764",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -103,5 +113,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?142",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

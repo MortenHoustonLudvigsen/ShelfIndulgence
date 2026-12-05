@@ -66,9 +66,9 @@
    "summary": "They saved the day, and now they pay for it. A dark evil has risen from the ashes, and the only hope is Lucky Savage, a Marine with no hope for humanity and an itchy trigger finger.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Lucky+Legacy+Joshua+James&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0792PQ7DM",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverFile": "joshua-james/covers/lucky-s-marines/03-lucky-legacy.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -87,9 +87,9 @@
    "summary": "Mankind's luck is running out as humanity rushes toward universal slaughter. With the conspiracy now fully in the open, the last Marine standing between humanity and extinction is the least qualified one around.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Lucky+Empire+Joshua+James&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0792QRDW3",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "joshua-james/covers/lucky-s-marines/04-lucky-empire.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -108,9 +108,9 @@
    "summary": "Humanity has endured two alien invasions and is not waiting for a third. When the great invasion turns into a calamity, it falls to Sergeant Lucky Lee Savage and his Marines to pull something out of the wreckage.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Lucky+Forever+Joshua+James&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B07CG47YCN",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "joshua-james/covers/lucky-s-marines/05-lucky-forever.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -171,9 +171,9 @@
    "summary": "A simple mission goes impossibly wrong when Lucky and his Marines are ambushed by an enemy that shouldn't exist. They must overcome powerful forces with limitless resources, and a princess with limitless ego.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Lucky+Justice+Joshua+James&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B07RGBMYG8",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "joshua-james/covers/lucky-s-marines/08-lucky-justice.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -192,9 +192,9 @@
    "summary": "Lucky and the crew think the worst is behind them when a ship arrives to take them away from a doomed diplomatic mission. It does not take long to find out how wrong they are.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Lucky+Bastard+Joshua+James&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B07TW54HDW",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "joshua-james/covers/lucky-s-marines/09-lucky-bastard.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -213,9 +213,9 @@
    "summary": "On a space station that should be neutral ground, cracks appear among the five great human powers and all-out war is brewing. Someone is executing a blood-soaked plan to kill thousands of Empire troops, and Lucky is in the way.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Lucky+at+Last+Joshua+James&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B07WCXR74V",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverFile": "joshua-james/covers/lucky-s-marines/10-lucky-at-last.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -227,5 +227,6 @@
   "https://www.goodreads.com/series/228598",
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

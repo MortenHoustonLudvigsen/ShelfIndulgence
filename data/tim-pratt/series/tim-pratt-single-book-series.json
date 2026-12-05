@@ -24,9 +24,9 @@
    "summary": "London, 1864. A strange malady that kills some victims and transforms others into the opposite sex has spread scandal and upheaval through society, amid clockwork courtesans and alchemical marvels. A pair of investigators are drawn into the mystery.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Constantine+Affliction+Tim+Pratt&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/1597805009",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "tim-pratt/covers/tim-pratt-single-book-series/01-the-constantine-affliction.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -46,9 +46,9 @@
    "summary": "Fourteen-year-old Jake ignores the letters marked Highly Confidential until the sender finds a way he can't ignore. He discovers that the spies around him are not pretending at all, in a middle-grade adventure of gadgets, mutant bees and world-domination schemes. Written with Andy Deemer.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Stormglass+Protocol+Tim+Pratt&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00FEZLTPG",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "tim-pratt/covers/tim-pratt-single-book-series/02-the-stormglass-protocol.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -59,5 +59,6 @@
   "https://www.isfdb.org/cgi-bin/ea.cgi?Tim_Pratt",
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

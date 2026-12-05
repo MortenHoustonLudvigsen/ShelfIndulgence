@@ -23,9 +23,9 @@
    "summary": "The first Future History collection. The title novella follows D. D. Harriman, a ruthless and visionary businessman who will do almost anything to put a rocket on the Moon, alongside stories of the early space age, from the Moon to the roads that move cities.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Man+Who+Sold+the+Moon+Robert+A.+Heinlein&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/0671578634",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "robert-a-heinlein/covers/the-future-history/01-the-man-who-sold-the-moon.jpg",
    "coverSource": "Open Library scan of an edition",
    "coverGenerated": false
@@ -121,5 +121,6 @@
   "https://www.goodreads.com (series lists, cover scans)",
   "https://openlibrary.org (cover scans, descriptions)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

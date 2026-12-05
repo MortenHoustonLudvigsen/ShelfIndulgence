@@ -20,8 +20,9 @@
    "coverFile": "mercedes-lackey/covers/lackey-elemental-masters/01-the-fire-rose.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Fire+Rose+Mercedes+Lackey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/067187750X",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "1",
@@ -36,8 +37,9 @@
    "coverFile": "mercedes-lackey/covers/lackey-elemental-masters/02-the-serpent-s-shadow.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Serpent%27s+Shadow+Mercedes+Lackey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/B00MLDK6BW",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -52,8 +54,9 @@
    "coverFile": "mercedes-lackey/covers/lackey-elemental-masters/03-the-gates-of-sleep.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Gates+of+Sleep+Mercedes+Lackey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/0756401011",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -84,8 +87,9 @@
    "coverFile": "mercedes-lackey/covers/lackey-elemental-masters/05-the-wizard-of-london.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Wizard+of+London+Mercedes+Lackey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/B00MLDTH3U",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "5",
@@ -100,8 +104,9 @@
    "coverFile": "mercedes-lackey/covers/lackey-elemental-masters/06-reserved-for-the-cat.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Reserved+for+the+Cat+Mercedes+Lackey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/0756403626",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "6",
@@ -116,8 +121,9 @@
    "coverFile": "mercedes-lackey/covers/lackey-elemental-masters/07-unnatural-issue.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Unnatural+Issue+Mercedes+Lackey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/0756405750",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "7",
@@ -132,8 +138,9 @@
    "coverFile": "mercedes-lackey/covers/lackey-elemental-masters/08-home-from-the-sea.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Home+from+the+Sea+Mercedes+Lackey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/0756407273",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "8",
@@ -164,8 +171,9 @@
    "coverFile": "mercedes-lackey/covers/lackey-elemental-masters/10-blood-red.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Blood+Red+Mercedes+Lackey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/0756408970",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "10",
@@ -196,8 +204,9 @@
    "coverFile": "mercedes-lackey/covers/lackey-elemental-masters/12-a-study-in-sable.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=A+Study+in+Sable+Mercedes+Lackey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/B015DLUT1A",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "12",
@@ -228,8 +237,9 @@
    "coverFile": "mercedes-lackey/covers/lackey-elemental-masters/14-the-bartered-brides.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Bartered+Brides+Mercedes+Lackey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/B078VX3ZQ9",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "14",
@@ -244,8 +254,9 @@
    "coverFile": "mercedes-lackey/covers/lackey-elemental-masters/15-the-case-of-the-spellbound-child.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Case+of+the+Spellbound+Child+Mercedes+Lackey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/0756412110",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "15",
@@ -276,8 +287,9 @@
    "coverFile": "mercedes-lackey/covers/lackey-elemental-masters/17-the-silver-bullets-of-annie-oakley.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Silver+Bullets+of+Annie+Oakley+Mercedes+Lackey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/075641217X",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "17",
@@ -292,8 +304,9 @@
    "coverFile": "mercedes-lackey/covers/lackey-elemental-masters/18-miss-amelia-s-list.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Miss+Amelia%27s+List+Mercedes+Lackey&i=digital-text",
-   "amazonUrlType": "search"
+   "amazonUrl": "https://www.amazon.com/dp/B0CW1JW427",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "18",
@@ -316,5 +329,6 @@
   "https://www.goodreads.com (series lists, first-publication years, cover scans)",
   "Morten's Kindle library (amazon.com), 5 December 2026",
   "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

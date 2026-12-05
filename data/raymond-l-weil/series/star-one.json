@@ -19,12 +19,13 @@
    "ownedNote": null,
    "summary": "Mase Colton has spent years building Tycho City on the Moon. When the Farside observatory discovers that a neutron star is about to enter the solar system, he and Steve Larson on the Star One station must find a way to save part of humanity.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Tycho+City%3A+Discovery+Raymond+L.+Weil&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B008S5GMCO",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "raymond-l-weil/covers/star-one/01-tycho-city-discovery.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -76,16 +77,18 @@
    "ownedNote": null,
    "summary": "As the neutron star approaches, the people of Tycho City on the Moon fight to survive, and Mase Colton works to protect what is left of humanity. The last Star One book.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Tycho+City%3A+Survival+Raymond+L.+Weil&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00HND2ES8",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "raymond-l-weil/covers/star-one/04-tycho-city-survival.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [
   "https://www.goodreads.com/series/119181-star-one",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

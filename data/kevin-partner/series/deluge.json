@@ -23,7 +23,9 @@
    "summaryWritten": false,
    "coverFile": "kevin-partner/covers/deluge/01-the-drowned.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Drowned+Kevin+Partner&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B08HSKHS39",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -41,7 +43,9 @@
    "summaryWritten": true,
    "coverFile": "kevin-partner/covers/deluge/02-phage.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Phage+Kevin+Partner&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B08HSYBNXJ",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -77,7 +81,9 @@
    "summaryWritten": true,
    "coverFile": "kevin-partner/covers/deluge/04-ice.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Ice+Kevin+Partner&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B08LSGDV2G",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "5",
@@ -113,7 +119,9 @@
    "summaryWritten": true,
    "coverFile": "kevin-partner/covers/deluge/06-invasion.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Invasion+Kevin+Partner&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B08TZTGFCH",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -121,5 +129,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.goodreads.com/author/list/4595411.Kevin_Partner",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

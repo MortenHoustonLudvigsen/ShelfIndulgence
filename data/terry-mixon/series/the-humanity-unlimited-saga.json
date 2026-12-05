@@ -24,7 +24,9 @@
    "summary": "Harry Rogers uses his military training to rescue people. His powerful, overbearing father exploits that to lure him to a Mayan pyramid in Guatemala, where a rescue turns into a race against his own scheming family to solve a thousand-year-old mystery.",
    "coverFile": "terry-mixon/covers/the-humanity-unlimited-saga/01-liberty-station.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=Liberty+Station+Terry+Mixon&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B013OKRSHA",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -39,7 +41,9 @@
    "summary": "Harry joins the first crewed mission to Mars, hoping to find relics left by the unknown builders of the ship hidden under the pyramid. His family wants them too, and whoever unlocks the secrets first could gain the stars.",
    "coverFile": "terry-mixon/covers/the-humanity-unlimited-saga/02-freedom-express.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=Freedom+Express+Terry+Mixon&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B01D7YYJ5M",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -54,7 +58,9 @@
    "summary": "Harry and his friends have found alien technology across the solar system, and now the US government and everyone else want it. With his family fled in a stolen alien ship, Harry has to stop hidden enemies from enslaving humanity.",
    "coverFile": "terry-mixon/covers/the-humanity-unlimited-saga/03-tree-of-liberty.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=Tree+of+Liberty+Terry+Mixon&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0742CBMH1",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -85,5 +91,6 @@
   "https://www.terrymixon.com/book-series/humanity-unlimited/"
  ],
  "coverStack": "terry-mixon/stacks/the-humanity-unlimited-saga.png",
- "canvasId": "c0671e3d-0cdb-475b-ae65-0e5a1af4d967"
+ "canvasId": "c0671e3d-0cdb-475b-ae65-0e5a1af4d967",
+ "amazonSeriesUrl": null
 }

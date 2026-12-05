@@ -24,7 +24,9 @@
    "summary": "Strange things are happening on the icy planet Petaybee, so the company sends disabled veteran Yana Maddock to spy on the locals. On the arctic world her health returns, and she begins to understand the planet is more than it seems.",
    "coverFile": "anne-mccaffrey/covers/petaybee/01-powers-that-be.jpg",
    "group": "Petaybee",
-   "amazonUrl": "https://www.amazon.com/s?k=Powers+That+Be+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008KYWDLW",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -39,7 +41,9 @@
    "summary": "The natives say Petaybee is alive, but the company Intergal wants its valuable ore no matter what. Yana, once a company spy, now sides with the planet and its people.",
    "coverFile": "anne-mccaffrey/covers/petaybee/02-power-lines.jpg",
    "group": "Petaybee",
-   "amazonUrl": "https://www.amazon.com/s?k=Power+Lines+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008KYWIBC",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -54,7 +58,9 @@
    "summary": "Petaybee is growing up and learning to communicate, but most outsiders see only a rock to mine or a curiosity to gawk at, and some want to use it for their own ends.",
    "coverFile": "anne-mccaffrey/covers/petaybee/03-power-play.jpg",
    "group": "Petaybee",
-   "amazonUrl": "https://www.amazon.com/s?k=Power+Play+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008PUEGZW",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "1",
@@ -69,7 +75,9 @@
    "summary": "A new Petaybee trilogy: Yana's twin children Ronan and Murel discover they are selkies, able to take seal form, and find trouble in Petaybee's seas.",
    "coverFile": "anne-mccaffrey/covers/petaybee/04-changelings.jpg",
    "group": "The Twins of Petaybee",
-   "amazonUrl": "https://www.amazon.com/s?k=Changelings+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008I33ZGW",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -86,7 +94,9 @@
    "group": "The Twins of Petaybee",
    "summarySource": "Penguin Random House description; Worlds Without End synopsis",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Maelstrom+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008I3431S",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -103,7 +113,9 @@
    "group": "The Twins of Petaybee",
    "summarySource": "Penguin Random House description; Publishers Weekly",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Deluge+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008I33Z80",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   }
  ],
  "extras": [],
@@ -118,5 +130,6 @@
   "https://www.isfdb.org/cgi-bin/pe.cgi?11853"
  ],
  "coverStack": "anne-mccaffrey/stacks/petaybee.png",
- "canvasId": "75d1ce11-89f7-40a5-9501-b01973440a0a"
+ "canvasId": "75d1ce11-89f7-40a5-9501-b01973440a0a",
+ "amazonSeriesUrl": null
 }

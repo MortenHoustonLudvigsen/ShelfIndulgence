@@ -41,7 +41,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/ashes-of-empire/02-imperial-twilight.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Imperial+Twilight+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B07SX55LBF",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +61,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/ashes-of-empire/03-imperial-night.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Imperial+Night+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B088Q1X8ZL",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -77,7 +81,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/ashes-of-empire/04-imperial-echoes.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Imperial+Echoes+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B08ZVV3K5R",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "5",
@@ -95,7 +101,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/ashes-of-empire/05-imperial-ghosts.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Imperial+Ghosts+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0B5N7B4V6",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "6",
@@ -113,7 +121,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/ashes-of-empire/06-imperial-dawn.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Imperial+Dawn+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0CY2J2T19",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "7",
@@ -131,7 +141,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/ashes-of-empire/07-imperial-rogue.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Imperial+Rogue+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0G2GJQ198",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -139,5 +151,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?245163",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

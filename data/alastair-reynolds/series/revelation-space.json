@@ -95,12 +95,13 @@
    "ownedNote": null,
    "summary": "Two novellas set in the Revelation Space universe. In Diamond Dogs, a team tries to solve a deadly alien tower that rewards and punishes its climbers; in Turquoise Days, a scientist studies the living ocean of the planet Turquoise.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Diamond+Dogs%2C+Turquoise+Days+Alastair+Reynolds&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0049MPI3Y",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "alastair-reynolds/covers/revelation-space/05-diamond-dogs-turquoise-days.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "",
@@ -114,12 +115,13 @@
    "ownedNote": null,
    "summary": "A collection of eight short stories and novellas set across the history of the Revelation Space universe, from the first lighthuggers to the far future.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Galactic+North+Alastair+Reynolds&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0049MPI4S",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "alastair-reynolds/covers/revelation-space/06-galactic-north.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "5",
@@ -145,5 +147,6 @@
   "https://www.isfdb.org/cgi-bin/pe.cgi?11450",
   "https://www.goodreads.com/series/56392-revelation-space",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

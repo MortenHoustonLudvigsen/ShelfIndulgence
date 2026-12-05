@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "terry-pratchett/covers/johnny-maxwell/01-only-you-can-save-mankind.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Only+You+Can+Save+Mankind+Terry+Pratchett&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0031RDWNQ",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -41,7 +43,9 @@
    "summaryWritten": true,
    "coverFile": "terry-pratchett/covers/johnny-maxwell/02-johnny-and-the-dead.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Johnny+and+the+Dead+Terry+Pratchett&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B003T0FM56",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +63,9 @@
    "summaryWritten": true,
    "coverFile": "terry-pratchett/covers/johnny-maxwell/03-johnny-and-the-bomb.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Johnny+and+the+Bomb+Terry+Pratchett&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00354YA9U",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -67,5 +73,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?155",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

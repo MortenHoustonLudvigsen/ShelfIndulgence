@@ -38,12 +38,13 @@
    "ownedNote": null,
    "summary": "The Eternals decide to conquer Originator space, and gather a massive fleet. Fleet Admiral Strong sets out to rescue the alien ally Grayseth from deep within Eternal territory.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Search+for+the+Lost+Raymond+L.+Weil&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B074DR8S3S",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "raymond-l-weil/covers/the-originator-wars/02-search-for-the-lost.jpg",
-   "coverSource": "Open Library scan of an early edition"
+   "coverSource": "Open Library scan of an early edition",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -125,5 +126,6 @@
  "sources": [
   "https://www.goodreads.com/series/202475-the-originator-wars",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

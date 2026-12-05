@@ -87,9 +87,9 @@
    "summary": "Told from FM's point of view and set between Starsight and Cytonic. A planet-destroying Delver appears and vanishes, and FM, Jorgen and Rig must unlock the powers of the Taynix in the caves under Detritus, and rescue a stranded Minister Cuna at the outpost of Sunreach. With Janci Patterson.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Sunreach+Brandon+Sanderson&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B09G3JN49J",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle ASIN from Open Library edition data (title and author matched)",
    "coverFile": "brandon-sanderson/covers/skyward/04-sunreach.jpg",
    "coverSource": "Open Library scan of an edition",
    "coverGenerated": false
@@ -131,9 +131,9 @@
    "summary": "Jorgen's story, written with Janci Patterson. With Detritus in disarray and Spensa lost in the Nowhere, Jorgen and Alanik answer a transmission from the Kitsen of Evershore, who say they hold some of his people, while he struggles to master his erratic cytonic powers.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Evershore+Brandon+Sanderson&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B09G3KQRNK",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle ASIN from Open Library edition data (title and author matched)",
    "coverFile": "brandon-sanderson/covers/skyward/06-evershore.jpg",
    "coverSource": "Open Library scan of an edition",
    "coverGenerated": false
@@ -188,5 +188,6 @@
   "https://www.goodreads.com (series lists, cover scans)",
   "https://openlibrary.org (cover scans, descriptions)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

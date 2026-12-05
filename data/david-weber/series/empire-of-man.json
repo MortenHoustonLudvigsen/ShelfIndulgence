@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/empire-of-man/01-march-upcountry.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=March+Upcountry+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0743435389",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -41,7 +43,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/empire-of-man/02-march-to-the-sea.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=March+to+the+Sea+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00C9GFSW8",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +63,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/empire-of-man/03-march-to-the-stars.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=March+to+the+Stars+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0743488180",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -77,7 +83,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/empire-of-man/04-we-few.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=We+Few+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/1416520848",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -85,5 +93,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?2243",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

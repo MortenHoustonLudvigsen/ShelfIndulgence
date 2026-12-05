@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/saganami-island/01-the-shadow-of-saganami.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Shadow+of+Saganami+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0743488520",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -41,7 +43,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/saganami-island/02-storm-from-the-shadows.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Storm+from+the+Shadows+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00APA46EQ",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +63,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/saganami-island/03-shadow-of-freedom.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Shadow+of+Freedom+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00BGCC28Y",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -77,7 +83,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/saganami-island/04-shadow-of-victory.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Shadow+of+Victory+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/1476781826",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -85,5 +93,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?2243",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

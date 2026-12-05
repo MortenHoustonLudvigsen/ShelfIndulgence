@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/eric-thomson-single-book-series/01-coins-for-the-dead.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Coins+for+the+Dead+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/1998167259",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -31,5 +33,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?245163",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

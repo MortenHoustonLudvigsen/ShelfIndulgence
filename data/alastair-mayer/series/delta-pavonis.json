@@ -38,16 +38,18 @@
    "ownedNote": "Kindle",
    "summary": "Fabron's team has found that Delta Pavonis III is a terraformed planet, but their claim is jumped by a rival chemical company and tied up in court. Fabron looks for more planets, and an ally with a loophole.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Delta+Pavonis%3A+Expansion+Alastair+Mayer&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B09Q5PZGT4",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "alastair-mayer/covers/delta-pavonis/02-delta-pavonis-expansion.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [
   "https://www.goodreads.com/series/362673-delta-pavonis",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

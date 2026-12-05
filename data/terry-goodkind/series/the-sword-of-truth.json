@@ -342,12 +342,13 @@
    "ownedNote": null,
    "summary": "The Golden Goddess, a being from another world, begins her attack on the People's Palace, and Richard and Kahlan must protect their children and the empire.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Hateful+Things+Terry+Goodkind&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/1789541204",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": "The Children of D'Hara",
    "coverFile": "terry-goodkind/covers/the-sword-of-truth/18-hateful-things.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -361,12 +362,13 @@
    "ownedNote": null,
    "summary": "Richard and Kahlan are pursued across a strange wasteland by the forces of the Golden Goddess, trying to get back to the People's Palace.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Wasteland+Terry+Goodkind&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0BPCJT57T",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": "The Children of D'Hara",
    "coverFile": "terry-goodkind/covers/the-sword-of-truth/19-wasteland.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "4",
@@ -411,5 +413,6 @@
   "https://www.isfdb.org/cgi-bin/pe.cgi?12105",
   "https://www.goodreads.com/series/43803-sword-of-truth",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": "https://www.amazon.com/dp/B08S39X9HG"
 }

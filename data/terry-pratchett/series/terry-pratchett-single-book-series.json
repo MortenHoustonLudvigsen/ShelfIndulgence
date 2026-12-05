@@ -23,7 +23,9 @@
    "summaryWritten": false,
    "coverFile": "terry-pratchett/covers/terry-pratchett-single-book-series/01-the-carpet-people.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Carpet+People+Terry+Pratchett&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0544212479",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "",
@@ -41,7 +43,9 @@
    "summaryWritten": false,
    "coverFile": "terry-pratchett/covers/terry-pratchett-single-book-series/02-good-omens.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Good+Omens+Terry+Pratchett&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0063HBPH6",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -49,5 +53,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?155",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

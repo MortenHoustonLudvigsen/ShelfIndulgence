@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/manticore-ascendant/01-a-call-to-duty.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=A+Call+to+Duty+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0DLT7613B",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -41,7 +43,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/manticore-ascendant/02-a-call-to-arms.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=A+Call+to+Arms+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/1476780854",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +63,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/manticore-ascendant/03-a-call-to-vengeance.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=A+Call+to+Vengeance+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0DM1C3T2W",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -77,7 +83,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/manticore-ascendant/04-a-call-to-insurrection.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=A+Call+to+Insurrection+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B09PZ8M4D1",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -85,5 +93,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?2243",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

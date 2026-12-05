@@ -24,7 +24,9 @@
    "summary": "Helva was born with a body that could not survive, so her brain was saved and installed in a sleek scout starship. Linked stories follow her missions and the human partners, or 'brawns', who share them.",
    "coverFile": "anne-mccaffrey/covers/the-ship-who-brain-and-brawn/01-the-ship-who-sang.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Ship+Who+Sang+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0082B7CVY",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -39,7 +41,9 @@
    "summary": "On her first voyage as a courier ship, brainship Nancia carries a group of privileged young passengers and has her trusting view of people shattered. She and her eventual brawn, Forister, may have to save more than themselves.",
    "coverFile": "anne-mccaffrey/covers/the-ship-who-brain-and-brawn/02-partnership.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=PartnerShip+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0671721097",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -54,7 +58,9 @@
    "summary": "Tia is a bright, ordinary girl until an alien illness leaves her paralysed. She becomes the oldest person ever to train as a brainship, and sets out with her brawn Alex to find a cure.",
    "coverFile": "anne-mccaffrey/covers/the-ship-who-brain-and-brawn/03-the-ship-who-searched.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Ship+Who+Searched+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00B1EJLRW",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -69,7 +75,9 @@
    "summary": "Space station SSS-900C is attacked by the Kolnari pirates. Simeon, the shellperson who runs the station and a keen student of old wars, plans a daring deception to hold out until the Navy arrives.",
    "coverFile": "anne-mccaffrey/covers/the-ship-who-brain-and-brawn/04-the-city-who-fought.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=The+City+Who+Fought+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B09X6831HN",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "5",
@@ -150,5 +158,6 @@
   "https://www.isfdb.org/cgi-bin/pe.cgi?3081"
  ],
  "coverStack": "anne-mccaffrey/stacks/the-ship-who-brain-and-brawn.png",
- "canvasId": "24f0a5e0-1da9-40f2-8817-75236e867e7e"
+ "canvasId": "24f0a5e0-1da9-40f2-8817-75236e867e7e",
+ "amazonSeriesUrl": null
 }

@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/star-trek-log/01-star-trek-log-one.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Star+Trek+Log+One+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0345246772",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -41,7 +43,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/star-trek-log/02-star-trek-log-two.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Star+Trek+Log+Two+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0345282655",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +63,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/star-trek-log/03-star-trek-log-three.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Star+Trek+Log+Three+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0345333187",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -77,7 +83,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/star-trek-log/04-star-trek-log-four.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Star+Trek+Log+Four+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0345333500",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "5",
@@ -149,7 +157,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/star-trek-log/08-star-trek-log-eight.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Star+Trek+Log+Eight+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B002CBFCP8",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle ASIN from Open Library edition data (title and author matched)"
   },
   {
    "n": "9",
@@ -167,7 +177,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/star-trek-log/09-star-trek-log-nine.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Star+Trek+Log+Nine+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0345255577",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "10",
@@ -185,7 +197,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/star-trek-log/10-star-trek-log-ten.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Star+Trek+Log+Ten+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0884110907",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -193,5 +207,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?142",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

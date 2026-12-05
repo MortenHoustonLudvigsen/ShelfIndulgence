@@ -56,7 +56,9 @@
    "group": null,
    "summarySource": "Wikipedia (Crystal Singer), Kirkus Reviews, Publishers Weekly",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Crystal+Line+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008KYWFNS",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   }
  ],
  "extras": [],
@@ -71,5 +73,6 @@
   "https://www.isfdb.org/cgi-bin/pe.cgi?1035"
  ],
  "coverStack": "anne-mccaffrey/stacks/crystal-singer.png",
- "canvasId": "43d1fb25-79f7-4cb3-8af5-c7781c7bbfe3"
+ "canvasId": "43d1fb25-79f7-4cb3-8af5-c7781c7bbfe3",
+ "amazonSeriesUrl": null
 }

@@ -19,12 +19,13 @@
    "ownedNote": null,
    "summary": "Aliens attacked Earth in 2039, and by 2040 humanity had lost, its survivors exiled to the moons, clouds and rocks of the solar system. Now some of the exiles begin to fight back, starting with a raid on the shipyards of Mercury. The first Earth Dawning book.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Mercury%27s+Bane+Nick+Webb&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B06XCZHTG8",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "nick-webb/covers/earth-dawning/01-mercury-s-bane.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -38,12 +39,13 @@
    "ownedNote": null,
    "summary": "The battle at Mercury was barely won, and the Telestines, who control Earth, pursue the exiles from moon to moon. A new alien weapon able to destroy a world kills thousands on Io.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Jupiter%27s+Sword+Nick+Webb&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B074WG1GN9",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "nick-webb/covers/earth-dawning/02-jupiter-s-sword.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -57,16 +59,18 @@
    "ownedNote": null,
    "summary": "A rogue faction of the military steals half the Exile Fleet and takes it to Neptune to protect the rich and powerful, just when Admiral Walker needs every ship at the front. The conclusion of the trilogy.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Neptune%27s+War+Nick+Webb&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B07B89PWVS",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "nick-webb/covers/earth-dawning/03-neptune-s-war.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [
   "https://www.goodreads.com/series/214955-earth-dawning",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

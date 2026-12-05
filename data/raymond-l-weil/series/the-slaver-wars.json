@@ -19,12 +19,13 @@
    "ownedNote": null,
    "summary": "Collects the three short stories that open the Slaver Wars (2012–13). Disaster strikes the first Moon landing in years, and Commander Jason Strong and his fellow astronauts, stranded on the surface, follow a mysterious signal to an alien wreck that will change humanity's future.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Moon+Wreck+Raymond+L.+Weil&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00IB7FMUW",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "raymond-l-weil/covers/the-slaver-wars/01-moon-wreck.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -76,12 +77,13 @@
    "ownedNote": null,
    "summary": "The cryosleep chambers are failing, and surveillance shows the Hocklyns are thirty years ahead of schedule and will soon reach human space. The Federation launches a daring strike to buy time.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=First+Strike+Raymond+L.+Weil&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00FZHI39S",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "raymond-l-weil/covers/the-slaver-wars/04-first-strike.jpg",
-   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)"
+   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "5",
@@ -144,5 +146,6 @@
  "sources": [
   "https://www.goodreads.com/series/103700-the-slaver-wars",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

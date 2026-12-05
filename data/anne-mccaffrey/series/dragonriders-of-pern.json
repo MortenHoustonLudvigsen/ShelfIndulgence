@@ -43,7 +43,9 @@
    "summarySource": "Current Del Rey/PRH description, and the classic Ballantine/Del Rey back-cover copy on Open Library",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/01-dragonflight.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=Dragonflight+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0345275063",
+   "amazonUrlType": "dp",
+   "amazonSource": "print ISBN-10 from Open Library edition data (title and author matched)"
   },
   {
    "n": "2",
@@ -59,7 +61,9 @@
    "summarySource": "Del Rey / Penguin Random House book description",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/02-dragonquest.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=Dragonquest+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B01JQ60BYI",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle ASIN from Open Library edition data (title and author matched)"
   },
   {
    "n": "3",
@@ -75,7 +79,9 @@
    "summarySource": "Simon & Schuster / Aladdin official book description",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/03-dragonsong.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=Dragonsong+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008FY4V4E",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -91,7 +97,9 @@
    "summarySource": "Simon & Schuster / Aladdin official book description",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/04-dragonsinger.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=Dragonsinger+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008FY4EL4",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "5",
@@ -107,7 +115,9 @@
    "summarySource": "Classic Del Rey jacket-style copy (Pern wiki synopsis), checked against the current PRH description",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/05-the-white-dragon.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=The+White+Dragon+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008FY4R5M",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "6",
@@ -123,7 +133,9 @@
    "summarySource": "Simon & Schuster / Aladdin official book description",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/06-dragondrums.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=Dragondrums+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008PU9IGO",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "7",
@@ -139,7 +151,9 @@
    "summarySource": "Standard jacket copy as given on the Pern wiki and Open Library (a distinct Severn House flap text was not found)",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/07-moreta-dragonlady-of-pern.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=Moreta%3A+Dragonlady+of+Pern+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008FY4KUE",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "8",
@@ -155,7 +169,9 @@
    "summarySource": "Open Library work description / Pern wiki synopsis (standard Del Rey jacket copy)",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/08-nerilka-s-story.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=Nerilka%27s+Story+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0014TXMA6",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle ASIN from Open Library edition data (title and author matched)"
   },
   {
    "n": "9",
@@ -171,7 +187,9 @@
    "summarySource": "Pern wiki synopsis (classic Del Rey jacket copy); no description was listed on the Open Library work record",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/09-dragonsdawn.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=Dragonsdawn+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008FY4FUY",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "10",
@@ -187,7 +205,9 @@
    "summarySource": "Del Rey / Penguin Random House book description",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/10-the-renegades-of-pern.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Renegades+of+Pern+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008FY4NA6",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "11",
@@ -203,7 +223,9 @@
    "summarySource": "Del Rey / PRH book description, which matches the standard jacket copy also used on the Pern wiki",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/11-all-the-weyrs-of-pern.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=All+the+Weyrs+of+Pern+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008FY575G",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "12",
@@ -219,7 +241,9 @@
    "summarySource": "Del Rey / Penguin Random House book description",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/12-the-chronicles-of-pern-first-fall.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Chronicles+of+Pern%3A+First+Fall+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008FY4XGA",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "13",
@@ -235,7 +259,9 @@
    "summarySource": "Open Library work description (full Del Rey-style jacket copy); the current PRH page has only a one-line catalog stub",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/13-the-dolphins-of-pern.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Dolphins+of+Pern+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0345419383",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "14",
@@ -267,7 +293,9 @@
    "summarySource": "Del Rey / Penguin Random House book description",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/15-the-masterharper-of-pern.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Masterharper+of+Pern+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008PU9A9O",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "16",
@@ -283,7 +311,9 @@
    "summarySource": "Del Rey / PRH book description (standard English jacket copy also used for this edition's artist and period)",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/16-the-skies-of-pern.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Skies+of+Pern+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008FY4SBA",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "17",
@@ -299,7 +329,9 @@
    "summarySource": "Open Library work description (Del Rey collection copy, illustrated by Tom Kidd)",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/17-a-gift-of-dragons.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=A+Gift+of+Dragons+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0345456351",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "18",
@@ -315,7 +347,9 @@
    "summarySource": "Del Rey / Penguin Random House book description",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/18-dragon-s-kin.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=Dragon%27s+Kin+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B008FY52H4",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "19",
@@ -331,7 +365,9 @@
    "summarySource": "Del Rey / Penguin Random House book description",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/19-dragon-s-fire.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=Dragon%27s+Fire+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0345480287",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "20",
@@ -379,7 +415,9 @@
    "summarySource": "Del Rey / Penguin Random House book description",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/22-sky-dragons.jpg",
    "group": "Books by Anne McCaffrey",
-   "amazonUrl": "https://www.amazon.com/s?k=Sky+Dragons+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B005OCYQW2",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "",
@@ -411,7 +449,9 @@
    "summarySource": "Del Rey / Penguin Random House book description",
    "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/24-dragonheart.jpg",
    "group": "Later books by her children",
-   "amazonUrl": "https://www.amazon.com/s?k=Dragonheart+Todd+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0015DWLW6",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "",
@@ -458,5 +498,6 @@
   "https://pern.fandom.com/wiki/The_Atlas_of_Pern"
  ],
  "coverStack": "anne-mccaffrey/stacks/dragonriders-of-pern.png",
- "canvasId": "47ba3414-0f09-4333-b07c-94654276edbb"
+ "canvasId": "47ba3414-0f09-4333-b07c-94654276edbb",
+ "amazonSeriesUrl": null
 }

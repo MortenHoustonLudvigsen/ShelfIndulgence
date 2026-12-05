@@ -24,7 +24,9 @@
    "summary": "Pirates seize his family's freighter and leave Brad Mantruso for dead in space. Rescued by a Fleet ship, he reinvents himself with a ship, a gun and one goal: revenge on the people responsible.",
    "coverFile": "terry-mixon/covers/vigilante/01-heart-of-vengeance.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=Heart+of+Vengeance+Terry+Mixon&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B075146S2K",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -69,7 +71,9 @@
    "summary": "Brad and the Vikings are drawn back into the war against a resurgent Cadre, fighting from the clouds of Venus to the ice of Ceres, while his Agency contact Kate Falcone disappears with evidence of treason.",
    "coverFile": "terry-mixon/covers/vigilante/04-bound-by-honor.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=Bound+by+Honor+Terry+Mixon&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B07KQ9DBR2",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "5",
@@ -84,7 +88,9 @@
    "summary": "With the President dead and the outer colonies in revolt, a pirate known as the Phoenix declares himself ruler of the Outer Worlds. Brad, imprisoned because of his link to the Phoenix, is released and sent to fight him.",
    "coverFile": "terry-mixon/covers/vigilante/05-bound-by-blood.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=Bound+by+Blood+Terry+Mixon&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B07QJ97FJW",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "extras": [],
@@ -100,5 +106,6 @@
   "https://www.terrymixon.com/book-series/vigilante/"
  ],
  "coverStack": "terry-mixon/stacks/vigilante.png",
- "canvasId": "adbe03ee-5f9c-4509-8272-c4a271db725f"
+ "canvasId": "adbe03ee-5f9c-4509-8272-c4a271db725f",
+ "amazonSeriesUrl": null
 }

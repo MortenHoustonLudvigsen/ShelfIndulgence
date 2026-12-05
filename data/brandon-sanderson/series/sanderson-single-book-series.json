@@ -66,9 +66,9 @@
    "summary": "An audio-original novel set in the world of The Reckoners, credited to Steven Michael Bohls and Sanderson. A new team of Reckoners infiltrates the flying city of Lux to take down an Epic called Lifeforce.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Lux+Brandon+Sanderson&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0979GXN82",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle ASIN from Open Library edition data (title and author matched)",
    "coverFile": "brandon-sanderson/covers/sanderson-single-book-series/03-lux.jpg",
    "coverSource": "Goodreads cover (audiobook cover; this is an audio original, so no print edition exists)",
    "coverGenerated": false
@@ -81,5 +81,6 @@
   "https://www.goodreads.com (series lists, cover scans)",
   "https://openlibrary.org (cover scans, descriptions)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

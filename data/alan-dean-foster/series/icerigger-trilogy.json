@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/icerigger-trilogy/01-icerigger.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Icerigger+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00A7ZJQUS",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -41,7 +43,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/icerigger-trilogy/02-mission-to-moulokin.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Mission+to+Moulokin+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0345296613",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +63,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/icerigger-trilogy/03-the-deluge-drivers.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Deluge+Drivers+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/3453034899",
+   "amazonUrlType": "dp",
+   "amazonSource": "print ISBN-10 from Open Library edition data (title and author matched)"
   }
  ],
  "sources": [
@@ -67,5 +73,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?142",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

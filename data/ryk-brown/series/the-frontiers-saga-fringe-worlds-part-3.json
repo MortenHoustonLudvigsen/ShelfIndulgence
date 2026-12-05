@@ -41,7 +41,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-fringe-worlds-part-3/02-no-risk-too-great.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=No+Risk+Too+Great+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B09TG5SKXP",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -95,7 +97,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-fringe-worlds-part-3/05-escape-of-the-free-fleet.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Escape+of+the+Free+Fleet+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0BM51YPZ8",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "6",
@@ -113,7 +117,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-fringe-worlds-part-3/06-evolution.jpg",
    "coverGenerated": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Evolution+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0C3YHKZMN",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "7",
@@ -131,7 +137,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-fringe-worlds-part-3/07-birth-of-an-empire.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Birth+of+an+Empire+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0C8BM8B2J",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "8",
@@ -149,7 +157,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-fringe-worlds-part-3/08-a-few-against-many.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=A+Few+Against+Many+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0CFW2H7C8",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "9",
@@ -167,7 +177,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-fringe-worlds-part-3/09-lesser-of-two-evils.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Lesser+of+Two+Evils+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0CLYS5M9F",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "10",
@@ -185,7 +197,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-fringe-worlds-part-3/10-enemies-of-my-enemy.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Enemies+of+My+Enemy+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0CT94B8FS",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "11",
@@ -283,5 +297,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?246730",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

@@ -23,9 +23,9 @@
    "summary": "NASA found an alien ship lurking in the asteroid belt in the 1960s and kept it under watch for decades. Now a crew with a linguist, Jane Holloway, is sent in, and the ship has been waiting for them.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Fluency+Jennifer+Foehner+Wells&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00L3U9OCG",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "jennifer-foehner-wells/covers/confluence/01-fluency.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -44,9 +44,9 @@
    "summary": "Defying NASA, Jane Holloway takes the alien ship her crew explored and sets out to return the marooned navigator to his home. The journey takes her into a very old conflict.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Remanence+Jennifer+Foehner+Wells&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B01CVBZWUI",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "jennifer-foehner-wells/covers/confluence/02-remanence.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -65,9 +65,9 @@
    "summary": "Darcy, a second-year medical student, carries a ten-thousand-year-old secret in her genes. A trek through the woods changes her ordinary student life.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Inheritance+Jennifer+Foehner+Wells&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B01M02D49F",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "jennifer-foehner-wells/covers/confluence/03-inheritance.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -86,9 +86,9 @@
    "summary": "Earth's days are numbered, and two very different women race to prepare for the coming battle. One tries to resurrect a ruined ship so that she can navigate by it.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Valence+Jennifer+Foehner+Wells&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B077GM6X81",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "jennifer-foehner-wells/covers/confluence/04-valence.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -107,9 +107,9 @@
    "summary": "Five years after Darcy Eberhardt left Raub for dead on Ulream, she and her mixed crew have searched the galaxy for her lost love Adam. The hunt takes a turn as old enemies return.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Vengeance+Jennifer+Foehner+Wells&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B07H15GVM2",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverFile": "jennifer-foehner-wells/covers/confluence/05-vengeance.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -121,5 +121,6 @@
   "https://www.goodreads.com/series/151333",
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

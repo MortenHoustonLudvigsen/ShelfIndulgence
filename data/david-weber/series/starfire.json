@@ -23,7 +23,9 @@
    "summaryWritten": false,
    "coverFile": "david-weber/covers/starfire/01-insurrection.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Insurrection+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/5554629830",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -59,7 +61,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/starfire/03-in-death-ground.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=In+Death+Ground+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0671877798",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -77,7 +81,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/starfire/04-the-shiva-option.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Shiva+Option+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/074347144X",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -85,5 +91,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?2243",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

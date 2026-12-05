@@ -41,7 +41,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-part-1/02-the-rings-of-haven.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Rings+of+Haven+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0075J4QMW",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +61,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-part-1/03-the-legend-of-corinair.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Legend+of+Corinair+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B007MWG3E6",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -95,7 +99,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-part-1/05-rise-of-the-corinari.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Rise+of+the+Corinari+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B009OU69V6",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "6",
@@ -113,7 +119,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-part-1/06-head-of-the-dragon.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Head+of+the+Dragon+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00BB3ARZ8",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "7",
@@ -131,7 +139,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-part-1/07-the-expanse.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Expanse+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00DGI6OXU",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "8",
@@ -185,7 +195,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-part-1/10-liberation.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Liberation+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00HSVK7BQ",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "11",
@@ -203,7 +215,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-part-1/11-born-of-the-ashes.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Born+of+the+Ashes+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00KHYW2YG",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "12",
@@ -221,7 +235,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-part-1/12-rise-of-the-alliance.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Rise+of+the+Alliance+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00OGOBPI2",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "13",
@@ -239,7 +255,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-part-1/13-a-show-of-force.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=A+Show+of+Force+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00VKPIXO4",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "14",
@@ -275,7 +293,9 @@
    "summaryWritten": true,
    "coverFile": "ryk-brown/covers/the-frontiers-saga-part-1/15-that-which-other-men-cannot-do.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=That+Which+Other+Men+Cannot+Do+Ryk+Brown&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B019JZMP04",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -283,5 +303,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?246730",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

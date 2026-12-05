@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/spellsinger/01-spellsinger.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Spellsinger+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0743498259",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -41,7 +43,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/spellsinger/02-the-hour-of-the-gate.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Hour+of+the+Gate+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0446341819",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +63,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/spellsinger/03-the-day-of-the-dissonance.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Day+of+the+Dissonance+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0446343633",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -113,7 +119,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/spellsinger/06-the-time-of-the-transference.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Time+of+the+Transference+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00E9HR3C8",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "7",
@@ -131,7 +139,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/spellsinger/07-son-of-spellsinger.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Son+of+Spellsinger+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00BY7GOGC",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "8",
@@ -149,7 +159,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/spellsinger/08-chorus-skating.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Chorus+Skating+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0446362379",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -157,5 +169,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?142",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

@@ -19,12 +19,13 @@
    "ownedNote": null,
    "summary": "After the President and Secretary of Defense are assassinated, America falls into a civil war between left and right. Major Reuben Malich and his soldiers try to find out who is behind it. Inspired by the video game Shadow Complex.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Empire+Orson+Scott+Card&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/0765316110",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "orson-scott-card/covers/empire/01-empire.jpg",
-   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -50,5 +51,6 @@
   "https://www.isfdb.org/cgi-bin/pe.cgi?26812",
   "https://www.goodreads.com/series/53864-empire",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

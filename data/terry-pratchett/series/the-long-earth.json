@@ -41,7 +41,9 @@
    "summaryWritten": true,
    "coverFile": "terry-pratchett/covers/the-long-earth/02-the-long-war.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Long+War+Terry+Pratchett&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00CJEG0H2",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +61,9 @@
    "summaryWritten": true,
    "coverFile": "terry-pratchett/covers/the-long-earth/03-the-long-mars.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Long+Mars+Terry+Pratchett&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00IJZZGP2",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -95,7 +99,9 @@
    "summaryWritten": true,
    "coverFile": "terry-pratchett/covers/the-long-earth/05-the-long-cosmos.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Long+Cosmos+Terry+Pratchett&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0062297376",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -103,5 +109,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?155",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

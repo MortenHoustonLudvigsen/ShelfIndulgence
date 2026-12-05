@@ -39,7 +39,9 @@
    "summary": "Drake and Yukiko are stranded on the far side of the galaxy. The ancient travel network that brought them needed a supernova to work, and there won't be another soon.",
    "coverFile": "terry-mixon/covers/the-forgotten-ship/02-shadow-relics.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=Shadow+Relics+Terry+Mixon&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0F4SLKV5Q",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -54,7 +56,9 @@
    "summary": "Drake and Yukiko prepare the floating city of Atlantis for three million refugees, while an ancient alien facility on the sea floor beneath it raises dangerous questions.",
    "coverFile": "terry-mixon/covers/the-forgotten-ship/03-those-who-came-before.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=Those+Who+Came+Before+Terry+Mixon&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0FBNCHK39",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -84,7 +88,9 @@
    "summary": "Drake and Yukiko move against the city of Kiros while their enemies are in disarray, but their explorations under Atlantis have woken something.",
    "coverFile": "terry-mixon/covers/the-forgotten-ship/05-the-hidden-ones.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Hidden+Ones+Terry+Mixon&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0FVTSM2WB",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "6",
@@ -129,7 +135,9 @@
    "summary": "Drake and Yukiko have found three ancient megastructures. The smallest is a gateway to the dead alien travel network, and it might be their way home.",
    "coverFile": "terry-mixon/covers/the-forgotten-ship/08-monuments-to-the-dead.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=Monuments+to+the+Dead+Terry+Mixon&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0H3JRKT3Y",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "extras": [],
@@ -145,5 +153,6 @@
   "https://www.terrymixon.com/book-series/the-forgotten-ship/"
  ],
  "coverStack": "terry-mixon/stacks/the-forgotten-ship.png",
- "canvasId": "daf19196-0876-488d-b172-633799182e03"
+ "canvasId": "daf19196-0876-488d-b172-633799182e03",
+ "amazonSeriesUrl": null
 }

@@ -59,7 +59,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/crown-of-slaves-wages-of-sin/03-cauldron-of-ghosts.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Cauldron+of+Ghosts+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/1476736332",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -77,7 +79,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/crown-of-slaves-wages-of-sin/04-to-end-in-fire.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=To+End+in+Fire+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B09HJBVD4H",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -85,5 +89,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?2243",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

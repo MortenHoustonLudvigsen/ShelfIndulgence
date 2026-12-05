@@ -24,9 +24,9 @@
    "summary": "Elias Renn expects his last weeks at Ignis Prime Academy to be routine, until an unknown enemy attacks the training vessel TNS Horizon and cuts the cadets off from command. Outgunned at the edge of known space, he is forced into leadership.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Graduation+Day+John+Walker&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0GNG4KWTD",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverFile": "john-walker/covers/john-walker-single-book-series/01-graduation-day.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -37,5 +37,6 @@
   "https://www.isfdb.org/cgi-bin/ea.cgi?John_Walker",
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

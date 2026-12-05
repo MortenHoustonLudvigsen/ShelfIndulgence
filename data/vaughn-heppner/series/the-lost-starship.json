@@ -23,9 +23,9 @@
    "summary": "Ten thousand years ago a single alien super-ship survived a desperate battle, its AI set to guard the wreckage of its planet. Captain Maddox of Star Watch is sent to take command of the ancient vessel and use it against an invading enemy.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Lost+Starship+Vaughn+Heppner&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00N3NAY2K",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "vaughn-heppner/covers/the-lost-starship/01-the-lost-starship.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -128,9 +128,9 @@
    "summary": "Maddox enters a distant star system with a Swarm fleet, a hundred-to-one advantage against human ships. If the aggressive insect race follows its instincts, the odds are dire.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Lost+Planet+Vaughn+Heppner&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B01N1Y30EB",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverFile": "vaughn-heppner/covers/the-lost-starship/06-the-lost-planet.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -541,5 +541,6 @@
   "https://www.goodreads.com/series/148505",
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": "https://www.amazon.com/dp/B074CFW97K"
 }

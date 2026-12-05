@@ -41,7 +41,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/siobhan-dunmoore/02-the-path-of-duty.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Path+of+Duty+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/198931466X",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -77,7 +79,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/siobhan-dunmoore/04-victory-s-bright-dawn.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Victory%27s+Bright+Dawn+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B072L5MN4T",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "5",
@@ -95,7 +99,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/siobhan-dunmoore/05-without-mercy.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Without+Mercy+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B07J1XS152",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "6",
@@ -113,7 +119,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/siobhan-dunmoore/06-when-the-guns-roar.jpg",
    "coverGenerated": true,
-   "amazonUrl": "https://www.amazon.com/s?k=When+the+Guns+Roar+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B07YJ4QXZP",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "7",
@@ -131,7 +139,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/siobhan-dunmoore/07-a-dark-and-dirty-war.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=A+Dark+and+Dirty+War+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B09989DC2V",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "8",
@@ -149,7 +159,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/siobhan-dunmoore/08-on-stormy-seas.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=On+Stormy+Seas+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0BDTCZZDX",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "9",
@@ -167,7 +179,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/siobhan-dunmoore/09-the-final-shore.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Final+Shore+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0CW1896RF",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "E1",
@@ -185,7 +199,9 @@
    "summaryWritten": true,
    "coverFile": "eric-thomson/covers/siobhan-dunmoore/10-young-dunmoore.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Young+Dunmoore+Eric+Thomson&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0HG2W1JYP",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -193,5 +209,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?245163",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

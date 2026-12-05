@@ -23,9 +23,9 @@
    "summary": "Joash, once a slave, trains as a chariot runner and dreams of glory in the host of the champion Herrek who freed him. Meanwhile the Nephilim have found ancient weapons capable of killing angels.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Giants+Vaughn+Heppner&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B003UHVVBC",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "vaughn-heppner/covers/lost-civilizations/01-giants.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -65,9 +65,9 @@
    "summary": "Joash is a prisoner of the giant Mimir the Wise and Tarag of the Sabertooths. The Nephilim march on Eden to slay its guardian and eat from the Tree of Life, and the world will pay if they succeed.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=The+Tree+of+Life+Vaughn+Heppner&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B003UHVV44",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "vaughn-heppner/covers/lost-civilizations/03-the-tree-of-life.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -107,9 +107,9 @@
    "summary": "Gog sends his offspring Dagon to the Sea of Nur to tame the fabled Behemoth for his army. The mightiest beast of all has its own ideas.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Behemoth+Vaughn+Heppner&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0DTRLWQDG",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "vaughn-heppner/covers/lost-civilizations/05-behemoth.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -204,5 +204,6 @@
   "https://www.isfdb.org/cgi-bin/ea.cgi?Vaughn_Heppner",
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

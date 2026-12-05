@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "kevin-partner/covers/nightfall/01-extinction-pulse.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Extinction+Pulse+Kevin+Partner&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B098R9J9QX",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -95,7 +97,9 @@
    "summaryWritten": true,
    "coverFile": "kevin-partner/covers/nightfall/05-revelation-road.jpg",
    "coverGenerated": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Revelation+Road+Kevin+Partner&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B09Q9Y7RTR",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "6",
@@ -121,5 +125,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.goodreads.com/author/list/4595411.Kevin_Partner",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": "https://www.amazon.com/dp/B098TPRFJ1"
 }

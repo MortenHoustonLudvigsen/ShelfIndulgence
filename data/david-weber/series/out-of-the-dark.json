@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/out-of-the-dark/01-out-of-the-dark.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Out+of+the+Dark+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0765324121",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -41,7 +43,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/out-of-the-dark/02-into-the-light.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Into+the+Light+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B08BKLY24N",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +63,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/out-of-the-dark/03-to-challenge-heaven.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=To+Challenge+Heaven+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0C1X7LNMP",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -67,5 +73,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?2243",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

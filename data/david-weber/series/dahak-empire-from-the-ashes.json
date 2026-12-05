@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/dahak-empire-from-the-ashes/01-mutineers-moon.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Mutineers%27+Moon+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00APAD1FQ",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -41,7 +43,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/dahak-empire-from-the-ashes/02-the-armageddon-inheritance.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Armageddon+Inheritance+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0671721976",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +63,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/dahak-empire-from-the-ashes/03-heirs-of-empire.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Heirs+of+Empire+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0671877070",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -67,5 +73,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?2243",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

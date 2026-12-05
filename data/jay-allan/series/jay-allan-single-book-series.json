@@ -43,8 +43,9 @@
    "coverFile": "jay-allan/covers/jay-allan-single-book-series/02-invasion.jpg",
    "summaryOriginal": "The first book of Jay Allan's Invasion series, about an attack on Earth.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/dp/194645110X",
-   "amazonUrlType": "dp"
+   "amazonUrl": "https://www.amazon.com/s?k=Invasion+Jay+Allan+Jay+Allan%3A+Single-Book+Series&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "search URL (no product page found from non-Amazon sources)"
   }
  ],
  "sources": [
@@ -55,5 +56,6 @@
  "canvasUrls": [
   "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/5d8998e4-1973-4925-a7f1-3cfc146061f0"
  ],
- "slug": "jay-allan-single-book-series"
+ "slug": "jay-allan-single-book-series",
+ "amazonSeriesUrl": null
 }

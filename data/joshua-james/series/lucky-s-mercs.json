@@ -23,9 +23,9 @@
    "summary": "Meet the galaxy's unluckiest mercenaries. Lucky Savage was a powerful Empire Marine until the Empire collapsed and sank the outer colonies into chaos, and now he takes the jobs he can get.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Retribution+Joshua+James&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B07XGBH38Z",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "joshua-james/covers/lucky-s-mercs/01-retribution.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -100,5 +100,6 @@
   "https://www.goodreads.com/series/295736",
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

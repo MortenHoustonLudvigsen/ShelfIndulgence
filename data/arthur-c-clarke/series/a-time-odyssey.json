@@ -22,11 +22,12 @@
    "summary": "Earth is suddenly rearranged into a patchwork of regions from different eras, with Alexander's army, Mongol horsemen and modern soldiers all sharing one world. A small group of modern people try to understand why.",
    "summaryWritten": true,
    "summarySource": "written for this library from Wikipedia and ISFDB information (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Time%27s+Eye+Arthur+C.+Clarke&i=digital-text",
-   "amazonUrlType": "search",
+   "amazonUrl": "https://www.amazon.com/dp/B003TO59T6",
+   "amazonUrlType": "dp",
    "coverFile": "arthur-c-clarke/covers/a-time-odyssey/01-time-s-eye.jpg",
    "coverSource": "Open Library scan of an edition",
-   "coverGenerated": false
+   "coverGenerated": false,
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -40,11 +41,12 @@
    "summary": "A newly discovered threat from the Sun forces humanity to attempt a huge engineering response before a deadly solar storm arrives. A race against time on a global scale.",
    "summaryWritten": true,
    "summarySource": "written for this library from Wikipedia and ISFDB information (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Sunstorm+Arthur+C.+Clarke&i=digital-text",
-   "amazonUrlType": "search",
+   "amazonUrl": "https://www.amazon.com/dp/B003TO5AOK",
+   "amazonUrlType": "dp",
    "coverFile": "arthur-c-clarke/covers/a-time-odyssey/02-sunstorm.jpg",
    "coverSource": "Open Library scan of an edition",
-   "coverGenerated": false
+   "coverGenerated": false,
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -58,11 +60,12 @@
    "summary": "The final volume follows the aftermath, as humanity confronts the powers behind the earlier events and takes its first steps beyond Earth. It closes the trilogy.",
    "summaryWritten": true,
    "summarySource": "written for this library from Wikipedia and ISFDB information (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Firstborn+Arthur+C.+Clarke&i=digital-text",
-   "amazonUrlType": "search",
+   "amazonUrl": "https://www.amazon.com/dp/B003151JSS",
+   "amazonUrlType": "dp",
    "coverFile": "arthur-c-clarke/covers/a-time-odyssey/03-firstborn.jpg",
    "coverSource": "Open Library scan of an edition",
-   "coverGenerated": false
+   "coverGenerated": false,
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -70,5 +73,6 @@
   "https://en.wikipedia.org/wiki/Arthur_C._Clarke",
   "https://openlibrary.org (cover scans)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026: none owned."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

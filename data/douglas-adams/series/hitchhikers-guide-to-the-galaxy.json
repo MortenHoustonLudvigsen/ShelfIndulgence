@@ -57,7 +57,9 @@
    "summaryWritten": true,
    "summarySource": "Paraphrased from Wikipedia and ISFDB descriptions",
    "coverFile": "douglas-adams/covers/hitchhikers-guide-to-the-galaxy/03-life-the-universe-and-everything.jpg",
-   "amazonUrl": "https://www.amazon.com/s?k=Life%2C+the+Universe+and+Everything+Douglas+Adams&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B003GK219Y",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -89,7 +91,9 @@
    "summaryWritten": true,
    "summarySource": "Paraphrased from Wikipedia and ISFDB descriptions",
    "coverFile": "douglas-adams/covers/hitchhikers-guide-to-the-galaxy/05-mostly-harmless.jpg",
-   "amazonUrl": "https://www.amazon.com/s?k=Mostly+Harmless+Douglas+Adams&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B003GK21AI",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   }
  ],
  "extras": [],
@@ -105,5 +109,6 @@
   "https://en.wikipedia.org/wiki/Douglas_Adams",
   "https://openlibrary.org"
  ],
- "coverStack": "douglas-adams/stacks/hitchhikers-guide-to-the-galaxy.png"
+ "coverStack": "douglas-adams/stacks/hitchhikers-guide-to-the-galaxy.png",
+ "amazonSeriesUrl": null
 }

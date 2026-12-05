@@ -57,12 +57,13 @@
    "ownedNote": null,
    "summary": "A novella about Angela Constantine. Walking through snowy mountain woods near her home, she finds a wolf feeding on the body of a murdered young woman, and is drawn into trouble involving a blind preacher and his sister.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Trouble%27s+Child+Terry+Goodkind&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0798WH2DM",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "terry-goodkind/covers/angela-constantine/03-trouble-s-child.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "4",
@@ -87,5 +88,6 @@
  "sources": [
   "https://www.isfdb.org/cgi-bin/pe.cgi?53038",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

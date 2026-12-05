@@ -19,12 +19,13 @@
    "ownedNote": null,
    "summary": "The first adventure of owner-pilot Jason Curtis and his starship Starfire, published as an ebook in 2010. It opens Mayer's short Jason Curtis series of space adventures.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Into+the+Fire+Alastair+Mayer&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00427YPVC",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "alastair-mayer/covers/jason-curtis/01-into-the-fire.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -38,12 +39,13 @@
    "ownedNote": "Kindle",
    "summary": "A Jason Curtis and the Starfire novelette published in 2010, continuing the adventures of the independent starship pilot.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Renee+Alastair+Mayer&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00427YQA2",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "alastair-mayer/covers/jason-curtis/02-renee.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -57,15 +59,17 @@
    "ownedNote": "Kindle",
    "summary": "The third adventure of owner-pilot Jason Curtis and the Starfire, first published in the anthology The Expanding Universe 7 in 2022.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Steppenwolf+Alastair+Mayer&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B09Q5ZBWKX",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "alastair-mayer/covers/jason-curtis/03-steppenwolf.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

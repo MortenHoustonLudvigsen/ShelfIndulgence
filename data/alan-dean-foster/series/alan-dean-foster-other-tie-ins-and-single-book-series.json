@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/alan-dean-foster-other-tie-ins-and-single-book-series/01-the-thing.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Thing+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0553204777",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked, 5 December 2026)"
   },
   {
    "n": "",
@@ -41,7 +43,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/alan-dean-foster-other-tie-ins-and-single-book-series/02-alien-nation.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Alien+Nation+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0727817310",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked, 5 December 2026)"
   },
   {
    "n": "",
@@ -59,7 +63,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/alan-dean-foster-other-tie-ins-and-single-book-series/03-the-mocking-program.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Mocking+Program+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B0CFB6DKC8",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked, 5 December 2026)"
   },
   {
    "n": "",
@@ -77,7 +83,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/alan-dean-foster-other-tie-ins-and-single-book-series/04-the-chronicles-of-riddick.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Chronicles+of+Riddick+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0345468392",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked, 5 December 2026)"
   },
   {
    "n": "",
@@ -95,7 +103,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/alan-dean-foster-other-tie-ins-and-single-book-series/05-star-trek.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Star+Trek+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/034540940X",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked, 5 December 2026)"
   },
   {
    "n": "",
@@ -113,7 +123,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/alan-dean-foster-other-tie-ins-and-single-book-series/06-star-trek-into-darkness.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Star+Trek+Into+Darkness+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B009UVIBAG",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked, 5 December 2026)"
   },
   {
    "n": "",
@@ -131,7 +143,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/alan-dean-foster-other-tie-ins-and-single-book-series/07-the-unsettling-stars.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Unsettling+Stars+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B07X8QFRV7",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked, 5 December 2026)"
   },
   {
    "n": "",
@@ -149,7 +163,9 @@
    "summaryWritten": true,
    "coverFile": "alan-dean-foster/covers/alan-dean-foster-other-tie-ins-and-single-book-series/08-terminator-salvation.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Terminator+Salvation+Alan+Dean+Foster&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B004DULQMY",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked, 5 December 2026)"
   }
  ],
  "sources": [
@@ -157,5 +173,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?142",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

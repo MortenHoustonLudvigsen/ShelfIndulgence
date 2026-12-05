@@ -53,6 +53,8 @@ Every rule Morten has set for the library. When a rule here and an older note di
     - A verified amazon.com product page (`https://www.amazon.com/dp/<ASIN>`) where the ASIN is known (including from Kindle library data).
     - Otherwise a search URL: `https://www.amazon.com/s?k=<url-encoded title + author>&i=digital-text`.
     - Series pages show it as a plain "Amazon" link per book, which opens in a new tab (all external links do).
+    - A book links to its OWN page: Kindle `/dp/<ASIN>` first, then print `/dp/<ISBN-10>`, and a search URL only when nothing is verifiable. A Kindle series page (`/dp/<B0 series ASIN>`) never goes on a book.
+    - `amazonSeriesUrl` (series JSON, series level) and `amazonAuthorUrl` (`author.json`, `https://www.amazon.com/stores/author/<ID>`) hold the Amazon series and author pages; null when unverifiable. Rendering is added separately (5 December 2026).
 25. **Mark ownership** on every book (OWNED / NOT OWNED). Include a "Which ones I own" table.
     - Ownership comes from Morten's Kindle library, mapped in `data/owned-by-series.json`. Match carefully. Manual toggles in `data/ownership-overrides.json` are applied last and always win (decision of 5 December 2026).
     - An omnibus counts for the books it contains; note it when that applies.

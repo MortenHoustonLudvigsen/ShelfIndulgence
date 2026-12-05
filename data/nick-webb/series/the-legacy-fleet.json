@@ -38,12 +38,13 @@
    "ownedNote": "Kindle",
    "summary": "The Swarm has been pushed back for now, but it will not stop. Captain Granger, at the helm of another old battleship, takes the fight to the enemy to learn its secrets and find its homeworld.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Warrior+Nick+Webb&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B01843ZDJC",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "nick-webb/covers/the-legacy-fleet/02-warrior.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -57,12 +58,13 @@
    "ownedNote": "Kindle",
    "summary": "United Earth is burning and the Swarm runs rampant through human space after the loss of thousands of ships. Granger and the fleet prepare for a final battle that will demand terrible sacrifices. The end of the first Legacy Fleet trilogy.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Victory+Nick+Webb&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0FJG1BDFN",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "nick-webb/covers/the-legacy-fleet/03-victory.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "4",
@@ -76,12 +78,13 @@
    "ownedNote": "Kindle",
    "summary": "Thirty years after the Second Swarm War, a powerful and mysterious alien ship invades human space, shattering moons, and no ship sent against it returns. War hero Admiral Shelby Proctor is called out of retirement to stop it.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Independence+Nick+Webb&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B01LWT2PK6",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "nick-webb/covers/the-legacy-fleet/04-independence.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "5",
@@ -114,12 +117,13 @@
    "ownedNote": "Kindle",
    "summary": "The Swarm returns, larger and more advanced than ever, and a voice from Titan claiming to be Tim Granger warns that this time it may be unstoppable. Admiral Proctor, on the run for the suspected murder of the president, may be humanity's only hope. The end of the second trilogy.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Liberty+Nick+Webb&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B07J64YW1R",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "nick-webb/covers/the-legacy-fleet/06-liberty.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "7",
@@ -133,12 +137,13 @@
    "ownedNote": "Kindle",
    "summary": "The Findiri, a savage race created to fight the Swarm, now hunt humans, and above all their creator, Captain Granger. Other alien races that have hidden from the Swarm for ages search for Earth and the legend from their own stories.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Legend+Nick+Webb&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B096QXVM1K",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "nick-webb/covers/the-legacy-fleet/07-legend.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "8",
@@ -152,12 +157,13 @@
    "ownedNote": "Kindle",
    "summary": "Earth has fallen to the Findiri, and the resistance led by Admiral Proctor is scattered across the galaxy. The Findiri, controlled by a being posing as Granger's old friend Abraham Haws, hunt Granger to end the resistance.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Leviathan+Nick+Webb&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B096R1ZG9B",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "nick-webb/covers/the-legacy-fleet/08-leviathan.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "9",
@@ -171,16 +177,18 @@
    "ownedNote": null,
    "summary": "A planet made of antimatter is heading for Earth, a Swarm ship from the future is loose with stolen technology, and the Valarisi hunt Granger for the secret to destroying the Swarm. As Granger regains his memories, the long story of the Legacy Fleet reaches its end.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Majestic+Nick+Webb&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0CKSCL446",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "nick-webb/covers/the-legacy-fleet/09-majestic.jpg",
-   "coverSource": "Goodreads cover (not necessarily the first edition)"
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [
   "https://www.goodreads.com/series/162820-legacy-fleet",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

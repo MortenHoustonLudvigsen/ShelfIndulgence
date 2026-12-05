@@ -24,9 +24,9 @@
    "summary": "On a rogue planet drifting away from its sun, the last light is fading. Dirk t'Larien answers a call from the woman he once loved and finds himself caught up in a festival, a feud and a tangle of honour codes.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Dying+of+the+Light+George+R.+R.+Martin&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00ZPGBJH2",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverFile": "george-r-r-martin/covers/martin-single-book-series/01-dying-of-the-light.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -46,9 +46,9 @@
    "summary": "On an ocean world, flyers glide the winds on metal wings to carry messages between islands. The story follows Maris, a fisherman's daughter, who fights the flyers' hereditary privileges. Written with Lisa Tuttle.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Windhaven+George+R.+R.+Martin&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00MENIE22",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverFile": "george-r-r-martin/covers/martin-single-book-series/02-windhaven.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -82,5 +82,6 @@
   "https://www.isfdb.org/cgi-bin/ea.cgi?George_R._R._Martin",
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

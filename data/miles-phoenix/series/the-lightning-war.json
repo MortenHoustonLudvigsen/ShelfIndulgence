@@ -24,9 +24,9 @@
    "summary": "A prequel novella. Before Captain Maria Roszak commanded ships that defied known physics, her mother Dr. Elena Roszak faced the terrifying origins of that power and its cost.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Station+Alpha+Miles+Phoenix&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0FC34BBTQ",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverFile": "miles-phoenix/covers/the-lightning-war/01-station-alpha.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -66,9 +66,9 @@
    "summary": "Captain Maria Roszak faces her greatest challenge yet when Aurora Systems tries to take control of Polonia Prime's advanced technology.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Shadow+of+the+Storm+Miles+Phoenix&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0FSJK9PTS",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "miles-phoenix/covers/the-lightning-war/03-shadow-of-the-storm.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -109,9 +109,9 @@
    "summary": "When the colony of New Volga burns under precision orbital strikes, Maria must choose between defending Polonia Prime and answering for what the colony's weapons have done.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Wrath+of+the+Storm+Miles+Phoenix&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0FSJ7XZZ3",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "miles-phoenix/covers/the-lightning-war/05-wrath-of-the-storm.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -130,9 +130,9 @@
    "summary": "Earth seals the wormhole without warning, and Commodore Maria Roszak commands Polonia Prime's elite squadron in a Hyades Cluster suddenly cut off from home.",
    "summaryWritten": true,
    "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
-   "amazonUrl": "https://www.amazon.com/s?k=Beyond+the+Storm+Miles+Phoenix&i=digital-text",
-   "amazonUrlType": "search",
-   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B0FSJ1VBK3",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
    "coverFile": "miles-phoenix/covers/the-lightning-war/06-beyond-the-storm.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
@@ -144,5 +144,6 @@
   "https://www.goodreads.com/series/421780",
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

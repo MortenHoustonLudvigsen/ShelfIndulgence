@@ -41,7 +41,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/safehold/02-by-schism-rent-asunder.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=By+Schism+Rent+Asunder+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B004WE0014",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "3",
@@ -59,7 +61,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/safehold/03-by-heresies-distressed.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=By+Heresies+Distressed+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B004WDZZBK",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -77,7 +81,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/safehold/04-a-mighty-fortress.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=A+Mighty+Fortress+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B004WDZZFG",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "5",
@@ -95,7 +101,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/safehold/05-how-firm-a-foundation.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=How+Firm+a+Foundation+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B004V9O59I",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "6",
@@ -113,7 +121,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/safehold/06-midst-toil-and-tribulation.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Midst+Toil+and+Tribulation+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B007RMY4GA",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "7",
@@ -131,7 +141,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/safehold/07-like-a-mighty-army.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Like+a+Mighty+Army+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0765321564",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "8",
@@ -149,7 +161,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/safehold/08-hell-s-foundations-quiver.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Hell%27s+Foundations+Quiver+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00TOA8L26",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "9",
@@ -167,7 +181,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/safehold/09-at-the-sign-of-triumph.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=At+the+Sign+of+Triumph+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B01CXNZCZ4",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "10",
@@ -185,7 +201,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/safehold/10-through-fiery-trials.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Through+Fiery+Trials+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B07C75P1R8",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [
@@ -193,5 +211,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?2243",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }

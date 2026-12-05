@@ -19,12 +19,13 @@
    "ownedNote": null,
    "summary": "At the moment of victory at the galactic center, the battleship Avenger and its fleets vanished into a white vortex. Four years later, a new exploration ship sets out to find out what happened to them. The first Lost Fleet book.",
    "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Galactic+Search+Raymond+L.+Weil&i=digital-text",
-   "amazonSource": "search URL (no product page verified)",
+   "amazonUrl": "https://www.amazon.com/dp/B00UB7THCE",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)",
    "coverGenerated": false,
    "group": null,
    "coverFile": "raymond-l-weil/covers/slaver-wars-the-lost-fleet/01-galactic-search.jpg",
-   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)"
+   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -105,5 +106,6 @@
  ],
  "sources": [
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
- ]
+ ],
+ "amazonSeriesUrl": null
 }

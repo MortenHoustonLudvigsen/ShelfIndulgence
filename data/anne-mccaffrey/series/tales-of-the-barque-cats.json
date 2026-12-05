@@ -24,7 +24,9 @@
    "summary": "Since the days of Tuxedo Thomas, ship's cats known as Barque Cats have been prized crew on starships. A young Cat Person named Jubal and a remarkable kitten named Chiaro find themselves at the center of a dangerous plot.",
    "coverFile": "anne-mccaffrey/covers/tales-of-the-barque-cats/01-catalyst.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=Catalyst+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/0345513762",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "2",
@@ -39,7 +41,9 @@
    "summary": "The Barque Cats, wrongly seen as a health hazard, flee Earth for the cat-ruled planet Mau with the help of Pshaw-Ra, a mysterious cat with his own spaceship.",
    "coverFile": "anne-mccaffrey/covers/tales-of-the-barque-cats/02-catacombs.jpg",
    "group": null,
-   "amazonUrl": "https://www.amazon.com/s?k=Catacombs+Anne+McCaffrey&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/1441838333",
+   "amazonUrlType": "dp",
+   "amazonSource": "print ISBN-10 from Open Library edition data (title and author matched)"
   }
  ],
  "extras": [],
@@ -54,5 +58,6 @@
   "https://www.isfdb.org/cgi-bin/pe.cgi?28143"
  ],
  "coverStack": "anne-mccaffrey/stacks/tales-of-the-barque-cats.png",
- "canvasId": "427ab16c-39d2-4f75-8ec1-89ca1705fefd"
+ "canvasId": "427ab16c-39d2-4f75-8ec1-89ca1705fefd",
+ "amazonSeriesUrl": null
 }

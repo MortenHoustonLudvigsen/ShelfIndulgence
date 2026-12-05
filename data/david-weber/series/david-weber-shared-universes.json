@@ -23,7 +23,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/david-weber-shared-universes/01-1633.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=1633+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00AP8YZI0",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "6",
@@ -41,7 +43,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/david-weber-shared-universes/02-1634-the-baltic-war.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=1634%3A+The+Baltic+War+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/141652102X",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "",
@@ -77,7 +81,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/david-weber-shared-universes/04-bolo.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Bolo%21+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/1416520627",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "",
@@ -95,7 +101,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/david-weber-shared-universes/05-old-soldiers.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=Old+Soldiers+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/1416521046",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from the Goodreads edition page (title and author matched; not opened on Amazon)"
   },
   {
    "n": "",
@@ -113,7 +121,9 @@
    "summaryWritten": true,
    "coverFile": "david-weber/covers/david-weber-shared-universes/06-the-excalibur-alternative.jpg",
    "coverGenerated": false,
-   "amazonUrl": "https://www.amazon.com/s?k=The+Excalibur+Alternative+David+Weber&i=digital-text"
+   "amazonUrl": "https://www.amazon.com/dp/B00APA4HCM",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
    "n": "4",
@@ -139,5 +149,6 @@
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?2243",
   "Ownership: Kindle library (amazon.com) as of 5 December 2026"
- ]
+ ],
+ "amazonSeriesUrl": null
 }
