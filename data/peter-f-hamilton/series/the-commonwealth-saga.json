@@ -1,0 +1,61 @@
+{
+ "series": "The Commonwealth Saga",
+ "author": "Peter F. Hamilton",
+ "authorSlug": "peter-f-hamilton",
+ "genre": "Space Opera",
+ "description": "In the 24th century, humanity's worlds are linked by wormholes and railways, until astronomers see a star vanish and the Commonwealth meets an enemy it can't understand.",
+ "firstYear": 2002,
+ "maps": [],
+ "books": [
+  {
+   "n": "0",
+   "title": "Misspent Youth",
+   "year": 2002,
+   "firstEditionDate": "November 2002",
+   "publisher": "Macmillan UK hardcover",
+   "coauthor": null,
+   "coverArtist": "Jim Burns",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In near-future Britain, the first person to receive a rejuvenation treatment returns to youth and upsets everyone around him.",
+   "group": "Prequel",
+   "coverFile": "peter-f-hamilton/covers/the-commonwealth-saga/01-misspent-youth.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "1",
+   "title": "Pandora's Star",
+   "year": 2004,
+   "firstEditionDate": "February 2004",
+   "publisher": "Macmillan UK hardcover",
+   "coauthor": null,
+   "coverArtist": "Jim Burns",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "An astronomer watches two stars vanish behind a barrier, and the Commonwealth sends its first faster-than-light starship to find out who built it.",
+   "group": "The Commonwealth Saga",
+   "coverFile": "peter-f-hamilton/covers/the-commonwealth-saga/02-pandora-s-star.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "2",
+   "title": "Judas Unchained",
+   "year": 2005,
+   "firstEditionDate": "October 2005",
+   "publisher": "Macmillan UK hardcover",
+   "coauthor": null,
+   "coverArtist": "Jim Burns",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The Commonwealth is at war with the alien Prime, and a hidden enemy inside humanity is helping them. The conclusion.",
+   "group": "The Commonwealth Saga",
+   "coverFile": "peter-f-hamilton/covers/the-commonwealth-saga/03-judas-unchained.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?11592",
+  "https://www.goodreads.com/series/40740-commonwealth-saga",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

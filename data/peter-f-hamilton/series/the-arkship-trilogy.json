@@ -1,0 +1,60 @@
+{
+ "series": "The Arkship Trilogy",
+ "author": "Peter F. Hamilton",
+ "authorSlug": "peter-f-hamilton",
+ "genre": "Science Fiction",
+ "description": "Young adult science fiction about sixteen-year-old Hazel, who lives on a giant generation ship in crisis and discovers its secrets.",
+ "firstYear": 2026,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "A Hole in the Sky",
+   "year": 2026,
+   "firstEditionDate": "January 2026",
+   "publisher": "Angry Robot trade paperback",
+   "coauthor": null,
+   "coverArtist": "Sneha Alexander",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Hazel lives on a huge spaceship where life is simple and rules are strict, until the ship's damage threatens everyone and she learns the truth about her world.",
+   "group": null,
+   "coverFile": "peter-f-hamilton/covers/the-arkship-trilogy/01-a-hole-in-the-sky.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "The Captain's Daughter",
+   "year": 2026,
+   "firstEditionDate": "June 2026",
+   "publisher": "Angry Robot trade paperback",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "With the help of a command AI, Hazel has fixed the hole in the Daedalus, but new dangers wait on the world the ship has reached.",
+   "group": null,
+   "coverFile": "peter-f-hamilton/covers/the-arkship-trilogy/02-the-captain-s-daughter.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "3",
+   "title": "Queens of an Alien Sun",
+   "year": 2026,
+   "firstEditionDate": "December 2026",
+   "publisher": "Angry Robot trade paperback",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Hazel learns that everything her people believed about the Daedalus was a lie, and she must face the truth. The final book.",
+   "group": null,
+   "coverFile": "peter-f-hamilton/covers/the-arkship-trilogy/03-queens-of-an-alien-sun.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?62135",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

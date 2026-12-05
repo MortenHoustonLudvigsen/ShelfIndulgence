@@ -1,0 +1,60 @@
+{
+ "series": "Prefect Dreyfus Emergencies",
+ "author": "Alastair Reynolds",
+ "authorSlug": "alastair-reynolds",
+ "genre": "Science Fiction",
+ "description": "Police procedurals in the Glitter Band, ten thousand orbiting habitats, where Prefect Tom Dreyfus protects the voting system and hunts dangerous threats.",
+ "firstYear": 2007,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Prefect",
+   "year": 2007,
+   "firstEditionDate": "April 2007",
+   "publisher": "Gollancz hardcover",
+   "coauthor": null,
+   "coverArtist": "Chris Moore",
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "Prefect Tom Dreyfus investigates the destruction of a habitat and uncovers a threat to the whole Glitter Band. Later reissued as Aurora Rising.",
+   "group": null,
+   "coverFile": "alastair-reynolds/covers/prefect-dreyfus-emergencies/01-the-prefect.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "Elysium Fire",
+   "year": 2018,
+   "firstEditionDate": "January 2018",
+   "publisher": "Orbit (US) ebook",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "Citizens of the Glitter Band are dying from implants that burn out their brains, while a charismatic agitator urges habitats to secede.",
+   "group": null,
+   "coverFile": "alastair-reynolds/covers/prefect-dreyfus-emergencies/02-elysium-fire.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "3",
+   "title": "Machine Vendetta",
+   "year": 2024,
+   "firstEditionDate": "January 2024",
+   "publisher": "Orbit (US) trade paperback",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Dreyfus investigates the death of a fellow prefect and finds it leads back to his own old cases and a rogue artificial intelligence.",
+   "group": null,
+   "coverFile": "alastair-reynolds/covers/prefect-dreyfus-emergencies/03-machine-vendetta.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?47930",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

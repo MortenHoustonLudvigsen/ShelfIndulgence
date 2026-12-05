@@ -1,0 +1,65 @@
+{
+ "series": "Crimson Worlds Successors",
+ "author": "Jay Allan",
+ "authorSlug": "jay-allan",
+ "coAuthorSlugs": [],
+ "genre": "Military Science Fiction",
+ "description": "Veterans of the Crimson Worlds wars work as mercenaries in the years that follow.",
+ "firstYear": 2015,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Mercs",
+   "year": "2015",
+   "publisher": "System 7 Publishing trade paperback",
+   "firstEditionDate": "March 2015",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In the years after the wars, a group of veterans works as mercenaries, and an old friendship is put to the test.",
+   "group": null,
+   "coverFile": "jay-allan/covers/crimson-worlds-successors/01-mercs.jpg"
+  },
+  {
+   "n": "2",
+   "title": "The Prisoner of Eldaron",
+   "year": "2015",
+   "publisher": "System 7 Publishing trade paperback",
+   "firstEditionDate": "August 2015",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The mercenaries take on a dangerous mission to free a captive.",
+   "group": null,
+   "coverFile": "jay-allan/covers/crimson-worlds-successors/02-the-prisoner-of-eldaron.jpg"
+  },
+  {
+   "n": "3",
+   "title": "The Black Flag",
+   "year": "2017",
+   "publisher": "Jay Allan Books trade paperback",
+   "firstEditionDate": "November 2017",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The Crimson Worlds Successors trilogy reaches its end.",
+   "group": null,
+   "coverFile": "jay-allan/covers/crimson-worlds-successors/03-the-black-flag.jpg"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?39073",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/0cb51acb-c3b3-4735-ba06-c1a22ed85a33"
+ ],
+ "slug": "crimson-worlds-successors"
+}

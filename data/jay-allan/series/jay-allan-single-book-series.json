@@ -1,0 +1,50 @@
+{
+ "series": "Jay Allan: Single-Book Series",
+ "author": "Jay Allan",
+ "authorSlug": "jay-allan",
+ "coAuthorSlugs": [],
+ "genre": "Fantasy",
+ "description": "Two one-book series: the Arthurian Pendragon Chronicles and Invasion.",
+ "firstYear": 2013,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Dragon's Banner",
+   "year": "2013",
+   "publisher": "System 7 Publishing trade paperback",
+   "firstEditionDate": "February 2013",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A retelling of Arthurian legend, the first Pendragon Chronicles novel.",
+   "group": "Pendragon Chronicles",
+   "coverFile": "jay-allan/covers/jay-allan-single-book-series/01-the-dragon-s-banner.jpg"
+  },
+  {
+   "n": "1",
+   "title": "Invasion",
+   "year": "2021",
+   "publisher": " ebook",
+   "firstEditionDate": "October 2021",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The first book of Jay Allan's Invasion series, about an attack on Earth.",
+   "group": "Invasion",
+   "coverFile": "jay-allan/covers/jay-allan-single-book-series/02-invasion.jpg"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?40314",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/5d8998e4-1973-4925-a7f1-3cfc146061f0"
+ ],
+ "slug": "jay-allan-single-book-series"
+}

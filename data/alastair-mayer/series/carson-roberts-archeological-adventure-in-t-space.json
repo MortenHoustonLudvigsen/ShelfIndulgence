@@ -1,0 +1,90 @@
+{
+ "series": "Carson & Roberts: Archeological Adventure in T-Space",
+ "author": "Alastair Mayer",
+ "authorSlug": "alastair-mayer",
+ "genre": "Science Fiction",
+ "description": "Archaeologist Hannibal Carson and starship pilot Jackie Roberts chase clues left by the mysterious aliens who terraformed planets across nearby space.",
+ "firstYear": 2011,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Chara Talisman",
+   "year": 2011,
+   "firstEditionDate": "November 2011",
+   "publisher": "Mabash Books trade paperback",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "An ancient stone talisman with high-tech insides may be a star map, and archaeologist Hannibal Carson is sent to follow it, with the ruthless Velkaryans close behind.",
+   "group": null,
+   "coverFile": "alastair-mayer/covers/carson-roberts-archeological-adventure-in-t-space/01-the-chara-talisman.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "The Reticuli Deception",
+   "year": 2012,
+   "firstEditionDate": "December 2012",
+   "publisher": "Mabash Books trade paperback",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "More talismans point to the aliens' home system, and to a famous UFO abduction case on Earth that the Velkaryan cult is eager to pursue.",
+   "group": null,
+   "coverFile": "alastair-mayer/covers/carson-roberts-archeological-adventure-in-t-space/02-the-reticuli-deception.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "3",
+   "title": "The Eridani Convergence",
+   "year": 2017,
+   "firstEditionDate": "December 2017",
+   "publisher": "Mabash Books trade paperback",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "Jackie Roberts is sent to 82 Eridani to collect a mysterious package, while Carson finds something frightening on a planet orbiting a red dwarf.",
+   "group": null,
+   "coverFile": "alastair-mayer/covers/carson-roberts-archeological-adventure-in-t-space/03-the-eridani-convergence.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "4",
+   "title": "The Centauri Surprise",
+   "year": 2019,
+   "firstEditionDate": "2019",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "Carson suspects a peak on a planet at Alpha Centauri is an alien pyramid, and a man thought dead wakes up in a strange place.",
+   "group": null,
+   "coverFile": "alastair-mayer/covers/carson-roberts-archeological-adventure-in-t-space/04-the-centauri-surprise.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "5",
+   "title": "The Pavonis Insurgence",
+   "year": 2020,
+   "firstEditionDate": "2020",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "An agent treks through alien jungle to go undercover at a Velkaryan weapons factory, and Jackie flies in to meet him.",
+   "group": null,
+   "coverFile": "alastair-mayer/covers/carson-roberts-archeological-adventure-in-t-space/05-the-pavonis-insurgence.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?43385",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

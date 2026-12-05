@@ -1,0 +1,91 @@
+{
+ "series": "The Gap Cycle",
+ "author": "Stephen R. Donaldson",
+ "authorSlug": "stephen-r-donaldson",
+ "genre": "Space Opera",
+ "description": "A dark space opera of pirates, cyborgs and corrupt police in the asteroid belt, about the ruthless Angus Thermopyle and the officer Morn Hyland.",
+ "firstYear": 1990,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Gap into Conflict: The Real Story",
+   "year": 1990,
+   "firstEditionDate": "November 1990",
+   "publisher": "Collins hardcover",
+   "coauthor": null,
+   "coverArtist": "David O'Connor",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Ore pirate Angus Thermopyle and the young police officer Morn Hyland end up trapped together, and the rival Nick Succorso sees a chance to get rid of Angus.",
+   "group": null,
+   "coverFile": "stephen-r-donaldson/covers/the-gap-cycle/01-the-gap-into-conflict-the-real-story.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "2",
+   "title": "The Gap into Vision: Forbidden Knowledge",
+   "year": 1991,
+   "firstEditionDate": "July 1991",
+   "publisher": "Bantam Spectra hardcover",
+   "coauthor": null,
+   "coverArtist": "Chris Hopkins",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Morn flees aboard Nick Succorso's ship and carries a secret that could make her a pawn in a struggle that reaches the alien Amnion.",
+   "group": null,
+   "coverFile": "stephen-r-donaldson/covers/the-gap-cycle/02-the-gap-into-vision-forbidden-knowledge.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "3",
+   "title": "The Gap into Power: A Dark and Hungry God Arises",
+   "year": 1992,
+   "firstEditionDate": "November 1992",
+   "publisher": "Bantam Spectra hardcover",
+   "coauthor": null,
+   "coverArtist": "Stephen Youll",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Angus, rebuilt as a cyborg agent of the United Mining Companies Police, is sent on a mission while Morn tries to survive among pirates and aliens.",
+   "group": null,
+   "coverFile": "stephen-r-donaldson/covers/the-gap-cycle/03-the-gap-into-power-a-dark-and-hungry-god-arises.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "4",
+   "title": "The Gap into Madness: Chaos and Order",
+   "year": 1994,
+   "firstEditionDate": "July 1994",
+   "publisher": "Bantam Spectra hardcover",
+   "coauthor": null,
+   "coverArtist": "Paul Youll",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The survivors reach a lawless shipyard on the edge of Amnion space, and the plots of the police director and the company head close in.",
+   "group": null,
+   "coverFile": "stephen-r-donaldson/covers/the-gap-cycle/04-the-gap-into-madness-chaos-and-order.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "5",
+   "title": "The Gap into Ruin: This Day All Gods Die",
+   "year": 1996,
+   "firstEditionDate": "April 1996",
+   "publisher": "HarperCollins (UK) hardcover",
+   "coauthor": null,
+   "coverArtist": "David O'Connor",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Everything converges on Earth and the corrupt powers that run human space. The final book.",
+   "group": null,
+   "coverFile": "stephen-r-donaldson/covers/the-gap-cycle/05-the-gap-into-ruin-this-day-all-gods-die.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?233",
+  "https://www.goodreads.com/series/40561-the-gap-cycle",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

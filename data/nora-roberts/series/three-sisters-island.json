@@ -1,0 +1,65 @@
+{
+ "series": "Three Sisters Island",
+ "author": "Nora Roberts",
+ "authorSlug": "nora-roberts",
+ "coAuthorSlugs": [],
+ "genre": "Paranormal Romance",
+ "description": "Three witches on an island off New England must break a centuries-old curse.",
+ "firstYear": 2001,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Dance Upon the Air",
+   "year": "2001",
+   "publisher": "Jove (first publisher)",
+   "firstEditionDate": "2001",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Nell Channing, fleeing an abusive husband, finds refuge and her own power on Three Sisters Island.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/three-sisters-island/01-dance-upon-the-air.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Heaven and Earth",
+   "year": "2001",
+   "publisher": "Jove (first publisher)",
+   "firstEditionDate": "2001",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Deputy Ripley Todd tries to ignore her powers until a scientist arrives to study the island's magic.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/three-sisters-island/02-heaven-and-earth.jpg"
+  },
+  {
+   "n": "3",
+   "title": "Face the Fire",
+   "year": "2002",
+   "publisher": "Jove (first publisher)",
+   "firstEditionDate": "2002",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Mia Devlin must face her old love Sam Logan to break the curse on Three Sisters Island.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/three-sisters-island/03-face-the-fire.jpg"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nora_Roberts_bibliography",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/4185a3f0-1f0d-48c1-86b1-65b129adcf60"
+ ],
+ "slug": "three-sisters-island"
+}

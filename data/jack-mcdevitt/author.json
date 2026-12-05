@@ -1,0 +1,18 @@
+{
+ "name": "Jack McDevitt",
+ "authorSort": "McDevitt, Jack",
+ "primaryGenre": "Science Fiction",
+ "description": "Writes thoughtful space-exploration mysteries: the Academy books about starship pilot Priscilla 'Hutch' Hutchins and alien ruins, and the Alex Benedict novels about an antiquities dealer thousands of years in the future.",
+ "standalones": [
+  "The Hercules Text (1986)",
+  "Eternity Road (1997)",
+  "Moonfall (1998)",
+  "Infinity Beach (2000)",
+  "Time Travelers Never Die (2009)"
+ ],
+ "series": [
+  "alex-benedict",
+  "the-academy-priscilla-hutchins",
+  "ancient-shores"
+ ]
+}

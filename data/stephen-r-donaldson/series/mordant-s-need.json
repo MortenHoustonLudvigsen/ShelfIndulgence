@@ -1,0 +1,46 @@
+{
+ "series": "Mordant's Need",
+ "author": "Stephen R. Donaldson",
+ "authorSlug": "stephen-r-donaldson",
+ "genre": "Epic Fantasy",
+ "description": "A shy young woman is pulled through a mirror into a kingdom where mirrors are magic, and finds she is far more important than she thinks.",
+ "firstYear": 1986,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Mirror of Her Dreams",
+   "year": 1986,
+   "firstEditionDate": "August 1986",
+   "publisher": "Collins hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Terisa Morgan, lonely in her New York apartment, follows a clumsy apprentice magician through a mirror into the kingdom of Mordant, which is threatened from all sides.",
+   "group": null,
+   "coverFile": "stephen-r-donaldson/covers/mordant-s-need/01-the-mirror-of-her-dreams.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "2",
+   "title": "A Man Rides Through",
+   "year": 1987,
+   "firstEditionDate": "November 1987",
+   "publisher": "Del Rey hardcover",
+   "coauthor": null,
+   "coverArtist": "Michael Whelan",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Terisa and the apprentice Geraden discover their own powers as Mordant faces invasion and treachery. The conclusion.",
+   "group": null,
+   "coverFile": "stephen-r-donaldson/covers/mordant-s-need/02-a-man-rides-through.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?744",
+  "https://www.goodreads.com/series/40562-mordant-s-need",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

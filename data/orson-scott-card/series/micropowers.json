@@ -1,0 +1,46 @@
+{
+ "series": "Micropowers",
+ "author": "Orson Scott Card",
+ "authorSlug": "orson-scott-card",
+ "genre": "Fantasy",
+ "description": "Young adult novels about teenagers with small, odd superpowers in a world where those are common.",
+ "firstYear": 2019,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Lost and Found",
+   "year": 2019,
+   "firstEditionDate": "September 2019",
+   "publisher": "Blackstone Publishing hardcover",
+   "coauthor": null,
+   "coverArtist": "Djamika Smith",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Ezekiel Blast has a micropower: he finds lost things and feels compelled to return them, which gets him accused of being a thief.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/micropowers/01-lost-and-found.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "Duplex",
+   "year": 2021,
+   "firstEditionDate": "September 2021",
+   "publisher": "Blackstone Publishing hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Ryan's new neighbor Bizzy claims her mother is a witch, and when Ryan acts strangely fast to save Bizzy from a bee, a group of people with micropowers takes notice.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/micropowers/02-duplex.jpg",
+   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?63855",
+  "https://www.goodreads.com/series/328214-micropowers",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "series": "Rohvim (as Endi Webb)",
+ "author": "Nick Webb",
+ "authorSlug": "nick-webb",
+ "genre": "Fantasy",
+ "description": "Fifty thousand years in the future, a young nobleman learns that humans are Rohvim, beings of metal and flesh with powers that look like magic.",
+ "firstYear": 2013,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Metal and Flesh",
+   "year": 2013,
+   "firstEditionDate": "2013",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Spoiled young swordsman Aeden Rossam is invited into the secret Society of Healers and learns the truth about humanity just as a warlord's army overruns his city.",
+   "group": null,
+   "coverFile": "nick-webb/covers/rohvim-as-endi-webb/01-metal-and-flesh.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "2",
+   "title": "Water and Blood",
+   "year": 2013,
+   "firstEditionDate": "2013",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Aeden, the healer Betha and their companions continue their quest against the warlord and further uncover Earth's ancient past.",
+   "group": null,
+   "coverFile": "nick-webb/covers/rohvim-as-endi-webb/02-water-and-blood.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  }
+ ],
+ "sources": [
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

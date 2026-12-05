@@ -1,0 +1,46 @@
+{
+ "series": "The Captive's War",
+ "author": "James S. A. Corey",
+ "authorSlug": "james-s-a-corey",
+ "genre": "Space Opera",
+ "description": "An alien empire abducts the brightest minds of a human world, and a group of captive scientists must survive and resist from the inside.",
+ "firstYear": 2024,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Mercy of Gods",
+   "year": 2024,
+   "firstEditionDate": "August 2024",
+   "publisher": "Orbit (US) hardcover",
+   "coauthor": null,
+   "coverArtist": "Daniel Dociu",
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "The Carryx, an alien empire at war, take a team of human researchers from their planet and force them to prove their usefulness or die.",
+   "group": null,
+   "coverFile": "james-s-a-corey/covers/the-captive-s-war/01-the-mercy-of-gods.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "The Faith of Beasts",
+   "year": 2026,
+   "firstEditionDate": "April 2026",
+   "publisher": "Orbit (US) hardcover",
+   "coauthor": null,
+   "coverArtist": "Daniel Dociu",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The surviving human captives are drawn deeper into the Carryx empire's war while they look for a way to fight back.",
+   "group": null,
+   "coverFile": "james-s-a-corey/covers/the-captive-s-war/02-the-faith-of-beasts.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?73730",
+  "https://www.goodreads.com/series/337839-the-captive-s-war",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

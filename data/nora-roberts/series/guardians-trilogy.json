@@ -1,0 +1,65 @@
+{
+ "series": "Guardians Trilogy",
+ "author": "Nora Roberts",
+ "authorSlug": "nora-roberts",
+ "coAuthorSlugs": [],
+ "genre": "Fantasy",
+ "description": "Six guardians search the world for three fallen stars.",
+ "firstYear": 2015,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Stars of Fortune",
+   "year": "2015",
+   "publisher": "Putnam Adult (first publisher)",
+   "firstEditionDate": "2015",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Six strangers come together on Corfu to find three fallen stars before a dark goddess can take them.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/guardians-trilogy/01-stars-of-fortune.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Bay of Sighs",
+   "year": "2016",
+   "publisher": "Putnam Adult (first publisher)",
+   "firstEditionDate": "2016",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The guardians follow the trail of the water star to Capri, and the mermaid Annika finds love.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/guardians-trilogy/02-bay-of-sighs.jpg"
+  },
+  {
+   "n": "3",
+   "title": "Island of Glass",
+   "year": "2016",
+   "publisher": "Putnam Adult (first publisher)",
+   "firstEditionDate": "2016",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In Ireland, the six guardians search for the last star and face the dark goddess Nerezza.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/guardians-trilogy/03-island-of-glass.jpg"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nora_Roberts_bibliography",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/74686c9d-68dc-4fc7-852c-5fa580b90298"
+ ],
+ "slug": "guardians-trilogy"
+}

@@ -1,0 +1,66 @@
+{
+ "series": "The Lost Bride Trilogy",
+ "author": "Nora Roberts",
+ "authorSlug": "nora-roberts",
+ "coAuthorSlugs": [],
+ "genre": "Paranormal Romance",
+ "description": "A woman inherits a Maine manor haunted by a curse on its brides.",
+ "firstYear": 2023,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Inheritance",
+   "year": "2023",
+   "publisher": "St. Martin's Press (first publisher)",
+   "firstEditionDate": "2023",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Sonya MacTavish inherits a manor on the Maine coast, home to a curse that has killed a bride in each generation.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/the-lost-bride-trilogy/01-inheritance.jpg"
+  },
+  {
+   "n": "2",
+   "title": "The Mirror",
+   "year": "2024",
+   "publisher": "St. Martin's Press (first publisher)",
+   "firstEditionDate": "2024",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Sonya continues to learn the history of Lost Bride Manor and the curse tied to it.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/the-lost-bride-trilogy/02-the-mirror.jpg",
+   "coverGenerated": true
+  },
+  {
+   "n": "3",
+   "title": "The Seven Rings",
+   "year": "2025",
+   "publisher": "St. Martin's Press (first publisher)",
+   "firstEditionDate": "2025",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Sonya and her friends face the final confrontation with the curse of Lost Bride Manor.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/the-lost-bride-trilogy/03-the-seven-rings.jpg"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nora_Roberts_bibliography",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/cc62d3e7-339b-48e0-b4f5-5bcf631eca6a"
+ ],
+ "slug": "the-lost-bride-trilogy"
+}

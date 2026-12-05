@@ -1,0 +1,75 @@
+{
+ "series": "Dragon Dreams",
+ "author": "Raymond L. Weil",
+ "authorSlug": "raymond-l-weil",
+ "genre": "Fantasy",
+ "description": "Fantasy about dragons created by ancient sorcerers under Firestorm Mountain, and the greatest of them, Gilmreth.",
+ "firstYear": 2011,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Dragon Wars",
+   "year": 2012,
+   "firstEditionDate": "2012",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "After the Worldfire, the dragons made by ancient sorcerers escape from Firestorm Mountain and wage war on what is left of humanity.",
+   "group": null,
+   "coverFile": "raymond-l-weil/covers/dragon-dreams/01-dragon-wars.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "2",
+   "title": "Gilmreth the Awakening",
+   "year": 2011,
+   "firstEditionDate": "October 2011",
+   "publisher": "Raymond L. Weil Publications ebook",
+   "coauthor": null,
+   "coverArtist": "Bigstock",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "After two thousand years, the spell holding the dragon Gilmreth is fading, and a young girl, the first sorceress in generations, is all that stands in his way.",
+   "group": null,
+   "coverFile": "raymond-l-weil/covers/dragon-dreams/02-gilmreth-the-awakening.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "3",
+   "title": "Snowden the White Dragon",
+   "year": 2012,
+   "firstEditionDate": "December 2012",
+   "publisher": "Raymond L. Weil Publications ebook",
+   "coauthor": null,
+   "coverArtist": "Bigstock",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In a sheltered valley after the Worldfire, humans and sorcerers struggle to survive and rebuild as sorcery ravages the land.",
+   "group": null,
+   "coverFile": "raymond-l-weil/covers/dragon-dreams/03-snowden-the-white-dragon.jpg",
+   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)"
+  },
+  {
+   "n": "4",
+   "title": "Firestorm Mountain",
+   "year": 2019,
+   "firstEditionDate": "2019",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Deep under Firestorm Mountain the great dragon Gilmreth sleeps, in the fourth and final book.",
+   "group": null,
+   "coverFile": "raymond-l-weil/covers/dragon-dreams/04-firestorm-mountain.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com/series/120087-dragon-dreams",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

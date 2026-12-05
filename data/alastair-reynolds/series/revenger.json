@@ -1,0 +1,61 @@
+{
+ "series": "Revenger",
+ "author": "Alastair Reynolds",
+ "authorSlug": "alastair-reynolds",
+ "genre": "Space Opera",
+ "description": "In a far-future solar system of scattered worlds, sisters Adrana and Arafura Ness join a crew that opens alien treasure vaults, and face the deadly pirate Bosa Sennen.",
+ "firstYear": 2016,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Revenger",
+   "year": 2016,
+   "firstEditionDate": "September 2016",
+   "publisher": "Gollancz hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The Ness sisters sign onto a ship that cracks alien vaults for treasure, and a pirate attack sets the younger sister on a path of revenge.",
+   "group": null,
+   "coverFile": "alastair-reynolds/covers/revenger/01-revenger.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "Shadow Captain",
+   "year": 2019,
+   "firstEditionDate": "January 2019",
+   "publisher": "Gollancz hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Now in control of a feared pirate ship, the sisters must escape its reputation and find out what it is hiding.",
+   "group": null,
+   "coverFile": "alastair-reynolds/covers/revenger/02-shadow-captain.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "3",
+   "title": "Bone Silence",
+   "year": 2020,
+   "firstEditionDate": "January 2020",
+   "publisher": "Gollancz hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Hunted across the Congregation, the sisters uncover the truth about the alien vaults and their world's cycles of collapse. The conclusion.",
+   "group": null,
+   "coverFile": "alastair-reynolds/covers/revenger/03-bone-silence.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?52116",
+  "https://www.goodreads.com/series/209807-revenger",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

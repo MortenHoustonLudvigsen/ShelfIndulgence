@@ -1,0 +1,60 @@
+{
+ "series": "Earth Dawning",
+ "author": "Nick Webb",
+ "authorSlug": "nick-webb",
+ "genre": "Military Science Fiction",
+ "description": "Aliens conquered Earth in 2040 and exiled humanity to the rest of the solar system; now the exiles fight their way back home.",
+ "firstYear": 2017,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Mercury's Bane",
+   "year": 2017,
+   "firstEditionDate": "2017",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Humanity, beaten and scattered across the moons and rocks of the solar system, begins to fight back against the aliens who took Earth, starting at Mercury's shipyards.",
+   "group": null,
+   "coverFile": "nick-webb/covers/earth-dawning/01-mercury-s-bane.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "2",
+   "title": "Jupiter's Sword",
+   "year": 2017,
+   "firstEditionDate": "2017",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The Telestines pursue the exiles from moon to moon, and a new alien weapon threatens to end the war.",
+   "group": null,
+   "coverFile": "nick-webb/covers/earth-dawning/02-jupiter-s-sword.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "3",
+   "title": "Neptune's War",
+   "year": 2018,
+   "firstEditionDate": "2018",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A rogue faction steals half the Exile Fleet to protect the rich at Neptune, just when humanity needs every ship.",
+   "group": null,
+   "coverFile": "nick-webb/covers/earth-dawning/03-neptune-s-war.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com/series/214955-earth-dawning",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

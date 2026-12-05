@@ -1,0 +1,45 @@
+{
+ "series": "Delta Pavonis",
+ "author": "Alastair Mayer",
+ "authorSlug": "alastair-mayer",
+ "genre": "Science Fiction",
+ "description": "Young Paul Fabron, son of a French billionaire, sets out to be the first to land on a green, Earth-like planet around Delta Pavonis.",
+ "firstYear": 2021,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Delta Pavonis: Discovery",
+   "year": 2021,
+   "firstEditionDate": "August 2021",
+   "publisher": "Mabash Books ebook",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "Paul Fabron's astronomer friend thinks he has found an Earth-like planet at Delta Pavonis, and Fabron needs a ship and a crew to get there first.",
+   "group": null,
+   "coverFile": "alastair-mayer/covers/delta-pavonis/01-delta-pavonis-discovery.jpg",
+   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "Delta Pavonis: Expansion",
+   "year": 2022,
+   "firstEditionDate": "2022",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "Fabron's claim to the terraformed planet is jumped by a rival company, so he looks for more planets and an ally with a loophole.",
+   "group": null,
+   "coverFile": "alastair-mayer/covers/delta-pavonis/02-delta-pavonis-expansion.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com/series/362673-delta-pavonis",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

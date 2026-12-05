@@ -1,0 +1,60 @@
+{
+ "series": "The Fallon Saga",
+ "author": "Robert Jordan",
+ "authorSlug": "robert-jordan",
+ "genre": "Historical Fiction",
+ "description": "A sweeping American family saga, written as Reagan O'Neal, following the Fallons from the Revolutionary era through the 1800s.",
+ "firstYear": 1980,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Fallon Blood",
+   "year": 1980,
+   "firstEditionDate": "1980",
+   "publisher": "Ace Books paperback",
+   "coauthor": null,
+   "coverArtist": "Elaine Gignilliat",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Michael Fallon arrives in Charleston, South Carolina, as a bondsman and rises to rice planter and privateer, founding a family dynasty.",
+   "group": null,
+   "coverFile": "robert-jordan/covers/the-fallon-saga/01-the-fallon-blood.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "2",
+   "title": "The Fallon Pride",
+   "year": 1981,
+   "firstEditionDate": "June 1981",
+   "publisher": "Tor paperback",
+   "coauthor": null,
+   "coverArtist": "Elaine Gignilliat",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "His son Robert, captain of the Osprey, returns to South Carolina as the War of 1812 breaks out.",
+   "group": null,
+   "coverFile": "robert-jordan/covers/the-fallon-saga/02-the-fallon-pride.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "3",
+   "title": "The Fallon Legacy",
+   "year": 1982,
+   "firstEditionDate": "May 1982",
+   "publisher": "Tor paperback",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "James Fallon answers the call of Texas, a harsh land under threat from Mexico City. The conclusion of the trilogy.",
+   "group": null,
+   "coverFile": "robert-jordan/covers/the-fallon-saga/03-the-fallon-legacy.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?4820",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

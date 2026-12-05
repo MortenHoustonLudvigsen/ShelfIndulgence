@@ -1,0 +1,75 @@
+{
+ "series": "Angela Constantine",
+ "author": "Terry Goodkind",
+ "authorSlug": "terry-goodkind",
+ "genre": "Thriller",
+ "description": "Psychological thrillers about women who can recognize killers by looking at them, led by Angela Constantine.",
+ "firstYear": 2016,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Nest",
+   "year": 2016,
+   "firstEditionDate": "November 2016",
+   "publisher": "Skyhorse Publishing hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Kate Bishop discovers she can recognize killers by looking into their eyes, a gift that draws dangerous attention to her.",
+   "group": null,
+   "coverFile": "terry-goodkind/covers/angela-constantine/01-nest.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "The Girl in the Moon",
+   "year": 2018,
+   "firstEditionDate": "March 2018",
+   "publisher": "Skyhorse Publishing ebook",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Angela Constantine, who can also see the killers around her, learns of a terrorist plot and decides to act on her own.",
+   "group": null,
+   "coverFile": "terry-goodkind/covers/angela-constantine/02-the-girl-in-the-moon.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "3",
+   "title": "Trouble's Child",
+   "year": 2018,
+   "firstEditionDate": "2018",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A short teaser for The Girl in the Moon: young Angela Constantine, wandering the snowy woods near her home, first runs into the kind of trouble her gift brings.",
+   "group": null,
+   "coverFile": "terry-goodkind/covers/angela-constantine/03-trouble-s-child.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "4",
+   "title": "Crazy Wanda",
+   "year": 2018,
+   "firstEditionDate": "2018",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Angela's impulsive, hot-tempered colleague Wanda is about to cause serious trouble, and only Angela, who can recognize killers, sees it coming.",
+   "group": null,
+   "coverFile": "terry-goodkind/covers/angela-constantine/04-crazy-wanda.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?53038",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

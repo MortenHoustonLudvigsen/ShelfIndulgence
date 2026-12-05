@@ -1,0 +1,60 @@
+{
+ "series": "The Night's Dawn Trilogy",
+ "author": "Peter F. Hamilton",
+ "authorSlug": "peter-f-hamilton",
+ "genre": "Space Opera",
+ "description": "In the 27th century, the souls of the dead return to possess the living, and the Confederation's worlds fall one by one.",
+ "firstYear": 1996,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Reality Dysfunction",
+   "year": 1996,
+   "firstEditionDate": "January 1996",
+   "publisher": "Macmillan UK hardcover",
+   "coauthor": null,
+   "coverArtist": "Jim Burns",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "On a frontier colony world, a strange energy lets the souls of the dead escape the beyond and take over living bodies, and the possession spreads.",
+   "group": null,
+   "coverFile": "peter-f-hamilton/covers/the-night-s-dawn-trilogy/01-the-reality-dysfunction.jpg",
+   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "The Neutronium Alchemist",
+   "year": 1997,
+   "firstEditionDate": "October 1997",
+   "publisher": "Macmillan UK hardcover",
+   "coauthor": null,
+   "coverArtist": "Jim Burns",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The possessed take over entire planets, while starship captain Joshua Calvert hunts for a lost scientist and her doomsday weapon.",
+   "group": null,
+   "coverFile": "peter-f-hamilton/covers/the-night-s-dawn-trilogy/02-the-neutronium-alchemist.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "3",
+   "title": "The Naked God",
+   "year": 1999,
+   "firstEditionDate": "October 1999",
+   "publisher": "Macmillan UK hardcover",
+   "coauthor": null,
+   "coverArtist": "Jim Burns",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Joshua and his crew search for an alien god who may hold the answer to the possession crisis. The conclusion.",
+   "group": null,
+   "coverFile": "peter-f-hamilton/covers/the-night-s-dawn-trilogy/03-the-naked-god.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?3225",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

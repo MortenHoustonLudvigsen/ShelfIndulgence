@@ -1,0 +1,50 @@
+{
+ "series": "Flames of Rebellion",
+ "author": "Jay Allan",
+ "authorSlug": "jay-allan",
+ "coAuthorSlugs": [],
+ "genre": "Military Science Fiction",
+ "description": "A rebellion grows against a corrupt and oppressive government.",
+ "firstYear": 2017,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Flames of Rebellion",
+   "year": "2017",
+   "publisher": "Harper Voyager trade paperback",
+   "firstEditionDate": "March 2017",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Tony Mauro",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "On a colony world held down by a corrupt government, the seeds of rebellion begin to grow.",
+   "group": null,
+   "coverFile": "jay-allan/covers/flames-of-rebellion/01-flames-of-rebellion.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Rebellion's Fury",
+   "year": "2018",
+   "publisher": "Harper Voyager trade paperback",
+   "firstEditionDate": "April 2018",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The rebellion spreads and the fight for freedom grows more dangerous.",
+   "group": null,
+   "coverFile": "jay-allan/covers/flames-of-rebellion/02-rebellion-s-fury.jpg"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?44364",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/5bc23e1d-89c7-4747-95de-997df8f70f41"
+ ],
+ "slug": "flames-of-rebellion"
+}

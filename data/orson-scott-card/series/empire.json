@@ -1,0 +1,46 @@
+{
+ "series": "Empire",
+ "author": "Orson Scott Card",
+ "authorSlug": "orson-scott-card",
+ "genre": "Science Fiction",
+ "description": "Near-future thrillers in which a coup in Washington sparks a second American civil war.",
+ "firstYear": 2006,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Empire",
+   "year": 2006,
+   "firstEditionDate": "November 2006",
+   "publisher": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The President and Vice President are assassinated and a high-tech army seizes New York, and two soldiers find themselves at the center of a new civil war.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/empire/01-empire.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "Hidden Empire",
+   "year": 2009,
+   "firstEditionDate": "October 2009",
+   "publisher": "Tor ebook",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "President Averell Torrent, now in full control at home, uses a deadly plague in Africa to extend American power abroad.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/empire/02-hidden-empire.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?26812",
+  "https://www.goodreads.com/series/53864-empire",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

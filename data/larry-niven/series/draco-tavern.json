@@ -1,0 +1,35 @@
+{
+ "series": "Draco Tavern",
+ "author": "Larry Niven",
+ "authorSlug": "larry-niven",
+ "coAuthorSlugs": [],
+ "genre": "Science Fiction",
+ "description": "Short stories told by the bartender of a spaceport tavern for aliens.",
+ "firstYear": 2006,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Draco Tavern",
+   "year": "2006",
+   "publisher": "Tor hardcover",
+   "firstEditionDate": "January 2006",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Stephan Martiniere",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Bartender Rick Schumann runs a tavern for aliens at a spaceport and hears many strange stories from his patrons.",
+   "group": null,
+   "coverFile": "larry-niven/covers/draco-tavern/01-the-draco-tavern.jpg"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?9448",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/39c64b12-8131-4022-8cd9-06805cf6559e"
+ ],
+ "slug": "draco-tavern"
+}

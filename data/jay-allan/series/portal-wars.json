@@ -1,0 +1,65 @@
+{
+ "series": "Portal Wars",
+ "author": "Jay Allan",
+ "authorSlug": "jay-allan",
+ "coAuthorSlugs": [],
+ "genre": "Military Science Fiction",
+ "description": "Soldiers fight an alien enemy that comes through portals, starting on the hellish world of Gehenna.",
+ "firstYear": 2013,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Gehenna Dawn",
+   "year": "2013",
+   "publisher": "System 7 Publishing trade paperback",
+   "firstEditionDate": "November 2013",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Jake Taylor, a soldier sent to the hellish world of Gehenna, fights an endless war against alien invaders coming through a portal.",
+   "group": null,
+   "coverFile": "jay-allan/covers/portal-wars/01-gehenna-dawn.jpg"
+  },
+  {
+   "n": "2",
+   "title": "The Ten Thousand",
+   "year": "2014",
+   "publisher": "System 7 Publishing ebook",
+   "firstEditionDate": "September 2014",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The survivors of Gehenna face a long, hard journey through hostile territory.",
+   "group": null,
+   "coverFile": "jay-allan/covers/portal-wars/02-the-ten-thousand.jpg"
+  },
+  {
+   "n": "3",
+   "title": "Homefront",
+   "year": "2016",
+   "publisher": "System 7 Publishing trade paperback",
+   "firstEditionDate": "February 2016",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The war comes back to Earth, and Jake Taylor's fight continues at home.",
+   "group": null,
+   "coverFile": "jay-allan/covers/portal-wars/03-homefront.jpg"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?39075",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/b1ab66ac-34ee-49f8-b25e-8919e7cb67e0"
+ ],
+ "slug": "portal-wars"
+}

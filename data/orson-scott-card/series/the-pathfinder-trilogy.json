@@ -1,0 +1,60 @@
+{
+ "series": "The Pathfinder Trilogy",
+ "author": "Orson Scott Card",
+ "authorSlug": "orson-scott-card",
+ "genre": "Science Fiction",
+ "description": "Rigg, who can see the paths of people from the past, discovers that his world is split into walled regions, each with its own strange history.",
+ "firstYear": 2010,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Pathfinder",
+   "year": 2010,
+   "firstEditionDate": "November 2010",
+   "publisher": "Simon Pulse hardcover",
+   "coauthor": null,
+   "coverArtist": "Sammy Yuen, Jr.",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "After his father dies, thirteen-year-old Rigg learns his gift for seeing people's paths through time is part of a much larger secret.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-pathfinder-trilogy/01-pathfinder.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "Ruins",
+   "year": 2012,
+   "firstEditionDate": "October 2012",
+   "publisher": "Simon Pulse hardcover",
+   "coauthor": null,
+   "coverArtist": "Sammy Yuen, Jr.",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Rigg and his friends cross into a new walled region of their world and learn that a deadly threat from space is coming.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-pathfinder-trilogy/02-ruins.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "3",
+   "title": "Visitors",
+   "year": 2014,
+   "firstEditionDate": "November 2014",
+   "publisher": "Simon Pulse ebook",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Rigg and his friends use their time-bending powers to try to save their world from destruction. The conclusion.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-pathfinder-trilogy/03-visitors.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?32396",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

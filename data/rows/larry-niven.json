@@ -1,0 +1,176 @@
+{
+ "name": "Larry Niven",
+ "authorSort": "Niven, Larry",
+ "primaryGenre": "Hard Science Fiction",
+ "description": "Hard science fiction built on big ideas, above all the Known Space future history and Ringworld, plus many novels written with Jerry Pournelle, Steven Barnes and others.",
+ "genres": [
+  "Hard Science Fiction",
+  "Science Fiction",
+  "Fantasy"
+ ],
+ "seriesCount": 12,
+ "seriesPages": 12,
+ "booksTotal": 45,
+ "booksOwned": 3,
+ "thumbnailAsset": "larry-niven/stacks/niven-knownspace.png",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/ad8c3e64-9f5e-4da3-96a4-c890120e9373",
+ "canvasId": "ad8c3e64-9f5e-4da3-96a4-c890120e9373",
+ "series": [
+  {
+   "name": "Known Space",
+   "firstYear": 1966,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/e10b037c-7921-4a7f-b135-846428bdc773",
+   "canvasId": "e10b037c-7921-4a7f-b135-846428bdc773",
+   "booksTotal": 10,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-niven-knownspace.png",
+    "assetCanvasId": "ad8c3e64-9f5e-4da3-96a4-c890120e9373",
+    "file": "larry-niven/stacks/niven-knownspace.png"
+   }
+  },
+  {
+   "name": "Ringworld",
+   "firstYear": 1970,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/359901dd-0658-4eb9-acb8-f1c52a632c02",
+   "canvasId": "359901dd-0658-4eb9-acb8-f1c52a632c02",
+   "booksTotal": 4,
+   "booksOwned": 3,
+   "coverStack": {
+    "asset": "asset:stack-niven-ringworld.png",
+    "assetCanvasId": "ad8c3e64-9f5e-4da3-96a4-c890120e9373",
+    "file": "larry-niven/stacks/niven-ringworld.png"
+   }
+  },
+  {
+   "name": "Svetz",
+   "firstYear": 1973,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/78e23043-311f-40ce-930f-c10c5053bd54",
+   "canvasId": "78e23043-311f-40ce-930f-c10c5053bd54",
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-niven-svetz.png",
+    "assetCanvasId": "ad8c3e64-9f5e-4da3-96a4-c890120e9373",
+    "file": "larry-niven/stacks/niven-svetz.png"
+   }
+  },
+  {
+   "name": "The Mote in God's Eye (Moties)",
+   "firstYear": 1974,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/66db2834-a284-4044-b9b8-606befa3a4e4",
+   "canvasId": "66db2834-a284-4044-b9b8-606befa3a4e4",
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-niven-moties.png",
+    "assetCanvasId": "ad8c3e64-9f5e-4da3-96a4-c890120e9373",
+    "file": "larry-niven/stacks/niven-moties.png"
+   }
+  },
+  {
+   "name": "Inferno",
+   "firstYear": 1976,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/c2fc4e16-10bf-4130-8196-5f932cc67d36",
+   "canvasId": "c2fc4e16-10bf-4130-8196-5f932cc67d36",
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-niven-inferno.png",
+    "assetCanvasId": "ad8c3e64-9f5e-4da3-96a4-c890120e9373",
+    "file": "larry-niven/stacks/niven-inferno.png"
+   }
+  },
+  {
+   "name": "The Magic Goes Away",
+   "firstYear": 1976,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/552bf630-a108-49ed-a3ce-6086b8826c30",
+   "canvasId": "552bf630-a108-49ed-a3ce-6086b8826c30",
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-niven-magic.png",
+    "assetCanvasId": "ad8c3e64-9f5e-4da3-96a4-c890120e9373",
+    "file": "larry-niven/stacks/niven-magic.png"
+   }
+  },
+  {
+   "name": "The State and The Integral Trees",
+   "firstYear": 1976,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/bcfe2123-b3be-4fef-9ef7-82daa838fb26",
+   "canvasId": "bcfe2123-b3be-4fef-9ef7-82daa838fb26",
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-niven-state.png",
+    "assetCanvasId": "ad8c3e64-9f5e-4da3-96a4-c890120e9373",
+    "file": "larry-niven/stacks/niven-state.png"
+   }
+  },
+  {
+   "name": "Dream Park",
+   "firstYear": 1981,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/5cf44a66-6bbc-4491-a790-32e47bf99fa7",
+   "canvasId": "5cf44a66-6bbc-4491-a790-32e47bf99fa7",
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-niven-dreampark.png",
+    "assetCanvasId": "ad8c3e64-9f5e-4da3-96a4-c890120e9373",
+    "file": "larry-niven/stacks/niven-dreampark.png"
+   }
+  },
+  {
+   "name": "Heorot",
+   "firstYear": 1987,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/6444c3b6-be91-4153-8c09-59249c83661b",
+   "canvasId": "6444c3b6-be91-4153-8c09-59249c83661b",
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-niven-heorot.png",
+    "assetCanvasId": "ad8c3e64-9f5e-4da3-96a4-c890120e9373",
+    "file": "larry-niven/stacks/niven-heorot.png"
+   }
+  },
+  {
+   "name": "Draco Tavern",
+   "firstYear": 2006,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/39c64b12-8131-4022-8cd9-06805cf6559e",
+   "canvasId": "39c64b12-8131-4022-8cd9-06805cf6559e",
+   "booksTotal": 1,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-niven-draco.png",
+    "assetCanvasId": "ad8c3e64-9f5e-4da3-96a4-c890120e9373",
+    "file": "larry-niven/stacks/niven-draco.png"
+   }
+  },
+  {
+   "name": "Fleet of Worlds",
+   "firstYear": 2007,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/4c8f2605-13a0-4794-afef-5b06c7f91d45",
+   "canvasId": "4c8f2605-13a0-4794-afef-5b06c7f91d45",
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-niven-fleet.png",
+    "assetCanvasId": "ad8c3e64-9f5e-4da3-96a4-c890120e9373",
+    "file": "larry-niven/stacks/niven-fleet.png"
+   }
+  },
+  {
+   "name": "Bowl of Heaven",
+   "firstYear": 2012,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/1df6cfc3-c9f8-47e7-b308-7fcbe0e3108f",
+   "canvasId": "1df6cfc3-c9f8-47e7-b308-7fcbe0e3108f",
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-bowl-of-heaven.png",
+    "assetCanvasId": "ad8c3e64-9f5e-4da3-96a4-c890120e9373",
+    "file": "larry-niven/stacks/bowl-of-heaven.png"
+   }
+  }
+ ]
+}

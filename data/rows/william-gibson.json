@@ -1,0 +1,72 @@
+{
+ "name": "William Gibson",
+ "authorSort": "Gibson, William",
+ "primaryGenre": "Cyberpunk",
+ "description": "The writer who defined cyberpunk with Neuromancer, followed by trilogies about the near future and the strange present.",
+ "genres": [
+  "Cyberpunk",
+  "Science Fiction Thriller",
+  "Science Fiction"
+ ],
+ "seriesCount": 4,
+ "seriesPages": 4,
+ "booksTotal": 11,
+ "booksOwned": 3,
+ "thumbnailAsset": "william-gibson/stacks/gibson-sprawl.png",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/5831c5a1-eaec-4fd4-9dbe-1928325a64ef",
+ "canvasId": "5831c5a1-eaec-4fd4-9dbe-1928325a64ef",
+ "series": [
+  {
+   "name": "Sprawl Trilogy",
+   "firstYear": 1984,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/99ad6f9b-6490-4f76-9f71-81b38b5cde22",
+   "canvasId": "99ad6f9b-6490-4f76-9f71-81b38b5cde22",
+   "booksTotal": 3,
+   "booksOwned": 3,
+   "coverStack": {
+    "asset": "asset:stack-gibson-sprawl.png",
+    "assetCanvasId": "5831c5a1-eaec-4fd4-9dbe-1928325a64ef",
+    "file": "william-gibson/stacks/gibson-sprawl.png"
+   }
+  },
+  {
+   "name": "Bridge Trilogy",
+   "firstYear": 1993,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/b03252eb-1dbc-4e8a-8e61-2137ae39d3ea",
+   "canvasId": "b03252eb-1dbc-4e8a-8e61-2137ae39d3ea",
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-gibson-bridge.png",
+    "assetCanvasId": "5831c5a1-eaec-4fd4-9dbe-1928325a64ef",
+    "file": "william-gibson/stacks/gibson-bridge.png"
+   }
+  },
+  {
+   "name": "Blue Ant Trilogy",
+   "firstYear": 2003,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/b3370c8f-eca1-4412-bc47-3baeb139ef0b",
+   "canvasId": "b3370c8f-eca1-4412-bc47-3baeb139ef0b",
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-gibson-blueant.png",
+    "assetCanvasId": "5831c5a1-eaec-4fd4-9dbe-1928325a64ef",
+    "file": "william-gibson/stacks/gibson-blueant.png"
+   }
+  },
+  {
+   "name": "Jackpot Trilogy",
+   "firstYear": 2014,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/e1f79a2d-53e1-4c2f-8339-c1c7587cfa70",
+   "canvasId": "e1f79a2d-53e1-4c2f-8339-c1c7587cfa70",
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-gibson-jackpot.png",
+    "assetCanvasId": "5831c5a1-eaec-4fd4-9dbe-1928325a64ef",
+    "file": "william-gibson/stacks/gibson-jackpot.png"
+   }
+  }
+ ]
+}

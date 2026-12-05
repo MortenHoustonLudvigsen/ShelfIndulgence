@@ -1,0 +1,61 @@
+{
+ "series": "The Salvation Sequence",
+ "author": "Peter F. Hamilton",
+ "authorSlug": "peter-f-hamilton",
+ "genre": "Space Opera",
+ "description": "In the 23rd century, an alien race arrives offering help, but a small team investigating a crashed ship discovers a deadly secret. Interwoven with a war fought far in the future.",
+ "firstYear": 2018,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Salvation",
+   "year": 2018,
+   "firstEditionDate": "September 2018",
+   "publisher": "Macmillan UK hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "A team is sent to investigate a crashed alien ship full of human bodies, and the friendly Olyix may not be what they seem.",
+   "group": null,
+   "coverFile": "peter-f-hamilton/covers/the-salvation-sequence/01-salvation.jpg",
+   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "Salvation Lost",
+   "year": 2019,
+   "firstEditionDate": "October 2019",
+   "publisher": "Del Rey hardcover",
+   "coauthor": null,
+   "coverArtist": "Anna Kochman",
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "The Olyix's true intentions are revealed, and Earth prepares to resist while far-future humans continue their fight.",
+   "group": null,
+   "coverFile": "peter-f-hamilton/covers/the-salvation-sequence/02-salvation-lost.jpg",
+   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)"
+  },
+  {
+   "n": "3",
+   "title": "The Saints of Salvation",
+   "year": 2020,
+   "firstEditionDate": "October 2020",
+   "publisher": "Macmillan UK hardcover",
+   "coauthor": null,
+   "coverArtist": "Shutterstock",
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "Humanity's survivors fight back across time and space in the final battle against the Olyix.",
+   "group": null,
+   "coverFile": "peter-f-hamilton/covers/the-salvation-sequence/03-the-saints-of-salvation.jpg",
+   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?50996",
+  "https://www.goodreads.com/series/242882-salvation-sequence",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

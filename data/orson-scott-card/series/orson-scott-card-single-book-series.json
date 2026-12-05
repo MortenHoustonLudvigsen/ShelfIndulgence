@@ -1,0 +1,44 @@
+{
+ "series": "Orson Scott Card: Single-Book Series",
+ "author": "Orson Scott Card",
+ "authorSlug": "orson-scott-card",
+ "genre": "Science Fiction",
+ "description": "The first books of series that were never continued: Pastwatch and the Mayflower Trilogy.",
+ "firstYear": 1994,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Pastwatch: The Redemption of Christopher Columbus",
+   "year": 1996,
+   "firstEditionDate": "February 1996",
+   "publisher": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": "Thomas Snowdon-Romer",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Scientists from a ruined future who can watch the past decide to change history by stopping Columbus from reaching the Americas.",
+   "group": "Pastwatch",
+   "coverFile": "orson-scott-card/covers/orson-scott-card-single-book-series/01-pastwatch-the-redemption-of-christopher-columbus.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "1",
+   "title": "Lovelock",
+   "year": 1994,
+   "firstEditionDate": "July 1994",
+   "publisher": "Tor hardcover",
+   "coauthor": "with Kathryn H. Kidd",
+   "coverArtist": "Donato",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Lovelock, a genetically enhanced capuchin monkey, serves as the recording witness of a famous scientist on a colony starship and starts to think for himself.",
+   "group": "The Mayflower Trilogy",
+   "coverFile": "orson-scott-card/covers/orson-scott-card-single-book-series/02-lovelock.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  }
+ ],
+ "sources": [
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

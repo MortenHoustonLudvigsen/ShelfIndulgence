@@ -1,0 +1,65 @@
+{
+ "series": "Bridge Trilogy",
+ "author": "William Gibson",
+ "authorSlug": "william-gibson",
+ "coAuthorSlugs": [],
+ "genre": "Cyberpunk",
+ "description": "Near-future California and Tokyo, where people living on the edges get caught up in big changes.",
+ "firstYear": 1993,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Virtual Light",
+   "year": "1993",
+   "publisher": "Bantam Spectra hardcover",
+   "firstEditionDate": "September 1993",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Don Brautigam",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A bike messenger and an ex-cop in a near-future California become targets after stealing a pair of special glasses.",
+   "group": null,
+   "coverFile": "william-gibson/covers/bridge-trilogy/01-virtual-light.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Idoru",
+   "year": "1996",
+   "publisher": "G. P. Putnam's Sons hardcover",
+   "firstEditionDate": "September 1996",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Honi Werner",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A data researcher is hired to investigate a rock star who plans to marry a virtual idol in Tokyo.",
+   "group": null,
+   "coverFile": "william-gibson/covers/bridge-trilogy/02-idoru.jpg"
+  },
+  {
+   "n": "3",
+   "title": "All Tomorrow's Parties",
+   "year": "1999",
+   "publisher": "Putnam hardcover",
+   "firstEditionDate": "October 1999",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Honi Werner",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Former cop Rydell and others converge on the San Francisco Bridge as a sweeping change approaches.",
+   "group": null,
+   "coverFile": "william-gibson/covers/bridge-trilogy/03-all-tomorrow-s-parties.jpg"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?18511",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/b03252eb-1dbc-4e8a-8e61-2137ae39d3ea"
+ ],
+ "slug": "bridge-trilogy"
+}

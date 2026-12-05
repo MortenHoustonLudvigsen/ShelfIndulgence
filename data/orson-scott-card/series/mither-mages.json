@@ -1,0 +1,61 @@
+{
+ "series": "Mither Mages",
+ "author": "Orson Scott Card",
+ "authorSlug": "orson-scott-card",
+ "genre": "Fantasy",
+ "description": "In modern Virginia, a family of exiled gods from another world hides its magic, and young Danny North discovers he is a gatemage, the most feared kind of all.",
+ "firstYear": 2011,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Lost Gate",
+   "year": 2011,
+   "firstEditionDate": "January 2011",
+   "publisher": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Danny North, a boy in a family of mages, realizes he is a forbidden gatemage and flees for his life.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/mither-mages/01-the-lost-gate.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "The Gate Thief",
+   "year": 2013,
+   "firstEditionDate": "March 2013",
+   "publisher": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": "Trevillion Images",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Danny, now in high school, has control of every gate between worlds and must decide how to use that power.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/mither-mages/02-the-gate-thief.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "3",
+   "title": "Gatefather",
+   "year": 2015,
+   "firstEditionDate": "October 2015",
+   "publisher": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "An enemy from the world of Westil threatens Earth, and Danny must face it to protect both worlds. The conclusion.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/mither-mages/03-gatefather.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?28504",
+  "https://www.goodreads.com/series/53084-mither-mages",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

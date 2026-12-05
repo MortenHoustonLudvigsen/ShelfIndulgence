@@ -1,0 +1,46 @@
+{
+ "series": "The Side Step Trilogy",
+ "author": "Orson Scott Card",
+ "authorSlug": "orson-scott-card",
+ "genre": "Science Fiction",
+ "description": "Young adult science fiction about Laz, a side-stepper who can jump into parallel versions of himself, and the clones on an abandoned Earth.",
+ "firstYear": 2022,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Wakers",
+   "year": 2022,
+   "firstEditionDate": "February 2022",
+   "publisher": "Margaret K. McElderry Books hardcover",
+   "coauthor": null,
+   "coverArtist": "Sammy Yuen, Jr.",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Laz can side-step into versions of himself in parallel worlds, until he wakes up in a cloning facility on an abandoned Earth and realizes he is a clone.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-side-step-trilogy/01-wakers.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "Reawakening",
+   "year": 2025,
+   "firstEditionDate": "November 2025",
+   "publisher": "Margaret K. McElderry Books hardcover",
+   "coauthor": null,
+   "coverArtist": "Sammy Yuen, Jr.",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Laz uses his side-stepping to travel to parallel worlds and fight for the survival of his fellow clones.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-side-step-trilogy/02-reawakening.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?65646",
+  "https://www.goodreads.com/series/343154-the-side-step-trilogy",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

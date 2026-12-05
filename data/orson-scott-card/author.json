@@ -1,0 +1,33 @@
+{
+ "name": "Orson Scott Card",
+ "authorSort": "Card, Orson Scott",
+ "primaryGenre": "Science Fiction",
+ "description": "Author of Ender's Game and the many books of the Ender universe, including the Shadow and Formic Wars series. He also wrote the alternate-history Alvin Maker fantasies, the Homecoming saga and the Mither Mages books.",
+ "standalones": [
+  "Songmaster (1980)",
+  "Wyrms (1987)",
+  "Treason (1988)",
+  "The Abyss (1989)",
+  "Lost Boys (1992)",
+  "Treasure Box (1996)",
+  "Stone Tables (1997)",
+  "Enchantment (1999)",
+  "Magic Street (2005)",
+  "Invasive Procedures (2007, with Aaron Johnston)"
+ ],
+ "series": [
+  "the-worthing-saga",
+  "the-ender-quintet",
+  "the-tales-of-alvin-maker",
+  "the-homecoming-saga",
+  "orson-scott-card-single-book-series",
+  "the-shadow-series-and-fleet-school",
+  "women-of-genesis",
+  "empire",
+  "the-pathfinder-trilogy",
+  "mither-mages",
+  "the-formic-wars",
+  "micropowers",
+  "the-side-step-trilogy"
+ ]
+}

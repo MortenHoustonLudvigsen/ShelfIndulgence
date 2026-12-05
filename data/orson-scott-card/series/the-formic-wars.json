@@ -1,0 +1,90 @@
+{
+ "series": "The Formic Wars",
+ "author": "Orson Scott Card",
+ "authorSlug": "orson-scott-card",
+ "genre": "Science Fiction",
+ "description": "Prequels to Ender's Game about the Formics' first invasion of Earth and the war that followed, written with Aaron Johnston.",
+ "firstYear": 2012,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Earth Unaware",
+   "year": 2012,
+   "firstEditionDate": "July 2012",
+   "publisher": "Tor hardcover",
+   "coauthor": "with Aaron Johnston",
+   "coverArtist": "John Harris",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A family of asteroid miners spots an alien ship heading for Earth, and nobody believes their warning.",
+   "group": "The First Formic War",
+   "coverFile": "orson-scott-card/covers/the-formic-wars/01-earth-unaware.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "Earth Afire",
+   "year": 2013,
+   "firstEditionDate": "June 2013",
+   "publisher": "Tor hardcover",
+   "coauthor": "with Aaron Johnston",
+   "coverArtist": "John Harris",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The Formics land in China and devastate the countryside, and young Mazer Rackham and a small team fight back.",
+   "group": "The First Formic War",
+   "coverFile": "orson-scott-card/covers/the-formic-wars/02-earth-afire.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "3",
+   "title": "Earth Awakens",
+   "year": 2014,
+   "firstEditionDate": "June 2014",
+   "publisher": "Tor hardcover",
+   "coauthor": "with Aaron Johnston",
+   "coverArtist": "John Harris",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Humanity's survivors, including Mazer Rackham and the miner Victor, make a final effort to destroy the Formic ship.",
+   "group": "The First Formic War",
+   "coverFile": "orson-scott-card/covers/the-formic-wars/03-earth-awakens.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "1",
+   "title": "The Swarm",
+   "year": 2016,
+   "firstEditionDate": "August 2016",
+   "publisher": "Tor ebook",
+   "coauthor": "with Aaron Johnston",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The International Fleet is formed after the first invasion, and Earth races to prepare as the Formics return in force.",
+   "group": "The Second Formic War",
+   "coverFile": "orson-scott-card/covers/the-formic-wars/04-the-swarm.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "The Hive",
+   "year": 2019,
+   "firstEditionDate": "June 2019",
+   "publisher": "Tor hardcover",
+   "coauthor": "with Aaron Johnston",
+   "coverArtist": "John Harris",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The fight against the Formic invaders moves into space as the new International Fleet takes shape.",
+   "group": "The Second Formic War",
+   "coverFile": "orson-scott-card/covers/the-formic-wars/05-the-hive.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?31693",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

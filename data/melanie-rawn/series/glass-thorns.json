@@ -1,0 +1,91 @@
+{
+ "series": "Glass Thorns",
+ "author": "Melanie Rawn",
+ "authorSlug": "melanie-rawn",
+ "genre": "Fantasy",
+ "description": "Four young players with magic, music and visions form a theater troupe and rise to fame, at a heavy personal cost.",
+ "firstYear": 2012,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Touchstone",
+   "year": 2012,
+   "firstEditionDate": "February 2012",
+   "publisher": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": "Matt Stawicki",
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "Cayden Silversun, part Elf and part Fae, joins three other young players to form a magical theater troupe, while his visions of possible futures haunt him.",
+   "group": null,
+   "coverFile": "melanie-rawn/covers/glass-thorns/01-touchstone.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "Elsewhens",
+   "year": 2013,
+   "firstEditionDate": "February 2013",
+   "publisher": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": "Matt Stawicki",
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "Touchstone is gaining fame, but Cayden's visions show him futures in which his friends come to harm.",
+   "group": null,
+   "coverFile": "melanie-rawn/covers/glass-thorns/02-elsewhens.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "3",
+   "title": "Thornlost",
+   "year": 2014,
+   "firstEditionDate": "April 2014",
+   "publisher": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": "Matt Stawicki",
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "The troupe tours the land as tensions rise, and the price of their success becomes clearer.",
+   "group": null,
+   "coverFile": "melanie-rawn/covers/glass-thorns/03-thornlost.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "4",
+   "title": "Window Wall",
+   "year": 2015,
+   "firstEditionDate": "April 2015",
+   "publisher": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": "Matt Stawicki",
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "Married and a father, Cayden still struggles with his visions as Touchstone's fame grows and danger approaches.",
+   "group": null,
+   "coverFile": "melanie-rawn/covers/glass-thorns/04-window-wall.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "5",
+   "title": "Playing to the Gods",
+   "year": 2017,
+   "firstEditionDate": "August 2017",
+   "publisher": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": "Matt Stawicki",
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "Touchstone faces its greatest performance and its greatest threat. The final book.",
+   "group": null,
+   "coverFile": "melanie-rawn/covers/glass-thorns/05-playing-to-the-gods.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?30821",
+  "https://www.goodreads.com/series/69312-glass-thorns",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

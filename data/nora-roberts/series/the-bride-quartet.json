@@ -1,0 +1,80 @@
+{
+ "series": "The Bride Quartet",
+ "author": "Nora Roberts",
+ "authorSlug": "nora-roberts",
+ "coAuthorSlugs": [],
+ "genre": "Romance",
+ "description": "Four friends run a wedding planning business and find love of their own.",
+ "firstYear": 2009,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Vision In White",
+   "year": "2009",
+   "publisher": "Berkley Trade (first publisher)",
+   "firstEditionDate": "2009",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Wedding photographer Mac Elliot, one of four friends who run a wedding business, falls for an English teacher.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/the-bride-quartet/01-vision-in-white.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Bed of Roses",
+   "year": "2009",
+   "publisher": "Berkley Trade (first publisher)",
+   "firstEditionDate": "2009",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Florist Emma Grant falls for her best friend's brother, an architect.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/the-bride-quartet/02-bed-of-roses.jpg"
+  },
+  {
+   "n": "3",
+   "title": "Savor the Moment",
+   "year": "2010",
+   "publisher": "Berkley Trade (first publisher)",
+   "firstEditionDate": "2010",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Cake designer Laurel McBane falls for Parker's brother Del.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/the-bride-quartet/03-savor-the-moment.jpg"
+  },
+  {
+   "n": "4",
+   "title": "Happy Ever After",
+   "year": "2010",
+   "publisher": "Berkley Trade (first publisher)",
+   "firstEditionDate": "2010",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Wedding planner Parker Brown meets a mechanic who doesn't fit her plans.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/the-bride-quartet/04-happy-ever-after.jpg"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nora_Roberts_bibliography",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/57f2c745-9ba4-4cd3-9e0b-af65dd765638"
+ ],
+ "slug": "the-bride-quartet"
+}

@@ -1,0 +1,10 @@
+# raw purchase exports never go in the repo
+*.csv
+amazon-library*
+# local caches / scratch
+__pycache__/
+*.pyc
+.DS_Store
+shots/
+site_shots/
+*.tmp

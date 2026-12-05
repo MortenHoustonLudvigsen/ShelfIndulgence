@@ -1,0 +1,44 @@
+{
+ "series": "Masks of Terremar",
+ "author": "Nick Webb",
+ "authorSlug": "nick-webb",
+ "genre": "Fantasy",
+ "description": "In Terremar, the masks people wear carry power and are assigned, never chosen, until a young potter's apprentice and his friend find legendary masks in a forbidden barrow.",
+ "firstYear": 2013,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Maskmaker's Apprentice",
+   "year": 2013,
+   "firstEditionDate": "2013",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Elu rejects his apprenticeship and goes looking for adventure, but a mask found in a forbidden barrow takes over his friend Thora, and only he can stop her.",
+   "group": null,
+   "coverFile": "nick-webb/covers/masks-of-terremar/01-the-maskmaker-s-apprentice.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "2",
+   "title": "The Wyvern's Glory",
+   "year": 2026,
+   "firstEditionDate": "2026",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The second Masks of Terremar novel, published thirteen years after the first.",
+   "group": null,
+   "coverFile": "nick-webb/covers/masks-of-terremar/02-the-wyvern-s-glory.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  }
+ ],
+ "sources": [
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "series": "Blue Ant Trilogy",
+ "author": "William Gibson",
+ "authorSlug": "william-gibson",
+ "coAuthorSlugs": [],
+ "genre": "Science Fiction Thriller",
+ "description": "Present-day thrillers around Hubertus Bigend's marketing agency Blue Ant and the people it hires.",
+ "firstYear": 2003,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Pattern Recognition",
+   "year": "2003",
+   "publisher": "G. P. Putnam's Sons hardcover",
+   "firstEditionDate": "February 2003",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Benita Raphan",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A woman who can sense when a logo will work is hired to find the creator of strange film clips released online.",
+   "group": null,
+   "coverFile": "william-gibson/covers/blue-ant-trilogy/01-pattern-recognition.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Spook Country",
+   "year": "2007",
+   "publisher": "Putnam hardcover",
+   "firstEditionDate": "August 2007",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Nicole LaRoche",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A journalist, a translator and a Cuban-Chinese courier are drawn into a mystery involving a shipping container.",
+   "group": null,
+   "coverFile": "william-gibson/covers/blue-ant-trilogy/02-spook-country.jpg"
+  },
+  {
+   "n": "3",
+   "title": "Zero History",
+   "year": "2010",
+   "publisher": "G. P. Putnam's Sons hardcover",
+   "firstEditionDate": "September 2010",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Nicole LaRoche",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A former singer is hired by the head of Blue Ant to find a secret clothing brand.",
+   "group": null,
+   "coverFile": "william-gibson/covers/blue-ant-trilogy/03-zero-history.jpg"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?26270",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/b3370c8f-eca1-4412-bc47-3baeb139ef0b"
+ ],
+ "slug": "blue-ant-trilogy"
+}

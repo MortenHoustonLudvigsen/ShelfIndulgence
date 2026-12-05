@@ -1,0 +1,36 @@
+{
+ "series": "A Coven of Three",
+ "author": "Nora Roberts",
+ "authorSlug": "nora-roberts",
+ "coAuthorSlugs": [],
+ "genre": "Paranormal Romance",
+ "description": "Nora Roberts's newest trilogy, which began in November 2026.",
+ "firstYear": 2026,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Birth of the Witch",
+   "year": "2026",
+   "publisher": "St. Martin's Press (first publisher)",
+   "firstEditionDate": "2026",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The first book of Nora Roberts's Coven of Three trilogy, published in November 2026.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/a-coven-of-three/01-birth-of-the-witch.jpg",
+   "coverGenerated": true
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nora_Roberts_bibliography",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/64ad8098-9c37-4bbb-beeb-3e73e7387747"
+ ],
+ "slug": "a-coven-of-three"
+}

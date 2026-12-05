@@ -1,0 +1,60 @@
+{
+ "series": "The Worthing Saga",
+ "author": "Orson Scott Card",
+ "authorSlug": "orson-scott-card",
+ "genre": "Science Fiction",
+ "description": "In an empire built on the drug somec, which lets the rich sleep through the centuries, the telepath Jason Worthing founds a new world.",
+ "firstYear": 1979,
+ "maps": [],
+ "books": [
+  {
+   "n": "",
+   "title": "Capitol",
+   "year": "",
+   "firstEditionDate": null,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Linked stories about the empire of Capitol, where the drug somec lets the elite skip through the years in sleep, and its decay.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-worthing-saga/01-capitol.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "",
+   "title": "Hot Sleep",
+   "year": 1979,
+   "firstEditionDate": "April 1979",
+   "publisher": "Baronet Publishing Co. ( A Baronet/Analog Book ) trade paperback",
+   "coauthor": null,
+   "coverArtist": "Gray Morrow",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The telepath Jason Worthing is sent away from the dying empire with a colony ship, and his descendants build a society without pain.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-worthing-saga/02-hot-sleep.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "",
+   "title": "The Worthing Chronicle",
+   "year": 1983,
+   "firstEditionDate": "July 1983",
+   "publisher": "Ace Science Fiction Books paperback",
+   "coauthor": null,
+   "coverArtist": "Don Maitz",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Card's rewrite of Hot Sleep, told through the memories of Jason Worthing to a later generation.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-worthing-saga/03-the-worthing-chronicle.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?309",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

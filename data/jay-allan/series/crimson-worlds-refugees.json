@@ -1,0 +1,111 @@
+{
+ "series": "Crimson Worlds Refugees",
+ "author": "Jay Allan",
+ "authorSlug": "jay-allan",
+ "coAuthorSlugs": [],
+ "genre": "Military Science Fiction",
+ "description": "A fleet of refugees from the Crimson Worlds wars flees into unknown space in search of a new home.",
+ "firstYear": 2015,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Into the Darkness",
+   "year": "2015",
+   "publisher": "System 7 Publishing trade paperback",
+   "firstEditionDate": "June 2015",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "A fleet carrying refugees from the Crimson Worlds wars flees into unknown space, facing danger at every jump.",
+   "group": null,
+   "coverFile": "jay-allan/covers/crimson-worlds-refugees/01-into-the-darkness.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Shadows of the Gods",
+   "year": "2015",
+   "publisher": "System 7 Publishing trade paperback",
+   "firstEditionDate": "October 2015",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "The refugee fleet finds traces of an ancient, powerful civilization.",
+   "group": null,
+   "coverFile": "jay-allan/covers/crimson-worlds-refugees/02-shadows-of-the-gods.jpg"
+  },
+  {
+   "n": "3",
+   "title": "Revenge of the Ancients",
+   "year": "2016",
+   "publisher": "System 7 Publishing trade paperback",
+   "firstEditionDate": "March 2016",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "The fleet's discoveries draw the attention of something old and deadly.",
+   "group": null,
+   "coverFile": "jay-allan/covers/crimson-worlds-refugees/03-revenge-of-the-ancients.jpg"
+  },
+  {
+   "n": "4",
+   "title": "Winds of Vengeance",
+   "year": "2016",
+   "publisher": "System 7 Publishing ebook",
+   "firstEditionDate": "August 2016",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "The refugees face a new enemy while trying to find a home.",
+   "group": null,
+   "coverFile": "jay-allan/covers/crimson-worlds-refugees/04-winds-of-vengeance.jpg"
+  },
+  {
+   "n": "5",
+   "title": "Storm of Vengeance",
+   "year": "2018",
+   "publisher": "Jay Allan Books ebook",
+   "firstEditionDate": "May 2018",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "The war against the fleet's enemies grows as the refugees make a stand.",
+   "group": null,
+   "coverFile": "jay-allan/covers/crimson-worlds-refugees/05-storm-of-vengeance.jpg"
+  },
+  {
+   "n": "6",
+   "title": "Crusade of Vengeance",
+   "year": "2021",
+   "publisher": "Jay Allan Books ebook",
+   "firstEditionDate": "February 2021",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "The refugee fleet's long journey reaches a new crisis.",
+   "group": null,
+   "coverFile": "jay-allan/covers/crimson-worlds-refugees/06-crusade-of-vengeance.jpg",
+   "coverGenerated": true
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?39076",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/3f82a7c2-e7df-42f6-a84e-9c22e98222ab"
+ ],
+ "slug": "crimson-worlds-refugees"
+}

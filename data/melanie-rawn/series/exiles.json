@@ -1,0 +1,45 @@
+{
+ "series": "Exiles",
+ "author": "Melanie Rawn",
+ "authorSlug": "melanie-rawn",
+ "genre": "Epic Fantasy",
+ "description": "On a world where women rule and magic runs in old bloodlines, two sisters from a fallen family are caught in a struggle between mages and the powers that fear them.",
+ "firstYear": 1994,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Ruins of Ambrai",
+   "year": 1994,
+   "firstEditionDate": "November 1994",
+   "publisher": "DAW Books ( DAW Collectors #966) hardcover",
+   "coauthor": null,
+   "coverArtist": "Michael Whelan",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "On Lenfell, where magic is ruled by women, three sisters of the destroyed house of Ambrai are separated and drawn into a long war between mage factions.",
+   "group": null,
+   "coverFile": "melanie-rawn/covers/exiles/01-the-ruins-of-ambrai.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "The Mageborn Traitor",
+   "year": 1997,
+   "firstEditionDate": "March 1997",
+   "publisher": "DAW Books ( DAW Collectors #1051) hardcover",
+   "coauthor": null,
+   "coverArtist": "Michael Whelan",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The struggle for Lenfell's future continues as a new generation of mages tests the old laws. The third book was never published.",
+   "group": null,
+   "coverFile": "melanie-rawn/covers/exiles/02-the-mageborn-traitor.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?5161",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

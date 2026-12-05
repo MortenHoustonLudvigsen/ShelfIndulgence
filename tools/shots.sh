@@ -1,0 +1,11 @@
+#!/bin/bash
+# Screenshot key pages with headless Chrome. Usage: shots.sh [site_dir] [out_dir]
+S=${1:-/workspace/library/site}; O=${2:-/workspace/library/site_shots}; mkdir -p "$O"
+shot(){ timeout 60 google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --virtual-time-budget=4000 --window-size=$2 --screenshot="$O/$1" "file://$S/$3" >/dev/null 2>&1; echo "$1 $?"; }
+shot index-desktop.png 1280,2600 index.html
+shot author-mccaffrey-desktop.png 1280,1900 authors/anne-mccaffrey.html
+shot pern-desktop.png 1280,5200 series/anne-mccaffrey/dragonriders-of-pern.html
+shot eob-desktop.png 1280,2600 series/terry-mixon/the-empire-of-bones-saga.html
+shot index-phone.png 412,2400 index.html
+shot author-mccaffrey-phone.png 412,2000 authors/anne-mccaffrey.html
+shot pern-phone.png 412,3600 series/anne-mccaffrey/dragonriders-of-pern.html

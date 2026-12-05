@@ -1,0 +1,91 @@
+{
+ "series": "The Homecoming Saga",
+ "author": "Orson Scott Card",
+ "authorSlug": "orson-scott-card",
+ "genre": "Science Fiction",
+ "description": "On the planet Harmony, a satellite computer called the Oversoul has kept humanity peaceful for forty million years, but as it fails it calls a family on a journey back to Earth.",
+ "firstYear": 1992,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Memory of Earth",
+   "year": 1992,
+   "firstEditionDate": "March 1992",
+   "publisher": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": "Keith Parkinson",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Young Nafai of the city of Basilica starts to receive visions from the Oversoul, the failing computer that has guided Harmony for ages.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-homecoming-saga/01-the-memory-of-earth.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "2",
+   "title": "The Call of Earth",
+   "year": 1993,
+   "firstEditionDate": "January 1993",
+   "publisher": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": "Keith Parkinson",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Nafai's family is caught in a war for Basilica as the Oversoul prepares them for a journey into the desert.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-homecoming-saga/02-the-call-of-earth.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "3",
+   "title": "The Ships of Earth",
+   "year": 1994,
+   "firstEditionDate": "February 1994",
+   "publisher": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": "Keith Parkinson",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The family crosses the desert to find the ancient starship that will take them to Earth, while old rivalries flare.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-homecoming-saga/03-the-ships-of-earth.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "4",
+   "title": "Earthfall",
+   "year": 1995,
+   "firstEditionDate": "February 1995",
+   "publisher": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": "Keith Parkinson",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "After a hundred years in suspended animation, the travelers land on an Earth populated by new intelligent species.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-homecoming-saga/04-earthfall.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "5",
+   "title": "Earthborn",
+   "year": 1995,
+   "firstEditionDate": "May 1995",
+   "publisher": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": "Keith Parkinson",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Generations later, the descendants of the travelers and the native species of Earth struggle to live together.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/the-homecoming-saga/05-earthborn.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?757",
+  "https://www.goodreads.com/series/40410-homecoming-saga",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

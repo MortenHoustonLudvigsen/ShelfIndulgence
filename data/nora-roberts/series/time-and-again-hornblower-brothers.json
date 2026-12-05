@@ -1,0 +1,50 @@
+{
+ "series": "Time and Again (Hornblower Brothers)",
+ "author": "Nora Roberts",
+ "authorSlug": "nora-roberts",
+ "coAuthorSlugs": [],
+ "genre": "Paranormal Romance",
+ "description": "Two brothers from the future crash-land in the present and fall in love.",
+ "firstYear": 1989,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Time Was",
+   "year": "1989",
+   "publisher": "Silhouette Intimate Moments (first publisher)",
+   "firstEditionDate": "1989",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Anthropologist Liberty Stone falls for Caleb Hornblower, a man from the future whose ship has crashed.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/time-and-again-hornblower-brothers/01-time-was.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Times Change",
+   "year": "1990",
+   "publisher": "Silhouette Intimate Moments (first publisher)",
+   "firstEditionDate": "1990",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Caleb's brother Jacob follows him back in time and meets Sunny Stone.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/time-and-again-hornblower-brothers/02-times-change.jpg"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nora_Roberts_bibliography",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/d7ac6f5b-46cf-476a-81bb-9cb8b3f9c7a2"
+ ],
+ "slug": "time-and-again-hornblower-brothers"
+}

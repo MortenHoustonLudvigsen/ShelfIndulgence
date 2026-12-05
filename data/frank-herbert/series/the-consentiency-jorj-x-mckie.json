@@ -1,0 +1,46 @@
+{
+ "series": "The ConSentiency (Jorj X. McKie)",
+ "author": "Frank Herbert",
+ "authorSlug": "frank-herbert",
+ "genre": "Science Fiction",
+ "description": "Saboteur Extraordinary Jorj X. McKie works for the Bureau of Sabotage, which slows down government in a universe of many alien species.",
+ "firstYear": 1970,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Whipping Star",
+   "year": 1970,
+   "firstEditionDate": "May 1970",
+   "publisher": "G. P. Putnam's Sons hardcover",
+   "coauthor": null,
+   "coverArtist": "John Schoenherr",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "McKie must save a Caleban, a star-being, whose death would kill or drive mad everyone who has used its teleportation.",
+   "group": null,
+   "coverFile": "frank-herbert/covers/the-consentiency-jorj-x-mckie/01-whipping-star.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "2",
+   "title": "The Dosadi Experiment",
+   "year": 1977,
+   "firstEditionDate": "September 1977",
+   "publisher": "Berkley/Putnam hardcover",
+   "coauthor": null,
+   "coverArtist": "Paul Alexander",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "McKie is sent to the brutal, overcrowded planet Dosadi, the site of a secret experiment on humans and the alien Gowachin.",
+   "group": null,
+   "coverFile": "frank-herbert/covers/the-consentiency-jorj-x-mckie/02-the-dosadi-experiment.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?1063",
+  "https://www.goodreads.com/series/60350-consentiency-universe",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "series": "Chronicles of The One",
+ "author": "Nora Roberts",
+ "authorSlug": "nora-roberts",
+ "coAuthorSlugs": [],
+ "genre": "Fantasy",
+ "description": "After a pandemic, survivors with new magical powers fight for the future.",
+ "firstYear": 2017,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Year One",
+   "year": "2017",
+   "publisher": "St. Martin's Press (first publisher)",
+   "firstEditionDate": "2017",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "After a pandemic kills most of humanity, survivors leave New York, and some discover they have magical powers.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/chronicles-of-the-one/01-year-one.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Of Blood & Bone",
+   "year": "2018",
+   "publisher": "St. Martin's Press (first publisher)",
+   "firstEditionDate": "2018",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Fallon Swift grows up on a farm in a changed world and prepares for the role she is destined to play.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/chronicles-of-the-one/02-of-blood-bone.jpg",
+   "coverGenerated": true
+  },
+  {
+   "n": "3",
+   "title": "The Rise of Magicks",
+   "year": "2019",
+   "publisher": "St. Martin's Press (first publisher)",
+   "firstEditionDate": "2019",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Fallon Swift leads the fight against the forces of darkness in the final book.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/chronicles-of-the-one/03-the-rise-of-magicks.jpg"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nora_Roberts_bibliography",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/4966780e-3d35-4fab-9d7f-5db56f7b93db"
+ ],
+ "slug": "chronicles-of-the-one"
+}

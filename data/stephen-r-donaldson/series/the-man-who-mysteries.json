@@ -1,0 +1,75 @@
+{
+ "series": "The Man Who... Mysteries",
+ "author": "Stephen R. Donaldson",
+ "authorSlug": "stephen-r-donaldson",
+ "genre": "Mystery",
+ "description": "Hardboiled detective novels about private eye Mick 'Brew' Axbrewder and his partner Ginny Fistoulari, first published as by Reed Stephens.",
+ "firstYear": 1980,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Man Who Killed His Brother",
+   "year": 1980,
+   "firstEditionDate": "December 1980",
+   "publisher": "Ballantine Books paperback",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Alcoholic investigator Mick Axbrewder and his partner Ginny Fistoulari hunt a dealer who has been giving drugs to children in their city.",
+   "group": null,
+   "coverFile": "stephen-r-donaldson/covers/the-man-who-mysteries/01-the-man-who-killed-his-brother.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "2",
+   "title": "The Man Who Risked His Partner",
+   "year": 1984,
+   "firstEditionDate": "October 1984",
+   "publisher": "Ballantine Books hardcover",
+   "coauthor": null,
+   "coverArtist": "Larry Schwinger",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A case for a wealthy client puts Brew and Ginny in danger, and Ginny is badly hurt.",
+   "group": null,
+   "coverFile": "stephen-r-donaldson/covers/the-man-who-mysteries/02-the-man-who-risked-his-partner.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "3",
+   "title": "The Man Who Tried to Get Away",
+   "year": 1990,
+   "firstEditionDate": "September 1990",
+   "publisher": "Ballantine Books trade paperback",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Brew and a struggling Ginny take a job at a remote resort, where a killer is at work.",
+   "group": null,
+   "coverFile": "stephen-r-donaldson/covers/the-man-who-mysteries/03-the-man-who-tried-to-get-away.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "4",
+   "title": "The Man Who Fought Alone",
+   "year": 2001,
+   "firstEditionDate": "November 2001",
+   "publisher": "Forge hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Years later, Brew is sober but out of work, and a case involving a martial arts school pulls him back in.",
+   "group": null,
+   "coverFile": "stephen-r-donaldson/covers/the-man-who-mysteries/04-the-man-who-fought-alone.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?25670",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

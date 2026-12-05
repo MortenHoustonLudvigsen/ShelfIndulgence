@@ -1,0 +1,59 @@
+{
+ "series": "Jason Curtis",
+ "author": "Alastair Mayer",
+ "authorSlug": "alastair-mayer",
+ "genre": "Science Fiction",
+ "description": "Shorter T-Space adventures about Jason Curtis, the owner and pilot of a small starship.",
+ "firstYear": 2010,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Into the Fire",
+   "year": 2010,
+   "firstEditionDate": "2010",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The first Jason Curtis adventure.",
+   "group": null,
+   "coverFile": "alastair-mayer/covers/jason-curtis/01-into-the-fire.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "2",
+   "title": "Renee",
+   "year": 2010,
+   "firstEditionDate": "2010",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "A Jason Curtis novelette.",
+   "group": null,
+   "coverFile": "alastair-mayer/covers/jason-curtis/02-renee.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "3",
+   "title": "Steppenwolf",
+   "year": 2022,
+   "firstEditionDate": "2022",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "The third adventure of owner-pilot Jason Curtis, first published in The Expanding Universe 7.",
+   "group": null,
+   "coverFile": "alastair-mayer/covers/jason-curtis/03-steppenwolf.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  }
+ ],
+ "sources": [
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

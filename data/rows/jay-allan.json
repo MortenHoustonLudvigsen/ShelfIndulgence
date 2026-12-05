@@ -1,0 +1,137 @@
+{
+ "name": "Jay Allan",
+ "authorSort": "Allan, Jay",
+ "primaryGenre": "Military Science Fiction",
+ "description": "Fast-paced military science fiction and space opera, from the Crimson Worlds Marines to the starship battles of Blood on the Stars.",
+ "genres": [
+  "Military Science Fiction",
+  "Space Opera",
+  "Fantasy"
+ ],
+ "seriesCount": 9,
+ "seriesPages": 9,
+ "booksTotal": 55,
+ "booksOwned": 35,
+ "thumbnailAsset": "jay-allan/stacks/allan-crimson.png",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/c67de6cd-1d82-4daa-a26d-0642ae591f9a",
+ "canvasId": "c67de6cd-1d82-4daa-a26d-0642ae591f9a",
+ "series": [
+  {
+   "name": "Crimson Worlds",
+   "firstYear": 2012,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/1f5c9ddd-0fac-454f-a4ff-bfcf9ef56f81",
+   "canvasId": "1f5c9ddd-0fac-454f-a4ff-bfcf9ef56f81",
+   "booksTotal": 14,
+   "booksOwned": 9,
+   "coverStack": {
+    "asset": "asset:stack-allan-crimson.png",
+    "assetCanvasId": "c67de6cd-1d82-4daa-a26d-0642ae591f9a",
+    "file": "jay-allan/stacks/allan-crimson.png"
+   }
+  },
+  {
+   "name": "Jay Allan: Single-Book Series",
+   "firstYear": 2013,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/5d8998e4-1973-4925-a7f1-3cfc146061f0",
+   "canvasId": "5d8998e4-1973-4925-a7f1-3cfc146061f0",
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-allan-single.png",
+    "assetCanvasId": "c67de6cd-1d82-4daa-a26d-0642ae591f9a",
+    "file": "jay-allan/stacks/allan-single.png"
+   }
+  },
+  {
+   "name": "Portal Wars",
+   "firstYear": 2013,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/b1ab66ac-34ee-49f8-b25e-8919e7cb67e0",
+   "canvasId": "b1ab66ac-34ee-49f8-b25e-8919e7cb67e0",
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-allan-portal.png",
+    "assetCanvasId": "c67de6cd-1d82-4daa-a26d-0642ae591f9a",
+    "file": "jay-allan/stacks/allan-portal.png"
+   }
+  },
+  {
+   "name": "Crimson Worlds Refugees",
+   "firstYear": 2015,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/3f82a7c2-e7df-42f6-a84e-9c22e98222ab",
+   "canvasId": "3f82a7c2-e7df-42f6-a84e-9c22e98222ab",
+   "booksTotal": 6,
+   "booksOwned": 6,
+   "coverStack": {
+    "asset": "asset:stack-allan-refugees.png",
+    "assetCanvasId": "c67de6cd-1d82-4daa-a26d-0642ae591f9a",
+    "file": "jay-allan/stacks/allan-refugees.png"
+   }
+  },
+  {
+   "name": "Crimson Worlds Successors",
+   "firstYear": 2015,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/0cb51acb-c3b3-4735-ba06-c1a22ed85a33",
+   "canvasId": "0cb51acb-c3b3-4735-ba06-c1a22ed85a33",
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-allan-successors.png",
+    "assetCanvasId": "c67de6cd-1d82-4daa-a26d-0642ae591f9a",
+    "file": "jay-allan/stacks/allan-successors.png"
+   }
+  },
+  {
+   "name": "Far Stars",
+   "firstYear": 2015,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/0fe3f121-53c6-4b28-9573-d5274a5a7384",
+   "canvasId": "0fe3f121-53c6-4b28-9573-d5274a5a7384",
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-allan-farstars.png",
+    "assetCanvasId": "c67de6cd-1d82-4daa-a26d-0642ae591f9a",
+    "file": "jay-allan/stacks/allan-farstars.png"
+   }
+  },
+  {
+   "name": "Blood on the Stars",
+   "firstYear": 2016,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/a799ce71-9ba0-4aa2-ae62-e5b93ae679cc",
+   "canvasId": "a799ce71-9ba0-4aa2-ae62-e5b93ae679cc",
+   "booksTotal": 18,
+   "booksOwned": 18,
+   "coverStack": {
+    "asset": "asset:stack-allan-blood.png",
+    "assetCanvasId": "c67de6cd-1d82-4daa-a26d-0642ae591f9a",
+    "file": "jay-allan/stacks/allan-blood.png"
+   }
+  },
+  {
+   "name": "Flames of Rebellion",
+   "firstYear": 2017,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/5bc23e1d-89c7-4747-95de-997df8f70f41",
+   "canvasId": "5bc23e1d-89c7-4747-95de-997df8f70f41",
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": "asset:stack-allan-flames.png",
+    "assetCanvasId": "c67de6cd-1d82-4daa-a26d-0642ae591f9a",
+    "file": "jay-allan/stacks/allan-flames.png"
+   }
+  },
+  {
+   "name": "Andromeda Chronicles",
+   "firstYear": 2019,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/d23396e9-e8a0-4c5c-81e0-9b26a3e232e7",
+   "canvasId": "d23396e9-e8a0-4c5c-81e0-9b26a3e232e7",
+   "booksTotal": 2,
+   "booksOwned": 2,
+   "coverStack": {
+    "asset": "asset:stack-allan-andromeda.png",
+    "assetCanvasId": "c67de6cd-1d82-4daa-a26d-0642ae591f9a",
+    "file": "jay-allan/stacks/allan-andromeda.png"
+   }
+  }
+ ]
+}

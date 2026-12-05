@@ -1,0 +1,91 @@
+{
+ "series": "T-Space: Alpha Centauri",
+ "author": "Alastair Mayer",
+ "authorSlug": "alastair-mayer",
+ "genre": "Science Fiction",
+ "description": "The first human expedition to Alpha Centauri finds an Earth-like world, and the crew of one ship is left stranded there.",
+ "firstYear": 2016,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Alpha Centauri: First Landing",
+   "year": 2016,
+   "firstEditionDate": "2016",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "Franklin Drake's expedition to Alpha Centauri loses a ship before it even arrives, and more problems wait at the destination.",
+   "group": "Alpha Centauri Trilogy",
+   "coverFile": "alastair-mayer/covers/t-space-alpha-centauri/01-alpha-centauri-first-landing.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "2",
+   "title": "Alpha Centauri: Sawyer's World",
+   "year": 2017,
+   "firstEditionDate": "2017",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "The crew of the USS Poul Anderson lands on an Earth-like planet and is stranded there, waiting for a rescue that may take years.",
+   "group": "Alpha Centauri Trilogy",
+   "coverFile": "alastair-mayer/covers/t-space-alpha-centauri/02-alpha-centauri-sawyer-s-world.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "3",
+   "title": "Alpha Centauri: The Return",
+   "year": 2017,
+   "firstEditionDate": "2017",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "Commodore Drake heads back to Alpha Centauri to rescue the crew he had to leave behind, and nothing goes as planned.",
+   "group": "Alpha Centauri Trilogy",
+   "coverFile": "alastair-mayer/covers/t-space-alpha-centauri/03-alpha-centauri-the-return.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "",
+   "title": "Shakeup",
+   "year": 2023,
+   "firstEditionDate": "2023",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "A short T-Space adventure.",
+   "group": "T-Space short adventures",
+   "coverFile": "alastair-mayer/covers/t-space-alpha-centauri/04-shakeup.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "",
+   "title": "Roadside Assistance",
+   "year": 2024,
+   "firstEditionDate": "2024",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "A short T-Space adventure in which a simple problem in space turns out to be very hard to fix.",
+   "group": "T-Space short adventures",
+   "coverFile": "alastair-mayer/covers/t-space-alpha-centauri/05-roadside-assistance.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?55404",
+  "https://www.goodreads.com/series/362484-t-space-alpha-centauri",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

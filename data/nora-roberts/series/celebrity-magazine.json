@@ -1,0 +1,50 @@
+{
+ "series": "Celebrity Magazine",
+ "author": "Nora Roberts",
+ "authorSlug": "nora-roberts",
+ "coAuthorSlugs": [],
+ "genre": "Romance",
+ "description": "Two women working for Celebrity magazine fall in love on assignment.",
+ "firstYear": 1986,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Second Nature",
+   "year": "1986",
+   "publisher": "Silhouette Special Edition (first publisher)",
+   "firstEditionDate": "1986",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A magazine reporter tracks down a famously private horror novelist for an interview.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/celebrity-magazine/01-second-nature.jpg"
+  },
+  {
+   "n": "2",
+   "title": "One Summer",
+   "year": "1986",
+   "publisher": "Silhouette Special Edition (first publisher)",
+   "firstEditionDate": "1986",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Two rival photographers spend a summer traveling across America on a joint assignment.",
+   "group": null,
+   "coverFile": "nora-roberts/covers/celebrity-magazine/02-one-summer.jpg"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nora_Roberts_bibliography",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/ffd2d436-7bbd-49db-a563-f293f01e0948"
+ ],
+ "slug": "celebrity-magazine"
+}

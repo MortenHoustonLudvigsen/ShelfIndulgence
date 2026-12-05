@@ -1,0 +1,78 @@
+# Shelf Indulgence
+
+This is Morten's personal book library as a static website: authors, every series they wrote, every book with its first-edition cover, what he owns, and real maps where they exist. GitHub Pages serves it from `docs/`.
+
+- `index.html` groups authors by primary genre and sorts them by surname. Each author has a strip of series ordered by first publication year.
+- `authors/<author>.html` lists all of that author's series.
+- `series/<author>/<series>.html` shows the books, covers, OWNED badges, summaries, maps, a "which ones I own" table and sources.
+
+The site is plain HTML and CSS: relative links that open in the same tab, with no JavaScript, iframes or trackers. Pages carry `noindex` and `robots.txt` disallows crawlers.
+
+## Layout
+
+| Path | What |
+|---|---|
+| `docs/` | **Generated site only**, served by GitHub Pages (`main` / `/docs`). Has an empty `.nojekyll`. Don't edit it by hand. |
+| `data/<author>/author.json` | Author: name, sort key, primary genre, description, standalones, series slugs in first-year order. |
+| `data/<author>/series/<series>.json` | Series: books, ownership, summaries, maps, sources. |
+| `data/<author>/covers/`, `maps/`, `stacks/` | Source images: covers normalised to at most 600 px wide, maps at full resolution, stacked-cover PNGs. |
+| `data/rows/*.json` | Main-page rows from the earlier canvas version, used as a fallback for author fields. |
+| `data/owned-by-series.json` | Ownership derived from the Kindle library (series → owned titles). The raw purchase export is deliberately left out. |
+| `tools/` | Site generator, stylesheet, link checker, screenshot script, `make_cover.py` (typographic stand-in covers) and helpers. |
+| `rules/RULES.md` | All library rules. Read them before changing data. |
+| `prompts/` | Worker brief (`BRIEF.md`) and the draft weekly-update prompt. |
+
+## Rebuild
+
+Needs Python 3.9+ and Pillow (`pip install pillow`).
+
+```
+python3 tools/build_site.py --data data --out docs --clean --date "5 December 2026"
+python3 tools/check_links.py docs
+```
+
+- `--data` is the data root (folders of `author.json` plus `series/`).
+- `--out` is the output folder.
+- `--clean` wipes the output first.
+- `--date` sets the "last updated" date in the footer (default: today).
+
+The build turns covers into 320 px WebP, makes map previews plus a full-resolution copy, and composes a cover stack for any series that lacks one. It prints a warning for every missing cover or map.
+
+`check_links.py` confirms that every internal `href`/`src` resolves and that there are no frames, scripts, `target` attributes, `on*` handlers or canvas links.
+
+`tools/shots.sh` takes headless-Chrome screenshots of a few pages. Edit the paths at its top first.
+
+## Data format
+
+`author.json`:
+```json
+{"name": "Anne McCaffrey", "authorSort": "McCaffrey, Anne", "primaryGenre": "Science Fiction",
+ "description": "…", "standalones": ["…"], "series": ["dragonriders-of-pern", "…"]}
+```
+
+`series/<slug>.json` (extra keys are allowed and ignored or used where present: `pageTitle`, `summary`, `years`, `notes`, `extras`, `ownershipNote`, `coverStack`):
+```json
+{"series": "Dragonriders of Pern", "author": "Anne McCaffrey", "authorSlug": "anne-mccaffrey",
+ "genre": "Science Fantasy", "description": "…", "firstYear": 1968,
+ "maps": [{"title": "Map of Pern", "file": "anne-mccaffrey/maps/pern-combined-hd.jpg", "credit": "…", "caption": "…"}],
+ "books": [{"n": "1", "title": "Dragonflight", "year": 1968, "publisher": "Ballantine", "coauthor": null,
+            "coverArtist": "John Schoenherr", "owned": true, "ownedNote": null, "summary": "…",
+            "coverFile": "anne-mccaffrey/covers/dragonriders-of-pern/01-dragonflight.jpg"}],
+ "sources": ["ISFDB https://www.isfdb.org/…"]}
+```
+Image paths are relative to `data/`. Absolute paths also work.
+
+The optional per-book fields are:
+- `amazonUrl`: shown as a plain "Amazon" link;
+- `coverGenerated`: the cover is a typographic stand-in from `tools/make_cover.py`, and gets a subtle tooltip;
+- `summaryWritten` plus `summarySource`: the blurb was written for the library from the listed sources, and gets a subtle tooltip.
+
+## Publish
+
+1. Commit everything (`data/`, `tools/`, `docs/`, `rules/`, `prompts/`, this README) and push to `main`.
+2. In the repo settings, under **Pages**, set Source to *Deploy from a branch*, Branch `main`, folder `/docs`.
+3. The site appears at `https://mortenhoustonludvigsen.github.io/ShelfIndulgence/`.
+
+All links are relative, so the site works under that sub-path and on a custom domain alike.
+
+Note that `noindex` keeps search engines away, but the site is still public to anyone with the URL. Serving Pages from a private repository needs a paid GitHub plan, and even then the site itself stays public.

@@ -1,0 +1,46 @@
+{
+ "series": "Exodus",
+ "author": "Peter F. Hamilton",
+ "authorSlug": "peter-f-hamilton",
+ "genre": "Space Opera",
+ "description": "Novels set in the universe of the video game Exodus, about descendants of humans who fled a dying Earth.",
+ "firstYear": 2024,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Archimedes Engine",
+   "year": 2024,
+   "firstEditionDate": "September 2024",
+   "publisher": "Random House Worlds hardcover",
+   "coauthor": null,
+   "coverArtist": "Paul Lycett",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Thousands of years after humanity's exodus, a group of survivors in a distant star cluster uncovers a dangerous secret about the godlike Celestials.",
+   "group": null,
+   "coverFile": "peter-f-hamilton/covers/exodus/01-the-archimedes-engine.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "2",
+   "title": "The Helium Sea",
+   "year": 2026,
+   "firstEditionDate": "June 2026",
+   "publisher": "Random House Worlds hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The second Exodus novel, continuing the story in the game's universe.",
+   "group": null,
+   "coverFile": "peter-f-hamilton/covers/exodus/02-the-helium-sea.jpg",
+   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?74180",
+  "https://www.goodreads.com/series/402677-exodus",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

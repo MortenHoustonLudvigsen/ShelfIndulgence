@@ -1,0 +1,60 @@
+{
+ "series": "Women of Genesis",
+ "author": "Orson Scott Card",
+ "authorSlug": "orson-scott-card",
+ "genre": "Historical Fiction",
+ "description": "Novels retelling the Book of Genesis from the point of view of its matriarchs.",
+ "firstYear": 2000,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Sarah",
+   "year": 2000,
+   "firstEditionDate": "September 2000",
+   "publisher": "Shadow Mountain hardcover",
+   "coauthor": null,
+   "coverArtist": "Frederic, Lord Leighton",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The story of Sarai, the princess who becomes Abraham's wife, and her long wait for a child.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/women-of-genesis/01-sarah.jpg",
+   "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "2",
+   "title": "Rebekah",
+   "year": 2001,
+   "firstEditionDate": "December 2001",
+   "publisher": "Shadow Mountain hardcover",
+   "coauthor": null,
+   "coverArtist": "Frederic, Lord Leighton",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Rebekah, a strong-willed young woman, marries Isaac and becomes the mother of the rival twins Jacob and Esau.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/women-of-genesis/02-rebekah.jpg",
+   "coverSource": "early-edition scan (Amazon image of an early ISFDB ISBN)"
+  },
+  {
+   "n": "3",
+   "title": "Rachel & Leah",
+   "year": 2004,
+   "firstEditionDate": "July 2004",
+   "publisher": "Shadow Mountain hardcover",
+   "coauthor": null,
+   "coverArtist": "Frederic, Lord Leighton",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The sisters Rachel and Leah both marry Jacob, and their rivalry shapes a family.",
+   "group": null,
+   "coverFile": "orson-scott-card/covers/women-of-genesis/03-rachel-leah.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?30305",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

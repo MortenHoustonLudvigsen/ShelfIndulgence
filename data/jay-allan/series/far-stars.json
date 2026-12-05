@@ -1,0 +1,95 @@
+{
+ "series": "Far Stars",
+ "author": "Jay Allan",
+ "authorSlug": "jay-allan",
+ "coAuthorSlugs": [],
+ "genre": "Space Opera",
+ "description": "Smuggler and mercenary Arkarin Blackhawk and the crew of the Wolf's Claw are drawn into the fight to unite the Far Stars. Includes the Far Stars Legends novel Blackhawk.",
+ "firstYear": 2015,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Shadow of Empire",
+   "year": "2015",
+   "publisher": "Harper Voyager trade paperback",
+   "firstEditionDate": "November 2015",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Marc Simonetti",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Smuggler and mercenary Arkarin Blackhawk and the crew of the Wolf's Claw live on the fringes of the Far Stars, until a job draws them into politics.",
+   "group": "Far Stars",
+   "coverFile": "jay-allan/covers/far-stars/01-shadow-of-empire.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Enemy in the Dark",
+   "year": "2015",
+   "publisher": "Harper Voyager trade paperback",
+   "firstEditionDate": "December 2015",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Marc Simonetti",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Blackhawk and his crew are drawn, unwillingly, into a campaign to unite the Far Stars against the Empire.",
+   "group": "Far Stars",
+   "coverFile": "jay-allan/covers/far-stars/02-enemy-in-the-dark.jpg"
+  },
+  {
+   "n": "3",
+   "title": "Funeral Games",
+   "year": "2016",
+   "publisher": "Harper Voyager trade paperback",
+   "firstEditionDate": "January 2016",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Marc Simonetti",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The struggle to unite the Far Stars Confederation comes to a head.",
+   "group": "Far Stars",
+   "coverFile": "jay-allan/covers/far-stars/03-funeral-games.jpg"
+  },
+  {
+   "n": "4",
+   "title": "The Emperor's Fist",
+   "year": "2019",
+   "publisher": "Harper Voyager trade paperback",
+   "firstEditionDate": "August 2019",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": "Dave Seeley",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Blackhawk faces new threats after the Far Stars Confederation is formed.",
+   "group": "Far Stars",
+   "coverFile": "jay-allan/covers/far-stars/04-the-emperor-s-fist.jpg"
+  },
+  {
+   "n": "1",
+   "title": "Blackhawk",
+   "year": "2016",
+   "publisher": "System 7 Publishing trade paperback",
+   "firstEditionDate": "April 2016",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A Far Stars Legends story about Arkarin Blackhawk's past.",
+   "group": "Far Stars Legends",
+   "coverFile": "jay-allan/covers/far-stars/05-blackhawk.jpg"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?80639",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/0fe3f121-53c6-4b28-9573-d5274a5a7384"
+ ],
+ "slug": "far-stars"
+}
