@@ -271,3 +271,5 @@ Decision of 5 December 2026: when a link creates a new GitHub issue (Remove, Res
 
 - **5 December 2026.** The Collegium (Jenny Schwartz) deleted permanently from the Archive via issue #19 (added to `permanent` exclusions; the weekly check must never re-add it).
 - **5 December 2026.** Jardin Bay (Jenny Schwartz) deleted permanently from the Archive via issue #10 (added to `permanent` exclusions; the weekly check must never re-add it).
+
+- **5 December 2026.** Author added via issue #8: Douglas Adams (primary genre Science Fiction, Science Fiction tab). Two series, 7 books: The Hitchhiker's Guide to the Galaxy (5) and Dirk Gently (2). Eoin Colfer's *And Another Thing...* (not written by Adams) and standalones/nonfiction are left out; none owned in the Kindle library. Pick removed from `recommendations.json`.

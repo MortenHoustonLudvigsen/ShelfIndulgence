@@ -265,21 +265,6 @@
    "coverGenerated": false
   },
   {
-   "author": "Douglas Adams",
-   "series": "The Hitchhiker's Guide to the Galaxy",
-   "book": "The Hitchhiker's Guide to the Galaxy",
-   "year": 1979,
-   "genre": "Comic Fantasy",
-   "desc": "Arthur Dent survives the destruction of Earth by the skin of his towel and hitches a ride across the galaxy. The comic SF classic that began as a BBC radio series, five novels long.",
-   "because": "Terry Pratchett's Discworld and Scalzi's humour: absurd, quotable and joyfully silly.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy_(novel)"
-   ],
-   "amazonUrl": "https://www.amazon.com/s?k=The+Hitchhiker%27s+Guide+to+the+Galaxy+Douglas+Adams&i=digital-text",
-   "coverFile": "recommendations/covers/the-hitchhiker-s-guide-to-the-galaxy.jpg",
-   "coverGenerated": false
-  },
-  {
    "author": "Ben Aaronovitch",
    "series": "Rivers of London",
    "book": "Midnight Riot",
