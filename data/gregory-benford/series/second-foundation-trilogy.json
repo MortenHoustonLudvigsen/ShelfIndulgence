@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "Hari Seldon becomes First Minister of the Empire and must defend his theory, while simulations of historical figures come to life in the computer networks.",
    "group": null,
-   "coverFile": "gregory-benford/covers/second-foundation-trilogy/01-foundation-s-fear.jpg"
+   "coverFile": "gregory-benford/covers/second-foundation-trilogy/01-foundation-s-fear.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0613135563",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "During Seldon's trial, robot agents and human factions struggle over the future of psychohistory. By Greg Bear.",
    "group": null,
-   "coverFile": "gregory-benford/covers/second-foundation-trilogy/02-foundation-and-chaos.jpg"
+   "coverFile": "gregory-benford/covers/second-foundation-trilogy/02-foundation-and-chaos.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0061052426",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "The aging Hari Seldon makes a last journey across the galaxy to test his life's work. By David Brin.",
    "group": null,
-   "coverFile": "gregory-benford/covers/second-foundation-trilogy/03-foundation-s-triumph.jpg"
+   "coverFile": "gregory-benford/covers/second-foundation-trilogy/03-foundation-s-triumph.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0061052418",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

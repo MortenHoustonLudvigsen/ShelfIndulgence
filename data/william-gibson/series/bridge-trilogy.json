@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "A bike messenger and an ex-cop in a near-future California become targets after stealing a pair of special glasses.",
    "group": null,
-   "coverFile": "william-gibson/covers/bridge-trilogy/01-virtual-light.jpg"
+   "coverFile": "william-gibson/covers/bridge-trilogy/01-virtual-light.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B008693N8I",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "A data researcher is hired to investigate a rock star who plans to marry a virtual idol in Tokyo.",
    "group": null,
-   "coverFile": "william-gibson/covers/bridge-trilogy/02-idoru.jpg"
+   "coverFile": "william-gibson/covers/bridge-trilogy/02-idoru.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0670857793",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "Former cop Rydell and others converge on the San Francisco Bridge as a sweeping change approaches.",
    "group": null,
-   "coverFile": "william-gibson/covers/bridge-trilogy/03-all-tomorrow-s-parties.jpg"
+   "coverFile": "william-gibson/covers/bridge-trilogy/03-all-tomorrow-s-parties.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1480542296",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

@@ -1,0 +1,71 @@
+{
+ "series": "Out of the Bottle",
+ "author": "Jenny Schwartz",
+ "authorSlug": "jenny-schwartz",
+ "genre": "Romance",
+ "description": "Paranormal romances with angels and djinn.",
+ "firstYear": 2010,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Price of Freedom",
+   "year": "2010",
+   "publisher": "Carina Press",
+   "edition": "Carina Press kindle edition",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "A guardian angel and a djinn are thrown together while protecting a man who might bring peace to the Middle East. It is book 1 of Out of the Bottle, first published in 2010.",
+   "summaryWritten": true,
+   "coverFile": "archive/series/jenny-schwartz/out-of-the-bottle/covers/01-js-bottle-the-price-of-freedom.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/dp/B003NX7BVW"
+  },
+  {
+   "n": "2",
+   "title": "Angel Thief",
+   "year": "2010",
+   "publisher": "Carina Press",
+   "edition": "Carina Press kindle edition",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "Sara, an archivist in the heavenly library, breaks protocol to 'liberate' an ancient text from an Australian drug lord to save a boy's life. She does not know that another of his treasures is a djinni bound to guard it.",
+   "summaryWritten": true,
+   "coverFile": "archive/series/jenny-schwartz/out-of-the-bottle/covers/02-js-bottle-angel-thief.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/dp/B004774YOA"
+  },
+  {
+   "n": "3",
+   "title": "Three Wishes",
+   "year": "2011",
+   "publisher": "Carina Press",
+   "edition": "Carina Press kindle edition",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "Cali, a djinni sworn to twist humans' wishes against them, meets an arms dealer who isn't what she expects. It is book 3 of Out of the Bottle, first published in 2011.",
+   "summaryWritten": true,
+   "coverFile": "archive/series/jenny-schwartz/out-of-the-bottle/covers/03-js-bottle-three-wishes.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/dp/B004T4LQOW"
+  }
+ ],
+ "sources": [
+  "ISFDB (https://www.isfdb.org) for series lists, first editions and cover artists",
+  "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
+  "https://www.goodreads.com/author/list/1330145.Jenny_Schwartz",
+  "Ownership: Kindle library (amazon.com) as of 5 December 2026"
+ ]
+}

@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "Humans raised by the Puppeteers as servants begin to question where they came from. With Edward M. Lerner.",
    "group": null,
-   "coverFile": "larry-niven/covers/fleet-of-worlds/01-fleet-of-worlds.jpg"
+   "coverFile": "larry-niven/covers/fleet-of-worlds/01-fleet-of-worlds.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B007SRWMAY",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "Sigmund Ausfaller, a paranoid agent of Earth, tries to work out what the Puppeteers are really up to. With Edward M. Lerner.",
    "group": null,
-   "coverFile": "larry-niven/covers/fleet-of-worlds/02-juggler-of-worlds.jpg"
+   "coverFile": "larry-niven/covers/fleet-of-worlds/02-juggler-of-worlds.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1250208971",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "A threat from the galactic core faces both the Puppeteers and the human colony of New Terra. With Edward M. Lerner.",
    "group": null,
-   "coverFile": "larry-niven/covers/fleet-of-worlds/03-destroyer-of-worlds.jpg"
+   "coverFile": "larry-niven/covers/fleet-of-worlds/03-destroyer-of-worlds.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/144171734X",
+   "amazonUrlType": "dp"
   },
   {
    "n": "4",
@@ -66,7 +72,9 @@
    "ownedNote": null,
    "summary": "Louis Wu, as a young man, gets pulled into the Puppeteers' schemes. With Edward M. Lerner.",
    "group": null,
-   "coverFile": "larry-niven/covers/fleet-of-worlds/04-betrayer-of-worlds.jpg"
+   "coverFile": "larry-niven/covers/fleet-of-worlds/04-betrayer-of-worlds.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0765396556",
+   "amazonUrlType": "dp"
   },
   {
    "n": "5",
@@ -81,7 +89,9 @@
    "ownedNote": null,
    "summary": "The story of the Fleet of Worlds comes to its end as the Puppeteers face a crisis linked to the Ringworld. With Edward M. Lerner.",
    "group": null,
-   "coverFile": "larry-niven/covers/fleet-of-worlds/05-fate-of-worlds-return-from-the-ringworld.jpg"
+   "coverFile": "larry-niven/covers/fleet-of-worlds/05-fate-of-worlds-return-from-the-ringworld.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0765331004",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

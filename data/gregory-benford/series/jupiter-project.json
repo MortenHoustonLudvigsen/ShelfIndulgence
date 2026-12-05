@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "A teenager on a research station orbiting Jupiter must prove his worth before being sent back to Earth.",
    "group": null,
-   "coverFile": "gregory-benford/covers/jupiter-project/01-jupiter-project.jpg"
+   "coverFile": "gregory-benford/covers/jupiter-project/01-jupiter-project.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0553286315",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "On Jupiter's moon Ganymede, a young colonist joins the hunt for a mysterious alien creature known as the Aleph.",
    "group": null,
-   "coverFile": "gregory-benford/covers/jupiter-project/02-against-infinity.jpg"
+   "coverFile": "gregory-benford/covers/jupiter-project/02-against-infinity.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0450057194",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

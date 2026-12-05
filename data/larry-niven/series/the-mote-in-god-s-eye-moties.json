@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "In the year 3017, a human starship makes first contact with the aliens of the Mote, who are friendly, clever and hiding a terrible secret.",
    "group": null,
-   "coverFile": "larry-niven/covers/the-mote-in-god-s-eye-moties/01-the-mote-in-god-s-eye.jpg"
+   "coverFile": "larry-niven/covers/the-mote-in-god-s-eye-moties/01-the-mote-in-god-s-eye.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B004YDL2CY",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "Twenty-five years later, the blockade around the Mote is failing, and the veterans of first contact must decide what to do about the Moties.",
    "group": null,
-   "coverFile": "larry-niven/covers/the-mote-in-god-s-eye-moties/02-the-gripping-hand.jpg"
+   "coverFile": "larry-niven/covers/the-mote-in-god-s-eye-moties/02-the-gripping-hand.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0671795740",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "A human expedition investigates the Moties who settled on a distant colony world. Written by Jennifer R. Pournelle.",
    "group": null,
-   "coverFile": "larry-niven/covers/the-mote-in-god-s-eye-moties/03-outies.jpg"
+   "coverFile": "larry-niven/covers/the-mote-in-god-s-eye-moties/03-outies.jpg",
+   "amazonUrl": "https://www.amazon.com/s?k=Outies+Larry+Niven&i=digital-text",
+   "amazonUrlType": "search"
   }
  ],
  "sources": [

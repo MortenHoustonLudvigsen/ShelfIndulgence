@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "In the far future, a young man in the last city on Earth longs to know what lies beyond its walls. By Arthur C. Clarke.",
    "group": null,
-   "coverFile": "gregory-benford/covers/against-the-fall-of-night/01-against-the-fall-of-night.jpg"
+   "coverFile": "gregory-benford/covers/against-the-fall-of-night/01-against-the-fall-of-night.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0795300042",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "A sequel to Clarke's novella, in which Alvin and his companions face new dangers from the galaxy. Written with Arthur C. Clarke.",
    "group": null,
-   "coverFile": "gregory-benford/covers/against-the-fall-of-night/02-beyond-the-fall-of-night.jpg"
+   "coverFile": "gregory-benford/covers/against-the-fall-of-night/02-beyond-the-fall-of-night.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0441056121",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

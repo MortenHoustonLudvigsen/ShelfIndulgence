@@ -1,0 +1,110 @@
+{
+ "series": "The Stanislaskis",
+ "author": "Nora Roberts",
+ "authorSlug": "nora-roberts",
+ "coAuthorSlugs": [],
+ "genre": "Romance",
+ "description": "A big, warm Ukrainian-American family and their romances in New York and beyond.",
+ "firstYear": 1990,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Taming Natasha",
+   "year": "1990",
+   "publisher": "Silhouette Special Edition (first publisher)",
+   "firstEditionDate": "1990",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Former ballerina Natasha Stanislaski, now running a toy store in West Virginia, meets a widowed professor.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/the-stanislaskis/01-the-stanislaskis-1-taming-natasha.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Luring a Lady",
+   "year": "1991",
+   "publisher": "Silhouette Special Edition (first publisher)",
+   "firstEditionDate": "1991",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Heiress Sydney Hayward, newly in charge of her family's company, clashes with Mikhail Stanislaski over a run-down building.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/the-stanislaskis/02-the-stanislaskis-2-luring-a-lady.jpg"
+  },
+  {
+   "n": "3",
+   "title": "Falling for Rachel",
+   "year": "1993",
+   "publisher": "Silhouette Special Edition (first publisher)",
+   "firstEditionDate": "1993",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Lawyer Rachel Stanislaski defends a sailor's younger brother and clashes with the sailor himself.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/the-stanislaskis/03-the-stanislaskis-3-falling-for-rachel.jpg"
+  },
+  {
+   "n": "4",
+   "title": "Convincing Alex",
+   "year": "1994",
+   "publisher": "Silhouette Special Edition (first publisher)",
+   "firstEditionDate": "1994",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A soap-opera writer researching a role ends up working with detective Alex Stanislaski.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/the-stanislaskis/04-the-stanislaskis-4-convincing-alex.jpg"
+  },
+  {
+   "n": "5",
+   "title": "Waiting for Nick",
+   "year": "1997",
+   "publisher": "Silhouette Special Edition (first publisher)",
+   "firstEditionDate": "1997",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Freddie Kimball has loved Nick LeBeck since she was a girl and now wants him to see her as a woman.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/the-stanislaskis/05-the-stanislaskis-5-waiting-for-nick.jpg"
+  },
+  {
+   "n": "6",
+   "title": "Considering Kate",
+   "year": "2001",
+   "publisher": "Silhouette Special Edition (first publisher)",
+   "firstEditionDate": "2001",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Ballerina Kate Stanislaski comes home to open a dance school and clashes with her contractor.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/the-stanislaskis/06-the-stanislaskis-6-considering-kate.jpg"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nora_Roberts_bibliography",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/83904ca2-6cd7-4aad-9185-919935533831"
+ ],
+ "slug": "the-stanislaskis"
+}

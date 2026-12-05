@@ -1,24 +1,60 @@
 #!/usr/bin/env python3
 """Check every internal href/src in /workspace/library/site resolves to a file, and that pages use
-no frames, scripts, target= attributes or absolute links back to cursor.com canvases."""
+no frames, scripts, target= attributes or absolute links back to cursor.com canvases.
+
+External http(s) links are allowed. GitHub new-issue URLs (Remove / Restore / Delete permanently)
+must be well-formed: the ShelfIndulgence issues/new form, assigned to MortenHoustonLudvigsen,
+with a labels=remove|restore|delete|add parameter and a title and body.
+"""
 import re, sys
 from pathlib import Path
 from html.parser import HTMLParser
-from urllib.parse import urlparse, unquote
+from urllib.parse import urlparse, unquote, parse_qs
 
 SITE = Path(sys.argv[1] if len(sys.argv) > 1 else "/workspace/library/site")
+ISSUE_PREFIX = "https://github.com/MortenHoustonLudvigsen/ShelfIndulgence/issues/new"
+ALLOWED_LABELS = {"remove", "restore", "delete", "add"}
+ASSIGNEE = "MortenHoustonLudvigsen"
 
 class P(HTMLParser):
     def __init__(self):
         super().__init__(); self.refs = []; self.bad = []; self.ids = set()
+        self._stack = []; self._a_depth = 0
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag in ("iframe", "frame", "frameset", "script"): self.bad.append(f"<{tag}>")
         if "target" in a: self.bad.append(f"target= on <{tag}>")
         if any(k.startswith("on") for k in a): self.bad.append(f"inline handler on <{tag}>")
         if "id" in a: self.ids.add(a["id"])
+        if tag == "a":
+            if self._a_depth: self.bad.append("nested <a>")
+            self._a_depth += 1
+        self._stack.append(tag)
         for k in ("href", "src"):
             if a.get(k): self.refs.append((tag, a[k]))
+    def handle_endtag(self, tag):
+        # pop through to the matching tag if the HTML is tidy enough
+        if tag == "a" and self._a_depth:
+            self._a_depth -= 1
+        if self._stack and self._stack[-1] == tag:
+            self._stack.pop()
+
+def check_issue_url(rel, ref, errors):
+    u = urlparse(ref)
+    if u.scheme + "://" + u.netloc + u.path != ISSUE_PREFIX:
+        errors.append(f"{rel}: unexpected GitHub issue URL {ref.split('?')[0]}")
+        return
+    qs = parse_qs(u.query, keep_blank_values=True)
+    assignees = qs.get("assignees") or []
+    if assignees != [ASSIGNEE]:
+        errors.append(f"{rel}: issue link must have assignees={ASSIGNEE}")
+    labels = qs.get("labels") or []
+    if not labels or labels[0] not in ALLOWED_LABELS:
+        errors.append(f"{rel}: issue link must have labels=remove|restore|delete|add")
+    if not (qs.get("title") and qs.get("title")[0].strip()):
+        errors.append(f"{rel}: issue link is missing a title")
+    if not (qs.get("body") and qs.get("body")[0].strip()):
+        errors.append(f"{rel}: issue link is missing a body")
 
 errors, pages, checked, external = [], 0, 0, set()
 parsed = {}
@@ -32,6 +68,8 @@ for f, p in parsed.items():
         if u.scheme in ("http", "https", "mailto"):
             external.add(ref)
             if "cursor.com/canvas" in ref: errors.append(f"{rel}: links to a canvas {ref}")
+            if u.netloc == "github.com" and u.path.rstrip("/").endswith("/issues/new"):
+                check_issue_url(rel, ref, errors)
             continue
         checked += 1
         path, frag = unquote(u.path), u.fragment
@@ -42,8 +80,9 @@ for f, p in parsed.items():
             if frag not in parsed.get(target, parsed.get(Path(target), P())).ids and frag not in P().ids:
                 tp = parsed.get(target)
                 if tp is None or frag not in tp.ids: errors.append(f"{rel}: missing anchor #{frag} in {ref}")
-# tab bar: identical on index.html and every genre-*.html, with exactly one aria-current tab on each page
-tab_pages = [f for f in sorted(SITE.glob("*.html")) if f.name == "index.html" or f.name.startswith("genre-")]
+# tab bar: identical on index.html, archive.html and every genre-*.html, with exactly one aria-current tab on each page
+tab_pages = [f for f in sorted(SITE.glob("*.html"))
+             if f.name in ("index.html", "archive.html") or f.name.startswith("genre-")]
 bars = {}
 for f in tab_pages:
     m = re.search(r'<nav class="tabs".*?</nav>', f.read_text(), re.S)
@@ -53,6 +92,7 @@ for f in tab_pages:
     bars[f.name] = re.sub(r' aria-current="page"', "", bar)
 if len(set(bars.values())) > 1: errors.append("tab bars differ between pages")
 if tab_pages and (SITE / "index.html") not in tab_pages: errors.append("index.html (Recommendations) is missing")
+if tab_pages and (SITE / "archive.html") not in tab_pages: errors.append("archive.html (Archive) is missing")
 # orphans: html pages not linked from anywhere
 linked = set()
 for f, p in parsed.items():

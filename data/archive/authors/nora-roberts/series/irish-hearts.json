@@ -1,0 +1,65 @@
+{
+ "series": "Irish Hearts",
+ "author": "Nora Roberts",
+ "authorSlug": "nora-roberts",
+ "coAuthorSlugs": [],
+ "genre": "Romance",
+ "description": "Irish heroines find love on American horse farms.",
+ "firstYear": 1981,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Irish Thoroughbred",
+   "year": "1981",
+   "publisher": "Silhouette Romance (first publisher)",
+   "firstEditionDate": "1981",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Adelia Cunnane leaves Ireland to join her uncle on a Maryland horse farm, where she clashes with its proud owner.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/irish-hearts/01-irish-hearts-1-irish-thoroughbred.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Irish Rose",
+   "year": "1988",
+   "publisher": "Silhouette Intimate Moments (first publisher)",
+   "firstEditionDate": "1988",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Erin McKinnon takes a job on a Virginia horse farm and agrees to a marriage of convenience with its owner, Burke Logan.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/irish-hearts/02-irish-hearts-2-irish-rose.jpg"
+  },
+  {
+   "n": "3",
+   "title": "Irish Rebel",
+   "year": "2000",
+   "publisher": "Silhouette Special Edition (first publisher)",
+   "firstEditionDate": "2000",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Irish horse trainer Brian Donnelly falls for Keeley Grant, the daughter of a wealthy horse-breeding family.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/irish-hearts/03-irish-hearts-3-irish-rebel.jpg"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nora_Roberts_bibliography",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/8149cda3-015d-4f51-a075-242ed4d1f1bd"
+ ],
+ "slug": "irish-hearts"
+}

@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "Burned-out hacker Case is hired for one last job, a break-in that leads him across the world and into cyberspace.",
    "group": null,
-   "coverFile": "william-gibson/covers/sprawl-trilogy/01-neuromancer.jpg"
+   "coverFile": "william-gibson/covers/sprawl-trilogy/01-neuromancer.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0143111604",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "A new hacker, a mercenary and an art dealer are pulled into a conflict involving a mysterious corporate defector.",
    "group": null,
-   "coverFile": "william-gibson/covers/sprawl-trilogy/02-count-zero.jpg"
+   "coverFile": "william-gibson/covers/sprawl-trilogy/02-count-zero.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1473217407",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "The Sprawl trilogy closes as a young girl, a movie star and a hacker are tied together in a dangerous plot.",
    "group": null,
-   "coverFile": "william-gibson/covers/sprawl-trilogy/03-mona-lisa-overdrive.jpg"
+   "coverFile": "william-gibson/covers/sprawl-trilogy/03-mona-lisa-overdrive.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/345303886X",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

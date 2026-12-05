@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "A submarine crew is shrunk to microscopic size and injected into the bloodstream of a dying scientist to destroy a blood clot in his brain. Based on the 1966 film script.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/fantastic-voyage/01-fantastic-voyage.jpg"
+   "coverFile": "isaac-asimov/covers/fantastic-voyage/01-fantastic-voyage.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B000NRZ73A",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "An American scientist is taken to the Soviet Union and miniaturized for a journey into the brain of a comatose colleague, in Asimov's own new take on the idea.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/fantastic-voyage/02-fantastic-voyage-ii-destination-brain.jpg"
+   "coverFile": "isaac-asimov/covers/fantastic-voyage/02-fantastic-voyage-ii-destination-brain.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0385239262",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

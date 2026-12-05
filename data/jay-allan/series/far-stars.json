@@ -23,7 +23,9 @@
    "group": "Far Stars",
    "coverFile": "jay-allan/covers/far-stars/01-shadow-of-empire.jpg",
    "summaryOriginal": "Smuggler and mercenary Arkarin Blackhawk and the crew of the Wolf's Claw live on the fringes of the Far Stars, until a job draws them into politics.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/0062388908",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -40,7 +42,9 @@
    "group": "Far Stars",
    "coverFile": "jay-allan/covers/far-stars/02-enemy-in-the-dark.jpg",
    "summaryOriginal": "Blackhawk and his crew are drawn, unwillingly, into a campaign to unite the Far Stars against the Empire.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/0062388924",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -57,7 +61,9 @@
    "group": "Far Stars",
    "coverFile": "jay-allan/covers/far-stars/03-funeral-games.jpg",
    "summaryOriginal": "The struggle to unite the Far Stars Confederation comes to a head.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/0062388932",
+   "amazonUrlType": "dp"
   },
   {
    "n": "4",
@@ -74,7 +80,9 @@
    "group": "Far Stars",
    "coverFile": "jay-allan/covers/far-stars/04-the-emperor-s-fist.jpg",
    "summaryOriginal": "Blackhawk faces new threats after the Far Stars Confederation is formed.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/1982661860",
+   "amazonUrlType": "dp"
   },
   {
    "n": "1",
@@ -91,7 +99,9 @@
    "group": "Far Stars Legends",
    "coverFile": "jay-allan/covers/far-stars/05-blackhawk.jpg",
    "summaryOriginal": "A Far Stars Legends story about Arkarin Blackhawk's past.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/0692701753",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

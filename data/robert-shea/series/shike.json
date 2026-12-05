@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "In medieval Japan, a warrior monk of the secret Zinja order and a noblewoman are caught up in the wars of rival clans.",
    "group": null,
-   "coverFile": "robert-shea/covers/shike/01-shike-time-of-the-dragons.jpg"
+   "coverFile": "robert-shea/covers/shike/01-shike-time-of-the-dragons.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0515048747",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "The warrior monk Jebu faces the Mongol invasion of Japan.",
    "group": null,
-   "coverFile": "robert-shea/covers/shike/02-shike-last-of-the-zinja.jpg"
+   "coverFile": "robert-shea/covers/shike/02-shike-last-of-the-zinja.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0515059447",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

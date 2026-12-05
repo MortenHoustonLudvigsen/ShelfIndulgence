@@ -23,7 +23,9 @@
    "group": null,
    "coverFile": "jay-allan/covers/crimson-worlds-refugees/01-into-the-darkness.jpg",
    "summaryOriginal": "A fleet carrying refugees from the Crimson Worlds wars flees into unknown space, facing danger at every jump.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/0692354824",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -40,7 +42,9 @@
    "group": null,
    "coverFile": "jay-allan/covers/crimson-worlds-refugees/02-shadows-of-the-gods.jpg",
    "summaryOriginal": "The refugee fleet finds traces of an ancient, powerful civilization.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/0692548726",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -57,7 +61,9 @@
    "group": null,
    "coverFile": "jay-allan/covers/crimson-worlds-refugees/03-revenge-of-the-ancients.jpg",
    "summaryOriginal": "The fleet's discoveries draw the attention of something old and deadly.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/1531889530",
+   "amazonUrlType": "dp"
   },
   {
    "n": "4",
@@ -74,7 +80,9 @@
    "group": null,
    "coverFile": "jay-allan/covers/crimson-worlds-refugees/04-winds-of-vengeance.jpg",
    "summaryOriginal": "The refugees face a new enemy while trying to find a home.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/0692775536",
+   "amazonUrlType": "dp"
   },
   {
    "n": "5",
@@ -91,7 +99,9 @@
    "group": null,
    "coverFile": "jay-allan/covers/crimson-worlds-refugees/05-storm-of-vengeance.jpg",
    "summaryOriginal": "The war against the fleet's enemies grows as the refugees make a stand.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/1946451088",
+   "amazonUrlType": "dp"
   },
   {
    "n": "6",
@@ -109,7 +119,9 @@
    "coverFile": "jay-allan/covers/crimson-worlds-refugees/06-crusade-of-vengeance.jpg",
    "coverGenerated": true,
    "summaryOriginal": "The refugee fleet's long journey reaches a new crisis.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B08W5H7N4Q",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

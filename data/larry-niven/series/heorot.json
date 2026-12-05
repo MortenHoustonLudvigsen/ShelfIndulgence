@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "Colonists on the planet Avalon think they have found paradise, until a predator appears that they cannot understand. With Jerry Pournelle and Steven Barnes.",
    "group": null,
-   "coverFile": "larry-niven/covers/heorot/01-the-legacy-of-heorot.jpg"
+   "coverFile": "larry-niven/covers/heorot/01-the-legacy-of-heorot.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B000GRA4KI",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "The colonists' children have grown up on Avalon and want to explore the mainland, where new dangers wait. With Jerry Pournelle and Steven Barnes.",
    "group": null,
-   "coverFile": "larry-niven/covers/heorot/02-beowulf-s-children.jpg"
+   "coverFile": "larry-niven/covers/heorot/02-beowulf-s-children.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0812524969",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "A new generation on Avalon faces a crisis when the long-awaited second colony ship arrives. With Jerry Pournelle and Steven Barnes.",
    "group": null,
-   "coverFile": "larry-niven/covers/heorot/03-starborn-godsons.jpg"
+   "coverFile": "larry-niven/covers/heorot/03-starborn-godsons.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1982124482",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "During China's Cultural Revolution, a secret military project sends signals into space, and decades later scientists face the consequences.",
    "group": null,
-   "coverFile": "cixin-liu/covers/remembrance-of-earth-s-past-the-three-body-problem/01-the-three-body-problem.jpg"
+   "coverFile": "cixin-liu/covers/remembrance-of-earth-s-past-the-three-body-problem/01-the-three-body-problem.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0765382032",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "Earth has centuries before an alien fleet arrives, and four people are given the power to plan humanity's defense.",
    "group": null,
-   "coverFile": "cixin-liu/covers/remembrance-of-earth-s-past-the-three-body-problem/02-the-dark-forest.jpg"
+   "coverFile": "cixin-liu/covers/remembrance-of-earth-s-past-the-three-body-problem/02-the-dark-forest.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0765386690",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "Aerospace engineer Cheng Xin goes into hibernation early in the crisis and wakes in a changed future, where her choices will affect all of humanity.",
    "group": null,
-   "coverFile": "cixin-liu/covers/remembrance-of-earth-s-past-the-three-body-problem/03-death-s-end.jpg"
+   "coverFile": "cixin-liu/covers/remembrance-of-earth-s-past-the-three-body-problem/03-death-s-end.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0765386631",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

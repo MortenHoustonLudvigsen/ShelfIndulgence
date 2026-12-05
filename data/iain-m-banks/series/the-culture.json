@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "Horza, a shape-changer fighting against the Culture, is sent to find a Culture Mind hiding on a forbidden planet.",
    "group": null,
-   "coverFile": "iain-m-banks/covers/the-culture/01-consider-phlebas.jpg"
+   "coverFile": "iain-m-banks/covers/the-culture/01-consider-phlebas.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1611136768",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "A Culture game player travels to a distant empire whose whole society is ruled by an elaborate game.",
    "group": null,
-   "coverFile": "iain-m-banks/covers/the-culture/02-the-player-of-games.jpg"
+   "coverFile": "iain-m-banks/covers/the-culture/02-the-player-of-games.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B00LPX04WK",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "Stories and a novella, including one in which a Culture ship visits Earth in 1977.",
    "group": null,
-   "coverFile": "iain-m-banks/covers/the-culture/03-the-state-of-the-art.jpg"
+   "coverFile": "iain-m-banks/covers/the-culture/03-the-state-of-the-art.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0316565644",
+   "amazonUrlType": "dp"
   },
   {
    "n": "4",
@@ -66,7 +72,9 @@
    "ownedNote": null,
    "summary": "A mercenary works for the Culture's secret agency, and his past slowly becomes clear in a two-strand story.",
    "group": null,
-   "coverFile": "iain-m-banks/covers/the-culture/04-use-of-weapons.jpg"
+   "coverFile": "iain-m-banks/covers/the-culture/04-use-of-weapons.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/185723135X",
+   "amazonUrlType": "dp"
   },
   {
    "n": "5",
@@ -81,7 +89,9 @@
    "ownedNote": null,
    "summary": "A mysterious object appears that even the Culture's Minds cannot understand, and its arrival sets off a dangerous plot.",
    "group": null,
-   "coverFile": "iain-m-banks/covers/the-culture/05-excession.jpg"
+   "coverFile": "iain-m-banks/covers/the-culture/05-excession.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0356521672",
+   "amazonUrlType": "dp"
   },
   {
    "n": "6",
@@ -96,7 +106,9 @@
    "ownedNote": null,
    "summary": "On a planet at a medieval level, a doctor and a bodyguard each carry secrets in two linked stories.",
    "group": null,
-   "coverFile": "iain-m-banks/covers/the-culture/06-inversions.jpg"
+   "coverFile": "iain-m-banks/covers/the-culture/06-inversions.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0356521680",
+   "amazonUrlType": "dp"
   },
   {
    "n": "7",
@@ -111,7 +123,9 @@
    "ownedNote": null,
    "summary": "An alien sent to a Culture orbital in the wake of a war has a hidden mission.",
    "group": null,
-   "coverFile": "iain-m-banks/covers/the-culture/07-look-to-windward.jpg"
+   "coverFile": "iain-m-banks/covers/the-culture/07-look-to-windward.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0743421914",
+   "amazonUrlType": "dp"
   },
   {
    "n": "8",
@@ -126,7 +140,9 @@
    "ownedNote": null,
    "summary": "A prince exiled to the Culture returns home to his strange world when his father is killed.",
    "group": null,
-   "coverFile": "iain-m-banks/covers/the-culture/08-matter.jpg"
+   "coverFile": "iain-m-banks/covers/the-culture/08-matter.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1841494178",
+   "amazonUrlType": "dp"
   },
   {
    "n": "9",
@@ -141,7 +157,9 @@
    "ownedNote": null,
    "summary": "A young woman seeks revenge, while a war over virtual afterlives spills into reality.",
    "group": null,
-   "coverFile": "iain-m-banks/covers/the-culture/09-surface-detail.jpg"
+   "coverFile": "iain-m-banks/covers/the-culture/09-surface-detail.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1609416228",
+   "amazonUrlType": "dp"
   },
   {
    "n": "10",
@@ -156,7 +174,9 @@
    "ownedNote": null,
    "summary": "As an ancient civilization prepares to leave the galaxy, a secret threatens the plan.",
    "group": null,
-   "coverFile": "iain-m-banks/covers/the-culture/10-the-hydrogen-sonata.jpg"
+   "coverFile": "iain-m-banks/covers/the-culture/10-the-hydrogen-sonata.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0316212369",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

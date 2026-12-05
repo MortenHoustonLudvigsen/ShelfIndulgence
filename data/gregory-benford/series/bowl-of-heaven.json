@@ -23,7 +23,9 @@
    "ownedNote": null,
    "summary": "A starship bound for a new home finds a huge bowl-shaped structure moving through space, and a landing party is soon in trouble. With Gregory Benford.",
    "group": null,
-   "coverFile": "gregory-benford/covers/bowl-of-heaven/01-bowl-of-heaven.jpg"
+   "coverFile": "gregory-benford/covers/bowl-of-heaven/01-bowl-of-heaven.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0765328410",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -38,7 +40,9 @@
    "ownedNote": null,
    "summary": "The crew members stranded on the Bowl try to escape its strange masters while the ship plans a rescue. With Gregory Benford.",
    "group": null,
-   "coverFile": "gregory-benford/covers/bowl-of-heaven/02-shipstar.jpg"
+   "coverFile": "gregory-benford/covers/bowl-of-heaven/02-shipstar.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1783294345",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -53,7 +57,9 @@
    "ownedNote": null,
    "summary": "The ship finally reaches its destination world, Glory, and finds an alien civilization far stranger than expected. With Gregory Benford.",
    "group": null,
-   "coverFile": "gregory-benford/covers/bowl-of-heaven/03-glorious.jpg"
+   "coverFile": "gregory-benford/covers/bowl-of-heaven/03-glorious.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0765392410",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

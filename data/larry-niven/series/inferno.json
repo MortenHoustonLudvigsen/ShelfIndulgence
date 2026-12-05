@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "A science fiction writer dies at a convention and wakes up in Dante's Hell, where a guide offers to lead him out. With Jerry Pournelle.",
    "group": null,
-   "coverFile": "larry-niven/covers/inferno/01-inferno.jpg"
+   "coverFile": "larry-niven/covers/inferno/01-inferno.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0765355949",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "The writer goes back into Hell to help others escape, now with a better idea of how Hell works. With Jerry Pournelle.",
    "group": null,
-   "coverFile": "larry-niven/covers/inferno/02-escape-from-hell.jpg"
+   "coverFile": "larry-niven/covers/inferno/02-escape-from-hell.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/076535540X",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

@@ -1,0 +1,65 @@
+{
+ "series": "The Cousins O'Dwyer",
+ "author": "Nora Roberts",
+ "authorSlug": "nora-roberts",
+ "coAuthorSlugs": [],
+ "genre": "Paranormal Romance",
+ "description": "Cousins in County Mayo, Ireland, face an ancient sorcerer.",
+ "firstYear": 2013,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Dark Witch",
+   "year": "2013",
+   "publisher": "Berkley Trade (first publisher)",
+   "firstEditionDate": "2013",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Iona Sheehan comes to County Mayo, Ireland, and learns she is part of a family of witches with an old enemy.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/the-cousins-o-dwyer/01-the-cousins-o-dwyer-1-dark-witch.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Shadow Spell",
+   "year": "2014",
+   "publisher": "Berkley Trade (first publisher)",
+   "firstEditionDate": "2014",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Falconer Connor O'Dwyer finds his feelings for an old friend change as the danger to the cousins grows.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/the-cousins-o-dwyer/02-the-cousins-o-dwyer-2-shadow-spell.jpg"
+  },
+  {
+   "n": "3",
+   "title": "Blood Magick",
+   "year": "2014",
+   "publisher": "Berkley Trade (first publisher)",
+   "firstEditionDate": "2014",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Branna O'Dwyer leads the cousins in the final fight against the sorcerer Cabhan.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/the-cousins-o-dwyer/03-the-cousins-o-dwyer-3-blood-magick.jpg"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nora_Roberts_bibliography",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/3ce74d5b-7801-4504-a099-1ef8925c10ef"
+ ],
+ "slug": "the-cousins-o-dwyer"
+}

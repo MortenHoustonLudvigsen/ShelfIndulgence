@@ -1,0 +1,50 @@
+{
+ "series": "Reflections & Dreams (Davidov)",
+ "author": "Nora Roberts",
+ "authorSlug": "nora-roberts",
+ "coAuthorSlugs": [],
+ "genre": "Romance",
+ "description": "Two dancers and the men they fall for, linked by the Bannion family.",
+ "firstYear": 1983,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Reflections",
+   "year": "1983",
+   "publisher": "Silhouette Special Edition (first publisher)",
+   "firstEditionDate": "1983",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Former ballerina Lindsay Dunne, now teaching dance in a small Connecticut town, clashes and falls in love with a private architect.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/reflections-dreams-davidov/01-reflections-dreams-davidov-1-reflections.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Dance of Dreams",
+   "year": "1983",
+   "publisher": "Silhouette Special Edition (first publisher)",
+   "firstEditionDate": "1983",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Young dancer Ruth Bannion falls for the reserved Russian-born choreographer Nickolai Davidov.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/reflections-dreams-davidov/02-reflections-dreams-davidov-2-dance-of-dreams.jpg"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nora_Roberts_bibliography",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/98b5ff53-e046-4c3f-814b-e69739e72ae4"
+ ],
+ "slug": "reflections-dreams-davidov"
+}

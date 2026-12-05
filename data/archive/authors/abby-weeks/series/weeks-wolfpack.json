@@ -1,0 +1,64 @@
+{
+ "series": "Wolfpack Trilogy",
+ "author": "Abby Weeks",
+ "authorSlug": "abby-weeks",
+ "genre": "Erotica",
+ "description": "A paranormal romance about a woman and a pack of wolf shifters in Alaska.",
+ "firstYear": 2015,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Given to the Pack",
+   "year": 2015,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Aisha, mocked and mistreated by her boyfriend, moves to Alaska and meets a pack of wolf shifters who see her very differently. A paranormal erotic romance.",
+   "coverFile": "archive/authors/abby-weeks/covers/weeks-wolfpack/01-weeks-wolfpack-given-to-the-pack.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Given+to+the+Pack+Abby+Weeks&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "Taken by the Pack: Wolf Shifter Menage",
+   "year": 2015,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Aisha, mistreated by Heath and Hunter in the first book, finally finds the courage to stand up to them. Leaving ordinary life behind, she goes high into the mountains to live with four shifter brothers who help her find her strength.",
+   "coverFile": "archive/authors/abby-weeks/covers/weeks-wolfpack/02-weeks-wolfpack-taken-by-the-pack-wolf-shifter-menage.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Taken+by+the+Pack%3A+Wolf+Shifter+Menage+Abby+Weeks&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "3",
+   "title": "Loved by the Pack",
+   "year": 2015,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The trilogy's conclusion: after being humiliated by the town of Dead Wolf, Aisha's life changes for good. Logan returns to take revenge on the men who hurt her, and the four brothers make sure she knows she is loved in her new life.",
+   "coverFile": "archive/authors/abby-weeks/covers/weeks-wolfpack/03-weeks-wolfpack-loved-by-the-pack.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Loved+by+the+Pack+Abby+Weeks&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

@@ -23,7 +23,9 @@
    "group": null,
    "coverFile": "jay-allan/covers/portal-wars/01-gehenna-dawn.jpg",
    "summaryOriginal": "Jake Taylor, a soldier sent to the hellish world of Gehenna, fights an endless war against alien invaders coming through a portal.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/061591697X",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -40,7 +42,9 @@
    "group": null,
    "coverFile": "jay-allan/covers/portal-wars/02-the-ten-thousand.jpg",
    "summaryOriginal": "The survivors of Gehenna face a long, hard journey through hostile territory.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B00NKYJB9Y",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -57,7 +61,9 @@
    "group": null,
    "coverFile": "jay-allan/covers/portal-wars/03-homefront.jpg",
    "summaryOriginal": "The war comes back to Earth, and Jake Taylor's fight continues at home.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/0692582347",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

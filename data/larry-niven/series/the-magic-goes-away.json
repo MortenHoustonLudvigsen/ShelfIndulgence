@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "In a prehistoric world where magic is running out, a band of warriors and wizards set out on a quest to bring it back.",
    "group": "The Magic Goes Away",
-   "coverFile": "larry-niven/covers/the-magic-goes-away/01-the-magic-goes-away.jpg"
+   "coverFile": "larry-niven/covers/the-magic-goes-away/01-the-magic-goes-away.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0930289196",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "An anthology of stories by several authors set in the world of The Magic Goes Away, edited by Niven.",
    "group": "The Magic Goes Away",
-   "coverFile": "larry-niven/covers/the-magic-goes-away/02-the-magic-may-return.jpg"
+   "coverFile": "larry-niven/covers/the-magic-goes-away/02-the-magic-may-return.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0441515495",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "A second anthology of stories in the Magic Goes Away world, edited by Niven.",
    "group": "The Magic Goes Away",
-   "coverFile": "larry-niven/covers/the-magic-goes-away/03-more-magic.jpg"
+   "coverFile": "larry-niven/covers/the-magic-goes-away/03-more-magic.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/042507059X",
+   "amazonUrlType": "dp"
   },
   {
    "n": "1",
@@ -66,7 +72,9 @@
    "ownedNote": null,
    "summary": "In a world where magic is fading, a young warrior is drawn into the struggles of the great city of Tep's Town. With Jerry Pournelle.",
    "group": "The Golden Road",
-   "coverFile": "larry-niven/covers/the-magic-goes-away/04-the-burning-city.jpg"
+   "coverFile": "larry-niven/covers/the-magic-goes-away/04-the-burning-city.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1841490288",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -81,7 +89,9 @@
    "ownedNote": null,
    "summary": "A young woman and a hero from Tep's Town travel into dangerous lands to defend her people. With Jerry Pournelle.",
    "group": "The Golden Road",
-   "coverFile": "larry-niven/covers/the-magic-goes-away/05-burning-tower.jpg"
+   "coverFile": "larry-niven/covers/the-magic-goes-away/05-burning-tower.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1841492183",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

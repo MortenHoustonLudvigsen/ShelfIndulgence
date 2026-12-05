@@ -63,7 +63,7 @@ p { margin: 8px 0; }
 
 /* author page: series rows */
 .rows { border-top: 1px solid var(--rule); }
-.srow { display: grid; grid-template-columns: 100px 1fr auto; gap: 16px; align-items: center; padding: 10px 10px;
+.srow { position: relative; display: grid; grid-template-columns: 100px 1fr auto; gap: 16px; align-items: center; padding: 10px 10px;
   border-bottom: 1px solid var(--rule); color: inherit; }
 .srow:hover { background: var(--hover); text-decoration: none; }
 .sbody { min-width: 0; }
@@ -147,8 +147,8 @@ h3.subgenre { font-size: 14px; text-transform: uppercase; letter-spacing: .06em;
 
 /* recommendations */
 .stretch::after { content: ""; position: absolute; inset: 0; }   /* whole row is the link */
-.rrow, .rrow2, .nrow { position: relative; }
-.rlink { position: relative; z-index: 2; }
+.rrow, .rrow2, .nrow, .srow, .book, .author, .hero, .arch-item { position: relative; }
+.rlink, .remove, .restore, .delete, .add { position: relative; z-index: 2; }
 .rlist { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule); }
 .rrow { display: grid; grid-template-columns: 44px 1fr auto; gap: 14px; align-items: center; padding: 8px 10px;
   border-bottom: 1px solid var(--rule); }
@@ -182,4 +182,82 @@ details.more summary { cursor: pointer; padding: 10px; font-weight: 600; color: 
   .rcover.big { width: 76px; }
   .nrow .sside { display: none; }
   .rrow2 .sside { grid-column: 2; }
+}
+
+
+/* author head + Remove, series/author hero */
+.author-head-row { display: grid; grid-template-columns: 1fr auto; align-items: start; gap: 8px; }
+.hero-top { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.hero-top h1 { flex: 1 1 auto; }
+
+/* Remove / Restore / Delete permanently */
+.remove {
+  font-size: 12px; font-weight: 600; color: var(--ink3); text-decoration: none;
+  letter-spacing: .02em; white-space: nowrap; padding: 2px 0;
+  opacity: .4;
+}
+.remove:hover, .remove:focus-visible { opacity: 1; color: var(--ink2); text-decoration: underline; }
+@media (hover: hover) and (pointer: fine) {
+  .remove { opacity: .32; }
+  .author:hover .remove,
+  .author-head-row:hover .remove,
+  .srow:hover .remove,
+  .book:hover .remove,
+  .rrow:hover .remove,
+  .rrow2:hover .remove,
+  .nrow:hover .remove,
+  .hero:hover .remove,
+  .hero-top:hover .remove,
+  .remove:focus-visible { opacity: 1; }
+}
+@media (max-width: 640px) {
+  .remove { opacity: .45; }
+  .author-head-row { grid-template-columns: 1fr auto; }
+}
+
+.restore, .delete {
+  font-size: 13px; font-weight: 600; text-decoration: none;
+  border-bottom: 1px solid var(--rule2); padding-bottom: 1px; margin-right: 14px;
+}
+.restore { color: var(--own); }
+.delete { color: #9b2c2c; }
+@media (prefers-color-scheme: dark) { .delete { color: #f0a0a0; } }
+.restore:hover, .delete:hover, .restore:focus-visible, .delete:focus-visible {
+  border-bottom-color: currentColor; text-decoration: none;
+}
+.arch-actions { display: block; margin-top: 8px; }
+.arch-actions .warn { display: inline; margin-left: 4px; }
+.arch-item .stitle { display: block; font-size: 17px; font-weight: 650; }
+
+/* Next in series: genre groups */
+details.rec-genre {
+  margin: 14px 0; padding: 0 14px 12px;
+  border: 1px solid var(--rule); border-radius: var(--radius); background: var(--paper);
+}
+details.rec-genre > summary {
+  cursor: pointer; font-weight: 650; font-size: 18px; padding: 12px 2px;
+}
+details.rec-genre > summary .small { font-weight: 400; margin-left: 6px; }
+.rec-author { margin: 8px 0 16px; }
+.rec-author h3 { font-size: 16px; margin: 14px 0 4px; }
+.rec-series h4 { font-size: 14px; font-weight: 650; color: var(--ink2); margin: 10px 0 0; }
+.rec-series .rlist { border-top: 1px solid var(--rule); margin-top: 4px; }
+.tags .remove { margin-left: 8px; }
+.sside .remove { margin-top: 2px; }
+
+/* Add author (new-author recommendations): small positive action, always visible */
+.add {
+  font-size: 13px; font-weight: 650; color: var(--own); text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--own) 45%, transparent);
+  padding-bottom: 1px; margin-right: 14px; white-space: nowrap;
+}
+.add:hover, .add:focus-visible { border-bottom-color: currentColor; text-decoration: none; }
+.rec-actions { display: block; margin-top: 8px; position: relative; z-index: 2; }
+.rec-actions .remove { margin-left: 0; }
+@media (hover: hover) and (pointer: fine) {
+  .rec-actions .remove { opacity: .45; }
+  .nrow:hover .rec-actions .remove, .rec-actions .remove:focus-visible { opacity: 1; }
+}
+@media (max-width: 640px) {
+  .rec-actions .remove { opacity: .45; }
 }

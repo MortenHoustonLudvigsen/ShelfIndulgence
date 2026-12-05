@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "A man revived three thousand years in the future escapes on a starship and returns to an Earth changed beyond recognition.",
    "group": null,
-   "coverFile": "larry-niven/covers/the-state-and-the-integral-trees/01-a-world-out-of-time.jpg"
+   "coverFile": "larry-niven/covers/the-state-and-the-integral-trees/01-a-world-out-of-time.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0860079635",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "On the floating trees of a gas torus around a neutron star, the descendants of a starship crew struggle to survive in free fall.",
    "group": null,
-   "coverFile": "larry-niven/covers/the-state-and-the-integral-trees/02-the-integral-trees.jpg"
+   "coverFile": "larry-niven/covers/the-state-and-the-integral-trees/02-the-integral-trees.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0708881548",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "The people of the Smoke Ring discover the long-forgotten starship that brought their ancestors and learn more about their world.",
    "group": null,
-   "coverFile": "larry-niven/covers/the-state-and-the-integral-trees/03-the-smoke-ring.jpg"
+   "coverFile": "larry-niven/covers/the-state-and-the-integral-trees/03-the-smoke-ring.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0356104397",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

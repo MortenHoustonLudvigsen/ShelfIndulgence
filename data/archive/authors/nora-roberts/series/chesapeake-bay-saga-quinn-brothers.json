@@ -1,0 +1,80 @@
+{
+ "series": "Chesapeake Bay Saga (Quinn Brothers)",
+ "author": "Nora Roberts",
+ "authorSlug": "nora-roberts",
+ "coAuthorSlugs": [],
+ "genre": "Romance",
+ "description": "Four adopted brothers on the Chesapeake Bay raise a troubled boy and build boats.",
+ "firstYear": 1998,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Sea Swept",
+   "year": "1998",
+   "publisher": "Jove (first publisher)",
+   "firstEditionDate": "1998",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "In my omnibus Nora Roberts' The Chesapeake Bay Saga",
+   "summary": "Cameron Quinn returns to the Chesapeake Bay to help raise a boy his dying adoptive father took in.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/chesapeake-bay-saga-quinn-brothers/01-chesapeake-bay-saga-quinn-brothers-1-sea-swept.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Rising Tides",
+   "year": "1998",
+   "publisher": "Jove (first publisher)",
+   "firstEditionDate": "1998",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "In my omnibus Nora Roberts' The Chesapeake Bay Saga",
+   "summary": "Quiet waterman Ethan Quinn keeps the family boatbuilding business going while caring for young Seth.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/chesapeake-bay-saga-quinn-brothers/02-chesapeake-bay-saga-quinn-brothers-2-rising-tides.jpg"
+  },
+  {
+   "n": "3",
+   "title": "Inner Harbor",
+   "year": "1999",
+   "publisher": "Jove (first publisher)",
+   "firstEditionDate": "1999",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "In my omnibus Nora Roberts' The Chesapeake Bay Saga",
+   "summary": "Phillip Quinn, a city executive, meets a researcher who has a secret connection to Seth.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/chesapeake-bay-saga-quinn-brothers/03-chesapeake-bay-saga-quinn-brothers-3-inner-harbor.jpg"
+  },
+  {
+   "n": "4",
+   "title": "Chesapeake Blue",
+   "year": "2002",
+   "publisher": "Putnam (first publisher)",
+   "firstEditionDate": "2002",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "In my omnibus Nora Roberts' The Chesapeake Bay Saga",
+   "summary": "Seth Quinn, now a successful artist, comes home to the Bay and finds love and trouble.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/chesapeake-bay-saga-quinn-brothers/04-chesapeake-bay-saga-quinn-brothers-4-chesapeake-blue.jpg"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nora_Roberts_bibliography",
+  "https://openlibrary.org"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/f1c18267-c57a-44de-8276-ee5932ee7690"
+ ],
+ "slug": "chesapeake-bay-saga-quinn-brothers"
+}

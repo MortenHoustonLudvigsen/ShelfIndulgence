@@ -12,15 +12,15 @@ Every rule Morten has set for the library. When a rule here and an older note di
 4. Breadcrumbs follow those levels: "Shelf Indulgence › Author › Series".
 
 ## Main page
-5. The main page is a row of **tabs**, one HTML page per tab with the same tab bar on each (current tab highlighted with `aria-current`, bar scrolls sideways on phones; no scripts). **Recommendations** is the first tab (`index.html`); the rest are genre tabs (`genre-<slug>.html`).
+5. The main page is a row of **tabs**, one HTML page per tab with the same tab bar on each (current tab highlighted with `aria-current`, bar scrolls sideways on phones; no scripts). **Recommendations** is the first tab (`index.html`); the rest are genre tabs (`genre-<slug>.html`); **Archive** is the last tab (`archive.html`).
 6. The tab mapping is defined in `tabs.json` (editable). Several primary genres are merged into each tab so there are only about five or six genre tabs. A genre that no tab claims goes to an "Other" tab and the build warns.
 7. Keep each genre tab **compact**. Authors are grouped by their **primary genre** and, within a genre, sorted by **surname** (`authorSort`, "Last, First").
 8. Under each author, show a **strip of their series ordered by the year the first book came out** (oldest first). Each series gets the same stacked-cover image the author page uses, plus its first year and an owned/total count.
 
 ## Recommendations tab
-9. Section 1 (computed): unowned books in series where at least one book is owned, newest first, each linking to its series page and Amazon. Flag books from the last two years as "New" and unpublished ones as "Upcoming".
+9. Section 1 (computed): unowned books in series where at least one book is owned, grouped by genre tab (same order and names as the main tabs), then by author (surname), then by series (first-book year). Inside a series, list the unowned books in series order, with "New" / "Upcoming" flags. Do not sort newest-first or split off a first-40 list. Each genre group is a plain `<details open>`. Decision of 5 December 2026.
 10. Section 2 (curated, `unstarted` in `recommendations.json`): about 10 to 15 series with zero owned books by authors already on the site, each with a one-line reason.
-11. Section 3 (curated, `newAuthors`): about 12 to 20 picks from authors **not** on the site, each with the first book, year, a two-sentence description, a "because I like X" reason, an Amazon link, a cover and sources. Verify every fact. **No romance or erotica**, never an author Morten already owns, and never anyone on the exclusion list. These are suggestions only: **an author is added to the library only after Morten approves.**
+11. Section 3 (curated, `newAuthors`): about 12 to 20 picks from authors **not** on the site, each with the first book, year, a two-sentence description, a "because I like X" reason, an Amazon link, a cover and sources. Verify every fact. **No romance or erotica**, never an author Morten already owns, and never anyone on the exclusion list. These are suggestions only: **an author is added to the library only after Morten approves.** Clicking the **Add author** link on a pick counts as that approval.
 12. Refresh the recommendations in the weekly update.
 
 ## Authors
@@ -29,12 +29,11 @@ Every rule Morten has set for the library. When a rule here and an older note di
 15. When an author is added, **add every series they wrote**, not just the ones Morten owns — except romance, which is never included.
     - Fold tiny related sub-series into the parent series where ISFDB groups them.
     - Gather one-book "series" on a single "<Author>: Single-Book Series" page if needed.
-16. **No romance books.** Do not include romance, including science-fiction and paranormal romance where romance is the core genre. If an author writes mostly romance, leave them out entirely. Otherwise drop only their romance series. Park removed author or series data on the box under `/workspace/library/_removed/` and keep it out of the public repo. **Books where romance is only a subplot stay.** On 5 December 2026 Morten chose to keep Jenny Schwartz's borderline series (Faerene Apocalypse, The Adventures of a Xeno-Archaeologist, Uncertain Sanctuary, Hidden Sanctuary, The Delphic Dame, The Troll Bridge) and removed Abby Weeks entirely (erotic romance). The same rule applies to recommendations: never recommend romance or erotica.
+16. **No romance books.** Do not include romance, including science-fiction and paranormal romance where romance is the core genre. If an author writes mostly romance, leave them out entirely. Otherwise drop only their romance series. Removed romance authors and series go into `data/archive/` and `exclusions.json`. **Books where romance is only a subplot stay.** On 5 December 2026 Morten chose to keep Jenny Schwartz's borderline series (Faerene Apocalypse, The Adventures of a Xeno-Archaeologist, Uncertain Sanctuary, Hidden Sanctuary, The Delphic Dame, The Troll Bridge) and removed Abby Weeks entirely (erotic romance). The same rule applies to recommendations: never recommend romance or erotica.
 17. Leave out standalone novels and anthologies the author only contributed a story to. An author page may list their standalones as a short text list, without pages.
 18. Very prolific authors still get every series covered, with shorter summaries. Group huge universes sensibly (Valdemar, Humanx Commonwealth and similar), and split a series across pages if it is too big for one. Examples: Mercedes Lackey, Alan Dean Foster, David Weber, Terry Pratchett. Exception (5 December 2026): Morten asked for Discworld to be kept as one series, listed in publication order, with a per-book `subseries` tag rather than separate sub-series pages.
 19. On an author page, group the series by genre and, within a group, sort them by first-book year, then by title ignoring a leading "The", "A" or "An".
-20. **Exclusion list — do not add or re-add:**
-    - **Nora Roberts**, removed at Morten's request on 5 December 2026. Her data is set aside on the box under `/workspace/library/_removed/nora-roberts/` and must stay out of the public repo. The weekly check must not put her back.
+20. **Exclusion list** (`data/exclusions.json`, copied from `/workspace/library/exclusions.json`). The build hides anything listed under `removed` or `permanent`. `removed` items live in `data/archive/` and appear only on the Archive tab; they can be restored. `permanent` items were deleted from the archive; the weekly check must never re-add them. Seeded 5 December 2026: Nora Roberts (removed on request), Abby Weeks (erotic romance), Jenny Schwartz's romance series, and Melanie Rawn's Spellbinder. Discworld sub-series were merged, not archived.
 
 ## Series pages
 21. List **all books** in publication or series order. For each book give:
@@ -62,14 +61,22 @@ Every rule Morten has set for the library. When a rule here and an older note di
     - Usual sources: ISFDB, Wikipedia, Open Library, publisher and author sites, Goodreads.
 
 ## Links and publishing
-29. Every in-library link is a **plain relative `<a href>` that opens in the same tab**. No `target`, no JavaScript, no iframes, no `on*` handlers, no `grokbot://` URLs, and no canvas or cursor.com links. The whole row or card is the link.
+29. Every in-library link is a **plain relative `<a href>` that opens in the same tab**. No `target`, no JavaScript, no iframes, no `on*` handlers, no `grokbot://` URLs, and no canvas or cursor.com links. The whole row or card is the link. Remove / Restore / Delete permanently links are also plain `<a>` tags (they open a pre-filled GitHub issue in the same tab) and must never be nested inside another `<a>`.
 30. The site is private in spirit. Every page has `<meta name="robots" content="noindex">`, and `robots.txt` disallows all.
 31. Every page footer shows the date the site was last updated.
 32. Prompts and documentation live in the repo (`prompts/`, `rules/`, `README.md`) but must not be copied into `docs/`.
 33. **Publish** from `/workspace/library` with `site_build/assemble_repo.py`, then `git commit` and `git push` in `repo/`. Use `bash -lc` so the token in `GITHUB_SHELF_TOKEN` is available. Never print, echo or commit that token.
 
+## Remove, restore, delete and add
+34. Decision of 5 December 2026. A small muted **Remove** link appears on every author, series, book and recommendation. Clicking it opens a pre-filled GitHub issue (`assignees=MortenHoustonLudvigsen`, `labels=remove`, title and a fenced `shelf-remove` body). The routine *Shelf Indulgence remove requests* handles issues assigned to Morten: move the item to `data/archive/`, add it to `exclusions.json` `removed`, rebuild, push, and close the issue. Only act on issues Morten opened.
+35. The **Archive** tab lists archived items (name, type, date, reason, thumbnail) with **Restore** (`labels=restore`, `shelf-restore`) and **Delete permanently** (`labels=delete`, `shelf-delete`) links, plus a short warning next to permanent deletion.
+    - Restore moves the item back and clears the `removed` exclusion.
+    - Delete permanently removes it from the archive and adds it to `exclusions.json` `permanent`, so the weekly check will never re-add it.
+36. `check_links.py` must accept these GitHub issue URLs only when they are well-formed (assignee, label `remove`/`restore`/`delete`/`add`, title, body) and must still require every internal link to resolve.
+37. **Add author** (5 December 2026). Each pick in "New authors and series I might like" has an **Add author** link (a small positive link, not grey like Remove) that opens a pre-filled issue (`assignees=MortenHoustonLudvigsen`, `labels=add`, title `Add author: <Name>`, fenced `shelf-add` body with `type`, `name`, `slug` and `recommendation id`). **Clicking Add counts as Morten's approval** to add that author. The routine builds the author fully as the brief requires (every series except romance, owned flags, covers, blurbs, Amazon links, tab mapping), removes the pick from `recommendations.json`, rebuilds, pushes, and closes the issue.
+
 ## Weekly update
-34. A routine runs on **Saturdays at 09:00** (Europe/Copenhagen): check every author's series for new books, update the JSON, refresh owned marks, rebuild, link-check and push. Refresh the Recommendations tab too. Do not add new authors to the library, romance books or series, or anyone on the exclusion list; ask Morten instead. See `prompts/weekly-update.md`.
+38. A routine runs on **Saturdays at 09:00** (Europe/Copenhagen): check every author's series for new books, update the JSON, refresh owned marks, rebuild, link-check and push. Refresh the Recommendations tab too. Do not add new authors to the library, romance books or series, or anyone or anything on the exclusion list (`removed` or `permanent`); ask Morten instead. See `prompts/weekly-update.md`.
 
 ## Living brief
-35. `prompts/BRIEF.md` is the living source of truth. Update it (and this file) and push whenever Morten makes a decision or anything is done differently.
+39. `prompts/BRIEF.md` is the living source of truth. Update it (and this file) and push whenever Morten makes a decision or anything is done differently.

@@ -21,7 +21,9 @@
    "ownedNote": "In my Foundation 3-Book Bundle",
    "summary": "Mathematician Hari Seldon predicts the fall of the Galactic Empire and sets up a Foundation at the edge of the galaxy to shorten the dark age that will follow.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/foundation/01-foundation.jpg"
+   "coverFile": "isaac-asimov/covers/foundation/01-foundation.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B0027ISZIM",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": "In my Foundation 3-Book Bundle",
    "summary": "The Foundation faces a last strong general of the dying Empire, and then a mysterious conqueror that Seldon's plan never foresaw.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/foundation/02-foundation-and-empire.jpg"
+   "coverFile": "isaac-asimov/covers/foundation/02-foundation-and-empire.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B001O82GIQ",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": "In my Foundation 3-Book Bundle",
    "summary": "The search for the hidden Second Foundation, said to be guarding Seldon's plan, becomes a hunt in which no one knows who is being watched.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/foundation/03-second-foundation.jpg"
+   "coverFile": "isaac-asimov/covers/foundation/03-second-foundation.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B0041SO6Z2",
+   "amazonUrlType": "dp"
   },
   {
    "n": "4",
@@ -66,7 +72,9 @@
    "ownedNote": null,
    "summary": "Centuries later, a Foundation councilman suspects that the plan is running too smoothly and sets out to find what lies behind it.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/foundation/04-foundation-s-edge.jpg"
+   "coverFile": "isaac-asimov/covers/foundation/04-foundation-s-edge.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B002B6AONY",
+   "amazonUrlType": "dp"
   },
   {
    "n": "5",
@@ -81,7 +89,9 @@
    "ownedNote": null,
    "summary": "Golan Trevize searches for the legendary lost planet Earth, hoping to understand the choice he made about humanity's future.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/foundation/05-foundation-and-earth.jpg"
+   "coverFile": "isaac-asimov/covers/foundation/05-foundation-and-earth.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B000LEJ3IU",
+   "amazonUrlType": "dp"
   },
   {
    "n": "6",
@@ -96,7 +106,9 @@
    "ownedNote": null,
    "summary": "A young Hari Seldon arrives on Trantor with an unproven theory and is chased across the capital world by those who want to use it.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/foundation/06-prelude-to-foundation.jpg"
+   "coverFile": "isaac-asimov/covers/foundation/06-prelude-to-foundation.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B000LEGY5U",
+   "amazonUrlType": "dp"
   },
   {
    "n": "7",
@@ -111,7 +123,9 @@
    "ownedNote": null,
    "summary": "Over the decades of his life, Hari Seldon works to turn psychohistory into a science while the Empire around him begins to crumble.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/foundation/07-forward-the-foundation.jpg"
+   "coverFile": "isaac-asimov/covers/foundation/07-forward-the-foundation.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B00LN27L6K",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

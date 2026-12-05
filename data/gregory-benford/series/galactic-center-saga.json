@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "Astronaut Nigel Walmsley discovers an alien probe in the solar system, the first sign that humanity is not alone and may be in danger.",
    "group": null,
-   "coverFile": "gregory-benford/covers/galactic-center-saga/01-in-the-ocean-of-night.jpg"
+   "coverFile": "gregory-benford/covers/galactic-center-saga/01-in-the-ocean-of-night.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0553265784",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "A ship of explorers travels to nearby stars, where they find evidence that mechanical intelligences are hunting organic life.",
    "group": null,
-   "coverFile": "gregory-benford/covers/galactic-center-saga/02-across-the-sea-of-suns.jpg"
+   "coverFile": "gregory-benford/covers/galactic-center-saga/02-across-the-sea-of-suns.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0446611565",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "Far in the future, near the galactic center, the last humans flee across a world ruled by machine civilizations.",
    "group": null,
-   "coverFile": "gregory-benford/covers/galactic-center-saga/03-great-sky-river.jpg"
+   "coverFile": "gregory-benford/covers/galactic-center-saga/03-great-sky-river.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0553273183",
+   "amazonUrlType": "dp"
   },
   {
    "n": "4",
@@ -66,7 +72,9 @@
    "ownedNote": null,
    "summary": "The surviving humans of Family Bishop escape into space and meet a strange alien world near the galactic center.",
    "group": null,
-   "coverFile": "gregory-benford/covers/galactic-center-saga/04-tides-of-light.jpg"
+   "coverFile": "gregory-benford/covers/galactic-center-saga/04-tides-of-light.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0575040661",
+   "amazonUrlType": "dp"
   },
   {
    "n": "5",
@@ -81,7 +89,9 @@
    "ownedNote": null,
    "summary": "The Bishops travel toward the black hole at the galactic center, where they find things beyond what they could imagine.",
    "group": null,
-   "coverFile": "gregory-benford/covers/galactic-center-saga/05-furious-gulf.jpg"
+   "coverFile": "gregory-benford/covers/galactic-center-saga/05-furious-gulf.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0575061006",
+   "amazonUrlType": "dp"
   },
   {
    "n": "6",
@@ -96,7 +106,9 @@
    "ownedNote": null,
    "summary": "The final book of the saga brings the struggle between humans and machines to a close near the center of the galaxy.",
    "group": null,
-   "coverFile": "gregory-benford/covers/galactic-center-saga/06-sailing-bright-eternity.jpg"
+   "coverFile": "gregory-benford/covers/galactic-center-saga/06-sailing-bright-eternity.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0553573322",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

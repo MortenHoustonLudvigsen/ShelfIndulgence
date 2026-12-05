@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "Two women come across a document setting out a long-term plan for Islamic expansion, the start of a fictional 'documentary' that runs from 2001 to 2080 across Denmark, Israel, Britain and the United States.",
    "group": null,
-   "coverFile": "r-s-brynin/covers/the-copenhagen-protocols/01-the-copenhagen-protocols-book-one.jpg"
+   "coverFile": "r-s-brynin/covers/the-copenhagen-protocols/01-the-copenhagen-protocols-book-one.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B0DW13VXZW",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "Over the following decades the plan advances in Europe and America, where separate Muslim institutions begin to reshape public life.",
    "group": null,
-   "coverFile": "r-s-brynin/covers/the-copenhagen-protocols/02-the-copenhagen-protocols-book-two.jpg"
+   "coverFile": "r-s-brynin/covers/the-copenhagen-protocols/02-the-copenhagen-protocols-book-two.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B0D14VMT66",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "In the final part, running up to 2080, the West comes close to losing before the plan is finally defeated.",
    "group": null,
-   "coverFile": "r-s-brynin/covers/the-copenhagen-protocols/03-the-copenhagen-protocols-book-three.jpg"
+   "coverFile": "r-s-brynin/covers/the-copenhagen-protocols/03-the-copenhagen-protocols-book-three.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B0DXQCHM93",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

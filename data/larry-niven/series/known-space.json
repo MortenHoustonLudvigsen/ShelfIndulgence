@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "A telepathic alien frozen in time for two billion years wakes up and wants to take over humanity, and a man who has touched his mind must stop him.",
    "group": null,
-   "coverFile": "larry-niven/covers/known-space/01-world-of-ptavvs.jpg"
+   "coverFile": "larry-niven/covers/known-space/01-world-of-ptavvs.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0345223330",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "Linked stories of Known Space, including Beowulf Shaeffer's dangerous close flight around a neutron star.",
    "group": null,
-   "coverFile": "larry-niven/covers/known-space/02-neutron-star.jpg"
+   "coverFile": "larry-niven/covers/known-space/02-neutron-star.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0345336941",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "On the colony world of Plateau, the ruling crew keep power through the organ banks, until a ramship from Earth brings a gift that changes everything.",
    "group": null,
-   "coverFile": "larry-niven/covers/known-space/03-a-gift-from-earth.jpg"
+   "coverFile": "larry-niven/covers/known-space/03-a-gift-from-earth.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B0073XTL8O",
+   "amazonUrlType": "dp"
   },
   {
    "n": "4",
@@ -66,7 +72,9 @@
    "ownedNote": null,
    "summary": "A collection of Niven stories, several set in Known Space, about strange physics and alien worlds.",
    "group": null,
-   "coverFile": "larry-niven/covers/known-space/04-the-shape-of-space.jpg"
+   "coverFile": "larry-niven/covers/known-space/04-the-shape-of-space.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B0007DK7PI",
+   "amazonUrlType": "dp"
   },
   {
    "n": "5",
@@ -81,7 +89,9 @@
    "ownedNote": null,
    "summary": "An alien Pak arrives in the solar system, and the secret of what he is reveals the true origin of humanity.",
    "group": null,
-   "coverFile": "larry-niven/covers/known-space/05-protector.jpg"
+   "coverFile": "larry-niven/covers/known-space/05-protector.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0345234863",
+   "amazonUrlType": "dp"
   },
   {
    "n": "6",
@@ -96,7 +106,9 @@
    "ownedNote": null,
    "summary": "Stories that cover the history of Known Space, from the first steps into the solar system to the Puppeteers and the Kzinti, with Niven's notes.",
    "group": null,
-   "coverFile": "larry-niven/covers/known-space/06-tales-of-known-space-the-universe-of-larry-niven.jpg"
+   "coverFile": "larry-niven/covers/known-space/06-tales-of-known-space-the-universe-of-larry-niven.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0345276574",
+   "amazonUrlType": "dp"
   },
   {
    "n": "7",
@@ -111,7 +123,9 @@
    "ownedNote": null,
    "summary": "Gil Hamilton, an ARM detective with an invisible psychic arm, investigates murders tied to the black market in human organs.",
    "group": null,
-   "coverFile": "larry-niven/covers/known-space/07-the-long-arm-of-gil-hamilton.jpg"
+   "coverFile": "larry-niven/covers/known-space/07-the-long-arm-of-gil-hamilton.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0708880703",
+   "amazonUrlType": "dp"
   },
   {
    "n": "8",
@@ -126,7 +140,9 @@
    "ownedNote": null,
    "summary": "Gil Hamilton travels to the Moon to clear a woman accused of an attempted murder, in a crime that can be solved only by figuring out how it was done.",
    "group": null,
-   "coverFile": "larry-niven/covers/known-space/08-the-patchwork-girl.jpg"
+   "coverFile": "larry-niven/covers/known-space/08-the-patchwork-girl.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0708880940",
+   "amazonUrlType": "dp"
   },
   {
    "n": "9",
@@ -141,7 +157,9 @@
    "ownedNote": null,
    "summary": "The adventures of Beowulf Shaeffer, a reluctant hero who keeps getting into trouble across Known Space, with a new linking story.",
    "group": null,
-   "coverFile": "larry-niven/covers/known-space/09-crashlander.jpg"
+   "coverFile": "larry-niven/covers/known-space/09-crashlander.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0736640835",
+   "amazonUrlType": "dp"
   },
   {
    "n": "10",
@@ -156,7 +174,9 @@
    "ownedNote": null,
    "summary": "All the Gil Hamilton mysteries in one book, including a new novelette.",
    "group": null,
-   "coverFile": "larry-niven/covers/known-space/10-flatlander.jpg"
+   "coverFile": "larry-niven/covers/known-space/10-flatlander.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1522604324",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

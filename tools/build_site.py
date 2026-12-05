@@ -4,12 +4,16 @@
 Input:  /workspace/library/<author-slug>/author.json
         /workspace/library/<author-slug>/series/<series-slug>.json
         /workspace/library/rows/<author-slug>.json   (optional fallback for description/genre)
-Output: site/index.html, site/authors/<a>.html, site/series/<a>/<s>.html, site/style.css, site/img/...
+        /workspace/library/exclusions.json           (removed + permanently deleted items)
+        /workspace/library/archive/                  (archived items for the Archive tab)
+Output: site/index.html, site/genre-*.html, site/archive.html,
+        site/authors/<a>.html, site/series/<a>/<s>.html, site/style.css, site/img/...
 Usage:  python3 build_site.py [--data DIR] [--out DIR] [--clean] [--date "5 December 2026"]
 See /workspace/library/SITE.md.
 """
 import json, glob, os, re, sys, html, shutil, datetime, hashlib
 from pathlib import Path
+from urllib.parse import quote
 from PIL import Image, ImageFile
 
 ImageFile.LOAD_TRUNCATED_IMAGES = True
@@ -24,7 +28,11 @@ SITE_TITLE = "Shelf Indulgence"
 COVER_W = 320          # px, cover images (shown at ~140-160 css px)
 STACK_W, STACK_H = 200, 232
 MAP_W = 1800           # px, inline map rendition; the original stays as the full-size link
+ISSUE_NEW = "https://github.com/MortenHoustonLudvigsen/ShelfIndulgence/issues/new"
+ISSUE_ASSIGNEE = "MortenHoustonLudvigsen"
 warnings = []
+# Union of exclusions.json "removed" and "permanent"; filled by load_exclusions().
+EXCL = {"authors": set(), "series": set(), "books": set(), "recommendations": set()}
 
 sys.path.insert(0, str(HERE))
 from stacks import make_stack   # composes a fanned stack of up to 3 covers
@@ -61,6 +69,116 @@ def sort_key_title(t): return re.sub(r"^(the|a|an)\s+", "", t.strip(), flags=re.
 def as_int(y):
     try: return int(str(y)[:4])
     except Exception: return None
+
+def fmt_date(s):
+    """'2026-12-05' -> '5 December 2026'."""
+    try:
+        y, m, d = str(s).split("-")
+        months = "January February March April May June July August September October November December".split()
+        return f"{int(d)} {months[int(m)-1]} {y}"
+    except Exception:
+        return s or ""
+
+def book_key(b):
+    """Stable book id: the series number if present, otherwise a slug of the title."""
+    if b.get("n") not in (None, ""): return str(b["n"])
+    return slugify(b.get("title") or "book")
+
+def book_field(b):
+    """Value for the issue-body 'book:' field: number if present, otherwise the title."""
+    if b.get("n") not in (None, ""): return str(b["n"])
+    return b.get("title") or book_key(b)
+
+# ---------- exclusions ----------
+def _collect_excl(bucket, dest):
+    for a in bucket.get("authors") or []:
+        dest["authors"].add(a if isinstance(a, str) else (a.get("slug") or a.get("author")))
+    for s in bucket.get("series") or []:
+        if isinstance(s, str):
+            parts = s.split("/", 1)
+            dest["series"].add((parts[0], parts[1] if len(parts) > 1 else parts[0]))
+        else:
+            dest["series"].add((s["author"], s["series"]))
+    for b in bucket.get("books") or []:
+        if isinstance(b, str):
+            parts = b.split("/", 2)
+            dest["books"].add(tuple(parts) if len(parts) == 3 else (b,))
+        else:
+            dest["books"].add((b["author"], b["series"], str(b.get("book") or b.get("n") or b.get("title") or "")))
+    for r in bucket.get("recommendations") or []:
+        dest["recommendations"].add(r if isinstance(r, str) else r.get("id"))
+
+def load_exclusions():
+    global EXCL
+    EXCL = {"authors": set(), "series": set(), "books": set(), "recommendations": set()}
+    f = LIB / "exclusions.json"
+    if not f.exists(): return
+    try: cfg = json.load(open(f))
+    except Exception as e:
+        warnings.append(f"exclusions.json: bad JSON {e}"); return
+    for key in ("removed", "permanent"):
+        _collect_excl(cfg.get(key) or {}, EXCL)
+
+def author_excluded(slug):
+    return slug in EXCL["authors"]
+
+def series_excluded(aslug, sslug):
+    return (aslug, sslug) in EXCL["series"]
+
+def book_excluded(aslug, sslug, b):
+    keys = {
+        (aslug, sslug, str(b.get("n") or "")),
+        (aslug, sslug, str(b.get("title") or "")),
+        (aslug, sslug, book_key(b)),
+    }
+    return bool(keys & EXCL["books"])
+
+def rec_excluded(rid):
+    return rid in EXCL["recommendations"]
+
+# ---------- GitHub issue links (Remove / Restore / Delete permanently) ----------
+ISSUE_NOTES = {
+    "remove": "Submit this issue to remove it from Shelf Indulgence.",
+    "restore": "Submit this issue to restore it to Shelf Indulgence.",
+    "delete": "Submit this issue to delete it permanently from Shelf Indulgence. This cannot be undone.",
+    "add": "Submit this issue to add this author to Shelf Indulgence.",
+}
+ISSUE_FENCES = {"remove": "shelf-remove", "restore": "shelf-restore", "delete": "shelf-delete", "add": "shelf-add"}
+ISSUE_LABELS = {"remove": "remove", "restore": "restore", "delete": "delete", "add": "add"}
+ISSUE_TEXT = {"remove": "Remove", "restore": "Restore", "delete": "Delete permanently", "add": "Add author"}
+ISSUE_FIELDS = ("type", "author", "series", "book", "section", "id", "name", "slug", "recommendation id")
+
+def issue_body(verb, fields):
+    lines = []
+    for k in ISSUE_FIELDS:
+        if fields.get(k) not in (None, ""):
+            lines.append(f"{k}: {fields[k]}")
+    fence = ISSUE_FENCES[verb]
+    return ISSUE_NOTES[verb] + "\n\n```" + fence + "\n" + "\n".join(lines) + "\n```\n"
+
+def issue_url(title, verb, fields):
+    body = issue_body(verb, fields)
+    q = (
+        f"assignees={quote(ISSUE_ASSIGNEE, safe='')}"
+        f"&labels={quote(ISSUE_LABELS[verb], safe='')}"
+        f"&title={quote(title, safe='')}"
+        f"&body={quote(body, safe='')}"
+    )
+    return f"{ISSUE_NEW}?{q}"
+
+def issue_link(verb, title, fields, css=None):
+    css = css or verb
+    return (f'<a class="{css}" href="{esc(issue_url(title, verb, fields))}" '
+            f'title="{esc(title)}">{esc(ISSUE_TEXT[verb])}</a>')
+
+def rec_id_next(a, s, b):
+    return f'{a["slug"]}/{s["slug"]}/{book_key(b)}'
+
+def rec_id_unstarted(p):
+    return p.get("id") or f'{p["author"]}/{p["series"]}'
+
+def rec_id_new(p):
+    return p.get("id") or f'{slugify(p.get("author") or "")}/{slugify(p.get("series") or p.get("book") or "")}'
 
 # ---------- images ----------
 def fresh(dst: Path, src: Path):
@@ -110,10 +228,13 @@ def img_map(src, dst_view: Path, dst_full: Path):
 
 # ---------- data ----------
 def load():
+    load_exclusions()
     rows = {Path(f).stem: json.load(open(f)) for f in glob.glob(str(LIB / "rows" / "*.json"))}
     authors = []
     for af in sorted(glob.glob(str(LIB / "*" / "author.json"))):
         adir = Path(af).parent; aslug = adir.name
+        if aslug in ("repo", "site", "archive"): continue
+        if author_excluded(aslug): continue
         try: a = json.load(open(af))
         except Exception as e: warnings.append(f"{af}: bad JSON {e}"); continue
         row = rows.get(aslug, {})
@@ -125,13 +246,15 @@ def load():
         files = {Path(f).stem: f for f in glob.glob(str(adir / "series" / "*.json"))}
         order = [s for s in a.get("series", []) if s in files] + sorted(s for s in files if s not in a.get("series", []))
         for s in a.get("series", []):
-            if s not in files: warnings.append(f"{aslug}: author.json lists series '{s}' but series/{s}.json is missing")
+            if s not in files and not series_excluded(aslug, s):
+                warnings.append(f"{aslug}: author.json lists series '{s}' but series/{s}.json is missing")
         series = []
         for s in order:
+            if series_excluded(aslug, s): continue
             try: d = json.load(open(files[s]))
             except Exception as e: warnings.append(f"{files[s]}: bad JSON {e}"); continue
             d["slug"] = s
-            d["books"] = d.get("books") or []
+            d["books"] = [b for b in (d.get("books") or []) if not book_excluded(aslug, s, b)]
             d["firstYear"] = as_int(d.get("firstYear")) or min([as_int(b.get("year")) or 9999 for b in d["books"]] or [9999])
             series.append(d)
         if not series:
@@ -210,10 +333,13 @@ def load_tabs(authors):
         t["authors"] = [a for a in authors if claimed.get(a.get("primaryGenre") or "Other") is t]
     return [t for t in tabs if t["authors"]]
 
-def tab_href(slug): return "index.html" if slug == "recommendations" else f"genre-{slug}.html"
+def tab_href(slug):
+    if slug == "recommendations": return "index.html"
+    if slug == "archive": return "archive.html"
+    return f"genre-{slug}.html"
 
 def tabs_nav(current, tabs):
-    items = [("recommendations", "Recommendations")] + [(t["slug"], t["title"]) for t in tabs]
+    items = [("recommendations", "Recommendations")] + [(t["slug"], t["title"]) for t in tabs] + [("archive", "Archive")]
     parts = []
     for slug, title in items:
         cur = ' aria-current="page"' if slug == current else ""
@@ -226,10 +352,12 @@ def brand(lede=None):
 def author_block(a):
     ss = sorted(a["seriesData"], key=lambda s: (s["firstYear"], sort_key_title(s["series"])))
     tb = sum(counts(s)[0] for s in ss); to = sum(counts(s)[1] for s in ss)
-    out = [f'<article class="author"><a class="author-head" href="authors/{a["slug"]}.html">'
+    rm = issue_link("remove", f'Remove author: {a["name"]}', {"type": "author", "author": a["slug"]})
+    out = [f'<article class="author"><div class="author-head-row">'
+           f'<a class="author-head" href="authors/{a["slug"]}.html">'
            f'<span class="name">{esc(a["name"])} <span class="chev">›</span></span>'
            f'<span class="meta">{len(ss)} series · {to} of {tb} books owned</span>'
-           f'<span class="desc">{esc(a.get("description",""))}</span></a>', '<div class="strip">']
+           f'<span class="desc">{esc(a.get("description",""))}</span></a>{rm}</div>', '<div class="strip">']
     for s in ss:
         t, o = counts(s)
         out.append(f'<a class="card" href="series/{a["slug"]}/{s["slug"]}.html">{stack_html(a, s, "")}'
@@ -263,18 +391,38 @@ def load_recs():
 
 def book_year(b): return as_int(b.get("year"))
 
-def missing_books(authors, today_year, new_years):
-    """Unowned books in series where at least one book is owned, newest first."""
-    rows = []
+def series_tab(a, s, tabs, tab_by_genre):
+    for g in (s.get("genre"), a.get("primaryGenre")):
+        if g and g in tab_by_genre:
+            return tab_by_genre[g]
+    return (len(tabs), {"slug": "other", "title": "Other", "genres": []})
+
+def group_missing(authors, tabs):
+    """Unowned books in started series, grouped by genre tab, then author (surname), then series (first year)."""
+    tab_by_genre = {}
+    for i, t in enumerate(tabs):
+        for g in t.get("genres", []):
+            tab_by_genre[g] = (i, t)
+    buckets = {}
     for a in authors:
         for s in a["seriesData"]:
             if not any(b.get("owned") for b in s["books"]): continue
-            for i, b in enumerate(s["books"]):
-                if b.get("owned"): continue
-                y = book_year(b)
-                rows.append(dict(a=a, s=s, b=b, y=y, i=i))
-    rows.sort(key=lambda r: (-(r["y"] or 0), r["a"]["authorSort"].casefold(), r["s"]["series"], -r["i"]))
-    return rows
+            missing = [b for b in s["books"] if not b.get("owned")]
+            if not missing: continue
+            idx, tab = series_tab(a, s, tabs, tab_by_genre)
+            buckets.setdefault(idx, {"tab": tab, "authors": {}})
+            ad = buckets[idx]["authors"].setdefault(a["slug"], {"a": a, "series": []})
+            ad["series"].append((s, missing))
+    result = []
+    for idx in sorted(buckets):
+        authors_list = []
+        for ad in buckets[idx]["authors"].values():
+            ss = sorted(ad["series"], key=lambda x: (x[0]["firstYear"], sort_key_title(x[0]["series"])))
+            authors_list.append((ad["a"], ss))
+        authors_list.sort(key=lambda x: x[0]["authorSort"].casefold())
+        nbooks = sum(len(books) for _, ss in authors_list for _, books in ss)
+        result.append((buckets[idx]["tab"], authors_list, nbooks))
+    return result
 
 def rec_book_row(r, today_year, new_years):
     a, s, b, y = r["a"], r["s"], r["b"], r["y"]
@@ -286,19 +434,29 @@ def rec_book_row(r, today_year, new_years):
     elif y and y > today_year - new_years: flag = '<span class="badge new">New</span>'
     num = f'#{esc(b["n"])} ' if b.get("n") else ""
     amz = f'<a class="amz rlink" href="{esc(b["amazonUrl"])}">Amazon</a>' if b.get("amazonUrl") else ""
+    rid = rec_id_next(a, s, b)
+    if rec_excluded(rid): return ""
+    rm = issue_link("remove", f'Remove recommendation: {b["title"]}', {
+        "type": "recommendation", "author": a["slug"], "series": s["slug"],
+        "book": book_field(b), "section": "next", "id": rid,
+    })
     return (f'<li class="rrow">{img}<span class="rbody"><a class="rmain stretch" href="series/{a["slug"]}/{s["slug"]}.html">{esc(b["title"])}</a>'
             f'<span class="rsub">{esc(a["name"])} · {esc(s["series"])} {num}· {esc(y or "year unknown")}</span></span>'
-            f'<span class="rside">{flag}{amz}</span></li>')
+            f'<span class="rside">{flag}{amz}{rm}</span></li>')
 
 def build_unstarted(recs, authors):
     by = {a["slug"]: a for a in authors}
     out = []
     for p in recs.get("unstarted", []):
+        rid = rec_id_unstarted(p)
+        if rec_excluded(rid) or author_excluded(p.get("author") or "") or series_excluded(p.get("author") or "", p.get("series") or ""):
+            continue
         a = by.get(p["author"]); s = next((x for x in a["seriesData"] if x["slug"] == p["series"]), None) if a else None
         if not s: warnings.append(f"recommendations: unstarted pick {p['author']}/{p['series']} not found"); continue
         t, o = counts(s)
         if o: warnings.append(f"recommendations: {p['author']}/{p['series']} now has owned books; skipped"); continue
-        out.append((a, s, p.get("reason", ""), t))
+        p = dict(p, _id=rid)
+        out.append((a, s, p.get("reason", ""), t, p))
     return out
 
 SRC_NAMES = {"en.wikipedia.org": "Wikipedia", "isfdb.org": "ISFDB", "goodreads.com": "Goodreads", "penguinrandomhouse.com": "Publisher"}
@@ -310,35 +468,54 @@ def host_of(u):
 def build_recommendations(authors, tabs, recs):
     today_year = datetime.date.today().year
     new_years = int(recs.get("newBookYears", 2))
-    maxshow = int(recs.get("maxMissingShown", 40))
     out = [brand("Books worth reading next, picked from what I already own."), tabs_nav("recommendations", tabs)]
-    # a: next in series
-    rows = missing_books(authors, today_year, new_years)
-    nseries = len({(r["a"]["slug"], r["s"]["slug"]) for r in rows})
+    # a: next in series, grouped by genre tab, then author, then series
+    grouped = group_missing(authors, tabs)
+    rows_n = sum(n for _, _, n in grouped)
+    nseries = sum(len(ss) for _, authors_list, _ in grouped for _, ss in authors_list)
     out.append(f'<section id="next-in-series"><h2>Next in series I have started</h2>'
-               f'<p class="note">{len(rows)} books I do not own yet, from {nseries} series where I own at least one book, newest first. '
-               f'Anything from the last {new_years} years, or not yet published, is flagged. Tap a row for its series page.</p><ul class="rlist">')
-    for r in rows[:maxshow]: out.append(rec_book_row(r, today_year, new_years))
-    out.append("</ul>")
-    if len(rows) > maxshow:
-        out.append(f'<details class="more"><summary>Show the other {len(rows) - maxshow} older books</summary><ul class="rlist">')
-        for r in rows[maxshow:]: out.append(rec_book_row(r, today_year, new_years))
-        out.append("</ul></details>")
+               f'<p class="note">{rows_n} books I do not own yet, from {nseries} series where I own at least one book, '
+               f'grouped by genre, then author, then series. Books are listed in series order. '
+               f'Anything from the last {new_years} years, or not yet published, is flagged. Tap a row for its series page.</p>')
+    for tab, authors_list, nbooks in grouped:
+        nauth = len(authors_list)
+        ns = sum(len(ss) for _, ss in authors_list)
+        out.append(f'<details class="rec-genre" open>'
+                   f'<summary>{esc(tab["title"])} <span class="muted small">{nbooks} book{"s" if nbooks != 1 else ""} · {ns} series · {nauth} author{"s" if nauth != 1 else ""}</span></summary>')
+        for a, ss in authors_list:
+            out.append(f'<div class="rec-author"><h3>{esc(a["name"])}</h3>')
+            for s, books in ss:
+                out.append(f'<div class="rec-series"><h4>{esc(s["series"])}</h4><ul class="rlist">')
+                for b in books:
+                    row = rec_book_row(dict(a=a, s=s, b=b, y=book_year(b)), today_year, new_years)
+                    if row: out.append(row)
+                out.append("</ul></div>")
+            out.append("</div>")
+        out.append("</details>")
     out.append("</section>")
     # b: unstarted series by authors already here
     ub = build_unstarted(recs, authors)
     out.append(f'<section id="unstarted"><h2>Series I have not started, by authors I already read</h2>'
                f'<p class="note">{len(ub)} series with no book owned yet, chosen to fit what is already on my shelf.</p><div class="rows">')
-    for a, s, reason, t in ub:
+    for a, s, reason, t, p in ub:
+        rm = issue_link("remove", f'Remove recommendation: {s["series"]}', {
+            "type": "recommendation", "author": a["slug"], "series": s["slug"],
+            "section": "unstarted", "id": p["_id"],
+        })
         out.append(f'<div class="srow rrow2">{stack_html(a, s, "")}'
                    f'<span class="sbody"><a class="stitle stretch" href="series/{a["slug"]}/{s["slug"]}.html">{esc(s["series"])}</a>'
                    f'<span class="rsub">{esc(a["name"])} · {esc(s.get("genre") or a.get("primaryGenre") or "")}</span>'
                    f'<span class="sdesc">{esc(s.get("description",""))}</span>'
                    f'<span class="why"><strong>Why:</strong> {esc(reason)}</span></span>'
-                   f'<span class="sside"><span>{t} books</span><span class="years">{esc(years_of(s))}</span></span></div>')
+                   f'<span class="sside"><span>{t} books</span><span class="years">{esc(years_of(s))}</span>{rm}</span></div>')
     out.append("</div></section>")
     # c: new authors
-    na = recs.get("newAuthors", [])
+    na = []
+    for p in recs.get("newAuthors", []):
+        rid = rec_id_new(p)
+        if rec_excluded(rid) or author_excluded(slugify(p.get("author") or "")):
+            continue
+        na.append(dict(p, _id=rid))
     out.append(f'<section id="new-authors"><h2>New authors and series I might like</h2>'
                f'<p class="note">{len(na)} picks from authors who are not in Shelf Indulgence yet, based on the kinds of books I own. '
                f'They are suggestions only; none of them has been added to the library. Rows open the Amazon page for the first book.</p><div class="rows">')
@@ -347,16 +524,24 @@ def build_recommendations(authors, tabs, recs):
         img = (f'<img class="rcover big" src="{cov[0]}" alt="Cover of {esc(p["book"])}" width="{cov[1]//2}" height="{cov[2]//2}" loading="lazy" decoding="async"'
                + (' title="Typographic stand-in cover"' if p.get("coverGenerated") else "") + '>') if cov else '<span class="rcover big ph"></span>'
         seen = {}
-        def src_label(u):
+        def src_label(u, seen=seen):
             n = host_of(u); seen[n] = seen.get(n, 0) + 1
             return n if seen[n] == 1 else f"{n} {seen[n]}"
         srcs = "".join(f' <a class="amz rlink" href="{esc(u)}">{esc(src_label(u))}</a>' for u in p.get("sources", []))
+        rm = issue_link("remove", f'Remove recommendation: {p["series"]}', {
+            "type": "recommendation", "section": "new", "id": p["_id"],
+        })
+        add = issue_link("add", f'Add author: {p["author"]}', {
+            "type": "author", "name": p["author"], "slug": slugify(p["author"]),
+            "recommendation id": p["_id"],
+        })
         out.append(f'<div class="srow nrow">{img}<span class="sbody">'
                    f'<a class="stitle stretch" href="{esc(p["amazonUrl"])}">{esc(p["series"])}</a>'
                    f'<span class="rsub">{esc(p["author"])} · first book: <em>{esc(p["book"])}</em> ({esc(p["year"])}) · {esc(p.get("genre",""))}</span>'
                    f'<span class="sdesc">{esc(p["desc"])}</span>'
                    f'<span class="why"><strong>Because I like</strong> {esc(p["because"])}</span>'
-                   f'<span class="srcs muted small">Sources:{srcs}</span></span>'
+                   f'<span class="srcs muted small">Sources:{srcs}</span>'
+                   f'<span class="rec-actions">{add}{rm}</span></span>'
                    f'<span class="sside"><span class="amz2">Amazon ↗</span></span></div>')
     out.append("</div></section>")
     out.append('<p class="note">Recommendations are refreshed in the weekly update. Romance is never recommended.</p>')
@@ -365,8 +550,10 @@ def build_recommendations(authors, tabs, recs):
 def build_author(a):
     ss = a["seriesData"]
     tb = sum(counts(s)[0] for s in ss); to = sum(counts(s)[1] for s in ss)
+    rm = issue_link("remove", f'Remove author: {a["name"]}', {"type": "author", "author": a["slug"]})
     out = [crumbs([(SITE_TITLE, "../index.html"), (a["name"], None)]),
-           f'<header class="hero"><h1>{esc(a["name"])}</h1><p class="lede">{esc(a.get("description",""))}</p>'
+           f'<header class="hero"><div class="hero-top"><h1>{esc(a["name"])}</h1>{rm}</div>'
+           f'<p class="lede">{esc(a.get("description",""))}</p>'
            f'<p class="stats">{len(ss)} series · I own {to} of the {tb} books</p></header>']
     groups = {}
     for s in ss: groups.setdefault(s.get("genre") or a.get("primaryGenre") or "Other", []).append(s)
@@ -374,10 +561,13 @@ def build_author(a):
         out.append(f'<section><h2>{esc(g)}</h2><div class="rows">')
         for s in sorted(groups[g], key=lambda s: (s["firstYear"], sort_key_title(s["series"]))):
             t, o = counts(s)
-            out.append(f'<a class="srow" href="../series/{a["slug"]}/{s["slug"]}.html">{stack_html(a, s, "../")}'
-                       f'<span class="sbody"><span class="stitle">{esc(s["series"])}</span>'
+            srm = issue_link("remove", f'Remove series: {s["series"]} ({a["name"]})', {
+                "type": "series", "author": a["slug"], "series": s["slug"],
+            })
+            out.append(f'<div class="srow">{stack_html(a, s, "../")}'
+                       f'<span class="sbody"><a class="stitle stretch" href="../series/{a["slug"]}/{s["slug"]}.html">{esc(s["series"])}</a>'
                        f'<span class="sdesc">{esc(s.get("description",""))}</span></span>'
-                       f'<span class="sside"><span>{t} books · {o} owned</span><span class="years">{esc(years_of(s))}</span>{bar(o, t)}</span></a>')
+                       f'<span class="sside"><span>{t} books · {o} owned</span><span class="years">{esc(years_of(s))}</span>{bar(o, t)}{srm}</span></div>')
         out.append("</div></section>")
     st = a.get("standalones") or []
     if st:
@@ -404,8 +594,12 @@ def build_series(a, s):
     rel = "../../"
     t, o = counts(s)
     title = s.get("pageTitle") or s["series"]
+    rm = issue_link("remove", f'Remove series: {s["series"]} ({a["name"]})', {
+        "type": "series", "author": a["slug"], "series": s["slug"],
+    })
     out = [crumbs([(SITE_TITLE, rel + "index.html"), (a["name"], f'{rel}authors/{a["slug"]}.html'), (s["series"], None)]),
-           f'<header class="hero"><h1>{esc(title)}</h1><p class="lede">{esc(s.get("summary") or s.get("description",""))}</p>'
+           f'<header class="hero"><div class="hero-top"><h1>{esc(title)}</h1>{rm}</div>'
+           f'<p class="lede">{esc(s.get("summary") or s.get("description",""))}</p>'
            f'<p class="stats">{t} books · {esc(years_of(s))} · I own {o}</p></header>']
     for m in s.get("_maps", []):
         out.append(f'<section class="map"><h2>{esc(m["title"])}</h2>'
@@ -435,10 +629,13 @@ def build_series(a, s):
             onote = f'<p class="muted small">{esc(b["ownedNote"])}</p>' if b.get("ownedNote") else ""
             amz = f' <a class="amz" href="{esc(b["amazonUrl"])}">Amazon</a>' if b.get("amazonUrl") else ""
             sub = f'<span class="subtag">{esc(b["subseries"])}</span>' if b.get("subseries") else ""
+            brm = issue_link("remove", f'Remove book: {b["title"]} ({s["series"]})', {
+                "type": "book", "author": a["slug"], "series": s["slug"], "book": book_field(b),
+            })
             stip = ' title="Blurb written for this library from published sources"' if b.get("summaryWritten") else ""
             gcls = " gen" if gen else ""
             out.append(f'<li class="book"><div class="cover{gcls}">{img}</div><div class="binfo">'
-                       f'<h3>{num}{esc(b["title"])}</h3><p class="bmeta">{book_meta(b)}</p><p class="tags">{bdg}{sub}{amz}</p>{onote}'
+                       f'<h3>{num}{esc(b["title"])}</h3><p class="bmeta">{book_meta(b)}</p><p class="tags">{bdg}{sub}{amz}{brm}</p>{onote}'
                        f'<p class="summary"{stip}>{esc(b.get("summary",""))}</p>{artist}</div></li>')
         out.append("</ol></section>")
     if s.get("extras"):
@@ -463,6 +660,142 @@ def build_series(a, s):
         out.append('<section><h2>Sources</h2><ul class="sources">' + "".join(
             f"<li>{linkify(x if isinstance(x, str) else (x.get('title','') + ' ' + x.get('url','')).strip())}</li>" for x in srcs) + "</ul></section>")
     return page(f'{s["series"]} · {a["name"]} · {SITE_TITLE}', rel, "\n".join(out), s.get("description", ""))
+
+# ---------- archive ----------
+def _read_meta(d: Path):
+    f = d / "_archive.json"
+    if f.exists():
+        try: return json.load(open(f))
+        except Exception as e: warnings.append(f"{f}: bad JSON {e}")
+    return {}
+
+def load_archive():
+    """Items under data/archive/ (or /workspace/library/archive/) for the Archive tab."""
+    root = LIB / "archive"
+    items = {"authors": [], "series": [], "books": [], "recommendations": []}
+    if not root.exists(): return items
+    for d in sorted((root / "authors").glob("*") if (root / "authors").exists() else []):
+        if not d.is_dir(): continue
+        meta = _read_meta(d)
+        if not meta: continue
+        meta.setdefault("type", "author")
+        meta.setdefault("slug", d.name)
+        meta["_dir"] = d
+        nseries = len(list((d / "series").glob("*.json")))
+        meta.setdefault("detail", f"{nseries} series" if nseries else "")
+        items["authors"].append(meta)
+    series_root = root / "series"
+    if series_root.exists():
+        for adir in sorted(series_root.glob("*")):
+            if not adir.is_dir(): continue
+            for d in sorted(adir.glob("*")):
+                if not d.is_dir(): continue
+                meta = _read_meta(d)
+                if not meta: continue
+                meta.setdefault("type", "series")
+                meta.setdefault("authorSlug", adir.name)
+                meta.setdefault("seriesSlug", d.name)
+                meta["_dir"] = d
+                items["series"].append(meta)
+    for kind, sub in (("books", "books"), ("recommendations", "recommendations")):
+        base = root / sub
+        if not base.exists(): continue
+        for f in sorted(base.rglob("_archive.json")):
+            try: meta = json.load(open(f))
+            except Exception as e:
+                warnings.append(f"{f}: bad JSON {e}"); continue
+            meta.setdefault("type", kind[:-1] if kind.endswith("s") else kind)
+            meta["_dir"] = f.parent
+            items[kind].append(meta)
+    return items
+
+def prepare_archive_images(archive):
+    for kind in ("authors", "series", "books", "recommendations"):
+        for item in archive[kind]:
+            thumb = item.get("thumb")
+            src = ok(thumb)
+            if not src: continue
+            rel = Path("img") / "archive" / kind / f"{slugify(item.get('slug') or item.get('seriesSlug') or item.get('id') or item.get('name') or 'item')[:50]}.webp"
+            sz = img_cover(src, OUT / rel)
+            if sz: item["_thumb"] = (rel.as_posix(), sz[0] // 2, sz[1] // 2)
+
+def archive_fields(item):
+    typ = item.get("type") or "item"
+    fields = {"type": typ}
+    if typ == "author":
+        fields["author"] = item.get("slug") or slugify(item.get("name") or "")
+    elif typ == "series":
+        fields["author"] = item.get("authorSlug") or ""
+        fields["series"] = item.get("seriesSlug") or ""
+    elif typ == "book":
+        fields["author"] = item.get("authorSlug") or item.get("author") or ""
+        fields["series"] = item.get("seriesSlug") or item.get("series") or ""
+        fields["book"] = item.get("book") or item.get("title") or ""
+    elif typ == "recommendation":
+        if item.get("section"): fields["section"] = item["section"]
+        if item.get("id"): fields["id"] = item["id"]
+        if item.get("author"): fields["author"] = item["author"]
+        if item.get("series"): fields["series"] = item["series"]
+    return typ, fields
+
+def archive_name(item, typ):
+    name = item.get("name") or item.get("title") or item.get("series") or item.get("id") or typ
+    if typ == "series" and item.get("author"):
+        return f"{name} ({item['author']})"
+    if typ == "book" and item.get("series"):
+        # name may already be the title
+        return f"{name} ({item.get('series')})"
+    return name
+
+def archive_row(item):
+    typ, fields = archive_fields(item)
+    name = item.get("name") or item.get("title") or typ
+    display = archive_name(item, typ)
+    th = item.get("_thumb")
+    img = (f'<img class="rcover big" src="{th[0]}" alt="" width="{th[1]}" height="{th[2]}" loading="lazy" decoding="async">'
+           if th else '<span class="rcover big ph"></span>')
+    when = fmt_date(item.get("removedDate") or "")
+    typelabel = typ.replace("-", " ").capitalize()
+    sub = typelabel + (f" · removed {when}" if when else "")
+    if typ == "series" and item.get("author"):
+        sub = f"{typelabel} · {item['author']}" + (f" · removed {when}" if when else "")
+    reason = item.get("reason") or ""
+    detail = item.get("detail") or ""
+    restore = issue_link("restore", f"Restore {typ}: {display}", fields)
+    delete = issue_link("delete", f"Delete permanently {typ}: {display}", fields)
+    return (f'<div class="srow arch-item">{img}<span class="sbody">'
+            f'<span class="stitle">{esc(name)}</span>'
+            f'<span class="rsub">{esc(sub)}' + (f' · {esc(detail)}' if detail else "") + '</span>'
+            + (f'<span class="sdesc">{esc(reason)}</span>' if reason else "")
+            + f'<span class="arch-actions">{restore}{delete}'
+            f'<span class="warn muted small">Permanent deletion cannot be undone; the weekly check will not put it back.</span></span>'
+            f'</span></div>')
+
+def build_archive(tabs, archive):
+    n = sum(len(archive[k]) for k in ("authors", "series", "books", "recommendations"))
+    out = [brand("Items removed from the library. Restore puts one back; delete permanently keeps it off the shelf for good."),
+           tabs_nav("archive", tabs),
+           f'<h2 class="tabtitle">Archive <span class="muted small">{n} item{"s" if n != 1 else ""}</span></h2>',
+           '<p class="lede">These authors, series, books and recommendations were taken off the live shelves. '
+           'Restore moves an item back into the library. Delete permanently removes it from this archive and '
+           'adds it to a permanent exclusion list, so the weekly check will never re-add it.</p>']
+    sections = [
+        ("authors", "Authors"),
+        ("series", "Series"),
+        ("books", "Books"),
+        ("recommendations", "Recommendations"),
+    ]
+    for key, title in sections:
+        items = archive[key]
+        out.append(f'<section id="archive-{key}"><h2>{esc(title)}</h2>')
+        if not items:
+            out.append('<p class="note">None.</p></section>')
+            continue
+        out.append('<div class="rows">')
+        for item in items:
+            out.append(archive_row(item))
+        out.append("</div></section>")
+    return page(f"Archive · {SITE_TITLE}", "", "\n".join(out), "Archived authors, series, books and recommendations.")
 
 def prepare_recs_images(recs):
     for p in recs.get("newAuthors", []):
@@ -528,8 +861,11 @@ def main():
     tabs = load_tabs(authors)
     recs = load_recs()
     prepare_recs_images(recs)
-    written = {"index.html"}
+    archive = load_archive()
+    prepare_archive_images(archive)
+    written = {"index.html", "archive.html"}
     (OUT / "index.html").write_text(build_recommendations(authors, tabs, recs))
+    (OUT / "archive.html").write_text(build_archive(tabs, archive))
     for t in tabs:
         name = tab_href(t["slug"]); written.add(name)
         (OUT / name).write_text(build_genre_tab(t, tabs))
@@ -543,7 +879,8 @@ def main():
     for f in list(OUT.glob("authors/*.html")) + list(OUT.glob("series/*/*.html")) + list(OUT.glob("genre-*.html")):
         if f.relative_to(OUT).as_posix() not in written: f.unlink()
     ns = sum(len(a["seriesData"]) for a in authors); nb = sum(len(s["books"]) for a in authors for s in a["seriesData"])
-    print(f"{len(authors)} authors, {ns} series, {nb} books -> {len(written)} pages ({len(tabs)} genre tabs + Recommendations) in {OUT}")
+    na = sum(len(archive[k]) for k in ("authors", "series", "books", "recommendations"))
+    print(f"{len(authors)} authors, {ns} series, {nb} books -> {len(written)} pages ({len(tabs)} genre tabs + Recommendations + Archive, {na} archived) in {OUT}")
     if warnings:
         print(f"{len(warnings)} warning(s):"); [print("  - " + w) for w in warnings]
 

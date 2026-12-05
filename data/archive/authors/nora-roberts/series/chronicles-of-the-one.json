@@ -1,0 +1,71 @@
+{
+ "series": "Chronicles of The One",
+ "author": "Nora Roberts",
+ "authorSlug": "nora-roberts",
+ "coAuthorSlugs": [],
+ "genre": "Fantasy",
+ "description": "After a pandemic, survivors with new magical powers fight for the future.",
+ "firstYear": 2017,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Year One",
+   "year": "2017",
+   "publisher": "St. Martin's Press (first publisher)",
+   "firstEditionDate": "2017",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "After a pandemic kills most of humanity, survivors leave New York, and some discover they have magical powers.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/chronicles-of-the-one/01-chronicles-of-the-one-1-year-one.jpg"
+  },
+  {
+   "n": "2",
+   "title": "Of Blood & Bone",
+   "year": "2018",
+   "publisher": "St. Martin's Press (first publisher)",
+   "firstEditionDate": "2018",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Fallon Swift, nearly thirteen, has grown up on a quiet farm in a world remade by the Doom, the sickness that killed billions. Outside, Raiders and fanatical Purity Warriors hunt people with gifts like hers, and her identity as The One cannot stay hidden much longer. In a hidden shelter in the forest, the centuries-old sorcerer Mallick begins her training in healing, combat and magick, among faeries, elves and shapeshifters.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/chronicles-of-the-one/02-chronicles-of-the-one-2-of-blood-bone-generated.jpg",
+   "coverGenerated": true,
+   "summaryOriginal": "Fallon Swift grows up on a farm in a changed world and prepares for the role she is destined to play.",
+   "summaryWritten": true
+  },
+  {
+   "n": "3",
+   "title": "The Rise of Magicks",
+   "year": "2019",
+   "publisher": "St. Martin's Press (first publisher)",
+   "firstEditionDate": "2019",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The conclusion of the trilogy. Fallon Swift can no longer stand by while Magicks are hunted by the Purity Warriors or rounded up for government experiments. To restore the ancient shield that once held back the dark, she must build an army, face her nemesis and take the fight to the enemy.",
+   "group": null,
+   "coverFile": "archive/authors/nora-roberts/covers/chronicles-of-the-one/03-chronicles-of-the-one-3-the-rise-of-magicks.jpg",
+   "summaryOriginal": "Fallon Swift leads the fight against the forces of darkness in the final book.",
+   "summaryWritten": true
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nora_Roberts_bibliography",
+  "https://openlibrary.org",
+  "https://www.fantasticfiction.com/r/nora-roberts/"
+ ],
+ "canvasUrls": [
+  "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/4966780e-3d35-4fab-9d7f-5db56f7b93db"
+ ],
+ "slug": "chronicles-of-the-one"
+}

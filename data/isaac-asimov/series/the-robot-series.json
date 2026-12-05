@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "Robopsychologist Susan Calvin looks back on the early days of robotics in linked stories about robots bound by the Three Laws, and the strange ways those laws can go wrong.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/the-robot-series/01-i-robot.jpg"
+   "coverFile": "isaac-asimov/covers/the-robot-series/01-i-robot.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B000QGO1VW",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "In a future of enclosed, overcrowded cities, detective Elijah Baley is paired with a humanlike robot, R. Daneel Olivaw, to solve the murder of a Spacer.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/the-robot-series/02-the-caves-of-steel.jpg"
+   "coverFile": "isaac-asimov/covers/the-robot-series/02-the-caves-of-steel.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B000J56708",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "Baley and Daneel travel to Solaria, a sparsely populated world where people avoid physical contact, to investigate a murder that seems impossible.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/the-robot-series/03-the-naked-sun.jpg"
+   "coverFile": "isaac-asimov/covers/the-robot-series/03-the-naked-sun.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B000GRRAH8",
+   "amazonUrlType": "dp"
   },
   {
    "n": "4",
@@ -66,7 +72,9 @@
    "ownedNote": null,
    "summary": "A second collection of robot stories and the first two Elijah Baley novels, filling in more of the history of the Three Laws.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/the-robot-series/04-the-rest-of-the-robots.jpg"
+   "coverFile": "isaac-asimov/covers/the-robot-series/04-the-rest-of-the-robots.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B009A65D6G",
+   "amazonUrlType": "dp"
   },
   {
    "n": "5",
@@ -81,7 +89,9 @@
    "ownedNote": null,
    "summary": "Asimov's robot short stories gathered in one volume, from simple household robots to machines that shape human history.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/the-robot-series/05-the-complete-robot.jpg"
+   "coverFile": "isaac-asimov/covers/the-robot-series/05-the-complete-robot.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0246119233",
+   "amazonUrlType": "dp"
   },
   {
    "n": "6",
@@ -96,7 +106,9 @@
    "ownedNote": null,
    "summary": "Baley is sent to the Spacer world Aurora when a humanoid robot is destroyed, and the case could decide whether Earth's people ever settle the stars.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/the-robot-series/06-the-robots-of-dawn.jpg"
+   "coverFile": "isaac-asimov/covers/the-robot-series/06-the-robots-of-dawn.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B001NPIFKS",
+   "amazonUrlType": "dp"
   },
   {
    "n": "7",
@@ -111,7 +123,9 @@
    "ownedNote": null,
    "summary": "Two centuries after Baley, Daneel and the robot Giskard face a plot that threatens Earth, and begin to think beyond the Three Laws.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/the-robot-series/07-robots-and-empire.jpg"
+   "coverFile": "isaac-asimov/covers/the-robot-series/07-robots-and-empire.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B08961FB5D",
+   "amazonUrlType": "dp"
   },
   {
    "n": "8",
@@ -126,7 +140,9 @@
    "ownedNote": null,
    "summary": "A collection of robot stories and essays, including several later stories, with Asimov's own thoughts on robots and the Three Laws.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/the-robot-series/08-robot-visions.jpg"
+   "coverFile": "isaac-asimov/covers/the-robot-series/08-robot-visions.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0451450647",
+   "amazonUrlType": "dp"
   },
   {
    "n": "9",
@@ -141,7 +157,9 @@
    "ownedNote": null,
    "summary": "A household robot slowly grows more creative and more human over two centuries, and seeks to be recognized as a man. An expansion of The Bicentennial Man, written with Robert Silverberg.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/the-robot-series/09-the-positronic-man.jpg"
+   "coverFile": "isaac-asimov/covers/the-robot-series/09-the-positronic-man.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0553561219",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

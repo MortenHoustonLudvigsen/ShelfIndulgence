@@ -23,7 +23,9 @@
    "group": "Pendragon Chronicles",
    "coverFile": "jay-allan/covers/jay-allan-single-book-series/01-the-dragon-s-banner.jpg",
    "summaryOriginal": "A retelling of Arthurian legend, the first Pendragon Chronicles novel.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B009ABD214",
+   "amazonUrlType": "dp"
   },
   {
    "n": "1",
@@ -40,7 +42,9 @@
    "group": "Invasion",
    "coverFile": "jay-allan/covers/jay-allan-single-book-series/02-invasion.jpg",
    "summaryOriginal": "The first book of Jay Allan's Invasion series, about an attack on Earth.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/194645110X",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

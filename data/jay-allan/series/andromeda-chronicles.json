@@ -23,7 +23,9 @@
    "group": null,
    "coverFile": "jay-allan/covers/andromeda-chronicles/01-andromeda-rising.jpg",
    "summaryOriginal": "A side story in the Blood on the Stars universe, following Andromeda Lafarge, a smuggler and adventurer in the Badlands.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/1946451134",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -40,7 +42,9 @@
    "group": null,
    "coverFile": "jay-allan/covers/andromeda-chronicles/02-wings-of-pegasus.jpg",
    "summaryOriginal": "Andromeda Lafarge and her crew take on another dangerous job in the Badlands.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B07VP8NS4K",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

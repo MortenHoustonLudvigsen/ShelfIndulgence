@@ -2,12 +2,13 @@
 
 This is Morten's personal book library as a static website: authors, every series they wrote (except romance), every book with its first-edition cover, what he owns, and real maps where they exist. Romance is out of scope, including science-fiction and paranormal romance where romance is the core genre; authors who write mostly romance are left out entirely. GitHub Pages serves it from `docs/`.
 
-- `index.html` is the **Recommendations** tab: new or unowned books in series I have started, series I have not started by authors already here, and new authors worth trying (from `data/recommendations.json`).
+- `index.html` is the **Recommendations** tab: unowned books in series I have started (grouped by genre, author and series), series I have not started by authors already here, and new authors worth trying (from `data/recommendations.json`).
 - `genre-<slug>.html` are the genre tabs (mapping in `data/tabs.json`). Each groups authors by primary genre, sorted by surname, with a strip of series ordered by first publication year. The tabs are separate pages sharing a tab bar, so no JavaScript is needed.
+- `archive.html` is the **Archive** tab: authors, series, books and recommendations removed from the live shelves, each with Restore and Delete permanently links.
 - `authors/<author>.html` lists all of that author's series.
 - `series/<author>/<series>.html` shows the books, covers, OWNED badges, summaries, maps, a "which ones I own" table and sources.
 
-The site is plain HTML and CSS: relative links that open in the same tab, with no JavaScript, iframes or trackers. Pages carry `noindex` and `robots.txt` disallows crawlers.
+The site is plain HTML and CSS: relative links that open in the same tab, with no JavaScript, iframes or trackers. Pages carry `noindex` and `robots.txt` disallows crawlers. Small Remove links open a pre-filled GitHub issue (assigned to MortenHoustonLudvigsen) so an item can be taken off the shelf; the Archive tab can restore it or delete it permanently. On the Recommendations tab, an Add author link next to each new-author pick is Morten's approval to add that author to the library.
 
 ## Layout
 
@@ -19,6 +20,8 @@ The site is plain HTML and CSS: relative links that open in the same tab, with n
 | `data/<author>/covers/`, `maps/`, `stacks/` | Source images: covers normalised to at most 600 px wide, maps at full resolution, stacked-cover PNGs. |
 | `data/tabs.json` | Tab mapping: which primary genres appear on which genre tab. Edit to regroup. |
 | `data/recommendations.json`, `data/recommendations/covers/` | Curated recommendations (series not started, new authors not in the library) and their covers. New-author picks are suggestions only. |
+| `data/exclusions.json` | Items hidden from the live shelves: `removed` (in the Archive, restorable) and `permanent` (deleted from the Archive; never re-add). |
+| `data/archive/` | Archived author, series, book and recommendation data (same JSON shape plus `_archive.json` metadata) for the Archive tab. |
 | `data/rows/*.json` | Main-page rows from the earlier canvas version, used as a fallback for author fields. |
 | `data/owned-by-series.json` | Ownership derived from the Kindle library (series → owned titles). The raw purchase export is deliberately left out. |
 | `tools/` | Site generator, stylesheet, link checker, screenshot script, `make_cover.py` (typographic stand-in covers) and helpers. |
@@ -41,7 +44,7 @@ python3 tools/check_links.py docs
 
 The build turns covers into 320 px WebP, makes map previews plus a full-resolution copy, and composes a cover stack for any series that lacks one. It prints a warning for every missing cover or map.
 
-`check_links.py` confirms that every internal `href`/`src` resolves and that there are no frames, scripts, `target` attributes, `on*` handlers or canvas links.
+`check_links.py` confirms that every internal `href`/`src` resolves and that there are no frames, scripts, `target` attributes, `on*` handlers or canvas links. It also checks that Remove / Restore / Delete permanently / Add author links are well-formed GitHub new-issue URLs (assignee, label, title and body).
 
 `tools/shots.sh` takes headless-Chrome screenshots of a few pages. Edit the paths at its top first.
 

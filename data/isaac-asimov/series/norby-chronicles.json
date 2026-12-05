@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "Space Academy cadet Jeff Wells buys a second-hand robot with unusual abilities, and the two get caught up in a villain's plan to take over the universe.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/norby-chronicles/01-norby-the-mixed-up-robot.jpg"
+   "coverFile": "isaac-asimov/covers/norby-chronicles/01-norby-the-mixed-up-robot.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0416497802",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "Scientists try to kidnap Norby to learn his anti-gravity secret, and Jeff and Norby find a bigger secret on the dragon planet Jamya.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/norby-chronicles/02-norby-s-other-secret.jpg"
+   "coverFile": "isaac-asimov/covers/norby-chronicles/02-norby-s-other-secret.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0802765254",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "Norby and Jeff travel to the distant planet Izz to help rescue a lost princess.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/norby-chronicles/03-norby-and-the-lost-princess.jpg"
+   "coverFile": "isaac-asimov/covers/norby-chronicles/03-norby-and-the-lost-princess.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0802765939",
+   "amazonUrlType": "dp"
   },
   {
    "n": "4",
@@ -66,7 +72,9 @@
    "ownedNote": null,
    "summary": "Jeff and his mixed-up robot are caught up in new adventures on a strange planet.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/norby-chronicles/04-norby-and-the-invaders.jpg"
+   "coverFile": "isaac-asimov/covers/norby-chronicles/04-norby-and-the-invaders.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0802766072",
+   "amazonUrlType": "dp"
   },
   {
    "n": "5",
@@ -81,7 +89,9 @@
    "ownedNote": null,
    "summary": "A trip back in time to the court of Marie Antoinette sends Jeff and Norby into an alternate history they must put right.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/norby-chronicles/05-norby-and-the-queen-s-necklace.jpg"
+   "coverFile": "isaac-asimov/covers/norby-chronicles/05-norby-and-the-queen-s-necklace.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0802766595",
+   "amazonUrlType": "dp"
   },
   {
    "n": "6",
@@ -96,7 +106,9 @@
    "ownedNote": null,
    "summary": "Jeff and Norby travel back and forth in time and end up prisoners on an alien planet in another universe.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/norby-chronicles/06-norby-finds-a-villain.jpg"
+   "coverFile": "isaac-asimov/covers/norby-chronicles/06-norby-finds-a-villain.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0802767109",
+   "amazonUrlType": "dp"
   },
   {
    "n": "7",
@@ -111,7 +123,9 @@
    "ownedNote": null,
    "summary": "Jeff and Norby go back to Earth to help Jeff's brother solve a mystery of zapped robots and stolen computer parts.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/norby-chronicles/07-norby-down-to-earth.jpg"
+   "coverFile": "isaac-asimov/covers/norby-chronicles/07-norby-down-to-earth.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0441586074",
+   "amazonUrlType": "dp"
   },
   {
    "n": "8",
@@ -126,7 +140,9 @@
    "ownedNote": null,
    "summary": "Admiral Yobo wants to research his family history, and a trip to prehistoric times with Jeff and Norby turns dangerous.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/norby-chronicles/08-norby-and-yobo-s-great-adventure.jpg"
+   "coverFile": "isaac-asimov/covers/norby-chronicles/08-norby-and-yobo-s-great-adventure.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0441586384",
+   "amazonUrlType": "dp"
   },
   {
    "n": "9",
@@ -141,7 +157,9 @@
    "ownedNote": null,
    "summary": "Jeff and Norby travel to the planet Jamya for the Grand Dragon's birthday party and find adventure.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/norby-chronicles/09-norby-and-the-oldest-dragon.jpg"
+   "coverFile": "isaac-asimov/covers/norby-chronicles/09-norby-and-the-oldest-dragon.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0802769098",
+   "amazonUrlType": "dp"
   },
   {
    "n": "10",
@@ -156,7 +174,9 @@
    "ownedNote": null,
    "summary": "At a toy and game fair on the planet Izz, Jeff and Norby search for a missing robot and a saboteur.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/norby-chronicles/10-norby-and-the-court-jester.jpg"
+   "coverFile": "isaac-asimov/covers/norby-chronicles/10-norby-and-the-court-jester.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0441003419",
+   "amazonUrlType": "dp"
   },
   {
    "n": "11",
@@ -171,7 +191,9 @@
    "ownedNote": null,
    "summary": "The last Norby book, written by Janet Asimov alone after Isaac's death.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/norby-chronicles/11-norby-and-the-terrified-taxi.jpg"
+   "coverFile": "isaac-asimov/covers/norby-chronicles/11-norby-and-the-terrified-taxi.jpg",
+   "amazonUrl": "https://www.amazon.com/s?k=Norby+and+the+Terrified+Taxi+Isaac+Asimov&i=digital-text",
+   "amazonUrlType": "search"
   }
  ],
  "sources": [

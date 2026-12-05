@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "A retired tailor from 1949 is thrown into the far future, where Earth is a poor, radioactive backwater of a vast Galactic Empire.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/galactic-empire/01-pebble-in-the-sky.jpg"
+   "coverFile": "isaac-asimov/covers/galactic-empire/01-pebble-in-the-sky.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B003ZSAWZM",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "A young nobleman whose father has been executed flees across the tyrant-ruled Nebula Kingdoms in search of a rumored rebel world and a lost document.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/galactic-empire/02-the-stars-like-dust.jpg"
+   "coverFile": "isaac-asimov/covers/galactic-empire/02-the-stars-like-dust.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B0042PG5L2",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "On a planet whose valuable fiber feeds the Empire, an amnesiac scientist holds a warning that the planet's sun may be in danger.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/galactic-empire/03-the-currents-of-space.jpg"
+   "coverFile": "isaac-asimov/covers/galactic-empire/03-the-currents-of-space.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B002056VQK",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

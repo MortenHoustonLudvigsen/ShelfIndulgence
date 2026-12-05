@@ -17,6 +17,7 @@ Work happens on the box under `/workspace/library/`. `site_build/assemble_repo.p
 1. **Main page, in tabs.** The main page is a row of tabs, one page per tab, with the same tab bar at the top of each (the current tab has `aria-current="page"` and is highlighted; the bar scrolls sideways on phones). There are no scripts: each tab is its own HTML file, linked in the same browser tab.
    - **Recommendations** is the first tab and is `index.html` (see "Recommendations" below).
    - After it come the genre tabs `genre-<slug>.html`. Primary genres are merged into a handful of tabs, defined in `tabs.json` (editable: `slug`, `title`, `genres`, `intro`; a genre that no tab claims falls into an "Other" tab and the build warns). Current tabs: Military SF; Space Opera & Hard SF (Space Opera, Hard Science Fiction, Cyberpunk); Science Fiction (Science Fiction, Science Fiction Thriller, Science Fantasy); Fantasy (Epic Fantasy, Comic Fantasy, Fantasy, Urban Fantasy); Historical & Other.
+   - **Archive** is the last tab (`archive.html`). It lists authors, series, books and recommendations that have been removed from the live shelves (see "Remove, restore and delete" below). Archived items do not appear on genre, author or series pages, or in Recommendations, and archived authors do not count toward totals.
    - Each genre tab keeps the compact layout. Authors are grouped by **primary genre** (the genre they write in most, with a small sub-heading when a tab merges several genres) and, within a genre, sorted by **surname** (`authorSort`, "Last, First"). Under each author, their series are listed in order of the first book's publication year (oldest first), each with the stacked-cover image, the first year, and an owned/total count.
 2. **Author page** (`authors/<author-slug>.html`). Breadcrumb: Shelf Indulgence › Author (the first crumb returns to the Recommendations tab, `index.html`). Lists every series, each with a short spoiler-free description, the stacked-cover image, book count, owned count and years. Series are grouped by that series' genre and, within a group, sorted by first-book year, then by title ignoring a leading "The", "A" or "An". Standalone novels may appear as a short text list only (no pages).
 3. **Series page** (`series/<author-slug>/<series-slug>.html`). Breadcrumb: Shelf Indulgence › Author › Series. Lists every book in publication or series order (the order of the `books` array). For each book: first-edition cover (earliest scan available, noted as such), year, edition or publisher, co-author, cover artist if known, OWNED / NOT OWNED badge, a sub-series tag when the book has one, a short spoiler-light paraphrased blurb, and an Amazon link. A "Which ones I own" table and a sources note sit at the end. A map appears only where a real published map exists (for example Pern). Never invent or generate a map. Credit the source, and keep a full-resolution copy that a plain link opens.
@@ -26,21 +27,67 @@ Work happens on the box under `/workspace/library/`. `site_build/assemble_repo.p
 - **Ask Morten before adding a new author.** Give each candidate a short description of what they have written, so he remembers them. Do not add anyone on your own initiative.
 - **Once an author is on the site, include all of their series**, not just the ones Morten owns — except romance, which is never included (see below). Fold tiny related sub-series into the parent series where ISFDB groups them. Gather one-book "series" on a single "<Author>: Single-Book Series" page if needed. Skip anthologies the author only contributed a story to, and skip standalone (non-series) novels, except for the optional text list on the author page.
 - Very prolific authors (for example Mercedes Lackey, Alan Dean Foster, David Weber, Terry Pratchett) still get every series, with shorter summaries. Group huge universes sensibly (Valdemar, Humanx Commonwealth and similar), and split a series across pages if it is too big for one. Exception (5 December 2026): Morten asked for Discworld to be kept as one series, listed in publication order, with a per-book `subseries` tag (Rincewind, Witches, Death, City Watch, Tiffany Aching, Moist von Lipwig, Industrial Revolution, Wizards, or Standalone).
-- **No romance books.** The library does not include romance, including science-fiction and paranormal romance where romance is the core genre. If an author writes mostly romance, leave them out entirely. Otherwise drop only their romance series. **Books where romance is only a subplot stay.** Decision of 5 December 2026: Morten chose to keep Jenny Schwartz's borderline series (Faerene Apocalypse, The Adventures of a Xeno-Archaeologist, Uncertain Sanctuary, Hidden Sanctuary, The Delphic Dame, The Troll Bridge), and removed Abby Weeks entirely (erotic romance). Apply the same rule to recommendations: never recommend romance or erotica, or authors who write mostly romance. Park removed author or series data on the box under `/workspace/library/_removed/` and do not put it in the public repo.
-- **Exclusion list — do not add or re-add these authors:**
-  - **Nora Roberts** — removed at Morten's request on 5 December 2026. Her data is set aside on the box under `/workspace/library/_removed/nora-roberts/` and must stay out of the public repo. The weekly check must not put her back.
+- **No romance books.** The library does not include romance, including science-fiction and paranormal romance where romance is the core genre. If an author writes mostly romance, leave them out entirely. Otherwise drop only their romance series. **Books where romance is only a subplot stay.** Decision of 5 December 2026: Morten chose to keep Jenny Schwartz's borderline series (Faerene Apocalypse, The Adventures of a Xeno-Archaeologist, Uncertain Sanctuary, Hidden Sanctuary, The Delphic Dame, The Troll Bridge), and removed Abby Weeks entirely (erotic romance). Apply the same rule to recommendations: never recommend romance or erotica, or authors who write mostly romance. Removed romance authors and series go into `data/archive/` and `exclusions.json` (see below), not back onto the live shelves.
+- **Exclusion list.** `exclusions.json` (on the box at `/workspace/library/exclusions.json`, in the repo at `data/exclusions.json`) is honoured by the build and the weekly check. It has two buckets:
+  - **`removed`**: items currently in the Archive (`data/archive/`). They do not appear on the live shelves. Seeded on 5 December 2026 with **Nora Roberts** (removed at Morten's request), **Abby Weeks** (erotic romance; author removed entirely), Jenny Schwartz's romance series, and Melanie Rawn's Spellbinder. Discworld sub-series files were merged, not removed, and are not in the archive.
+  - **`permanent`**: items deleted from the Archive. The weekly check must never re-add them, even as archive entries.
+  Park a historical copy of removed author or series data on the box under `/workspace/library/_removed/` if useful, but the source of truth for the site is `data/archive/` plus `exclusions.json`.
 - Usual genre labels: Science Fiction, Military Science Fiction, Space Opera, Hard Science Fiction, Science Fantasy, Epic Fantasy, Comic Fantasy, Urban Fantasy, Erotica, Cyberpunk, Historical Fiction, Science Fiction Thriller, Fantasy. Use a consistent label; add a new one only when none of these fit. Do not use Romance: those books are out of scope.
 
 ## Recommendations
 
 The Recommendations tab (`index.html`) has three sections. It is built from the library data plus `recommendations.json`.
 
-1. **Next in series I have started** (computed). Every unowned book in a series where at least one book is owned, newest first, each linking to its series page and Amazon. Books from the last two years (`newBookYears`, default 2) are flagged "New", and books dated after the current year "Upcoming". The newest `maxMissingShown` (40) are shown; the rest sit in a plain `<details>` list (no script).
+1. **Next in series I have started** (computed). Every unowned book in a series where at least one book is owned, each linking to its series page and Amazon. Decision of 5 December 2026: group this section by genre tab (same order and names as the main tabs, mapping each series' genre, or the author's primary genre, onto `tabs.json`), then by author (surname / `authorSort`), then by series (first-book year). Inside each series, list the unowned books in series order. Books from the last two years (`newBookYears`, default 2) are flagged "New", and books dated after the current year "Upcoming". Do not use newest-first order, and do not split the list into a first-40 plus a leftover `<details>`. Each genre group is a plain `<details open>` so the page stays scannable without JavaScript. A Remove link sits on every book (see below).
 2. **Series I have not started, by authors already on the site** (curated list `unstarted` in `recommendations.json`, each with `author`, `series` (slug) and a one-line `reason`). About 10 to 15 series with zero owned books, chosen for fit with what Morten owns. The build checks that each exists and still has no owned book, and skips it with a warning otherwise.
 3. **New authors and series** (curated list `newAuthors`). About 12 to 20 picks from authors **not** on the site, each with `author`, `series`, `book` (first book, or the usual starting point), `year`, `genre`, a two-sentence `desc`, a `because` reason that names authors or series Morten owns, `amazonUrl` (verified `/dp/` link or the Kindle search fallback), `coverFile` (a real cover where available, otherwise generated with `tools/make_cover.py` and `"coverGenerated": true`) and `sources`. Facts must be verified (Wikipedia, ISFDB, publisher or author site, Open Library); never invent plot or publication details. **No romance or erotica**, only real series, and never an author Morten already owns books by (check `owned-by-series.json`, which includes authors who are not on the site) or anyone on the exclusion list.
-   - Picks are suggestions only. They are **not** library authors and appear only on the Recommendations tab. An author is added to the library only after Morten approves.
+   - Picks are suggestions only. They are **not** library authors and appear only on the Recommendations tab. An author is added to the library only after Morten approves; clicking the **Add author** link on a pick counts as that approval (see below).
 
 On the box the curated files live at `/workspace/library/tabs.json`, `/workspace/library/recommendations.json` and `/workspace/library/recommendations/covers/`. `assemble_repo.py` copies them into `repo/data/`. Refresh them every week (see Weekly update) and whenever Morten changes taste or a decision.
+
+## Remove, restore, delete and add
+
+Decision of 5 December 2026. The site has no JavaScript and no `target` attributes. A small, muted **Remove** link sits on every author (genre-tab author block and author-page header), every series (author-page row and series-page header), every book (series-page row) and every recommendation (all three sections of the Recommendations tab). It is faintly visible on phones and appears on hover on a desktop. The link is a plain `<a>` and must never be nested inside another `<a>`: where a whole row is clickable, the row uses a stretched-link CSS trick and Remove sits beside it at a higher `z-index`. Clicking the row still navigates; clicking Remove opens GitHub in the same tab.
+
+Each Remove link opens a pre-filled new-issue form:
+
+`https://github.com/MortenHoustonLudvigsen/ShelfIndulgence/issues/new?assignees=MortenHoustonLudvigsen&labels=remove&title=…&body=…`
+
+- Title: `Remove author: <Name>`, `Remove series: <Series> (<Author>)`, `Remove book: <Title> (<Series>)`, or `Remove recommendation: <Title/Series>`.
+- Body: the line "Submit this issue to remove it from Shelf Indulgence." followed by a fenced `shelf-remove` block, for example:
+
+```
+type: series
+author: david-weber
+series: honor-harrington
+```
+
+For a book, also include `book: <n or title>`. For a recommendation, include `section: next|unstarted|new` and a stable `id` (taken from the data if present, otherwise derived as `author-slug/series-slug` or, for a next-in-series book, `author-slug/series-slug/<n or title-slug>`).
+
+The **`assignees=MortenHoustonLudvigsen`** parameter is required: the routine *Shelf Indulgence remove requests* listens for issue-assigned events from that account. Keep the `labels` parameter too (`remove`, or `restore` / `delete` below); GitHub ignores it if the label does not exist. Only act on issues Morten opened himself, so a stranger cannot change the library.
+
+The same pattern is used on the Archive tab, with two links per item:
+
+- **Restore** — title `Restore <type>: <name>`, label `restore`, fenced `shelf-restore` block. "Submit this issue to restore it to Shelf Indulgence."
+- **Delete permanently** — title `Delete permanently <type>: <name>`, label `delete`, fenced `shelf-delete` block. "Submit this issue to delete it permanently from Shelf Indulgence. This cannot be undone." A short warning is shown next to this link.
+
+**Flow** (the routine, after Morten submits the issue):
+
+1. **Remove** — move the item into `data/archive/` (same JSON format, plus metadata: `type`, original location, `removedDate`, `reason`), add it to `exclusions.json` under `removed`, rebuild, push, and close the issue. Archived covers are stored at a modest size (about 320 px).
+2. **Restore** — move the item back from the archive to its original location, clear it from `exclusions.json` `removed`, rebuild, push, and close the issue.
+3. **Delete permanently** — delete the item from `data/archive/`, add it to `exclusions.json` under `permanent` (and drop it from `removed`), rebuild, push, and close the issue. It must never be re-added by the weekly check.
+4. **Add author** (5 December 2026). Each pick in "New authors and series I might like" has an **Add author** link next to Remove. It is a small positive link (not grey like Remove). Clicking it opens a pre-filled issue (`assignees=MortenHoustonLudvigsen`, `labels=add`) with the title `Add author: <Name>` and a fenced `shelf-add` block:
+
+```
+type: author
+name: <Name>
+slug: <proposed slug>
+recommendation id: <id>
+```
+
+**Clicking Add counts as Morten's approval** to add that author to the library. The routine then builds the author fully as this brief requires (every series except romance, owned flags, covers, blurbs, Amazon links, primary-genre tab mapping), removes the pick from `recommendations.json`, rebuilds and pushes, and closes the issue.
+
+Update this brief whenever the flow changes.
 
 ## Covers, blurbs and Amazon links
 
@@ -68,7 +115,23 @@ On the box, each author lives in `/workspace/library/<author-slug>/`:
 <author-slug>/maps/            full-resolution published maps, when any exist
 ```
 
-Site-level files (box paths; the repo has them in `data/`): `tabs.json` (tab mapping), `recommendations.json` and `recommendations/covers/` (see Recommendations). Main-page extras: `/workspace/library/rows/<author-slug>.json` (optional fallback for author fields such as description and primary genre). The site build also composes a stack from up to three cover files when a series has no `coverStack` yet.
+Site-level files (box paths; the repo has them in `data/`): `tabs.json` (tab mapping), `recommendations.json` and `recommendations/covers/` (see Recommendations), `exclusions.json` (see below), and `archive/` (archived items for the Archive tab). Main-page extras: `/workspace/library/rows/<author-slug>.json` (optional fallback for author fields such as description and primary genre). The site build also composes a stack from up to three cover files when a series has no `coverStack` yet.
+
+`exclusions.json`:
+
+```json
+{
+  "removed": {
+    "authors": ["nora-roberts"],
+    "series": [{"author": "jenny-schwartz", "series": "interstellar-sheriff"}],
+    "books": [{"author": "<slug>", "series": "<slug>", "book": "1"}],
+    "recommendations": ["<stable-id>"]
+  },
+  "permanent": { "authors": [], "series": [], "books": [], "recommendations": [] }
+}
+```
+
+`archive/` holds the data of `removed` items, in the same JSON shape as the live library, plus an `_archive.json` next to each item (`type`, `original`, `removedDate`, `reason`, `name`, and a `thumb` path). Layout: `archive/authors/<slug>/`, `archive/series/<author-slug>/<series-slug>/`, `archive/books/`, `archive/recommendations/`. The build reads this tree for the Archive tab only.
 
 `author.json`:
 
@@ -128,11 +191,11 @@ Image paths may be absolute on the box, or relative to the data root in the repo
 On the box:
 
 - `site_build/build_site.py` generates the site from the JSON and images (`--data`, `--out`, `--clean`, `--date` for the footer). It resizes covers to 320 px WebP, makes map previews plus a full-resolution copy, and composes a cover stack when one is missing. It warns about missing covers or maps.
-- `site_build/check_links.py` confirms that every internal `href` / `src` resolves and that there are no frames, scripts, `target` attributes, `on*` handlers, or canvas links.
+- `site_build/check_links.py` confirms that every internal `href` / `src` resolves, that there are no frames, scripts, `target` attributes, `on*` handlers, or canvas links, and that Remove / Restore / Delete permanently / Add author GitHub issue URLs are well-formed (assignee, label `remove`/`restore`/`delete`/`add`, title and body). It expects the Archive tab on the shared tab bar.
 - `site_build/stacks.py` composes the fanned three-cover stack.
-- `site_build/shots.sh` takes headless-Chrome screenshots (Recommendations tab, a genre tab, an author and a series page; desktop and phone widths) into `/workspace/library/site_shots/`.
+- `site_build/shots.sh` takes headless-Chrome screenshots (Recommendations, a genre tab, an author and a series page, and the Archive; desktop and phone widths) into `/workspace/library/site_shots/`.
 - `tools/make_cover.py` generates typographic stand-in covers.
-- `site_build/assemble_repo.py` refreshes `repo/data` and `repo/docs` and runs the link checker. It does not run git, and it never copies the Amazon CSV or anything into `docs/` except the generated site (including `.nojekyll`).
+- `site_build/assemble_repo.py` refreshes `repo/data` (including `exclusions.json` and `archive/`) and `repo/docs` and runs the link checker. It does not run git, and it never copies the Amazon CSV or anything into `docs/` except the generated site (including `.nojekyll`).
 
 After editing data or this documentation, publish with:
 
@@ -151,7 +214,7 @@ A weekly routine runs on Saturdays at 09:00 (Europe/Copenhagen). It must:
 
 1. Check every author already on the site for new books (and for new series by those authors). Update the JSON, covers, blurbs and Amazon links as usual.
 2. Refresh owned marks if a fresh Kindle export is available. Never commit the raw export.
-3. Not add new authors to the library. If the library suggests one, list them in the report with a short description and ask. Never re-add anyone on the exclusion list. Romance stays out (books where romance is only a subplot may stay).
+3. Not add new authors to the library. If the library suggests one, list them in the report with a short description and ask. Honour `exclusions.json`: never re-add anyone or anything listed under `removed` or `permanent`. Romance stays out (books where romance is only a subplot may stay).
 4. **Refresh the Recommendations tab.** Section 1 is computed, so new books appear on their own. Review `recommendations.json`: drop picks Morten now owns (series in `unstarted` that gained owned books, new-author picks whose series he now owns), top up `unstarted` to about 10 to 15 and `newAuthors` to about 12 to 20 with verified picks (new picks need a cover, an Amazon link and sources), and keep the "because" reasons accurate. New-author picks are recommendations only.
 5. Assemble, link-check, commit and push (same publish flow as above).
 6. Report to Morten: new books and series, ownership changes, changes to the recommendations, authors he might want to add, and anything that could not be verified. If nothing changed, say so in one line and do not make an empty commit.

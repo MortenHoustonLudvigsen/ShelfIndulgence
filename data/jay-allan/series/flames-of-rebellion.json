@@ -23,7 +23,9 @@
    "group": null,
    "coverFile": "jay-allan/covers/flames-of-rebellion/01-flames-of-rebellion.jpg",
    "summaryOriginal": "On a colony world held down by a corrupt government, the seeds of rebellion begin to grow.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/0062566806",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -40,7 +42,9 @@
    "group": null,
    "coverFile": "jay-allan/covers/flames-of-rebellion/02-rebellion-s-fury.jpg",
    "summaryOriginal": "The rebellion spreads and the fight for freedom grows more dangerous.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/0062566849",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

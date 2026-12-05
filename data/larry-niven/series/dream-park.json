@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "In a future theme park where games are played with holograms and actors, a real murder happens during a live-action adventure. With Steven Barnes.",
    "group": null,
-   "coverFile": "larry-niven/covers/dream-park/01-dream-park.jpg"
+   "coverFile": "larry-niven/covers/dream-park/01-dream-park.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1538491443",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "A new game at Dream Park becomes the setting for a plot that could threaten a plan to terraform Mars. With Steven Barnes.",
    "group": null,
-   "coverFile": "larry-niven/covers/dream-park/02-the-barsoom-project.jpg"
+   "coverFile": "larry-niven/covers/dream-park/02-the-barsoom-project.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/076532668X",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "A Dream Park game set in a Caribbean voodoo world turns into a real fight when one of the players is targeted. With Steven Barnes.",
    "group": null,
-   "coverFile": "larry-niven/covers/dream-park/03-the-voodoo-game.jpg"
+   "coverFile": "larry-niven/covers/dream-park/03-the-voodoo-game.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0345365984",
+   "amazonUrlType": "dp"
   },
   {
    "n": "4",
@@ -66,7 +72,9 @@
    "ownedNote": null,
    "summary": "Dream Park's first game on the Moon turns deadly when a group of kidnappers takes over. With Steven Barnes.",
    "group": null,
-   "coverFile": "larry-niven/covers/dream-park/04-the-moon-maze-game.jpg"
+   "coverFile": "larry-niven/covers/dream-park/04-the-moon-maze-game.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1522697608",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

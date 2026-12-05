@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "Stories in which George tells of his two-centimeter-tall demon friend Azazel, whose attempts to help people always go wrong.",
    "group": "Azazel",
-   "coverFile": "isaac-asimov/covers/isaac-asimov-single-book-series/01-azazel.jpg"
+   "coverFile": "isaac-asimov/covers/isaac-asimov-single-book-series/01-azazel.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/038524410X",
+   "amazonUrlType": "dp"
   },
   {
    "n": "1",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "Short puzzle stories in which Griswold, apparently asleep in his club armchair, wakes to solve each mystery.",
    "group": "The Union Club Mysteries",
-   "coverFile": "isaac-asimov/covers/isaac-asimov-single-book-series/02-the-union-club-mysteries.jpg"
+   "coverFile": "isaac-asimov/covers/isaac-asimov-single-book-series/02-the-union-club-mysteries.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0246123540",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

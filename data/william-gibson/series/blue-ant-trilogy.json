@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "A woman who can sense when a logo will work is hired to find the creator of strange film clips released online.",
    "group": null,
-   "coverFile": "william-gibson/covers/blue-ant-trilogy/01-pattern-recognition.jpg"
+   "coverFile": "william-gibson/covers/blue-ant-trilogy/01-pattern-recognition.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1543689272",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "A journalist, a translator and a Cuban-Chinese courier are drawn into a mystery involving a shipping container.",
    "group": null,
-   "coverFile": "william-gibson/covers/blue-ant-trilogy/02-spook-country.jpg"
+   "coverFile": "william-gibson/covers/blue-ant-trilogy/02-spook-country.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/014101671X",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "A former singer is hired by the head of Blue Ant to find a secret clothing brand.",
    "group": null,
-   "coverFile": "william-gibson/covers/blue-ant-trilogy/03-zero-history.jpg"
+   "coverFile": "william-gibson/covers/blue-ant-trilogy/03-zero-history.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0425240770",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

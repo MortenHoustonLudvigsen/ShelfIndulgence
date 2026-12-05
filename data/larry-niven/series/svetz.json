@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "Hanville Svetz travels back in time to bring back extinct animals, but always brings back something stranger than he expected.",
    "group": null,
-   "coverFile": "larry-niven/covers/svetz/01-the-flight-of-the-horse.jpg"
+   "coverFile": "larry-niven/covers/svetz/01-the-flight-of-the-horse.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0345298101",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "Svetz is sent on more time-travel missions, including a trip to an older Mars than anyone imagined.",
    "group": null,
-   "coverFile": "larry-niven/covers/svetz/02-rainbow-mars.jpg"
+   "coverFile": "larry-niven/covers/svetz/02-rainbow-mars.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1857238443",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

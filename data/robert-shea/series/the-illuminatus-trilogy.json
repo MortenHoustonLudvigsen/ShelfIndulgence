@@ -21,7 +21,9 @@
    "ownedNote": "In my omnibus The Illuminatus! Trilogy",
    "summary": "A New York detective investigating a bombing gets drawn into a sprawling conspiracy involving the Illuminati. With Robert Anton Wilson.",
    "group": null,
-   "coverFile": "robert-shea/covers/the-illuminatus-trilogy/01-the-eye-in-the-pyramid.jpg"
+   "coverFile": "robert-shea/covers/the-illuminatus-trilogy/01-the-eye-in-the-pyramid.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0440146887",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": "In my omnibus The Illuminatus! Trilogy",
    "summary": "The search for the conspirators continues and the plot grows wilder, mixing occult lore, politics and comedy. With Robert Anton Wilson.",
    "group": null,
-   "coverFile": "robert-shea/covers/the-illuminatus-trilogy/02-the-golden-apple.jpg"
+   "coverFile": "robert-shea/covers/the-illuminatus-trilogy/02-the-golden-apple.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0440146917",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": "In my omnibus The Illuminatus! Trilogy",
    "summary": "The trilogy comes to its finale as the conspiracy, the heroes and a rock festival in Bavaria all collide. With Robert Anton Wilson.",
    "group": null,
-   "coverFile": "robert-shea/covers/the-illuminatus-trilogy/03-leviathan.jpg"
+   "coverFile": "robert-shea/covers/the-illuminatus-trilogy/03-leviathan.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0440147425",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

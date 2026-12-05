@@ -23,7 +23,9 @@
    "group": null,
    "coverFile": "jay-allan/covers/crimson-worlds-successors/01-mercs.jpg",
    "summaryOriginal": "In the years after the wars, a group of veterans works as mercenaries, and an old friendship is put to the test.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/1522689311",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -40,7 +42,9 @@
    "group": null,
    "coverFile": "jay-allan/covers/crimson-worlds-successors/02-the-prisoner-of-eldaron.jpg",
    "summaryOriginal": "The mercenaries take on a dangerous mission to free a captive.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/0692514023",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -57,7 +61,9 @@
    "group": null,
    "coverFile": "jay-allan/covers/crimson-worlds-successors/03-the-black-flag.jpg",
    "summaryOriginal": "The Crimson Worlds Successors trilogy reaches its end.",
-   "summaryWritten": true
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/1978619669",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

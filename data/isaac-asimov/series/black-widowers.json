@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "A dining club of six men meets monthly and tries to solve puzzles brought by their guests, but it is the quiet waiter Henry who finds the answers.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/black-widowers/01-tales-of-the-black-widowers.jpg"
+   "coverFile": "isaac-asimov/covers/black-widowers/01-tales-of-the-black-widowers.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0891902783",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "More armchair mysteries at the Black Widowers' monthly banquets, each solved in the end by Henry the waiter.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/black-widowers/02-more-tales-of-the-black-widowers.jpg"
+   "coverFile": "isaac-asimov/covers/black-widowers/02-more-tales-of-the-black-widowers.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0449238067",
+   "amazonUrlType": "dp"
   },
   {
    "n": "3",
@@ -51,7 +55,9 @@
    "ownedNote": null,
    "summary": "A third collection of puzzles brought to the Black Widowers' table, with Asimov's afterwords on each story.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/black-widowers/03-casebook-of-the-black-widowers.jpg"
+   "coverFile": "isaac-asimov/covers/black-widowers/03-casebook-of-the-black-widowers.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0575028637",
+   "amazonUrlType": "dp"
   },
   {
    "n": "4",
@@ -66,7 +72,9 @@
    "ownedNote": null,
    "summary": "The club continues its dinners and debates, with Henry again quietly solving what the members cannot.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/black-widowers/04-banquets-of-the-black-widowers.jpg"
+   "coverFile": "isaac-asimov/covers/black-widowers/04-banquets-of-the-black-widowers.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0246126736",
+   "amazonUrlType": "dp"
   },
   {
    "n": "5",
@@ -81,7 +89,9 @@
    "ownedNote": null,
    "summary": "Another round of mysteries for the dining club, from missing objects to coded messages.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/black-widowers/05-puzzles-of-the-black-widowers.jpg"
+   "coverFile": "isaac-asimov/covers/black-widowers/05-puzzles-of-the-black-widowers.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0385400373",
+   "amazonUrlType": "dp"
   },
   {
    "n": "6",
@@ -96,7 +106,9 @@
    "ownedNote": null,
    "summary": "A posthumous collection of the best Black Widowers stories, with the last ones Asimov wrote and a tribute story by Charles Ardai.",
    "group": null,
-   "coverFile": "isaac-asimov/covers/black-widowers/06-the-return-of-the-black-widowers.jpg"
+   "coverFile": "isaac-asimov/covers/black-widowers/06-the-return-of-the-black-widowers.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0786712481",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

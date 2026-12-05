@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "In 13th-century Italy, a Muslim warrior is sent on a mission while war threatens between East and West.",
    "group": null,
-   "coverFile": "robert-shea/covers/the-saracen/01-the-saracen-land-of-the-infidel.jpg"
+   "coverFile": "robert-shea/covers/the-saracen/01-the-saracen-land-of-the-infidel.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0006177832",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "The Saracen and his companions face the Mongols and the Crusaders as the struggle reaches its climax.",
    "group": null,
-   "coverFile": "robert-shea/covers/the-saracen/02-the-saracen-the-holy-war.jpg"
+   "coverFile": "robert-shea/covers/the-saracen/02-the-saracen-the-holy-war.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0006174108",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [

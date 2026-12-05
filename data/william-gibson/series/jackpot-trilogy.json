@@ -21,7 +21,9 @@
    "ownedNote": null,
    "summary": "A young woman in a near-future America is hired to test a game and sees something that is not a game at all.",
    "group": null,
-   "coverFile": "william-gibson/covers/jackpot-trilogy/01-the-peripheral.jpg"
+   "coverFile": "william-gibson/covers/jackpot-trilogy/01-the-peripheral.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0670921556",
+   "amazonUrlType": "dp"
   },
   {
    "n": "2",
@@ -36,7 +38,9 @@
    "ownedNote": null,
    "summary": "An app tester begins talking to an AI that seems to know far too much, in a world that took a different turn in 2016.",
    "group": null,
-   "coverFile": "william-gibson/covers/jackpot-trilogy/02-agency.jpg"
+   "coverFile": "william-gibson/covers/jackpot-trilogy/02-agency.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/0241237211",
+   "amazonUrlType": "dp"
   }
  ],
  "sources": [
