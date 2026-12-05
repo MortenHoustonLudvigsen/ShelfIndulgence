@@ -15,16 +15,19 @@ SITE = Path(sys.argv[1] if len(sys.argv) > 1 else "/workspace/library/site")
 ISSUE_PREFIX = "https://github.com/MortenHoustonLudvigsen/ShelfIndulgence/issues/new"
 ALLOWED_LABELS = {"remove", "restore", "delete", "add", "ownership"}
 ASSIGNEE = "MortenHoustonLudvigsen"
-ALLOWED_SCRIPTS = {"assets/actions.js", "assets/search.js"}
+ALLOWED_SCRIPTS = {"assets/actions.js", "assets/search.js", "assets/view.js"}
+NO_DEFER_OK = {"assets/view.js"}  # applies the saved owned/all view before first paint (no flash)
 
 class P(HTMLParser):
     def __init__(self):
-        super().__init__(); self.refs = []; self.bad = []; self.ids = set(); self.scripts = []
+        super().__init__(); self.refs = []; self.bad = []; self.ids = set(); self.scripts = []; self.build = []; self.own_links = []
         self._stack = []; self._a_depth = 0
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag in ("iframe", "frame", "frameset"): self.bad.append(f"<{tag}>")
         if tag == "script": self.scripts.append((a, tag))
+        if tag == "meta" and a.get("name") == "build": self.build.append(a.get("content") or "")
+        if tag == "a" and "data-own" in a: self.own_links.append(a)
         if any(k.startswith("on") for k in a): self.bad.append(f"inline handler on <{tag}>")
         if "id" in a: self.ids.add(a["id"])
         if tag == "a":
@@ -68,8 +71,6 @@ for f, p in parsed.items():
         src = (attrs.get("src") or "").strip()
         if not src:
             errors.append(f"{rel}: inline <script>"); continue
-        if "defer" not in attrs:
-            errors.append(f"{rel}: <script> {src} missing defer")
         u = urlparse(src)
         if u.scheme:
             errors.append(f"{rel}: unexpected script src {src}"); continue
@@ -80,6 +81,9 @@ for f, p in parsed.items():
             errors.append(f"{rel}: script escapes site root {src}"); continue
         if script_rel not in ALLOWED_SCRIPTS:
             errors.append(f"{rel}: unexpected script {src}")
+        if "defer" not in attrs and script_rel not in NO_DEFER_OK:
+            errors.append(f"{rel}: <script> {src} missing defer")
+        if "async" in attrs: errors.append(f"{rel}: <script> {src} must not be async")
     for tag, ref, target, relattr in p.refs:
         u = urlparse(ref)
         is_issue = (u.netloc == "github.com" and u.path.rstrip("/").endswith("/issues/new"))
@@ -105,6 +109,40 @@ for f, p in parsed.items():
             if frag not in parsed.get(target, parsed.get(Path(target), P())).ids and frag not in P().ids:
                 tp = parsed.get(target)
                 if tp is None or frag not in tp.ids: errors.append(f"{rel}: missing anchor #{frag} in {ref}")
+# build id: version.json is valid and every page carries the same <meta name="build">
+ver_path = SITE / "version.json"
+build_id = None
+if not ver_path.exists():
+    errors.append("version.json is missing")
+else:
+    try:
+        ver = json.loads(ver_path.read_text())
+        build_id = ver.get("build")
+        if not (isinstance(build_id, str) and re.fullmatch(r"[0-9a-f]{12}", build_id)):
+            errors.append(f"version.json: bad build id {build_id!r}")
+            build_id = None
+        if not (isinstance(ver.get("time"), str) and ver["time"]):
+            errors.append("version.json: missing time")
+    except Exception as e:
+        errors.append(f"version.json is not valid JSON: {e}")
+for f, p in parsed.items():
+    rel = f.relative_to(SITE)
+    if len(p.build) != 1:
+        errors.append(f"{rel}: expected exactly one <meta name=build>, found {len(p.build)}")
+    elif build_id and p.build[0] != build_id:
+        errors.append(f"{rel}: meta build {p.build[0]} != version.json {build_id}")
+    if "@@BUILD@@" in f.read_text(): errors.append(f"{rel}: unreplaced build token")
+    for a in p.own_links:
+        h = a.get("href") or ""
+        qs = parse_qs(urlparse(h).query)
+        title = (qs.get("title") or [""])[0]
+        if a.get("data-want") not in ("0", "1") or not (title.startswith("Mark owned:") or title.startswith("Mark not owned:")):
+            errors.append(f"{rel}: malformed ownership link {h.split('?')[0]}")
+for f in SITE.glob("*.css"):
+    if "@@BUILD@@" in f.read_text(): errors.append(f"{f.name}: unreplaced build token")
+for js in (SITE / "assets").glob("*.js"):
+    if "@@BUILD@@" in js.read_text(): errors.append(f"assets/{js.name}: unreplaced build token")
+
 # search index: must exist, be valid JSON, and every url (plus fragment) must resolve
 idx_path = SITE / "search-index.json"
 if not idx_path.exists():

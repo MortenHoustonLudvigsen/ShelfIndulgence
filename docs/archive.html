@@ -5,14 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light dark">
+<meta name="build" content="349a84fd1226">
 <title>Archive · Shelf Indulgence</title>
 <meta name="description" content="Archived authors, series, books and recommendations.">
-<link rel="stylesheet" href="style.css">
-<script src="assets/actions.js" defer></script>
-<script src="assets/search.js" defer></script>
+<link rel="stylesheet" href="style.css?v=349a84fd1226">
+<script src="assets/view.js?v=349a84fd1226"></script>
+<script src="assets/actions.js?v=349a84fd1226" defer></script>
+<script src="assets/search.js?v=349a84fd1226" defer></script>
 </head>
-<body>
+<body data-page="archive">
 <header class="site-head wrap">
+<div class="view-toggle view-na" role="group" aria-label="Which books to show" title="Applies to genre tabs, author pages and series pages" hidden>
+<button type="button" data-view="owned" aria-pressed="true">Books I own</button>
+<button type="button" data-view="all" aria-pressed="false">All books</button>
+</div>
 <form class="site-search" id="site-search" role="search" method="get" action="index.html" data-root="">
 <label class="vh" for="site-search-q">Search the library</label>
 <input type="search" id="site-search-q" name="q" placeholder="Search authors, series and books" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list" aria-haspopup="listbox">

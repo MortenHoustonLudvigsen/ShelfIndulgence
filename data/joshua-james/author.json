@@ -10,16 +10,16 @@
  ],
  "standalones": [],
  "series": [
-  "enigma-files",
-  "fleet-ops",
-  "gunn-and-salvo",
-  "legacy-of-war",
   "lucky-s-marines",
-  "oblivion",
-  "outcast-starship",
-  "stars-dark",
+  "fleet-ops",
   "lucky-s-mercs",
+  "oblivion",
+  "legacy-of-war",
+  "outcast-starship",
+  "gunn-and-salvo",
   "heritage-of-war",
+  "stars-dark",
+  "enigma-files",
   "joshua-james-single-book-series"
  ]
 }

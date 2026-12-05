@@ -58,8 +58,17 @@
     return s;
   }
 
-  function compareItems(words, type) {
+  function isOwned(item, type) {
+    if (type === "books") return item.owned === true;
+    return (item.o || 0) > 0;
+  }
+
+  function compareItems(words, type, ownedFirst) {
     return function (a, b) {
+      if (ownedFirst) {
+        var oa = isOwned(a, type), ob = isOwned(b, type);
+        if (oa !== ob) return oa ? -1 : 1;
+      }
       var d = score(b, words, type) - score(a, words, type);
       if (d) return d;
       var an = fold(type === "books" ? a.title : a.name);
@@ -70,17 +79,19 @@
     };
   }
 
-  function searchIndex(index, query) {
+  /* opts.ownedFirst: in the "Books I own" view, owned results rank above unowned ones. */
+  function searchIndex(index, query, opts) {
+    var ownedFirst = !!(opts && opts.ownedFirst);
     var words = queryWords(query);
     if (!words.length || !index) {
       return { authors: [], series: [], books: [] };
     }
     var authors = (index.authors || []).filter(function (x) { return matches(x, words, "authors"); })
-      .sort(compareItems(words, "authors"));
+      .sort(compareItems(words, "authors", ownedFirst));
     var series = (index.series || []).filter(function (x) { return matches(x, words, "series"); })
-      .sort(compareItems(words, "series"));
+      .sort(compareItems(words, "series", ownedFirst));
     var books = (index.books || []).filter(function (x) { return matches(x, words, "books"); })
-      .sort(compareItems(words, "books"));
+      .sort(compareItems(words, "books", ownedFirst));
     var na = Math.min(authors.length, 6);
     var ns = Math.min(series.length, 6);
     var used = na + ns;
@@ -112,19 +123,23 @@
   function indexUrlFrom(doc) {
     var form = doc.getElementById("site-search");
     var root = (form && form.getAttribute("data-root")) || "";
-    var script = doc.querySelector('script[src*="assets/search.js"]');
-    if (script) {
-      var src = script.getAttribute("src") || "";
-      if (src) return src.replace(/assets\/search\.js(?:\?.*)?$/, INDEX_NAME);
-    }
-    return root + INDEX_NAME;
+    var meta = doc.querySelector('meta[name="build"]');
+    var build = meta && meta.getAttribute("content");
+    return root + INDEX_NAME + (build ? "?v=" + encodeURIComponent(build) : "");
   }
 
   function resolveUrl(root, url) {
     return (root || "") + url;
   }
 
-  function optionLabel(item, type) {
+  function optionLabel(item, type, showOwned) {
+    var tag = showOwned && !isOwned(item, type) ? " \u00b7 not owned" : "";
+    var res = labelBits(item, type);
+    if (tag) res.sub = (res.sub || "") ? res.sub + tag : "Not owned";
+    return res;
+  }
+
+  function labelBits(item, type) {
     if (type === "authors") {
       return { title: item.name, sub: item.genre || "" };
     }
@@ -222,7 +237,7 @@
           li.className = "site-search-option";
           li.setAttribute("role", "option");
           li.setAttribute("aria-selected", "false");
-          var bits = optionLabel(item, type);
+          var bits = optionLabel(item, type, doc.documentElement.classList.contains("own-only"));
           var t = doc.createElement("span");
           t.className = "site-search-title";
           t.textContent = bits.title;
@@ -253,7 +268,7 @@
 
     function run() {
       if (!state.index) return;
-      render(searchIndex(state.index, input.value));
+      render(searchIndex(state.index, input.value, { ownedFirst: doc.documentElement.classList.contains("own-only") }));
     }
 
     function loadIndex() {
@@ -362,6 +377,9 @@
     queryWords: queryWords,
     matches: matches,
     searchIndex: searchIndex,
+    isOwned: isOwned,
+    indexUrlFrom: indexUrlFrom,
+    optionLabel: optionLabel,
     bindSearch: bindSearch,
     MAX_RESULTS: MAX_RESULTS
   };

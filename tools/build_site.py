@@ -8,7 +8,8 @@ Input:  /workspace/library/<author-slug>/author.json
         /workspace/library/archive/                  (archived items for the Archive tab)
 Output: site/index.html, site/genre-*.html, site/archive.html, site/settings.html,
         site/authors/<a>.html, site/series/<a>/<s>.html, site/style.css,
-        site/assets/actions.js, site/assets/search.js, site/search-index.json, site/img/...
+        site/assets/actions.js, site/assets/search.js, site/assets/view.js, site/search-index.json,
+        site/version.json, site/img/...
 Usage:  python3 build_site.py [--data DIR] [--out DIR] [--clean] [--date "5 December 2026"]
 See /workspace/library/SITE.md.
 """
@@ -31,6 +32,7 @@ STACK_W, STACK_H = 200, 232
 MAP_W = 1800           # px, inline map rendition; the original stays as the full-size link
 ISSUE_NEW = "https://github.com/MortenHoustonLudvigsen/ShelfIndulgence/issues/new"
 ISSUE_ASSIGNEE = "MortenHoustonLudvigsen"
+BUILD_TOKEN = "@@BUILD@@"   # replaced by the content hash once every page has been written
 warnings = []
 # Union of exclusions.json "removed" and "permanent"; filled by load_exclusions().
 EXCL = {"authors": set(), "series": set(), "books": set(), "recommendations": set()}
@@ -174,11 +176,24 @@ def issue_url(title, verb, fields):
     )
     return f"{ISSUE_NEW}?{q}"
 
-def issue_link(verb, title, fields, css=None, text=None):
+def issue_link(verb, title, fields, css=None, text=None, extra=""):
     css = css or verb
     text = text if text is not None else ISSUE_TEXT[verb]
     return (f'<a class="{css}" href="{esc(issue_url(title, verb, fields))}" '
-            f'target="_blank" rel="noopener" title="{esc(title)}">{esc(text)}</a>')
+            f'target="_blank" rel="noopener" title="{esc(title)}"{extra}>{esc(text)}</a>')
+
+def dual(all_html, own_html):
+    """Two renderings of one count: the 'all books' text and the 'books I own' text.
+    CSS shows one of them depending on the html.own-only class set by assets/view.js."""
+    return f'<span class="v-all">{all_html}</span><span class="v-own">{own_html}</span>'
+
+def standalone_counts(a):
+    st = a.get("standalones") or []
+    return len(st), sum(1 for x in st if standalone_title(x)[1])
+
+def is_done(o, t):
+    """A series is completed when every book in it is owned."""
+    return 1 if t > 0 and o == t else 0
 
 
 def surname_of(a):
@@ -217,10 +232,13 @@ def build_search_index(authors):
     idx = {"authors": [], "series": [], "books": []}
     for a in authors:
         aname = a.get("name") or a["slug"]
+        _sn, so = standalone_counts(a)
+        a_owned = so + sum(counts(s)[1] for s in a.get("seriesData") or [])
         idx["authors"].append({
             "name": aname,
             "surname": surname_of(a),
             "genre": a.get("primaryGenre") or "",
+            "o": a_owned,
             "url": f'authors/{a["slug"]}.html',
         })
         for s in a.get("seriesData") or []:
@@ -228,6 +246,7 @@ def build_search_index(authors):
                 "name": s.get("series") or s["slug"],
                 "author": aname,
                 "year": s.get("firstYear") or None,
+                "o": counts(s)[1],
                 "url": f'series/{a["slug"]}/{s["slug"]}.html',
             })
             used = set()
@@ -273,7 +292,8 @@ def ownership_link(a, s, b):
     return issue_link("own", title, {
         "type": "book", "author": a["slug"], "series": s["slug"],
         "book": book_field(b), "owned": want,
-    }, css="own-toggle", text=label)
+    }, css="own-toggle", text=label,
+        extra=f' data-own="{esc(rec_id_next(a, s, b))}" data-want="{1 if want else 0}"')
 
 def rec_id_next(a, s, b):
     return f'{a["slug"]}/{s["slug"]}/{book_key(b)}'
@@ -425,7 +445,11 @@ def years_of(s):
     return str(ys[0]) if ys[0] == ys[-1] else f"{ys[0]}–{ys[-1]}"
 
 # ---------- html ----------
-def page(title, rel, body, desc=""):
+def page(title, rel, body, desc="", kind=""):
+    """kind: tab | author | series | recs | archive | settings. The Owned/All toggle only applies to the first three."""
+    na = kind not in ("tab", "author", "series")
+    tcls = "view-toggle view-na" if na else "view-toggle"
+    ttip = ' title="Applies to genre tabs, author pages and series pages"' if na else ""
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -433,14 +457,20 @@ def page(title, rel, body, desc=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light dark">
+<meta name="build" content="{BUILD_TOKEN}">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
-<link rel="stylesheet" href="{rel}style.css">
-<script src="{rel}assets/actions.js" defer></script>
-<script src="{rel}assets/search.js" defer></script>
+<link rel="stylesheet" href="{rel}style.css?v={BUILD_TOKEN}">
+<script src="{rel}assets/view.js?v={BUILD_TOKEN}"></script>
+<script src="{rel}assets/actions.js?v={BUILD_TOKEN}" defer></script>
+<script src="{rel}assets/search.js?v={BUILD_TOKEN}" defer></script>
 </head>
-<body>
+<body data-page="{kind}">
 <header class="site-head wrap">
+<div class="{tcls}" role="group" aria-label="Which books to show"{ttip} hidden>
+<button type="button" data-view="owned" aria-pressed="true">Books I own</button>
+<button type="button" data-view="all" aria-pressed="false">All books</button>
+</div>
 <form class="site-search" id="site-search" role="search" method="get" action="{rel}index.html" data-root="{rel}">
 <label class="vh" for="site-search-q">Search the library</label>
 <input type="search" id="site-search-q" name="q" placeholder="Search authors, series and books" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list" aria-haspopup="listbox">
@@ -482,7 +512,7 @@ def build_settings():
 <p id="shelf-token-help" class="note">The token is stored only in this browser’s localStorage (key <code>shelfIndulgenceToken</code>). It is never written to the site or the repo. Other pages on <code>mortenhoustonludvigsen.github.io</code> could read it, so only use this on a machine you trust.</p>
 """
     )
-    return page(f"Settings · {SITE_TITLE}", "", body, "Store a GitHub token so action links can create issues without opening the form.")
+    return page(f"Settings · {SITE_TITLE}", "", body, "Store a GitHub token so action links can create issues without opening the form.", kind="settings")
 
 
 def crumbs(items):
@@ -548,38 +578,79 @@ def author_meta(a, ss, to, tb, page=False):
     owned = sum(1 for x in st if "owned" in str(x).lower() and "not owned" not in str(x).lower())
     return f"{len(st)} standalone novels, no series · {owned} owned" if not page else f"No series: {len(st)} standalone novels · I own {owned}"
 
+def author_meta_dual(a, ss, page=False):
+    """Stats line in both renderings: all books, and books I own (only owned series and standalones count)."""
+    tb = sum(counts(s)[0] for s in ss); to = sum(counts(s)[1] for s in ss)
+    all_txt = author_meta(a, ss, to, tb, page)
+    sn, so = standalone_counts(a)
+    if ss:
+        ns_own = sum(1 for s in ss if counts(s)[1] > 0)
+        if ns_own == 0 and so > 0:
+            own_txt = f"No owned series · I own {so} standalone novels" if page else f"{so} standalone novels owned"
+        else:
+            own_txt = f"{ns_own} series · I own {to} books" if page else f"{ns_own} series · {to} books owned"
+    else:
+        own_txt = f"I own {so} standalone novels" if page else f"{so} standalone novels owned"
+    return dual(esc(all_txt), esc(own_txt))
+
 def author_block(a):
     ss = sorted(a["seriesData"], key=lambda s: (s["firstYear"], sort_key_title(s["series"])))
     tb = sum(counts(s)[0] for s in ss); to = sum(counts(s)[1] for s in ss)
+    sn, so = standalone_counts(a)
     rm = issue_link("remove", f'Remove author: {a["name"]}', {"type": "author", "author": a["slug"]})
-    out = [f'<article class="author"><div class="author-head-row">'
+    genre = a.get("primaryGenre") or "Other"
+    out = [f'<article class="author" data-sort="{esc(a["authorSort"].casefold())}" data-genre="{esc(genre)}" '
+           f'data-o="{to + so}" data-t="{tb}" data-so="{so}" data-sn="{sn}">'
+           f'<div class="author-head-row">'
            f'<a class="author-head" href="authors/{a["slug"]}.html">'
            f'<span class="name">{esc(a["name"])} <span class="chev">›</span></span>'
-           f'<span class="meta">{author_meta(a, ss, to, tb)}</span>'
+           f'<span class="meta"><span class="gtag">{esc(genre)} · </span>{author_meta_dual(a, ss)}</span>'
            f'<span class="desc">{esc(a.get("description",""))}</span></a>{rm}</div>'] + (['<div class="strip">'] if ss else [])
     for s in ss:
         t, o = counts(s)
-        out.append(f'<a class="card" href="series/{a["slug"]}/{s["slug"]}.html">{stack_html(a, s, "")}'
+        fy = s["firstYear"]
+        out.append(f'<a class="card" href="series/{a["slug"]}/{s["slug"]}.html" data-o="{o}" data-t="{t}" data-done="{is_done(o, t)}">'
+                   f'{stack_html(a, s, "")}'
                    f'<span class="ctitle">{esc(s["series"])}</span>'
-                   f'<span class="cmeta">{s["firstYear"]} · {o}/{t}</span>{bar(o, t)}</a>')
+                   f'<span class="cmeta">{dual(f"{fy} · {o}/{t}", f"{fy} · {o} owned")}</span>{bar(o, t)}</a>')
     out.append("</div></article>" if ss else "</article>")
     return "\n".join(out)
+
+def toolbar_html(genres=None, sort=False):
+    """Sort / genre filter / completed-series controls. Hidden until assets/view.js un-hides them."""
+    parts = ['<div class="toolbar" data-toolbar hidden>']
+    if sort:
+        opts = '<option value="surname">Surname</option>' + ('<option value="genre">Genre</option>' if genres else "") + '<option value="books">Book count</option>'
+        parts.append(f'<label>Sort <select data-sort-select>{opts}</select></label>')
+    if genres:
+        parts.append('<label>Genre <select data-genre-select><option value="">All genres</option>'
+                     + "".join(f'<option value="{esc(g)}">{esc(g)}</option>' for g in genres) + '</select></label>')
+    parts.append('<label class="check"><input type="checkbox" data-hide-done> Hide completed series</label>')
+    parts.append("</div>")
+    return "".join(parts)
 
 def build_genre_tab(tab, tabs):
     n = len(tab["authors"])
     ns = sum(len(a["seriesData"]) for a in tab["authors"])
+    n_own = sum(1 for a in tab["authors"]
+                if sum(counts(s)[1] for s in a["seriesData"]) + standalone_counts(a)[1] > 0)
+    ns_own = sum(1 for a in tab["authors"] for s in a["seriesData"] if counts(s)[1] > 0)
+    all_c = f'{n} author{"s" if n != 1 else ""} · {ns} series'
+    own_c = f'{n_own} author{"s" if n_own != 1 else ""} · {ns_own} series'
     out = [brand(), tabs_nav(tab["slug"], tabs),
-           f'<h2 class="tabtitle">{esc(tab["title"])} <span class="muted small">{n} author{"s" if n != 1 else ""} · {ns} series</span></h2>']
+           f'<h2 class="tabtitle">{esc(tab["title"])} <span class="muted small" data-tab-counts>{dual(all_c, own_c)}</span></h2>']
     if tab.get("intro"): out.append(f'<p class="lede">{esc(tab["intro"])}</p>')
     genres = {}
     for a in tab["authors"]: genres.setdefault(a.get("primaryGenre") or "Other", []).append(a)
     multi = len(genres) > 1
+    out.append(toolbar_html(sorted(genres) if multi else None, sort=True))
+    out.append('<div class="author-flat" data-author-flat></div>')
     for g in sorted(genres):
-        out.append(f'<section class="genre" id="{slugify(g)}">' + (f'<h3 class="subgenre">{esc(g)}</h3>' if multi else ""))
+        out.append(f'<section class="genre" id="{slugify(g)}" data-genre="{esc(g)}">' + (f'<h3 class="subgenre">{esc(g)}</h3>' if multi else ""))
         for a in sorted(genres[g], key=lambda a: a["authorSort"].casefold()): out.append(author_block(a))
         out.append("</section>")
     out.append('<p class="note">Each author is listed under the genre most of their books belong to. Series run left to right by the year their first book came out; the numbers are books owned out of books in the series.</p>')
-    return page(f'{tab["title"]} · {SITE_TITLE}', "", "\n".join(out), f'{tab["title"]}: authors and their book series.')
+    return page(f'{tab["title"]} · {SITE_TITLE}', "", "\n".join(out), f'{tab["title"]}: authors and their book series.', kind="tab")
 
 # ---------- recommendations ----------
 def load_recs():
@@ -640,7 +711,7 @@ def rec_book_row(r, today_year, new_years):
         "book": book_field(b), "section": "next", "id": rid,
     })
     own = ownership_link(a, s, b)
-    return (f'<li class="rrow">{img}<span class="rbody"><a class="rmain stretch" href="series/{a["slug"]}/{s["slug"]}.html">{esc(b["title"])}</a>'
+    return (f'<li class="rrow" data-book="{esc(rid)}">{img}<span class="rbody"><a class="rmain stretch" href="series/{a["slug"]}/{s["slug"]}.html">{esc(b["title"])}</a>'
             f'<span class="rsub">{esc(a["name"])} · {esc(s["series"])} {num}· {esc(y or "year unknown")}</span></span>'
             f'<span class="rside">{flag}{amz}{own}{rm}</span></li>')
 
@@ -745,7 +816,7 @@ def build_recommendations(authors, tabs, recs):
                    f'<span class="sside"><span class="amz2">Amazon ↗</span></span></div>')
     out.append("</div></section>")
     out.append('<p class="note">Recommendations are refreshed in the weekly update. Romance is never recommended.</p>')
-    return page(SITE_TITLE, "", "\n".join(out), "Recommended books and series.")
+    return page(SITE_TITLE, "", "\n".join(out), "Recommended books and series.", kind="recs")
 
 def build_author(a):
     ss = a["seriesData"]
@@ -754,7 +825,8 @@ def build_author(a):
     out = [crumbs([(SITE_TITLE, "../index.html"), (a["name"], None)]),
            f'<header class="hero"><div class="hero-top"><h1>{esc(a["name"])}</h1>{rm}</div>'
            f'<p class="lede">{esc(a.get("description",""))}</p>'
-           f'<p class="stats">{author_meta(a, ss, to, tb, page=True)}</p></header>']
+           f'<p class="stats" data-author-stats>{author_meta_dual(a, ss, page=True)}</p></header>']
+    if ss: out.append(toolbar_html())
     groups = {}
     for s in ss: groups.setdefault(s.get("genre") or a.get("primaryGenre") or "Other", []).append(s)
     for g in sorted(groups):
@@ -764,10 +836,10 @@ def build_author(a):
             srm = issue_link("remove", f'Remove series: {s["series"]} ({a["name"]})', {
                 "type": "series", "author": a["slug"], "series": s["slug"],
             })
-            out.append(f'<div class="srow">{stack_html(a, s, "../")}'
+            out.append(f'<div class="srow" data-o="{o}" data-t="{t}" data-done="{is_done(o, t)}">{stack_html(a, s, "../")}'
                        f'<span class="sbody"><a class="stitle stretch" href="../series/{a["slug"]}/{s["slug"]}.html">{esc(s["series"])}</a>'
                        f'<span class="sdesc">{esc(s.get("description",""))}</span></span>'
-                       f'<span class="sside"><span>{t} books · {o} owned</span><span class="years">{esc(years_of(s))}</span>{bar(o, t)}{srm}</span></div>')
+                       f'<span class="sside"><span>{dual(f"{t} books · {o} owned", f"{o} books")}</span><span class="years">{esc(years_of(s))}</span>{bar(o, t)}{srm}</span></div>')
         out.append("</div></section>")
     st = a.get("standalones") or []
     if st:
@@ -786,13 +858,13 @@ def build_author(a):
             while sid in used_st:
                 sid = f"{base}-{n}"; n += 1
             used_st.add(sid)
-            items.append(f'<li id="{esc(sid)}">{esc(label)}</li>')
+            items.append(f'<li id="{esc(sid)}" data-owned="{1 if _owned else 0}">{esc(label)}</li>')
         out.append('<section id="standalones"><h2>Standalone novels</h2><ul class="plain">' + "".join(items) + "</ul></section>")
     about = a.get("about") or []
     if isinstance(about, str): about = [about]
     if about:
         out.append('<section><h2>About these series</h2>' + "".join(f"<p>{linkify(p)}</p>" for p in about) + "</section>")
-    return page(f'{a["name"]} · {SITE_TITLE}', "../", "\n".join(out), a.get("description", ""))
+    return page(f'{a["name"]} · {SITE_TITLE}', "../", "\n".join(out), a.get("description", ""), kind="author")
 
 def book_meta(b):
     bits = []
@@ -809,13 +881,15 @@ def build_series(a, s):
     rel = "../../"
     t, o = counts(s)
     title = s.get("pageTitle") or s["series"]
+    yrs = esc(years_of(s))
     rm = issue_link("remove", f'Remove series: {s["series"]} ({a["name"]})', {
         "type": "series", "author": a["slug"], "series": s["slug"],
     })
     out = [crumbs([(SITE_TITLE, rel + "index.html"), (a["name"], f'{rel}authors/{a["slug"]}.html'), (s["series"], None)]),
            f'<header class="hero"><div class="hero-top"><h1>{esc(title)}</h1>{rm}</div>'
            f'<p class="lede">{esc(s.get("summary") or s.get("description",""))}</p>'
-           f'<p class="stats">{t} books · {esc(years_of(s))} · I own {o}</p></header>']
+           f'<p class="stats" data-stats data-years="{esc(years_of(s))}">'
+           f'{dual(f"{t} books · {yrs} · I own {o}", f"{o} books I own · {yrs}")}</p></header>']
     for m in s.get("_maps", []):
         out.append(f'<section class="map"><h2>{esc(m["title"])}</h2>'
                    f'<a class="mapimg" href="{rel}{m["full"]}"><img src="{rel}{m["view"]}" alt="{esc(m["title"])}" width="{m["dw"]}" height="{round(m["dw"] * m["vh"] / m["vw"])}" loading="lazy" decoding="async"></a>'
@@ -852,16 +926,16 @@ def build_series(a, s):
             own = ownership_link(a, s, b)
             stip = ' title="Blurb written for this library from published sources"' if b.get("summaryWritten") else ""
             gcls = " gen" if gen else ""
-            out.append(f'<li class="book" id="{esc(bid)}"><div class="cover{gcls}">{img}</div><div class="binfo">'
+            out.append(f'<li class="book" id="{esc(bid)}" data-book="{esc(rec_id_next(a, s, b))}" data-owned="{1 if b.get("owned") else 0}"><div class="cover{gcls}">{img}</div><div class="binfo">'
                        f'<h3>{num}{esc(b["title"])}</h3><p class="bmeta">{book_meta(b)}</p><p class="tags">{bdg}{sub}{amz}{own}{brm}</p>{onote}'
                        f'<p class="summary"{stip}>{esc(b.get("summary",""))}</p>{artist}</div></li>')
         out.append("</ol></section>")
     if s.get("extras"):
         out.append('<section><h2>Shorter works</h2><ul class="extras">' + "".join(
-            f'<li><span class="year">{esc(x.get("year",""))}</span><span><strong>{esc(x.get("title",""))}</strong> '
+            f'<li data-owned="{1 if x.get("owned") else 0}"><span class="year">{esc(x.get("year",""))}</span><span><strong>{esc(x.get("title",""))}</strong> '
             f'{badge(x.get("owned"))}'
             f'<br><span class="muted">{esc(x.get("detail",""))}</span></span></li>' for x in s["extras"]) + "</ul></section>")
-    rows = "".join(f'<tr><td>{esc(b.get("n",""))}</td><td>{esc(b["title"])}</td><td>{esc(as_int(b.get("year")) or "")}</td>'
+    rows = "".join(f'<tr data-book="{esc(rec_id_next(a, s, b))}" data-owned="{1 if b.get("owned") else 0}"><td>{esc(b.get("n",""))}</td><td>{esc(b["title"])}</td><td>{esc(as_int(b.get("year")) or "")}</td>'
                    f'<td>{badge(b.get("owned"))}</td></tr>'
                    for b in s["books"])
     note = s.get("ownershipNote") or (
@@ -880,7 +954,7 @@ def build_series(a, s):
     if srcs:
         out.append('<section><h2>Sources</h2><ul class="sources">' + "".join(
             f"<li>{linkify(x if isinstance(x, str) else (x.get('title','') + ' ' + x.get('url','')).strip())}</li>" for x in srcs) + "</ul></section>")
-    return page(f'{s["series"]} · {a["name"]} · {SITE_TITLE}', rel, "\n".join(out), s.get("description", ""))
+    return page(f'{s["series"]} · {a["name"]} · {SITE_TITLE}', rel, "\n".join(out), s.get("description", ""), kind="series")
 
 # ---------- archive ----------
 def _read_meta(d: Path):
@@ -1016,7 +1090,7 @@ def build_archive(tabs, archive):
         for item in items:
             out.append(archive_row(item))
         out.append("</div></section>")
-    return page(f"Archive · {SITE_TITLE}", "", "\n".join(out), "Archived authors, series, books and recommendations.")
+    return page(f"Archive · {SITE_TITLE}", "", "\n".join(out), "Archived authors, series, books and recommendations.", kind="archive")
 
 def prepare_recs_images(recs):
     for p in recs.get("newAuthors", []):
@@ -1063,6 +1137,29 @@ def prepare_images(authors):
                 s["_maps"].append(dict(title=m.get("title") or "Map", caption=m.get("caption"), credit=m.get("credit"),
                                        view=view.as_posix(), full=full.as_posix(), vw=vw, vh=vh, dw=(vw if fw >= 1500 else min(vw, 640)), fw=fw, fh=fh, mb=fb / 1e6))
 
+def finalize_build(prev):
+    """Give the site a build id that only changes when the generated site changes.
+
+    Every page was written with BUILD_TOKEN in its <meta name="build"> tag and ?v= query strings.
+    The id is a hash of all generated html/css/js/json (token still in place); the token is then
+    replaced everywhere and docs/version.json is written. version.json keeps its old timestamp when
+    the build id is unchanged, so a no-op rebuild leaves no diff."""
+    files = sorted(p for p in OUT.rglob("*")
+                   if p.is_file() and p.suffix in (".html", ".css", ".js", ".json")
+                   and p.name != "version.json" and "img" not in p.relative_to(OUT).parts[:1])
+    h = hashlib.sha256()
+    for p in files:
+        h.update(p.relative_to(OUT).as_posix().encode()); h.update(b"\0"); h.update(p.read_bytes()); h.update(b"\0")
+    build_id = h.hexdigest()[:12]
+    for p in files:
+        if p.suffix == ".html":
+            txt = p.read_text()
+            if BUILD_TOKEN in txt: p.write_text(txt.replace(BUILD_TOKEN, build_id))
+    when = prev.get("time") if prev.get("build") == build_id and prev.get("time") else \
+        datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    (OUT / "version.json").write_text(json.dumps({"build": build_id, "time": when}) + "\n")
+    return build_id
+
 def main():
     global UPDATED, LIB, OUT
     args = sys.argv[1:]
@@ -1070,6 +1167,9 @@ def main():
     if "--out" in args: OUT = Path(args[args.index("--out") + 1]).resolve()
     UPDATED = datetime.date.today().strftime("%-d %B %Y")
     if "--date" in args: UPDATED = args[args.index("--date") + 1]
+    prev_version = {}
+    try: prev_version = json.load(open(OUT / "version.json"))
+    except Exception: pass
     if "--clean" in args and OUT.exists():
         for p in OUT.iterdir():
             if p.name != "img": shutil.rmtree(p) if p.is_dir() else p.unlink()
@@ -1080,6 +1180,7 @@ def main():
     assets = OUT / "assets"; assets.mkdir(exist_ok=True)
     shutil.copy(HERE / "actions.js", assets / "actions.js")
     shutil.copy(HERE / "search.js", assets / "search.js")
+    shutil.copy(HERE / "view.js", assets / "view.js")
     index = build_search_index(authors)
     (OUT / "search-index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")))
     (OUT / ".nojekyll").write_text("")
@@ -1105,9 +1206,10 @@ def main():
     # remove stale html pages from authors/series that no longer exist
     for f in list(OUT.glob("authors/*.html")) + list(OUT.glob("series/*/*.html")) + list(OUT.glob("genre-*.html")):
         if f.relative_to(OUT).as_posix() not in written: f.unlink()
+    build_id = finalize_build(prev_version)
     ns = sum(len(a["seriesData"]) for a in authors); nb = sum(len(s["books"]) for a in authors for s in a["seriesData"])
     na = sum(len(archive[k]) for k in ("authors", "series", "books", "recommendations"))
-    print(f"{len(authors)} authors, {ns} series, {nb} books -> {len(written)} pages ({len(tabs)} genre tabs + Recommendations + Archive + Settings, {na} archived) in {OUT}; search index {len(index['authors'])} authors, {len(index['series'])} series, {len(index['books'])} books+standalones")
+    print(f"{len(authors)} authors, {ns} series, {nb} books -> {len(written)} pages ({len(tabs)} genre tabs + Recommendations + Archive + Settings, {na} archived) in {OUT}; build {build_id}; search index {len(index['authors'])} authors, {len(index['series'])} series, {len(index['books'])} books+standalones")
     if warnings:
         print(f"{len(warnings)} warning(s):"); [print("  - " + w) for w in warnings]
 

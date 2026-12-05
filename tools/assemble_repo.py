@@ -185,7 +185,7 @@ def main():
 
     abs_left = [f for f in glob.glob(str(DATA / "**" / "*.json"), recursive=True) if "/workspace/" in open(f).read()]
     tools = REPO / "tools"; tools.mkdir(parents=True, exist_ok=True)
-    for f in ("build_site.py", "stacks.py", "style.css", "check_links.py", "shots.sh", "assemble_repo.py", "export_mccaffrey_mixon.py", "actions.js", "actions_test.js", "search.js", "search_test.js"):
+    for f in ("build_site.py", "stacks.py", "style.css", "check_links.py", "shots.sh", "assemble_repo.py", "export_mccaffrey_mixon.py", "actions.js", "actions_test.js", "search.js", "search_test.js", "view.js", "view_test.js"):
         if (HERE / f).exists(): shutil.copy2(HERE / f, tools / f)
     shutil.copy2(LIB / "tools" / "make_cover.py", tools / "make_cover.py")
 

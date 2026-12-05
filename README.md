@@ -10,7 +10,7 @@ This is Morten's personal book library as a static website: authors, every serie
 - `authors/<author>.html` lists all of that author's series.
 - `series/<author>/<series>.html` shows the books, covers, OWNED badges, summaries, maps, a "which ones I own" table and sources.
 
-The site is plain HTML and CSS: relative links that open in the same tab, with no iframes or trackers, and no JavaScript except two deferred files: `assets/actions.js` (one-click issue actions when a token is saved in Settings) and `assets/search.js` (as-you-type search in the header). Pages carry `noindex` and `robots.txt` disallows crawlers. Small Remove links open a pre-filled GitHub issue (assigned to MortenHoustonLudvigsen) so an item can be taken off the shelf; the Archive tab can restore it or delete it permanently. On the Recommendations tab, an Add author link next to each new-author pick is Morten's approval to add that author to the library. Each book has a Mark owned or Mark not owned link that opens a pre-filled issue to toggle whether I own it.
+The site is plain HTML and CSS: relative links that open in the same tab, with no iframes or trackers, and no JavaScript except three small files: `assets/actions.js` (one-click issue actions when a token is saved in Settings), `assets/search.js` (as-you-type search in the header) and `assets/view.js` (the Books I own / All books toggle, sorting, hide completed series and live updates; everything is shown without JavaScript). Pages carry `noindex` and `robots.txt` disallows crawlers. Small Remove links open a pre-filled GitHub issue (assigned to MortenHoustonLudvigsen) so an item can be taken off the shelf; the Archive tab can restore it or delete it permanently. On the Recommendations tab, an Add author link next to each new-author pick is Morten's approval to add that author to the library. Each book has a Mark owned or Mark not owned link that opens a pre-filled issue to toggle whether I own it.
 
 ## Layout
 
@@ -30,6 +30,7 @@ The site is plain HTML and CSS: relative links that open in the same tab, with n
 | `tools/` | Site generator, stylesheet, link checker, `actions.js` (one-click issue actions), screenshot script, `make_cover.py` (typographic stand-in covers) and helpers. |
 | `docs/settings.html`, `docs/assets/actions.js` | Generated Settings page and the actions script. Don’t edit them by hand. |
 | `docs/search-index.json`, `docs/assets/search.js` | Generated search index and the header search script. Don’t edit them by hand. |
+| `docs/assets/view.js`, `docs/version.json` | The view script and the current build id (the open page polls it every 15 s). Don’t edit them by hand. |
 | `rules/RULES.md` | All library rules. Read them before changing data. |
 | `prompts/` | Worker brief (`BRIEF.md`) and the draft weekly-update prompt. |
 
@@ -49,7 +50,7 @@ python3 tools/check_links.py docs
 
 The build turns covers into 320 px WebP, makes map previews plus a full-resolution copy, and composes a cover stack for any series that lacks one. It prints a warning for every missing cover or map.
 
-`check_links.py` confirms that every internal `href`/`src` resolves and that there are no frames, unexpected scripts, unexpected `target` attributes, `on*` handlers or canvas links. It allows the deferred scripts `assets/actions.js` and `assets/search.js`, plus `search-index.json`, and still fails on any other script. It also checks that Remove / Restore / Delete permanently / Add author / Mark owned links are well-formed GitHub new-issue URLs (assignee, label, title and body) with `target="_blank" rel="noopener"`.
+`check_links.py` confirms that every internal `href`/`src` resolves and that there are no frames, unexpected scripts, unexpected `target` attributes, `on*` handlers or canvas links. It allows the scripts `assets/actions.js`, `assets/search.js` and `assets/view.js`, plus `search-index.json` and `version.json`, and still fails on any other script. It also checks that Remove / Restore / Delete permanently / Add author / Mark owned links are well-formed GitHub new-issue URLs (assignee, label, title and body) with `target="_blank" rel="noopener"`.
 
 `tools/shots.sh` takes headless-Chrome screenshots of a few pages. Edit the paths at its top first.
 

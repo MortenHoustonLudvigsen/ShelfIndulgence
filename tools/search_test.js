@@ -99,4 +99,37 @@ const total = capped.authors.length + capped.series.length + capped.books.length
 assert.ok(total <= s.MAX_RESULTS, "caps at about 20, got " + total);
 assert.ok(capped.authors.length >= 1 && capped.series.length >= 1 && capped.books.length >= 1, "keeps a mix of groups");
 
+// owned-first ordering and the "not owned" tag
+{
+  const oidx = {
+    authors: [
+      { name: "Alan Dune", surname: "Dune", genre: "SF", o: 0, url: "a1" },
+      { name: "Zed Dune", surname: "Dune", genre: "SF", o: 3, url: "a2" }
+    ],
+    series: [],
+    books: [
+      { title: "Dune A", series: "S", author: "X", owned: false, url: "b1" },
+      { title: "Dune B", series: "S", author: "X", owned: true, url: "b2" }
+    ]
+  };
+  const plain = s.searchIndex(oidx, "dune");
+  assert.strictEqual(plain.authors[0].name, "Alan Dune", "default order is alphabetical on ties");
+  const first = s.searchIndex(oidx, "dune", { ownedFirst: true });
+  assert.strictEqual(first.authors[0].name, "Zed Dune", "owned author first");
+  assert.strictEqual(first.books[0].title, "Dune B", "owned book first");
+  assert.ok(/not owned$/.test(s.optionLabel(oidx.books[0], "books", true).sub));
+  assert.ok(!/not owned/.test(s.optionLabel(oidx.books[1], "books", true).sub));
+  assert.ok(!/not owned/.test(s.optionLabel(oidx.books[0], "books", false).sub));
+  assert.ok(/not owned$/.test(s.optionLabel(oidx.authors[0], "authors", true).sub));
+}
+
+// index URL carries the build id
+{
+  const doc = {
+    getElementById() { return { getAttribute: () => "../" }; },
+    querySelector(sel) { return sel.indexOf("build") >= 0 ? { getAttribute: () => "abc123def456" } : null; }
+  };
+  assert.strictEqual(s.indexUrlFrom(doc), "../search-index.json?v=abc123def456");
+}
+
 console.log("OK: search_test.js passed");

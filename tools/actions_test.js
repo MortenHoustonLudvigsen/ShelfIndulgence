@@ -313,6 +313,37 @@ async function run() {
     });
   });
 
+  // ownership toggle: success calls ShelfView.onSent (instant flip) instead of markSent
+  {
+    const calls = [];
+    global.ShelfView = { onSent(info) { calls.push(info); return true; } };
+    const own = fakeAnchor(ISSUE_HREF, "Mark owned");
+    own.attrs["data-own"] = "x/y/1";
+    own.attrs["data-want"] = "1";
+    const fx = fakeDoc();
+    const r = await actions.handleActionClick({
+      anchor: own, token: "t", document: fx.doc, openFn() { throw new Error("must not open"); },
+      fetchFn: async () => jsonRes(201, { number: 7, html_url: "https://github.com/MortenHoustonLudvigsen/ShelfIndulgence/issues/7" })
+    });
+    assert.strictEqual(r.status, "sent");
+    assert.strictEqual(r.own, true);
+    assert.strictEqual(calls.length, 1);
+    assert.strictEqual(calls[0].number, 7);
+    assert.strictEqual(calls[0].anchor, own);
+    assert.ok(!own.attrs["data-shelf-sent"], "no Sent marker: the row flips instead");
+    assert.ok(!own.attrs["data-shelf-busy"], "busy cleared");
+    // non-ownership actions still use markSent
+    delete global.ShelfView;
+    const rm = fakeAnchor(ISSUE_HREF, "Remove");
+    const fx3 = fakeDoc();
+    const r3 = await actions.handleActionClick({
+      anchor: rm, token: "t", document: fx3.doc, openFn() {},
+      fetchFn: async () => jsonRes(201, { number: 8, html_url: "https://github.com/MortenHoustonLudvigsen/ShelfIndulgence/issues/8" })
+    });
+    assert.strictEqual(r3.status, "sent");
+    assert.ok(!r3.own);
+  }
+
   console.log("OK: " + module.filename.split("/").pop() + " passed");
 }
 

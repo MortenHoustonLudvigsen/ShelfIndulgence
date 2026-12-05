@@ -137,6 +137,12 @@
           openFallback(href, openFn);
           return { status: "fallback", reason: "no-number" };
         }
+        // Ownership toggles flip the row instantly (assets/view.js) instead of showing "Sent".
+        var view = global.ShelfView;
+        if (a.getAttribute("data-own") && view && typeof view.onSent === "function") {
+          view.onSent({ anchor: a, number: n, url: data.html_url });
+          return { status: "sent", number: n, own: true };
+        }
         markSent(a, n, data.html_url);
         return { status: "sent", number: n };
       }
