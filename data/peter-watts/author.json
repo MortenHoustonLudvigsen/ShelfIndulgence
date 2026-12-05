@@ -1,0 +1,16 @@
+{
+ "name": "Peter Watts",
+ "slug": "peter-watts",
+ "authorSort": "Watts, Peter",
+ "primaryGenre": "Hard Science Fiction",
+ "description": "Canadian marine biologist turned author of dark, idea-driven hard science fiction: Blindsight and Echopraxia (Firefall), the Rifters trilogy and the Sunflower Cycle.",
+ "about": [
+  "The Rifters trilogy is listed in four volumes, because the third book was split for the print editions (βehemoth: β-Max and βehemoth: Seppuku). Left out: short stories, the Beyond the Rift collection and the Crysis: Legion tie-in."
+ ],
+ "standalones": [],
+ "series": [
+  "rifters",
+  "firefall",
+  "sunflower-cycle"
+ ]
+}

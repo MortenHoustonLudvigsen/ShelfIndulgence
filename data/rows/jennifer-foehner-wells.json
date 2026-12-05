@@ -1,0 +1,38 @@
+{
+ "name": "Jennifer Foehner Wells",
+ "authorSort": "Wells, Jennifer Foehner",
+ "primaryGenre": "Space Opera",
+ "description": "American science-fiction author of the Confluence series, a first-contact space opera about a NASA linguist aboard a huge alien ship.",
+ "genres": [
+  "Space Opera"
+ ],
+ "seriesCount": 1,
+ "seriesPages": 1,
+ "booksTotal": 5,
+ "booksOwned": 2,
+ "thumbnailAsset": "jennifer-foehner-wells/stacks/confluence.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "Confluence",
+   "slug": "confluence",
+   "firstYear": 2014,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 2,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "jennifer-foehner-wells/stacks/confluence.png",
+    "path": "jennifer-foehner-wells/stacks/confluence.png"
+   },
+   "covers": [
+    "jennifer-foehner-wells/covers/confluence-1-fluency.jpg",
+    "jennifer-foehner-wells/covers/confluence-2-remanence.jpg",
+    "jennifer-foehner-wells/covers/confluence-3-inheritance.jpg"
+   ]
+  }
+ ]
+}

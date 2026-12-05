@@ -1,0 +1,41 @@
+{
+ "series": "John Walker: Single-Book Series",
+ "slug": "john-walker-single-book-series",
+ "author": "John Walker",
+ "authorSlug": "john-walker",
+ "genre": "Science Fiction",
+ "description": "Graduation Day (2026), a one-book series listing.",
+ "firstYear": 2026,
+ "years": "2026",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Graduation Day",
+   "year": 2026,
+   "firstEditionDate": null,
+   "publisher": "Independently published",
+   "edition": "Independently published",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "subseries": "Graduation Day",
+   "summary": "X",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/s?k=Graduation+Day+John+Walker&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "coverFile": "john-walker/covers/john-walker-single-book-series/01-graduation-day.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "john-walker/stacks/john-walker-single-book-series.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?John_Walker",
+  "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

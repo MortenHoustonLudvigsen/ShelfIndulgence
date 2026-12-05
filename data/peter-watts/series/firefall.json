@@ -1,0 +1,62 @@
+{
+ "series": "Firefall",
+ "slug": "firefall",
+ "author": "Peter Watts",
+ "authorSlug": "peter-watts",
+ "genre": "Hard Science Fiction",
+ "description": "First contact and the nature of consciousness: Blindsight follows a crew sent to meet an alien visitor, and Echopraxia a biologist drawn into a mission that follows it.",
+ "firstYear": 2006,
+ "years": "2006–2014",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Blindsight",
+   "year": 2006,
+   "firstEditionDate": null,
+   "publisher": "Independently published",
+   "edition": "Independently published",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Two months after sixty-five thousand alien objects burned up around the Earth, a crew of unusual people is sent to meet whatever sent them. The novel asks what intelligence and consciousness are good for.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/s?k=Blindsight+Peter+Watts&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "coverFile": "peter-watts/covers/firefall/01-blindsight.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Echopraxia",
+   "year": 2014,
+   "firstEditionDate": null,
+   "publisher": "Independently published",
+   "edition": "Independently published",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "On the eve of the twenty-second century, a biologist is swept into a mission to follow up on the events of Blindsight. It is a dense, dark hard-SF sequel about singularities, vampires and first contact.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/s?k=Echopraxia+Peter+Watts&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "coverFile": "peter-watts/covers/firefall/02-echopraxia.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "peter-watts/stacks/firefall.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?Peter_Watts",
+  "https://www.goodreads.com/series/132463",
+  "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

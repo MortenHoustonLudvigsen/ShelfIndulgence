@@ -1,0 +1,63 @@
+{
+ "series": "Tim Pratt: Single-Book Series",
+ "slug": "tim-pratt-single-book-series",
+ "author": "Tim Pratt",
+ "authorSlug": "tim-pratt",
+ "genre": "Science Fantasy",
+ "description": "One-book series listings: Pimm & Skye (The Constantine Affliction, a steampunk adventure published as T. Aaron Payton) and The Stormglass Chronicles (The Stormglass Protocol, with Andy Deemer).",
+ "firstYear": 2012,
+ "years": "2012–2013",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Constantine Affliction",
+   "year": 2012,
+   "firstEditionDate": "August 2012",
+   "publisher": "Night Shade Paperback",
+   "edition": "Night Shade Paperback",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "subseries": "Pimm & Skye",
+   "summary": "London, 1864. A strange malady that kills some victims and transforms others into the opposite sex has spread scandal and upheaval through society, amid clockwork courtesans and alchemical marvels. A pair of investigators are drawn into the mystery.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/s?k=The+Constantine+Affliction+Tim+Pratt&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "coverFile": "tim-pratt/covers/tim-pratt-single-book-series/01-the-constantine-affliction.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "coverGenerated": false
+  },
+  {
+   "n": "1",
+   "title": "The Stormglass Protocol",
+   "year": 2013,
+   "firstEditionDate": null,
+   "publisher": "Independently published",
+   "edition": "Independently published",
+   "coauthor": "Andy Deemer",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "subseries": "The Stormglass Chronicles",
+   "summary": "X",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/s?k=The+Stormglass+Protocol+Tim+Pratt&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "coverFile": "tim-pratt/covers/tim-pratt-single-book-series/02-the-stormglass-protocol.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "tim-pratt/stacks/tim-pratt-single-book-series.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?Tim_Pratt",
+  "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "name": "Miles Phoenix",
+ "authorSort": "Phoenix, Miles",
+ "primaryGenre": "Military Science Fiction",
+ "description": "Indie military-SF author of The Lightning War, a fleet saga about a forgotten Polish-settled colony that discovers an alien faster-than-light drive.",
+ "genres": [
+  "Military Science Fiction"
+ ],
+ "seriesCount": 1,
+ "seriesPages": 1,
+ "booksTotal": 6,
+ "booksOwned": 1,
+ "thumbnailAsset": "miles-phoenix/stacks/the-lightning-war.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "The Lightning War",
+   "slug": "the-lightning-war",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 6,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "miles-phoenix/stacks/the-lightning-war.png",
+    "path": "miles-phoenix/stacks/the-lightning-war.png"
+   },
+   "covers": [
+    "miles-phoenix/covers/the-lightning-war-0-5-station-alpha.jpg",
+    "miles-phoenix/covers/the-lightning-war-1-rising-storm.jpg",
+    "miles-phoenix/covers/the-lightning-war-2-shadow-of-the-storm.jpg"
+   ]
+  }
+ ]
+}

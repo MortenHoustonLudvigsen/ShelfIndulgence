@@ -1,0 +1,98 @@
+{
+ "name": "Tim Pratt",
+ "authorSort": "Pratt, Tim",
+ "primaryGenre": "Urban Fantasy",
+ "description": "Hugo-winning American writer of fantasy and science fiction: the urban-fantasy Marla Mason novels (as T. A. Pratt), the Axiom space-opera trilogy, the Journals of Zaxony Delatree and several steampunk and weird tales.",
+ "genres": [
+  "Urban Fantasy",
+  "Science Fantasy",
+  "Space Opera"
+ ],
+ "seriesCount": 4,
+ "seriesPages": 4,
+ "booksTotal": 18,
+ "booksOwned": 1,
+ "thumbnailAsset": "tim-pratt/stacks/marla-mason.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "Marla Mason",
+   "slug": "marla-mason",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 10,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "tim-pratt/stacks/marla-mason.png",
+    "path": "tim-pratt/stacks/marla-mason.png"
+   },
+   "covers": [
+    "tim-pratt/covers/marla-mason-1-blood-engines.jpg",
+    "tim-pratt/covers/marla-mason-2-poison-sleep.jpg",
+    "tim-pratt/covers/marla-mason-3-dead-reign.jpg"
+   ]
+  },
+  {
+   "name": "Tim Pratt: Single-Book Series",
+   "slug": "tim-pratt-single-book-series",
+   "firstYear": 2012,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "tim-pratt/stacks/tim-pratt-single-book-series.png",
+    "path": "tim-pratt/stacks/tim-pratt-single-book-series.png"
+   },
+   "covers": [
+    "tim-pratt/covers/tim-pratt-single-book-series-1-the-constantine-affliction.jpg",
+    "tim-pratt/covers/tim-pratt-single-book-series-1-the-stormglass-protocol.jpg"
+   ]
+  },
+  {
+   "name": "The Axiom",
+   "slug": "axiom",
+   "firstYear": 2017,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "tim-pratt/stacks/axiom.png",
+    "path": "tim-pratt/stacks/axiom.png"
+   },
+   "covers": [
+    "tim-pratt/covers/axiom-1-the-wrong-stars.jpg",
+    "tim-pratt/covers/axiom-2-the-dreaming-stars.jpg",
+    "tim-pratt/covers/axiom-3-the-forbidden-stars.jpg"
+   ]
+  },
+  {
+   "name": "Journals of Zaxony Delatree",
+   "slug": "journals-of-zaxony-delatree",
+   "firstYear": 2021,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "tim-pratt/stacks/journals-of-zaxony-delatree.png",
+    "path": "tim-pratt/stacks/journals-of-zaxony-delatree.png"
+   },
+   "covers": [
+    "tim-pratt/covers/journals-of-zaxony-delatree-1-doors-of-sleep.jpg",
+    "tim-pratt/covers/journals-of-zaxony-delatree-2-prison-of-sleep.jpg"
+   ]
+  }
+ ]
+}

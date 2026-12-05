@@ -1,0 +1,118 @@
+{
+ "name": "George R. R. Martin",
+ "authorSort": "Martin, George R. R.",
+ "primaryGenre": "Epic Fantasy",
+ "description": "American author of A Song of Ice and Fire, the epic fantasy behind Game of Thrones, plus its Dunk and Egg novellas and Fire & Blood, earlier science fiction such as Tuf Voyaging and Dying of the Light, and the Wild Cards shared-world series he edits.",
+ "genres": [
+  "Epic Fantasy",
+  "Science Fiction",
+  "Science Fantasy"
+ ],
+ "seriesCount": 5,
+ "seriesPages": 5,
+ "booksTotal": 43,
+ "booksOwned": 1,
+ "thumbnailAsset": "george-r-r-martin/stacks/martin-single-book-series.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "George R. R. Martin: Single-Book Series",
+   "slug": "martin-single-book-series",
+   "firstYear": 1977,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "george-r-r-martin/stacks/martin-single-book-series.png",
+    "path": "george-r-r-martin/stacks/martin-single-book-series.png"
+   },
+   "covers": [
+    "george-r-r-martin/covers/martin-single-book-series-1-dying-of-the-light.jpg",
+    "george-r-r-martin/covers/martin-single-book-series-1-windhaven.jpg",
+    "george-r-r-martin/covers/martin-single-book-series-1-tuf-voyaging.jpg"
+   ]
+  },
+  {
+   "name": "Wild Cards",
+   "slug": "wild-cards",
+   "firstYear": 1987,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 30,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "george-r-r-martin/stacks/wild-cards.png",
+    "path": "george-r-r-martin/stacks/wild-cards.png"
+   },
+   "covers": [
+    "george-r-r-martin/covers/wild-cards-1-wild-cards.jpg",
+    "george-r-r-martin/covers/wild-cards-2-aces-high.jpg",
+    "george-r-r-martin/covers/wild-cards-3-jokers-wild.jpg"
+   ]
+  },
+  {
+   "name": "A Song of Ice and Fire",
+   "slug": "a-song-of-ice-and-fire",
+   "firstYear": 1996,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "george-r-r-martin/stacks/a-song-of-ice-and-fire.png",
+    "path": "george-r-r-martin/stacks/a-song-of-ice-and-fire.png"
+   },
+   "covers": [
+    "george-r-r-martin/covers/a-song-of-ice-and-fire-1-a-game-of-thrones.jpg",
+    "george-r-r-martin/covers/a-song-of-ice-and-fire-2-a-clash-of-kings.jpg",
+    "george-r-r-martin/covers/a-song-of-ice-and-fire-3-a-storm-of-swords.jpg"
+   ]
+  },
+  {
+   "name": "Tales of Dunk and Egg",
+   "slug": "dunk-and-egg",
+   "firstYear": 1998,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "george-r-r-martin/stacks/dunk-and-egg.png",
+    "path": "george-r-r-martin/stacks/dunk-and-egg.png"
+   },
+   "covers": [
+    "george-r-r-martin/covers/dunk-and-egg-1-the-hedge-knight.jpg",
+    "george-r-r-martin/covers/dunk-and-egg-2-the-sworn-sword.jpg",
+    "george-r-r-martin/covers/dunk-and-egg-3-the-mystery-knight.jpg"
+   ]
+  },
+  {
+   "name": "The Targaryen History",
+   "slug": "the-targaryen-history",
+   "firstYear": 2018,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 1,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "george-r-r-martin/stacks/the-targaryen-history.png",
+    "path": "george-r-r-martin/stacks/the-targaryen-history.png"
+   },
+   "covers": [
+    "george-r-r-martin/covers/the-targaryen-history-1-fire-blood.jpg"
+   ]
+  }
+ ]
+}

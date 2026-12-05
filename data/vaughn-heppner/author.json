@@ -1,0 +1,40 @@
+{
+ "name": "Vaughn Heppner",
+ "slug": "vaughn-heppner",
+ "authorSort": "Heppner, Vaughn",
+ "primaryGenre": "Military Science Fiction",
+ "description": "Canadian-born, prolific indie author of military and space-opera science fiction, best known for the 25-book Lost Starship series, alongside Doom Star, Extinction Wars, The A.I., Invasion America and a run of ancient-world and alternate-history adventures.",
+ "about": [
+  "Heppner's books are mostly military science fiction and space opera, so he sits under Military SF here. Book 1 of The A.I. appears as Cybership on current editions and as A.I. Destroyer in some listings.",
+  "Left out: standalone novels (including The Great Pagan Army, Dark Crusade, The Sword of Carthage, The Rogue Knight, Noah, I, Weapon, Elves and Dragons, Rhune Shadow, The Imprisoned Earth, The Sword of Abram and The Last Demon Hunter), the Logan White collaborations (Accelerated, Mind Games, Artifact, The Eternity Machine, The Alien Prophecy), short stories and the Planetary Assault anthology."
+ ],
+ "standalones": [
+  "The Great Pagan Army (2010)",
+  "Dark Crusade (2010)",
+  "The Sword of Carthage (2011)",
+  "The Rogue Knight (2011)",
+  "Noah (2014)",
+  "I, Weapon (2014)",
+  "Agent of Terra (2016)",
+  "Elves and Dragons (2017)",
+  "Rhune Shadow (2017)",
+  "The Imprisoned Earth (2019)",
+  "The Sword of Abram (2023)",
+  "The Last Demon Hunter (2025, with Stormweaver)",
+  "Accelerated (2012), Mind Games (2012), Artifact (2015), The Eternity Machine (2015) and The Alien Prophecy (2015), all with Logan White"
+ ],
+ "series": [
+  "ark-chronicles",
+  "doom-star",
+  "invasion-america",
+  "heppner-single-book-series",
+  "extinction-wars",
+  "fenris",
+  "lost-civilizations",
+  "the-lost-starship",
+  "invaders",
+  "the-ai",
+  "the-soldier",
+  "the-traveler"
+ ]
+}

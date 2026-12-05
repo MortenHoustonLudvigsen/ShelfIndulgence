@@ -1,0 +1,40 @@
+{
+ "series": "The Targaryen History",
+ "slug": "the-targaryen-history",
+ "author": "George R. R. Martin",
+ "authorSlug": "george-r-r-martin",
+ "genre": "Epic Fantasy",
+ "description": "A history of House Targaryen written as a chronicle by an in-world maester, covering the conquest of Westeros and the civil war known as the Dance of the Dragons.",
+ "firstYear": 2018,
+ "years": "2018",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Fire & Blood",
+   "year": 2018,
+   "firstEditionDate": null,
+   "publisher": "Independently published",
+   "edition": "Independently published",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A history of House Targaryen, written by an in-world maester, tracing the dynasty from Aegon's conquest of Westeros to the civil war known as the Dance of the Dragons. It is the first of two planned volumes.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/s?k=Fire+%26+Blood+George+R.+R.+Martin&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "coverFile": "george-r-r-martin/covers/the-targaryen-history/01-fire-blood.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "george-r-r-martin/stacks/the-targaryen-history.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?George_R._R._Martin",
+  "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

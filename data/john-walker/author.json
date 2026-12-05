@@ -1,0 +1,29 @@
+{
+ "name": "John Walker",
+ "slug": "john-walker",
+ "authorSort": "Walker, John",
+ "primaryGenre": "Military Science Fiction",
+ "description": "Indie military and space-adventure author: the Rise of Mankind, Legacy War, Liberation War, Descendants War and Too Old to Die series, along with Alpha Colony, Owning a Spacebar, Old Colony and a run of newer shorter series.",
+ "about": [
+  "This is the indie science-fiction John Walker credited at ISFDB and Goodreads (Rise of Mankind, Old Colony and the series listed here). Goodreads merges several authors with this name, so check a book if one looks wrong.",
+  "Left out: box sets and omnibus editions."
+ ],
+ "standalones": [],
+ "series": [
+  "alpha-colony",
+  "the-descendants-war",
+  "ether-war",
+  "legacy-war",
+  "liberation-war",
+  "old-mans-comeback",
+  "owning-a-spacebar",
+  "rise-of-mankind",
+  "too-old-to-die",
+  "far-from-home",
+  "john-walker-single-book-series",
+  "old-colony",
+  "starship-express",
+  "unexpected-visitor",
+  "unwanted-starship"
+ ]
+}

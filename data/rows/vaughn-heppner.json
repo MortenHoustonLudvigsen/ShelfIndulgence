@@ -1,0 +1,261 @@
+{
+ "name": "Vaughn Heppner",
+ "authorSort": "Heppner, Vaughn",
+ "primaryGenre": "Military Science Fiction",
+ "description": "Canadian-born, prolific indie author of military and space-opera science fiction, best known for the 25-book Lost Starship series, alongside Doom Star, Extinction Wars, The A.I., Invasion America and a run of ancient-world and alternate-history adventures.",
+ "genres": [
+  "Military Science Fiction",
+  "Historical Fiction",
+  "Science Fiction",
+  "Fantasy"
+ ],
+ "seriesCount": 12,
+ "seriesPages": 12,
+ "booksTotal": 83,
+ "booksOwned": 1,
+ "thumbnailAsset": "vaughn-heppner/stacks/ark-chronicles.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "Ark Chronicles",
+   "slug": "ark-chronicles",
+   "firstYear": 2010,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "vaughn-heppner/stacks/ark-chronicles.png",
+    "path": "vaughn-heppner/stacks/ark-chronicles.png"
+   },
+   "covers": [
+    "vaughn-heppner/covers/ark-chronicles-1-people-of-the-ark.jpg",
+    "vaughn-heppner/covers/ark-chronicles-2-people-of-the-flood.jpg",
+    "vaughn-heppner/covers/ark-chronicles-3-people-of-babel.jpg"
+   ]
+  },
+  {
+   "name": "Doom Star",
+   "slug": "doom-star",
+   "firstYear": 2010,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 7,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "vaughn-heppner/stacks/doom-star.png",
+    "path": "vaughn-heppner/stacks/doom-star.png"
+   },
+   "covers": [
+    "vaughn-heppner/covers/doom-star-1-star-soldier.jpg",
+    "vaughn-heppner/covers/doom-star-2-bio-weapon.jpg",
+    "vaughn-heppner/covers/doom-star-3-battle-pod.jpg"
+   ]
+  },
+  {
+   "name": "Invasion America",
+   "slug": "invasion-america",
+   "firstYear": 2011,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "vaughn-heppner/stacks/invasion-america.png",
+    "path": "vaughn-heppner/stacks/invasion-america.png"
+   },
+   "covers": [
+    "vaughn-heppner/covers/invasion-america-1-invasion-alaska.jpg",
+    "vaughn-heppner/covers/invasion-america-2-invasion-california.jpg",
+    "vaughn-heppner/covers/invasion-america-3-invasion-colorado.jpg"
+   ]
+  },
+  {
+   "name": "Vaughn Heppner: Single-Book Series",
+   "slug": "heppner-single-book-series",
+   "firstYear": 2011,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "vaughn-heppner/stacks/heppner-single-book-series.png",
+    "path": "vaughn-heppner/stacks/heppner-single-book-series.png"
+   },
+   "covers": [
+    "vaughn-heppner/covers/heppner-single-book-series-1-star-raider.jpg",
+    "vaughn-heppner/covers/heppner-single-book-series-1-the-dragon-horn.jpg",
+    "vaughn-heppner/covers/heppner-single-book-series-1-warrior-of-the-blood.jpg"
+   ]
+  },
+  {
+   "name": "Extinction Wars",
+   "slug": "extinction-wars",
+   "firstYear": 2013,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "vaughn-heppner/stacks/extinction-wars.png",
+    "path": "vaughn-heppner/stacks/extinction-wars.png"
+   },
+   "covers": [
+    "vaughn-heppner/covers/extinction-wars-1-assault-troopers.jpg",
+    "vaughn-heppner/covers/extinction-wars-2-planet-strike.jpg",
+    "vaughn-heppner/covers/extinction-wars-3-star-viking.jpg"
+   ]
+  },
+  {
+   "name": "Fenris",
+   "slug": "fenris",
+   "firstYear": 2013,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "vaughn-heppner/stacks/fenris.png",
+    "path": "vaughn-heppner/stacks/fenris.png"
+   },
+   "covers": [
+    "vaughn-heppner/covers/fenris-1-alien-honor.jpg",
+    "vaughn-heppner/covers/fenris-2-alien-shores.jpg",
+    "vaughn-heppner/covers/fenris-3-alien-wars.jpg"
+   ]
+  },
+  {
+   "name": "Lost Civilizations",
+   "slug": "lost-civilizations",
+   "firstYear": 2014,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 9,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "vaughn-heppner/stacks/lost-civilizations.png",
+    "path": "vaughn-heppner/stacks/lost-civilizations.png"
+   },
+   "covers": [
+    "vaughn-heppner/covers/lost-civilizations-1-giants.jpg",
+    "vaughn-heppner/covers/lost-civilizations-2-leviathan.jpg",
+    "vaughn-heppner/covers/lost-civilizations-3-the-tree-of-life.jpg"
+   ]
+  },
+  {
+   "name": "The Lost Starship",
+   "slug": "the-lost-starship",
+   "firstYear": 2014,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 25,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "vaughn-heppner/stacks/the-lost-starship.png",
+    "path": "vaughn-heppner/stacks/the-lost-starship.png"
+   },
+   "covers": [
+    "vaughn-heppner/covers/the-lost-starship-1-the-lost-starship.jpg",
+    "vaughn-heppner/covers/the-lost-starship-2-the-lost-command.jpg",
+    "vaughn-heppner/covers/the-lost-starship-3-the-lost-destroyer.jpg"
+   ]
+  },
+  {
+   "name": "Invaders",
+   "slug": "invaders",
+   "firstYear": 2016,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "vaughn-heppner/stacks/invaders.png",
+    "path": "vaughn-heppner/stacks/invaders.png"
+   },
+   "covers": [
+    "vaughn-heppner/covers/invaders-1-invaders.jpg",
+    "vaughn-heppner/covers/invaders-2-the-chronowarp.jpg",
+    "vaughn-heppner/covers/invaders-3-the-antaran.jpg"
+   ]
+  },
+  {
+   "name": "The A.I.",
+   "slug": "the-ai",
+   "firstYear": 2017,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 8,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "vaughn-heppner/stacks/the-ai.png",
+    "path": "vaughn-heppner/stacks/the-ai.png"
+   },
+   "covers": [
+    "vaughn-heppner/covers/the-ai-1-cybership.jpg",
+    "vaughn-heppner/covers/the-ai-2-the-a-i-gene.jpg",
+    "vaughn-heppner/covers/the-ai-3-a-i-assault.jpg"
+   ]
+  },
+  {
+   "name": "The Soldier",
+   "slug": "the-soldier",
+   "firstYear": 2020,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "vaughn-heppner/stacks/the-soldier.png",
+    "path": "vaughn-heppner/stacks/the-soldier.png"
+   },
+   "covers": [
+    "vaughn-heppner/covers/the-soldier-1-the-x-ship.jpg",
+    "vaughn-heppner/covers/the-soldier-2-escape-vector.jpg",
+    "vaughn-heppner/covers/the-soldier-3-final-odyssey.jpg"
+   ]
+  },
+  {
+   "name": "The Traveler",
+   "slug": "the-traveler",
+   "firstYear": 2022,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 6,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "vaughn-heppner/stacks/the-traveler.png",
+    "path": "vaughn-heppner/stacks/the-traveler.png"
+   },
+   "covers": [
+    "vaughn-heppner/covers/the-traveler-1-galactic-marine.jpg",
+    "vaughn-heppner/covers/the-traveler-2-sleeper-ship.jpg",
+    "vaughn-heppner/covers/the-traveler-3-the-zero-stone.jpg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "name": "Tim Pratt",
+ "slug": "tim-pratt",
+ "authorSort": "Pratt, Tim",
+ "primaryGenre": "Urban Fantasy",
+ "description": "Hugo-winning American writer of fantasy and science fiction: the urban-fantasy Marla Mason novels (as T. A. Pratt), the Axiom space-opera trilogy, the Journals of Zaxony Delatree and several steampunk and weird tales.",
+ "about": [
+  "Marla Mason is his longest series, so urban fantasy is his primary genre here, even though the book on the shelf is Axiom's The Wrong Stars. The Marla Mason books are published as T. A. Pratt.",
+  "Left out: game tie-ins (Arkham Horror, Pathfinder, Forgotten Realms, Starfinder, Twilight Imperium), Marla Mason short stories and novelettes, the Sanford Files and short-story collections."
+ ],
+ "standalones": [
+  "Heirs of Grace (2025)"
+ ],
+ "series": [
+  "marla-mason",
+  "tim-pratt-single-book-series",
+  "axiom",
+  "journals-of-zaxony-delatree"
+ ]
+}

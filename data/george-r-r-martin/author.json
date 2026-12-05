@@ -1,0 +1,25 @@
+{
+ "name": "George R. R. Martin",
+ "slug": "george-r-r-martin",
+ "authorSort": "Martin, George R. R.",
+ "primaryGenre": "Epic Fantasy",
+ "description": "American author of A Song of Ice and Fire, the epic fantasy behind Game of Thrones, plus its Dunk and Egg novellas and Fire & Blood, earlier science fiction such as Tuf Voyaging and Dying of the Light, and the Wild Cards shared-world series he edits.",
+ "about": [
+  "Wild Cards is included as a shared-world series that Martin edits (volumes credited to him, 1 to 33 except the stand-alone novels credited to others), in the same way as Asprin's Thieves' World. The stories are mostly by other writers, so it does not count towards his primary genre, which is epic fantasy. Short stories and the Wild Cards ebook shorts are left out.",
+  "Unpublished: The Winds of Winter and A Dream of Spring. Left out: the non-fiction companions (The World of Ice & Fire, The Lands of Ice and Fire, The Rise of the Dragon), anthologies he only edited outside Wild Cards, short-story collections and the Dreamsongs retrospective."
+ ],
+ "standalones": [
+  "Fevre Dream (1982)",
+  "The Armageddon Rag (1983)",
+  "Hunter's Run (2007, with Gardner Dozois and Daniel Abraham)",
+  "The Ice Dragon (1980)",
+  "Nightflyers (1980)"
+ ],
+ "series": [
+  "martin-single-book-series",
+  "wild-cards",
+  "a-song-of-ice-and-fire",
+  "dunk-and-egg",
+  "the-targaryen-history"
+ ]
+}

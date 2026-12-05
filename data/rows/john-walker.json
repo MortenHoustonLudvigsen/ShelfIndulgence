@@ -1,0 +1,315 @@
+{
+ "name": "John Walker",
+ "authorSort": "Walker, John",
+ "primaryGenre": "Military Science Fiction",
+ "description": "Indie military and space-adventure author: the Rise of Mankind, Legacy War, Liberation War, Descendants War and Too Old to Die series, along with Alpha Colony, Owning a Spacebar, Old Colony and a run of newer shorter series.",
+ "genres": [
+  "Military Science Fiction",
+  "Science Fiction"
+ ],
+ "seriesCount": 15,
+ "seriesPages": 15,
+ "booksTotal": 97,
+ "booksOwned": 1,
+ "thumbnailAsset": "john-walker/stacks/alpha-colony.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "Alpha Colony",
+   "slug": "alpha-colony",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 10,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-walker/stacks/alpha-colony.png",
+    "path": "john-walker/stacks/alpha-colony.png"
+   },
+   "covers": [
+    "john-walker/covers/alpha-colony-0-5-desperate-choices.jpg",
+    "john-walker/covers/alpha-colony-1-exodus.jpg",
+    "john-walker/covers/alpha-colony-2-contact.jpg"
+   ]
+  },
+  {
+   "name": "The Descendants War",
+   "slug": "the-descendants-war",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 9,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-walker/stacks/the-descendants-war.png",
+    "path": "john-walker/stacks/the-descendants-war.png"
+   },
+   "covers": [
+    "john-walker/covers/the-descendants-war-1-triton.jpg",
+    "john-walker/covers/the-descendants-war-2-treason.jpg",
+    "john-walker/covers/the-descendants-war-3-clouds-of-war.jpg"
+   ]
+  },
+  {
+   "name": "Ether War",
+   "slug": "ether-war",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 10,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-walker/stacks/ether-war.png",
+    "path": "john-walker/stacks/ether-war.png"
+   },
+   "covers": [
+    "john-walker/covers/ether-war-1-fatal-fringe.jpg",
+    "john-walker/covers/ether-war-2-ashes-of-the-past.jpg",
+    "john-walker/covers/ether-war-3-forsaken.jpg"
+   ]
+  },
+  {
+   "name": "Legacy War",
+   "slug": "legacy-war",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 9,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-walker/stacks/legacy-war.png",
+    "path": "john-walker/stacks/legacy-war.png"
+   },
+   "covers": [
+    "john-walker/covers/legacy-war-1-gnosis.jpg",
+    "john-walker/covers/legacy-war-2-lost-systems.jpg",
+    "john-walker/covers/legacy-war-3-alliance.jpg"
+   ]
+  },
+  {
+   "name": "Liberation War",
+   "slug": "liberation-war",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 10,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-walker/stacks/liberation-war.png",
+    "path": "john-walker/stacks/liberation-war.png"
+   },
+   "covers": [
+    "john-walker/covers/liberation-war-1-darkest-hour.jpg",
+    "john-walker/covers/liberation-war-2-assault.jpg",
+    "john-walker/covers/liberation-war-3-revolution-rising.jpg"
+   ]
+  },
+  {
+   "name": "Old Man's Comeback",
+   "slug": "old-mans-comeback",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-walker/stacks/old-mans-comeback.png",
+    "path": "john-walker/stacks/old-mans-comeback.png"
+   },
+   "covers": [
+    "john-walker/covers/old-mans-comeback-1-artifact.jpg",
+    "john-walker/covers/old-mans-comeback-2-nomads-gate.jpg",
+    "john-walker/covers/old-mans-comeback-3-lost-civilization.jpg"
+   ]
+  },
+  {
+   "name": "Owning a Spacebar",
+   "slug": "owning-a-spacebar",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 6,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-walker/stacks/owning-a-spacebar.png",
+    "path": "john-walker/stacks/owning-a-spacebar.png"
+   },
+   "covers": [
+    "john-walker/covers/owning-a-spacebar-1-owning-a-spacebar.jpg",
+    "john-walker/covers/owning-a-spacebar-2-declining-empire.jpg",
+    "john-walker/covers/owning-a-spacebar-3-revolt.jpg"
+   ]
+  },
+  {
+   "name": "Rise of Mankind",
+   "slug": "rise-of-mankind",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 11,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-walker/stacks/rise-of-mankind.png",
+    "path": "john-walker/stacks/rise-of-mankind.png"
+   },
+   "covers": [
+    "john-walker/covers/rise-of-mankind-0-5-reach-for-the-stars.jpg",
+    "john-walker/covers/rise-of-mankind-1-behemoth.jpg",
+    "john-walker/covers/rise-of-mankind-2-warfare.jpg"
+   ]
+  },
+  {
+   "name": "Too Old to Die",
+   "slug": "too-old-to-die",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 9,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-walker/stacks/too-old-to-die.png",
+    "path": "john-walker/stacks/too-old-to-die.png"
+   },
+   "covers": [
+    "john-walker/covers/too-old-to-die-1-too-old-to-die.jpg",
+    "john-walker/covers/too-old-to-die-2-hearts-of-men.jpg",
+    "john-walker/covers/too-old-to-die-3-war-torn.jpg"
+   ]
+  },
+  {
+   "name": "Far from Home",
+   "slug": "far-from-home",
+   "firstYear": 2023,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 7,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-walker/stacks/far-from-home.png",
+    "path": "john-walker/stacks/far-from-home.png"
+   },
+   "covers": [
+    "john-walker/covers/far-from-home-1-far-from-home.jpg",
+    "john-walker/covers/far-from-home-2-corrupt-stars.jpg",
+    "john-walker/covers/far-from-home-3-sounds-of-the-hunt.jpg"
+   ]
+  },
+  {
+   "name": "John Walker: Single-Book Series",
+   "slug": "john-walker-single-book-series",
+   "firstYear": 2026,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 1,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-walker/stacks/john-walker-single-book-series.png",
+    "path": "john-walker/stacks/john-walker-single-book-series.png"
+   },
+   "covers": [
+    "john-walker/covers/john-walker-single-book-series-1-graduation-day.jpg"
+   ]
+  },
+  {
+   "name": "Old Colony",
+   "slug": "old-colony",
+   "firstYear": 2026,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-walker/stacks/old-colony.png",
+    "path": "john-walker/stacks/old-colony.png"
+   },
+   "covers": [
+    "john-walker/covers/old-colony-1-old-colony.jpg",
+    "john-walker/covers/old-colony-2-veranthos-gambit.jpg",
+    "john-walker/covers/old-colony-3-gate-watchers.jpg"
+   ]
+  },
+  {
+   "name": "Starship Express",
+   "slug": "starship-express",
+   "firstYear": 2026,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-walker/stacks/starship-express.png",
+    "path": "john-walker/stacks/starship-express.png"
+   },
+   "covers": [
+    "john-walker/covers/starship-express-0-5-courier-s-debt.jpg",
+    "john-walker/covers/starship-express-1-starship-express.jpg",
+    "john-walker/covers/starship-express-2-forwarding-address.jpg"
+   ]
+  },
+  {
+   "name": "Unexpected Visitor",
+   "slug": "unexpected-visitor",
+   "firstYear": 2026,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-walker/stacks/unexpected-visitor.png",
+    "path": "john-walker/stacks/unexpected-visitor.png"
+   },
+   "covers": [
+    "john-walker/covers/unexpected-visitor-0-5-dead-drop.jpg",
+    "john-walker/covers/unexpected-visitor-1-unexpected-visitor.jpg"
+   ]
+  },
+  {
+   "name": "Unwanted Starship",
+   "slug": "unwanted-starship",
+   "firstYear": 2026,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-walker/stacks/unwanted-starship.png",
+    "path": "john-walker/stacks/unwanted-starship.png"
+   },
+   "covers": [
+    "john-walker/covers/unwanted-starship-1-unwanted-starship.jpg",
+    "john-walker/covers/unwanted-starship-2-eyes-open-hands-empty.jpg"
+   ]
+  }
+ ]
+}

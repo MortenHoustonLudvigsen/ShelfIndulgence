@@ -1,0 +1,75 @@
+{
+ "name": "Peter Watts",
+ "authorSort": "Watts, Peter",
+ "primaryGenre": "Hard Science Fiction",
+ "description": "Canadian marine biologist turned author of dark, idea-driven hard science fiction: Blindsight and Echopraxia (Firefall), the Rifters trilogy and the Sunflower Cycle.",
+ "genres": [
+  "Hard Science Fiction"
+ ],
+ "seriesCount": 3,
+ "seriesPages": 3,
+ "booksTotal": 7,
+ "booksOwned": 1,
+ "thumbnailAsset": "peter-watts/stacks/rifters.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "Rifters",
+   "slug": "rifters",
+   "firstYear": 1999,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "peter-watts/stacks/rifters.png",
+    "path": "peter-watts/stacks/rifters.png"
+   },
+   "covers": [
+    "peter-watts/covers/rifters-1-starfish.jpg",
+    "peter-watts/covers/rifters-2-maelstrom.jpg",
+    "peter-watts/covers/rifters-3-behemoth-max.jpg"
+   ]
+  },
+  {
+   "name": "Firefall",
+   "slug": "firefall",
+   "firstYear": 2006,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "peter-watts/stacks/firefall.png",
+    "path": "peter-watts/stacks/firefall.png"
+   },
+   "covers": [
+    "peter-watts/covers/firefall-1-blindsight.jpg",
+    "peter-watts/covers/firefall-2-echopraxia.jpg"
+   ]
+  },
+  {
+   "name": "Sunflower Cycle",
+   "slug": "sunflower-cycle",
+   "firstYear": 2018,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 1,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "peter-watts/stacks/sunflower-cycle.png",
+    "path": "peter-watts/stacks/sunflower-cycle.png"
+   },
+   "covers": [
+    "peter-watts/covers/sunflower-cycle-1-the-freeze-frame-revolution.jpg"
+   ]
+  }
+ ]
+}

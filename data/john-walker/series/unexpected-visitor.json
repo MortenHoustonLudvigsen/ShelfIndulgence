@@ -1,0 +1,62 @@
+{
+ "series": "Unexpected Visitor",
+ "slug": "unexpected-visitor",
+ "author": "John Walker",
+ "authorSlug": "john-walker",
+ "genre": "Science Fiction",
+ "description": "A handyman who has hidden a mysterious box for fifty years faces the people who come looking for it. Written with Jack Dawson.",
+ "firstYear": 2026,
+ "years": "2026",
+ "maps": [],
+ "books": [
+  {
+   "n": "0.5",
+   "title": "Dead Drop",
+   "year": 2026,
+   "firstEditionDate": null,
+   "publisher": "Independently published",
+   "edition": "Independently published",
+   "coauthor": "Jack Dawson",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "kind": "novella",
+   "summary": "X",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/s?k=Dead+Drop+John+Walker&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "coverFile": "john-walker/covers/unexpected-visitor/01-dead-drop.jpg",
+   "coverSource": "generated typographic cover (tools/make_cover.py)",
+   "coverGenerated": true
+  },
+  {
+   "n": "1",
+   "title": "Unexpected Visitor",
+   "year": 2026,
+   "firstEditionDate": "October 2026",
+   "publisher": "Independently published Kindle Edition",
+   "edition": "Independently published Kindle Edition",
+   "coauthor": "Jack Dawson",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Mur has kept a secret under his floorboards for fifty years. At twelve he was handed a strange box by his best friend's mother and promised to hide it; that evening the family drove away and their house burned down. Now, an unexpected visitor arrives.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/s?k=Unexpected+Visitor+John+Walker&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "coverFile": "john-walker/covers/unexpected-visitor/02-unexpected-visitor.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "john-walker/stacks/unexpected-visitor.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?John_Walker",
+  "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

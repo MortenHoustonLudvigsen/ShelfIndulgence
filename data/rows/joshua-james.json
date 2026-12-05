@@ -1,0 +1,236 @@
+{
+ "name": "Joshua James",
+ "authorSort": "James, Joshua",
+ "primaryGenre": "Military Science Fiction",
+ "description": "Indie military-SF author whose books are fast, serial space adventures, many written with Daniel Young or Scott Bartlett: Lucky's Marines, Oblivion, Outcast Starship, Stars Dark and Fleet Ops, along with the ENIGMA Files treasure-hunt trilogy that Morten owns as Relic World.",
+ "genres": [
+  "Military Science Fiction",
+  "Science Fiction"
+ ],
+ "seriesCount": 11,
+ "seriesPages": 11,
+ "booksTotal": 60,
+ "booksOwned": 3,
+ "thumbnailAsset": "joshua-james/stacks/enigma-files.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "ENIGMA Files (Relic World)",
+   "slug": "enigma-files",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 3,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "joshua-james/stacks/enigma-files.png",
+    "path": "joshua-james/stacks/enigma-files.png"
+   },
+   "covers": [
+    "joshua-james/covers/enigma-files-1-the-lost-relic.jpg",
+    "joshua-james/covers/enigma-files-2-the-sacred-stone.jpg",
+    "joshua-james/covers/enigma-files-3-the-secret-cities.jpg"
+   ]
+  },
+  {
+   "name": "Fleet Ops",
+   "slug": "fleet-ops",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "joshua-james/stacks/fleet-ops.png",
+    "path": "joshua-james/stacks/fleet-ops.png"
+   },
+   "covers": [
+    "joshua-james/covers/fleet-ops-1-trapped.jpg",
+    "joshua-james/covers/fleet-ops-2-counterstrike.jpg",
+    "joshua-james/covers/fleet-ops-3-relentless.jpg"
+   ]
+  },
+  {
+   "name": "Gunn & Salvo",
+   "slug": "gunn-and-salvo",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 8,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "joshua-james/stacks/gunn-and-salvo.png",
+    "path": "joshua-james/stacks/gunn-and-salvo.png"
+   },
+   "covers": [
+    "joshua-james/covers/gunn-and-salvo-1-galaxy-run.jpg",
+    "joshua-james/covers/gunn-and-salvo-2-friendly-fire.jpg",
+    "joshua-james/covers/gunn-and-salvo-3-calypso-end.jpg"
+   ]
+  },
+  {
+   "name": "Legacy of War",
+   "slug": "legacy-of-war",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "joshua-james/stacks/legacy-of-war.png",
+    "path": "joshua-james/stacks/legacy-of-war.png"
+   },
+   "covers": [
+    "joshua-james/covers/legacy-of-war-1-first-encounter.jpg",
+    "joshua-james/covers/legacy-of-war-2-enemy-lines.jpg",
+    "joshua-james/covers/legacy-of-war-3-invasion-force.jpg"
+   ]
+  },
+  {
+   "name": "Lucky's Marines",
+   "slug": "lucky-s-marines",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 10,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "joshua-james/stacks/lucky-s-marines.png",
+    "path": "joshua-james/stacks/lucky-s-marines.png"
+   },
+   "covers": [
+    "joshua-james/covers/lucky-s-marines-0-5-lucky-shot.jpg",
+    "joshua-james/covers/lucky-s-marines-1-lucky-universe.jpg",
+    "joshua-james/covers/lucky-s-marines-2-lucky-legacy.jpg"
+   ]
+  },
+  {
+   "name": "Oblivion",
+   "slug": "oblivion",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 9,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "joshua-james/stacks/oblivion.png",
+    "path": "joshua-james/stacks/oblivion.png"
+   },
+   "covers": [
+    "joshua-james/covers/oblivion-1-lost-mission.jpg",
+    "joshua-james/covers/oblivion-2-first-contact.jpg",
+    "joshua-james/covers/oblivion-3-final-invasion.jpg"
+   ]
+  },
+  {
+   "name": "Outcast Starship",
+   "slug": "outcast-starship",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 9,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "joshua-james/stacks/outcast-starship.png",
+    "path": "joshua-james/stacks/outcast-starship.png"
+   },
+   "covers": [
+    "joshua-james/covers/outcast-starship-1-annihilation.jpg",
+    "joshua-james/covers/outcast-starship-2-vengeance.jpg",
+    "joshua-james/covers/outcast-starship-3-deception.jpg"
+   ]
+  },
+  {
+   "name": "Stars Dark",
+   "slug": "stars-dark",
+   "firstYear": 0,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 8,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "joshua-james/stacks/stars-dark.png",
+    "path": "joshua-james/stacks/stars-dark.png"
+   },
+   "covers": [
+    "joshua-james/covers/stars-dark-1-marooned.jpg",
+    "joshua-james/covers/stars-dark-2-last-run.jpg",
+    "joshua-james/covers/stars-dark-3-forsaken.jpg"
+   ]
+  },
+  {
+   "name": "Lucky's Mercs",
+   "slug": "lucky-s-mercs",
+   "firstYear": 2019,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "joshua-james/stacks/lucky-s-mercs.png",
+    "path": "joshua-james/stacks/lucky-s-mercs.png"
+   },
+   "covers": [
+    "joshua-james/covers/lucky-s-mercs-1-retribution.jpg",
+    "joshua-james/covers/lucky-s-mercs-2-rebellion.jpg",
+    "joshua-james/covers/lucky-s-mercs-3-resurgence.jpg"
+   ]
+  },
+  {
+   "name": "Heritage of War",
+   "slug": "heritage-of-war",
+   "firstYear": 2021,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "joshua-james/stacks/heritage-of-war.png",
+    "path": "joshua-james/stacks/heritage-of-war.png"
+   },
+   "covers": [
+    "joshua-james/covers/heritage-of-war-1-incoming.jpg",
+    "joshua-james/covers/heritage-of-war-2-outbound.jpg"
+   ]
+  },
+  {
+   "name": "Joshua James: Single-Book Series",
+   "slug": "joshua-james-single-book-series",
+   "firstYear": 2024,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 1,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "joshua-james/stacks/joshua-james-single-book-series.png",
+    "path": "joshua-james/stacks/joshua-james-single-book-series.png"
+   },
+   "covers": [
+    "joshua-james/covers/joshua-james-single-book-series-1-the-forever-ship.jpg"
+   ]
+  }
+ ]
+}

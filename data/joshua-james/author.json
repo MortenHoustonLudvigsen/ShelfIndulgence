@@ -1,0 +1,25 @@
+{
+ "name": "Joshua James",
+ "slug": "joshua-james",
+ "authorSort": "James, Joshua",
+ "primaryGenre": "Military Science Fiction",
+ "description": "Indie military-SF author whose books are fast, serial space adventures, many written with Daniel Young or Scott Bartlett: Lucky's Marines, Oblivion, Outcast Starship, Stars Dark and Fleet Ops, along with the ENIGMA Files treasure-hunt trilogy that Morten owns as Relic World.",
+ "about": [
+  "Relic World: The Complete Series is the three-book ENIGMA Files omnibus, so all three books are marked owned.",
+  "Left out: box sets and omnibus editions."
+ ],
+ "standalones": [],
+ "series": [
+  "enigma-files",
+  "fleet-ops",
+  "gunn-and-salvo",
+  "legacy-of-war",
+  "lucky-s-marines",
+  "oblivion",
+  "outcast-starship",
+  "stars-dark",
+  "lucky-s-mercs",
+  "heritage-of-war",
+  "joshua-james-single-book-series"
+ ]
+}

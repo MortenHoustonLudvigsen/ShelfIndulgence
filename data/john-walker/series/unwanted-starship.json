@@ -1,0 +1,61 @@
+{
+ "series": "Unwanted Starship",
+ "slug": "unwanted-starship",
+ "author": "John Walker",
+ "authorSlug": "john-walker",
+ "genre": "Science Fiction",
+ "description": "A factory worker from Earth wakes up on the far side of the galaxy, bonded to a sentient starship nobody else wanted. Written with David Brown III.",
+ "firstYear": 2026,
+ "years": "2026",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Unwanted Starship",
+   "year": 2026,
+   "firstEditionDate": null,
+   "publisher": "Independently published",
+   "edition": "Independently published",
+   "coauthor": "David Brown III",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "X",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/s?k=Unwanted+Starship+John+Walker&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "coverFile": "john-walker/covers/unwanted-starship/01-unwanted-starship.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Eyes Open, Hands Empty",
+   "year": 2026,
+   "firstEditionDate": "April 2026",
+   "publisher": "Independently published Kindle Edition",
+   "edition": "Independently published Kindle Edition",
+   "coauthor": "David Brown III",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Three weeks ago Ethan Cross was a nobody, a factory worker from Earth who stumbled onto something impossible, made one bad decision and woke on the far side of the galaxy bonded to a sentient starship. Catching up is over, and the next chapter starts.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/s?k=Eyes+Open%2C+Hands+Empty+John+Walker&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "coverFile": "john-walker/covers/unwanted-starship/02-eyes-open-hands-empty.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "john-walker/stacks/unwanted-starship.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?John_Walker",
+  "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}
