@@ -1,16 +1,170 @@
 {
-  "_comment": "Editable. Each tab is one page (genre-<slug>.html); 'genres' lists the primary genres shown on it. A genre not listed here goes to the fallback tab (and the build warns). Recommendations is always the first tab (index.html).",
-  "tabs": [
-    {"slug": "military-sf", "title": "Military SF", "genres": ["Military Science Fiction"],
-     "intro": "Fleets, marines and the people who command them."},
-    {"slug": "space-opera-hard-sf", "title": "Space Opera & Hard SF", "genres": ["Space Opera", "Hard Science Fiction", "Cyberpunk"],
-     "intro": "Big ideas and bigger ships, from far-future empires to hard-science mysteries and cyberpunk."},
-    {"slug": "science-fiction", "title": "Science Fiction", "genres": ["Science Fiction", "Science Fiction Thriller", "Science Fantasy"],
-     "intro": "The wider science fiction shelf: classics, near-future thrillers and everything in between."},
-    {"slug": "fantasy", "title": "Fantasy", "genres": ["Epic Fantasy", "Comic Fantasy", "Fantasy", "Urban Fantasy"],
-     "intro": "Epic quests and sharp-witted comic fantasy."},
-    {"slug": "historical-other", "title": "Historical & Other", "genres": ["Historical Fiction", "Alternate History", "Philosophical Fiction", "Mystery", "Thriller"],
-     "intro": "Historical fiction and the odd one out."}
-  ],
-  "fallback": {"slug": "other", "title": "Other", "intro": "Everything else."}
+ "_comment": "'tabs' now only define the filter chips on Recommendations > Next in series (formerly the tab bar). 'groups' define the left navigation: main items with one sub item per authors' primary genre. Editable.",
+ "tabs": [
+  {
+   "slug": "military-sf",
+   "title": "Military SF",
+   "genres": [
+    "Military Science Fiction"
+   ],
+   "intro": "Fleets, marines and the people who command them."
+  },
+  {
+   "slug": "space-opera-hard-sf",
+   "title": "Space Opera & Hard SF",
+   "genres": [
+    "Space Opera",
+    "Hard Science Fiction",
+    "Cyberpunk"
+   ],
+   "intro": "Big ideas and bigger ships, from far-future empires to hard-science mysteries and cyberpunk."
+  },
+  {
+   "slug": "science-fiction",
+   "title": "General SF",
+   "genres": [
+    "Science Fiction",
+    "Science Fiction Thriller",
+    "Science Fantasy"
+   ],
+   "intro": "The wider science fiction shelf: classics, near-future thrillers and everything in between."
+  },
+  {
+   "slug": "fantasy",
+   "title": "Fantasy",
+   "genres": [
+    "Epic Fantasy",
+    "Comic Fantasy",
+    "Fantasy",
+    "Urban Fantasy"
+   ],
+   "intro": "Epic quests and sharp-witted comic fantasy."
+  },
+  {
+   "slug": "historical-other",
+   "title": "Historical & Other",
+   "genres": [
+    "Historical Fiction",
+    "Alternate History",
+    "Philosophical Fiction",
+    "Mystery",
+    "Thriller"
+   ],
+   "intro": "Historical fiction and the odd one out."
+  }
+ ],
+ "fallback": {
+  "slug": "other",
+  "title": "Other",
+  "intro": "Everything else."
+ },
+ "groups": [
+  {
+   "slug": "science-fiction",
+   "title": "Science Fiction",
+   "short": "Science Fiction",
+   "intro": "Fleets, big ideas, far futures and near-future thrillers: every science fiction author, grouped by sub-genre.",
+   "extra": [
+    "Science Fantasy"
+   ],
+   "subs": [
+    {
+     "genre": "Military Science Fiction",
+     "short": "Military SF",
+     "slug": "military",
+     "intro": "Fleets, marines and the people who command them."
+    },
+    {
+     "genre": "Space Opera",
+     "short": "Space Opera",
+     "slug": "space-opera",
+     "intro": "Big ships and far-future empires."
+    },
+    {
+     "genre": "Hard Science Fiction",
+     "short": "Hard SF",
+     "slug": "hard-sf",
+     "intro": "Science-first stories and hard-science mysteries."
+    },
+    {
+     "genre": "Science Fiction",
+     "short": "General SF",
+     "slug": "general",
+     "title": "Science Fiction (general)",
+     "intro": "Classics and everything else on the wider science fiction shelf."
+    },
+    {
+     "genre": "Science Fiction Thriller",
+     "short": "SF Thriller",
+     "slug": "sf-thriller"
+    },
+    {
+     "genre": "Cyberpunk",
+     "short": "Cyberpunk",
+     "slug": "cyberpunk"
+    }
+   ]
+  },
+  {
+   "slug": "fantasy",
+   "title": "Fantasy",
+   "short": "Fantasy",
+   "intro": "Epic quests and sharp-witted comic fantasy, grouped by sub-genre.",
+   "extra": [],
+   "subs": [
+    {
+     "genre": "Epic Fantasy",
+     "short": "Epic",
+     "slug": "epic"
+    },
+    {
+     "genre": "Comic Fantasy",
+     "short": "Comic",
+     "slug": "comic"
+    },
+    {
+     "genre": "Urban Fantasy",
+     "short": "Urban",
+     "slug": "urban"
+    },
+    {
+     "genre": "Fantasy",
+     "short": "General",
+     "slug": "general",
+     "title": "Fantasy (general)"
+    }
+   ]
+  },
+  {
+   "slug": "historical-other",
+   "title": "Historical & Other",
+   "short": "Historical & Other",
+   "intro": "Historical fiction and the odd ones out, grouped by sub-genre.",
+   "extra": [
+    "Mystery"
+   ],
+   "subs": [
+    {
+     "genre": "Historical Fiction",
+     "short": "Historical",
+     "slug": "historical"
+    },
+    {
+     "genre": "Alternate History",
+     "short": "Alt History",
+     "slug": "alt-history"
+    },
+    {
+     "genre": "Philosophical Fiction",
+     "short": "Philosophical",
+     "slug": "philosophical"
+    },
+    {
+     "genre": "Thriller",
+     "short": "Thriller",
+     "slug": "thriller"
+    }
+   ]
+  }
+ ]
 }

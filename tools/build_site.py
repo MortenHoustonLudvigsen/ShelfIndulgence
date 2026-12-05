@@ -445,11 +445,14 @@ def years_of(s):
     return str(ys[0]) if ys[0] == ys[-1] else f"{ys[0]}–{ys[-1]}"
 
 # ---------- html ----------
-def page(title, rel, body, desc="", kind=""):
-    """kind: tab | author | series | recs | archive | settings. The Owned/All toggle only applies to the first three."""
+def page(title, rel, body, desc="", kind="", nav=None):
+    """kind: tab | author | series | recs | archive | settings. The Owned/All toggle only applies to the first three.
+    nav: selection for the left navigation (see nav_html)."""
     na = kind not in ("tab", "author", "series")
     tcls = "view-toggle view-na" if na else "view-toggle"
-    ttip = ' title="Applies to genre tabs, author pages and series pages"' if na else ""
+    ttip = ' title="Applies to genre pages, author pages and series pages"' if na else ""
+    nav_markup, here = nav_html(rel, nav)
+    here_html = f'<span class="menu-here">{esc(here)}</span>' if here else ""
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -466,6 +469,14 @@ def page(title, rel, body, desc="", kind=""):
 <script src="{rel}assets/search.js?v={BUILD_TOKEN}" defer></script>
 </head>
 <body data-page="{kind}">
+<input type="checkbox" id="navtoggle" class="navtoggle" aria-label="Show or hide the menu">
+<div class="shell">
+<label class="menu-btn" for="navtoggle"><span class="menu-ico" aria-hidden="true">\u2630</span> Menu{here_html}</label>
+<label class="nav-backdrop" for="navtoggle" aria-hidden="true"></label>
+<aside class="side">
+{nav_markup}
+</aside>
+<div class="content">
 <header class="site-head wrap">
 <div class="{tcls}" role="group" aria-label="Which books to show"{ttip} hidden>
 <button type="button" data-view="owned" aria-pressed="true">Books I own</button>
@@ -481,6 +492,8 @@ def page(title, rel, body, desc="", kind=""):
 {body}
 </main>
 <footer class="foot wrap">{SITE_TITLE} · last updated {esc(UPDATED)} · owned marks from my Kindle library (amazon.com), with manual toggles · <a href="{rel}settings.html">Settings</a></footer>
+</div>
+</div>
 </body>
 </html>
 """
@@ -559,13 +572,91 @@ def tab_href(slug):
     if slug == "archive": return "archive.html"
     return f"genre-{slug}.html"
 
-def tabs_nav(current, tabs):
-    items = [("recommendations", "Recommendations")] + [(t["slug"], t["title"]) for t in tabs] + [("archive", "Archive")]
-    parts = []
-    for slug, title in items:
-        cur = ' aria-current="page"' if slug == current else ""
-        parts.append(f'<a href="{tab_href(slug)}"{cur}>{esc(title)}</a>')
-    return '<nav class="tabs" aria-label="Library sections">' + "".join(parts) + "</nav>"
+# ---------- left navigation ----------
+NAV = []              # main genre groups (with subs), in order
+SUB_BY_GENRE = {}     # primary genre -> (group, sub)
+GROUP_BY_EXTRA = {}   # series-only genre (e.g. Science Fantasy) -> group
+REC_SUBS = [("next-in-series", "Next in series", "Next in series I have started"),
+            ("unstarted", "Not started", "Series I have not started, by authors I already read"),
+            ("new-authors", "New authors", "New authors and series I might like")]
+
+def load_nav(authors):
+    """Left navigation from tabs.json 'groups': main items with one sub item per primary genre that has authors."""
+    NAV.clear(); SUB_BY_GENRE.clear(); GROUP_BY_EXTRA.clear()
+    cfg = {}
+    f = LIB / "tabs.json"
+    if f.exists():
+        try: cfg = json.load(open(f))
+        except Exception as e: warnings.append(f"tabs.json: bad JSON {e}")
+    for g in cfg.get("groups", []):
+        grp = {"slug": g["slug"], "title": g["title"], "short": g.get("short") or g["title"], "intro": g.get("intro", ""),
+               "href": f'genre-{g["slug"]}.html', "subs": [], "authors": []}
+        for sd in g.get("subs", []):
+            sub = {"genre": sd["genre"], "short": sd.get("short") or sd["genre"], "title": sd.get("title") or sd["genre"],
+                   "slug": sd["slug"], "intro": sd.get("intro", ""), "href": f'genre-{g["slug"]}-{sd["slug"]}.html', "authors": [], "group": grp}
+            grp["subs"].append(sub); SUB_BY_GENRE[sd["genre"]] = (grp, sub)
+        for x in g.get("extra", []): GROUP_BY_EXTRA[x] = grp
+        NAV.append(grp)
+    if not NAV: warnings.append("tabs.json has no 'groups'; no genre navigation"); return
+    for a in authors:
+        genre = a.get("primaryGenre") or "Other"
+        if genre not in SUB_BY_GENRE:
+            grp = NAV[-1]
+            sub = {"genre": genre, "short": genre, "title": genre, "slug": slugify(genre), "intro": "",
+                   "href": f'genre-{grp["slug"]}-{slugify(genre)}.html', "authors": [], "group": grp}
+            grp["subs"].append(sub); SUB_BY_GENRE[genre] = (grp, sub)
+            warnings.append(f"genre '{genre}' ({a['name']}) is not in tabs.json groups; added as a sub item of '{grp['title']}'")
+        SUB_BY_GENRE[genre][1]["authors"].append(a)
+    for grp in NAV:
+        grp["subs"] = [s for s in grp["subs"] if s["authors"]]
+        grp["authors"] = [a for s in grp["subs"] for a in s["authors"]]
+    NAV[:] = [g for g in NAV if g["authors"]]
+
+def sel_genre(genre):
+    hit = SUB_BY_GENRE.get(genre or "Other")
+    return {"group": hit[0]["slug"], "sub": hit[1]["slug"]} if hit else {}
+
+def sel_author(a):
+    return sel_genre(a.get("primaryGenre") or "Other")
+
+def sel_series(a, s):
+    g = s.get("genre")
+    if g and g in SUB_BY_GENRE: return sel_genre(g)
+    if g and g in GROUP_BY_EXTRA: return {"group": GROUP_BY_EXTRA[g]["slug"]}
+    return sel_author(a)
+
+def nav_html(rel, sel):
+    """Static left navigation. sel = {group, sub, page}: group is 'recommendations', 'archive' or a genre group slug;
+    page=True marks the exact current page (aria-current=page), otherwise the item is only selected (aria-current=true).
+    Returns (html, label of the selected item for the phone menu button)."""
+    sel = sel or {}
+    page = bool(sel.get("page"))
+    label = []
+    def a(href, text, title, selected, current, cls):
+        c = f'{cls} sel' if selected else cls
+        cur = ' aria-current="page"' if current else (' aria-current="true"' if selected else "")
+        return f'<a class="{c}" href="{rel}{href}" title="{esc(title)}"{cur}>{esc(text)}</a>'
+    def group(slug, text, title, href, subs):
+        on = sel.get("group") == slug
+        if on: label.append(text)
+        li = [f'<li class="nav-grp"><details{" open" if on else ""}><summary>'
+              f'{a(href, text, title, on, on and page and not sel.get("sub"), "nav-main")}</summary><ul class="nav-sub">']
+        for key, st, stitle, shref in subs:
+            sub_on = on and sel.get("sub") == key
+            if sub_on: label.append(st)
+            li.append(f'<li>{a(shref, st, stitle, sub_on, sub_on and page, "nav-subitem")}</li>')
+        li.append("</ul></details></li>")
+        return "".join(li)
+    items = [group("recommendations", "Recommendations", "Recommendations", "index.html",
+                   [(k, s, t, f"index.html#{k}") for k, s, t in REC_SUBS])]
+    for g in NAV:
+        items.append(group(g["slug"], g["short"], g["title"], g["href"],
+                           [(s["slug"], s["short"], s["title"], s["href"]) for s in g["subs"]]))
+    arch = sel.get("group") == "archive"
+    if arch: label.append("Archive")
+    items.append(f'<li class="nav-end">{a("archive.html", "Archive", "Archive: removed items", arch, arch and page, "nav-main")}</li>')
+    return ('<nav class="sidenav" id="sidenav" aria-label="Library sections"><ul class="nav-list">' + "".join(items) + "</ul></nav>",
+            " \u203a ".join(label))
 
 def brand(lede=None):
     return f'<header class="hero"><h1>{SITE_TITLE}</h1>' + (f'<p class="lede">{esc(lede)}</p>' if lede else "") + "</header>"
@@ -620,7 +711,7 @@ def toolbar_html(genres=None, sort=False):
     """Sort / genre filter / completed-series controls. Hidden until assets/view.js un-hides them."""
     parts = ['<div class="toolbar" data-toolbar hidden>']
     if sort:
-        opts = '<option value="surname">Surname</option>' + ('<option value="genre">Genre</option>' if genres else "") + '<option value="books">Book count</option>'
+        opts = '<option value="surname">Surname</option><option value="books">Book count</option>'
         parts.append(f'<label>Sort <select data-sort-select>{opts}</select></label>')
     if genres:
         parts.append('<label>Genre <select data-genre-select><option value="">All genres</option>'
@@ -629,28 +720,39 @@ def toolbar_html(genres=None, sort=False):
     parts.append("</div>")
     return "".join(parts)
 
-def build_genre_tab(tab, tabs):
-    n = len(tab["authors"])
-    ns = sum(len(a["seriesData"]) for a in tab["authors"])
-    n_own = sum(1 for a in tab["authors"]
-                if sum(counts(s)[1] for s in a["seriesData"]) + standalone_counts(a)[1] > 0)
-    ns_own = sum(1 for a in tab["authors"] for s in a["seriesData"] if counts(s)[1] > 0)
+def build_genre_page(group, sub=None):
+    """Main genre item (all authors in the group, grouped by sub-genre) or one sub-genre page."""
+    authors = sub["authors"] if sub else group["authors"]
+    title = sub["title"] if sub else group["title"]
+    n = len(authors)
+    ns = sum(len(a["seriesData"]) for a in authors)
+    n_own = sum(1 for a in authors if sum(counts(s)[1] for s in a["seriesData"]) + standalone_counts(a)[1] > 0)
+    ns_own = sum(1 for a in authors for s in a["seriesData"] if counts(s)[1] > 0)
     all_c = f'{n} author{"s" if n != 1 else ""} · {ns} series'
     own_c = f'{n_own} author{"s" if n_own != 1 else ""} · {ns_own} series'
-    out = [brand(), tabs_nav(tab["slug"], tabs),
-           f'<h2 class="tabtitle">{esc(tab["title"])} <span class="muted small" data-tab-counts>{dual(all_c, own_c)}</span></h2>']
-    if tab.get("intro"): out.append(f'<p class="lede">{esc(tab["intro"])}</p>')
-    genres = {}
-    for a in tab["authors"]: genres.setdefault(a.get("primaryGenre") or "Other", []).append(a)
-    multi = len(genres) > 1
-    out.append(toolbar_html(sorted(genres) if multi else None, sort=True))
+    out = [brand(),
+           f'<h2 class="tabtitle">{esc(title)} <span class="muted small" data-tab-counts>{dual(all_c, own_c)}</span></h2>']
+    if sub:
+        out.append(f'<p class="muted small crumb-up">Part of <a href="{group["href"]}">{esc(group["title"])}</a></p>')
+    intro = (sub or {}).get("intro") or group.get("intro")
+    if intro: out.append(f'<p class="lede">{esc(intro)}</p>')
+    subs = [] if sub else group["subs"]
+    multi = len(subs) > 1
+    out.append(toolbar_html([s["genre"] for s in subs] if multi else None, sort=True))
     out.append('<div class="author-flat" data-author-flat></div>')
-    for g in sorted(genres):
-        out.append(f'<section class="genre" id="{slugify(g)}" data-genre="{esc(g)}">' + (f'<h3 class="subgenre">{esc(g)}</h3>' if multi else ""))
-        for a in sorted(genres[g], key=lambda a: a["authorSort"].casefold()): out.append(author_block(a))
+    blocks = subs if multi else [sub or subs[0]]
+    for s in blocks:
+        head = ""
+        if multi:
+            k = len(s["authors"])
+            head = (f'<h3 class="subgenre"><a href="{s["href"]}" title="{esc(s["title"])}">{esc(s["title"])}</a> '
+                    f'<span class="muted small">{k} author{"s" if k != 1 else ""}</span></h3>')
+        out.append(f'<section class="genre" id="{esc(s["slug"])}" data-genre="{esc(s["genre"])}">{head}')
+        for a in sorted(s["authors"], key=lambda a: a["authorSort"].casefold()): out.append(author_block(a))
         out.append("</section>")
-    out.append('<p class="note">Each author is listed under the genre most of their books belong to. Series run left to right by the year their first book came out; the numbers are books owned out of books in the series.</p>')
-    return page(f'{tab["title"]} · {SITE_TITLE}', "", "\n".join(out), f'{tab["title"]}: authors and their book series.', kind="tab")
+    out.append('<p class="note">Series run left to right by the year their first book came out; the numbers are books owned out of books in the series.</p>')
+    return page(f'{title} · {SITE_TITLE}', "", "\n".join(out), f'{title}: authors and their book series.', kind="tab",
+                nav={"group": group["slug"], "sub": sub["slug"] if sub else None, "page": True})
 
 # ---------- recommendations ----------
 def load_recs():
@@ -801,7 +903,7 @@ def build_recommendations(authors, tabs, recs):
     today = datetime.date.today()
     today_year = today.year
     new_years = int(recs.get("newBookYears", 2))
-    out = [brand("Books worth reading next, picked from what I already own."), tabs_nav("recommendations", tabs)]
+    out = [brand("Books worth reading next, picked from what I already own.")]
     # a: next in series — one row per series, Out now / Coming soon
     rows = collect_next_series(authors, tabs, today, today_year)
     out_now = sorted((r for r in rows if not r["upcoming"]),
@@ -894,7 +996,7 @@ def build_recommendations(authors, tabs, recs):
                    f'<span class="sside"><span class="amz2">Amazon ↗</span></span></div>')
     out.append("</div></section>")
     out.append('<p class="note">Recommendations are refreshed in the weekly update. Romance is never recommended.</p>')
-    return page(SITE_TITLE, "", "\n".join(out), "Recommended books and series.", kind="recs")
+    return page(SITE_TITLE, "", "\n".join(out), "Recommended books and series.", kind="recs", nav={"group": "recommendations", "page": True})
 
 def build_author(a):
     ss = a["seriesData"]
@@ -942,7 +1044,7 @@ def build_author(a):
     if isinstance(about, str): about = [about]
     if about:
         out.append('<section><h2>About these series</h2>' + "".join(f"<p>{linkify(p)}</p>" for p in about) + "</section>")
-    return page(f'{a["name"]} · {SITE_TITLE}', "../", "\n".join(out), a.get("description", ""), kind="author")
+    return page(f'{a["name"]} · {SITE_TITLE}', "../", "\n".join(out), a.get("description", ""), kind="author", nav=sel_author(a))
 
 def book_meta(b):
     bits = []
@@ -1032,7 +1134,7 @@ def build_series(a, s):
     if srcs:
         out.append('<section><h2>Sources</h2><ul class="sources">' + "".join(
             f"<li>{linkify(x if isinstance(x, str) else (x.get('title','') + ' ' + x.get('url','')).strip())}</li>" for x in srcs) + "</ul></section>")
-    return page(f'{s["series"]} · {a["name"]} · {SITE_TITLE}', rel, "\n".join(out), s.get("description", ""), kind="series")
+    return page(f'{s["series"]} · {a["name"]} · {SITE_TITLE}', rel, "\n".join(out), s.get("description", ""), kind="series", nav=sel_series(a, s))
 
 # ---------- archive ----------
 def _read_meta(d: Path):
@@ -1144,10 +1246,9 @@ def archive_row(item):
             f'<span class="warn muted small">Permanent deletion cannot be undone; the weekly check will not put it back.</span></span>'
             f'</span></div>')
 
-def build_archive(tabs, archive):
+def build_archive(archive):
     n = sum(len(archive[k]) for k in ("authors", "series", "books", "recommendations"))
     out = [brand("Items removed from the library. Restore puts one back; delete permanently keeps it off the shelf for good."),
-           tabs_nav("archive", tabs),
            f'<h2 class="tabtitle">Archive <span class="muted small">{n} item{"s" if n != 1 else ""}</span></h2>',
            '<p class="lede">These authors, series, books and recommendations were taken off the live shelves. '
            'Restore moves an item back into the library. Delete permanently removes it from this archive and '
@@ -1168,7 +1269,7 @@ def build_archive(tabs, archive):
         for item in items:
             out.append(archive_row(item))
         out.append("</div></section>")
-    return page(f"Archive · {SITE_TITLE}", "", "\n".join(out), "Archived authors, series, books and recommendations.", kind="archive")
+    return page(f"Archive · {SITE_TITLE}", "", "\n".join(out), "Archived authors, series, books and recommendations.", kind="archive", nav={"group": "archive", "page": True})
 
 def prepare_recs_images(recs):
     for p in recs.get("newAuthors", []):
@@ -1264,17 +1365,19 @@ def main():
     (OUT / ".nojekyll").write_text("")
     (OUT / "robots.txt").write_text("User-agent: *\nDisallow: /\n")
     tabs = load_tabs(authors)
+    load_nav(authors)
     recs = load_recs()
     prepare_recs_images(recs)
     archive = load_archive()
     prepare_archive_images(archive)
     written = {"index.html", "archive.html", "settings.html"}
     (OUT / "index.html").write_text(build_recommendations(authors, tabs, recs))
-    (OUT / "archive.html").write_text(build_archive(tabs, archive))
+    (OUT / "archive.html").write_text(build_archive(archive))
     (OUT / "settings.html").write_text(build_settings())
-    for t in tabs:
-        name = tab_href(t["slug"]); written.add(name)
-        (OUT / name).write_text(build_genre_tab(t, tabs))
+    for g in NAV:
+        written.add(g["href"]); (OUT / g["href"]).write_text(build_genre_page(g))
+        for s in g["subs"]:
+            written.add(s["href"]); (OUT / s["href"]).write_text(build_genre_page(g, s))
     for a in authors:
         p = OUT / "authors" / f'{a["slug"]}.html'; p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(build_author(a)); written.add(p.relative_to(OUT).as_posix())
@@ -1287,7 +1390,7 @@ def main():
     build_id = finalize_build(prev_version)
     ns = sum(len(a["seriesData"]) for a in authors); nb = sum(len(s["books"]) for a in authors for s in a["seriesData"])
     na = sum(len(archive[k]) for k in ("authors", "series", "books", "recommendations"))
-    print(f"{len(authors)} authors, {ns} series, {nb} books -> {len(written)} pages ({len(tabs)} genre tabs + Recommendations + Archive + Settings, {na} archived) in {OUT}; build {build_id}; search index {len(index['authors'])} authors, {len(index['series'])} series, {len(index['books'])} books+standalones")
+    print(f"{len(authors)} authors, {ns} series, {nb} books -> {len(written)} pages ({len(NAV)} genre groups + {sum(len(g['subs']) for g in NAV)} sub-genre pages + Recommendations + Archive + Settings, {na} archived) in {OUT}; build {build_id}; search index {len(index['authors'])} authors, {len(index['series'])} series, {len(index['books'])} books+standalones")
     if warnings:
         print(f"{len(warnings)} warning(s):"); [print("  - " + w) for w in warnings]
 

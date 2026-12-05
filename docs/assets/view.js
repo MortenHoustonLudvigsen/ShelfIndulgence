@@ -294,9 +294,9 @@
     function render() {
       var prefs = getPrefs();
       var st = stateFor(prefs, prefs.own);
-      var mode = (prefs.sort === "genre" && !multi) ? "surname" : prefs.sort;
+      var mode = prefs.sort === "genre" ? "surname" : prefs.sort;   // main genre pages always stay grouped by sub-genre
       var order = sortAuthors(model, mode, prefs.own);
-      if (mode === "genre") {
+      if (multi) {
         order.forEach(function (a) {
           var sec = sections.filter(function (s) { return s.getAttribute("data-genre") === a.genre; })[0];
           if (sec) sec.appendChild(a.el);
@@ -318,13 +318,13 @@
         if (a.metaDual && a.series.length) setDual(a.metaDual, allT, ownT);
       });
       sections.forEach(function (sec) {
-        toggleHide(sec, mode !== "genre" || !qsa(sec, "article.author").some(function (x) { return !x.classList.contains("x-hide"); }));
+        toggleHide(sec, !multi || !qsa(sec, "article.author").some(function (x) { return !x.classList.contains("x-hide"); }));
       });
       var plainCounts = !prefs.hideDone && !state.genre;
       setDual(counts, plainCounts ? null : tabCountsText(model, stateFor(prefs, "all")),
                       plainCounts ? null : tabCountsText(model, stateFor(prefs, "owned")));
       empty.hidden = !(prefs.own === "owned" && !anyVisible);
-      if (sortSel) sortSel.value = prefs.sort === "genre" && !multi ? "surname" : prefs.sort;
+      if (sortSel) sortSel.value = prefs.sort === "genre" ? "surname" : prefs.sort;
       if (doneBox) doneBox.checked = !!prefs.hideDone;
     }
     if (toolbar) toolbar.hidden = false;

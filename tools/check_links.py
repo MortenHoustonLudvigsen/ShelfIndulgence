@@ -173,19 +173,34 @@ else:
                     if tp is None or frag not in tp.ids:
                         errors.append(f"search-index.json: missing anchor #{frag} in {path}")
 
-# tab bar: identical on index.html, archive.html and every genre-*.html, with exactly one aria-current tab on each page
-tab_pages = [f for f in sorted(SITE.glob("*.html"))
-             if f.name in ("index.html", "archive.html") or f.name.startswith("genre-")]
-bars = {}
-for f in tab_pages:
-    m = re.search(r'<nav class="tabs".*?</nav>', f.read_text(), re.S)
-    if not m: errors.append(f"{f.name}: missing tab bar"); continue
-    bar = m.group(0)
-    if bar.count('aria-current="page"') != 1: errors.append(f"{f.name}: tab bar must mark exactly one current tab")
-    bars[f.name] = re.sub(r' aria-current="page"', "", bar)
-if len(set(bars.values())) > 1: errors.append("tab bars differ between pages")
-if tab_pages and (SITE / "index.html") not in tab_pages: errors.append("index.html (Recommendations) is missing")
-if tab_pages and (SITE / "archive.html") not in tab_pages: errors.append("archive.html (Archive) is missing")
+# left nav: on every page, identical apart from selection state and relative prefix; no old tab bar
+def norm_nav(nav):
+    nav = re.sub(r' aria-current="(?:page|true)"', "", nav)
+    nav = re.sub(r' sel"', '"', nav)
+    nav = re.sub(r"<details open>", "<details>", nav)
+    return re.sub(r'href="(?:\.\./)+', 'href="', nav)
+navs = {}
+for f in sorted(SITE.rglob("*.html")):
+    txt = f.read_text()
+    rel_name = f.relative_to(SITE).as_posix()
+    if '<nav class="tabs"' in txt: errors.append(f"{rel_name}: old tab bar still present")
+    m = re.search(r'<nav class="sidenav".*?</nav>', txt, re.S)
+    if not m: errors.append(f"{rel_name}: missing left nav"); continue
+    nav = m.group(0)
+    navs[rel_name] = norm_nav(nav)
+    nsel = len(re.findall(r'class="[^"]*\bsel\b[^"]*"', nav))
+    ncur = nav.count('aria-current="page"')
+    top = "/" not in rel_name
+    if rel_name == "settings.html":
+        if nsel: errors.append(f"{rel_name}: nothing should be selected in the nav")
+    elif top:
+        if ncur != 1: errors.append(f"{rel_name}: nav must mark exactly one current page (found {ncur})")
+    else:
+        if ncur or nsel < 1: errors.append(f"{rel_name}: author/series page must show a selected nav item without marking a page")
+        if not re.search(r'<details open>(?:(?!</details>).)*class="[^"]*\bsel\b', nav, re.S): errors.append(f"{rel_name}: the selected item's group is not expanded")
+if len(set(navs.values())) > 1: errors.append("left nav differs between pages (beyond selection state)")
+for need in ("index.html", "archive.html"):
+    if not (SITE / need).exists(): errors.append(f"{need} is missing")
 # orphans: html pages not linked from anywhere
 linked = set()
 for f, p in parsed.items():

@@ -129,17 +129,47 @@ section p a, .sources a { word-break: break-word; }
 .amz::after { content: " \2197"; font-size: 11px; }
 .amz:hover, .amz:focus-visible { color: var(--accent, #2a5bd7); border-bottom-color: currentColor; }
 
-/* genre tabs: one page per tab, no scripts. The bar scrolls sideways on narrow screens. */
-.tabs { display: flex; gap: 6px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none;
-  margin: 14px -20px 6px; padding: 8px 20px; border-bottom: 1px solid var(--rule);
-  position: sticky; top: 0; z-index: 10; background: var(--bg); }
-.tabs::-webkit-scrollbar { display: none; }
-.tabs a { flex: 0 0 auto; padding: 8px 15px; border-radius: 999px; border: 1px solid var(--rule2); color: var(--ink2);
-  font-size: 15px; font-weight: 600; white-space: nowrap; text-decoration: none; background: var(--paper); }
-.tabs a:hover { background: var(--hover); text-decoration: none; }
-.tabs a[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: #fff; }
-@media (prefers-color-scheme: dark) { .tabs a[aria-current="page"] { color: #0e1624; } }
-.tabs a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* left navigation: static HTML, works without JS. Desktop: sticky column. Phone: checkbox-driven drawer (CSS only). */
+.shell { display: grid; grid-template-columns: 212px minmax(0, 1fr); align-items: start; }
+.content { min-width: 0; }
+.side { position: sticky; top: 0; align-self: start; max-height: 100vh; overflow-y: auto; padding: 22px 8px 24px 14px;
+  border-right: 1px solid var(--rule); min-height: 100vh; background: var(--bg); }
+.navtoggle { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.menu-btn, .nav-backdrop { display: none; }
+.nav-list, .nav-sub { list-style: none; margin: 0; padding: 0; }
+.nav-grp > details > summary { display: flex; align-items: center; list-style: none; cursor: pointer; border-radius: 10px; }
+.nav-grp > details > summary::-webkit-details-marker { display: none; }
+.nav-grp > details > summary::after { content: "\25B8"; color: var(--ink3); font-size: 12px; padding: 8px 10px; transition: transform .15s; }
+.nav-grp > details[open] > summary::after { transform: rotate(90deg); }
+.nav-grp > details > summary:hover { background: var(--hover); }
+.nav-main, .nav-subitem { display: block; color: var(--ink); text-decoration: none; border-radius: 10px; }
+.nav-main { flex: 1 1 auto; min-width: 0; padding: 8px 6px 8px 10px; font-weight: 650; font-size: 15px; }
+.nav-main:hover, .nav-subitem:hover { text-decoration: none; }
+.nav-sub { margin: 0 0 6px 12px; padding-left: 8px; border-left: 1px solid var(--rule2); }
+.nav-subitem { padding: 5px 10px; font-size: 14px; color: var(--ink2); }
+.nav-subitem:hover { background: var(--hover); color: var(--ink); }
+.nav-end { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--rule); }
+.nav-end .nav-main { font-weight: 600; color: var(--ink2); }
+.nav-end .nav-main:hover { background: var(--hover); }
+.sidenav a.sel { color: var(--accent); background: color-mix(in srgb, var(--accent) 13%, transparent); box-shadow: inset 3px 0 0 var(--accent); }
+.sidenav a.sel[aria-current="page"] { background: var(--accent); color: #fff; box-shadow: none; }
+@media (prefers-color-scheme: dark) { .sidenav a.sel[aria-current="page"] { color: #0e1624; } }
+.sidenav a:focus-visible, .navtoggle:focus-visible ~ .shell .menu-btn { outline: 2px solid var(--accent); outline-offset: 1px; }
+.crumb-up { margin: 2px 0 0; }
+@media (max-width: 860px) {
+  .shell { display: block; }
+  .menu-btn { display: flex; align-items: center; gap: 10px; position: sticky; top: 0; z-index: 30; padding: 11px 14px;
+    background: var(--bg); border-bottom: 1px solid var(--rule); font-weight: 650; font-size: 15px; cursor: pointer; color: var(--ink); }
+  .menu-ico { font-size: 18px; line-height: 1; }
+  .menu-here { color: var(--ink3); font-weight: 500; font-size: 14px; margin-left: auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 62%; }
+  .side { position: fixed; z-index: 50; top: 0; bottom: 0; left: 0; width: min(80vw, 300px); height: 100vh; height: 100dvh; max-height: none; min-height: 0;
+    transform: translateX(-102%); transition: transform .2s ease; box-shadow: var(--shadow); padding-top: 18px; visibility: hidden; }
+  .navtoggle:checked ~ .shell .side { transform: translateX(0); visibility: visible; }
+  .nav-backdrop { position: fixed; z-index: 40; inset: 0; background: rgba(0, 0, 0, .35); }
+  .navtoggle:checked ~ .shell .nav-backdrop { display: block; }
+  .nav-main { padding: 11px 6px 11px 10px; }
+  .nav-subitem { padding: 9px 10px; }
+}
 h2.tabtitle { margin-top: 22px; }
 h2.tabtitle .small { font-weight: 400; margin-left: 8px; }
 h3.subgenre { font-size: 14px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink3); font-weight: 650;
@@ -174,7 +204,6 @@ h3.subgenre { font-size: 14px; text-transform: uppercase; letter-spacing: .06em;
 details.more { margin-top: 10px; }
 details.more summary { cursor: pointer; padding: 10px; font-weight: 600; color: var(--accent); }
 @media (max-width: 640px) {
-  .tabs { margin: 12px -14px 4px; padding: 8px 14px; }
   .rrow { grid-template-columns: 38px 1fr; }
   .rcover { width: 38px; }
   .rside { grid-column: 2; }
@@ -230,7 +259,7 @@ details.more summary { cursor: pointer; padding: 10px; font-weight: 600; color: 
 .arch-item .stitle { display: block; font-size: 17px; font-weight: 650; }
 
 /* Next in series: one row per series, Out now / Coming soon */
-#next-in-series { scroll-margin-top: 72px; }
+#next-in-series { scroll-margin-top: 16px; }
 #next-in-series > h2 { margin-top: 22px; }
 .next-block h3 { font-size: 18px; margin: 22px 0 8px; }
 .next-block .next-empty { margin: 0 0 8px; }
@@ -404,3 +433,8 @@ html.hide-done [data-done="1"]:not(.keep) { display: none; }
   border: 0; border-radius: 999px; padding: 10px 16px; cursor: pointer; box-shadow: var(--shadow);
 }
 @media (prefers-color-scheme: dark) { .update-note button { color: #0e1624; } }
+
+#next-in-series, #unstarted, #new-authors { scroll-margin-top: 16px; }
+@media (max-width: 860px) { #next-in-series, #unstarted, #new-authors { scroll-margin-top: 64px; } }
+h3.subgenre a { color: inherit; }
+h3.subgenre a:hover { color: var(--accent); }

@@ -3,7 +3,7 @@
 This is Morten's personal book library as a static website: authors, every series they wrote (except romance), every book with its first-edition cover, what he owns, and real maps where they exist. Romance is out of scope, including science-fiction and paranormal romance where romance is the core genre; authors who write mostly romance are left out entirely. GitHub Pages serves it from `docs/`.
 
 - `index.html` is the **Recommendations** tab: unowned books in series I have started (grouped by genre, author and series), series I have not started by authors already here, and new authors worth trying (from `data/recommendations.json`).
-- `genre-<slug>.html` are the genre tabs (mapping in `data/tabs.json`). Each groups authors by primary genre, sorted by surname, with a strip of series ordered by first publication year. The tabs are separate pages sharing a tab bar, so the tab bar itself needs no JavaScript.
+- `genre-<group>.html` (every author in a main genre, grouped by sub-genre) and `genre-<group>-<sub>.html` (one sub-genre) are reached from the left navigation (`groups` in `data/tabs.json`). Authors are grouped by primary genre, sorted by surname, with a strip of series ordered by first publication year. The tabs are separate pages sharing a tab bar, so the tab bar itself needs no JavaScript.
 - `archive.html` is the **Archive** tab: authors, series, books and recommendations removed from the live shelves, each with Restore and Delete permanently links.
 - `settings.html` is a small **Settings** page (linked in the footer, not a tab) where a GitHub token can be saved in this browser so action links can create issues without opening the form.
 - Every page has a header **search** box. With JavaScript, it searches authors, series and books as you type; without it, the form is a harmless GET.
@@ -20,7 +20,7 @@ The site is plain HTML and CSS: relative links that open in the same tab, with n
 | `data/<author>/author.json` | Author: name, sort key, primary genre, description, standalones, series slugs in first-year order. |
 | `data/<author>/series/<series>.json` | Series: books, ownership, summaries, maps, sources. |
 | `data/<author>/covers/`, `maps/`, `stacks/` | Source images: covers normalised to at most 600 px wide, maps at full resolution, stacked-cover PNGs. |
-| `data/tabs.json` | Tab mapping: which primary genres appear on which genre tab. Edit to regroup. |
+| `data/tabs.json` | `groups`: left navigation (main genres and their sub-genre items). `tabs`: filter chips for Next in series. Edit to regroup. |
 | `data/recommendations.json`, `data/recommendations/covers/` | Curated recommendations (series not started, new authors not in the library) and their covers. New-author picks are suggestions only. |
 | `data/exclusions.json` | Items hidden from the live shelves: `removed` (in the Archive, restorable) and `permanent` (deleted from the Archive; never re-add). |
 | `data/archive/` | Archived author, series, book and recommendation data (same JSON shape plus `_archive.json` metadata) for the Archive tab. |

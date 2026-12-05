@@ -12,9 +12,9 @@ Every rule Morten has set for the library. When a rule here and an older note di
 4. Breadcrumbs follow those levels: "Shelf Indulgence › Author › Series".
 
 ## Main page
-5. The main page is a row of **tabs**, one HTML page per tab with the same tab bar on each (current tab highlighted with `aria-current`, bar scrolls sideways on phones; the tab bar itself uses no scripts). **Recommendations** is the first tab (`index.html`); the rest are genre tabs (`genre-<slug>.html`); **Archive** is the last tab (`archive.html`).
-6. The tab mapping is defined in `tabs.json` (editable). Several primary genres are merged into each tab so there are only about five or six genre tabs. A genre that no tab claims goes to an "Other" tab and the build warns.
-7. Keep each genre tab **compact**. Authors are grouped by their **primary genre** and, within a genre, sorted by **surname** (`authorSort`, "Last, First").
+5. Navigation is a static **left nav** on every page (decision of 5 December 2026; it replaces the tab bar). **Recommendations** is the first main item (`index.html`) with sub items Next in series, Not started and New authors; the main genres (Science Fiction, Fantasy, Historical & Other) are main items with one sub item per authors' primary genre; **Archive** is the last item. Labels are short, with the full name in a `title` tooltip and in the page heading. The selected item (and its expanded group) is in the HTML: genre pages select themselves, an author page selects the author's primary genre and sub-genre, a series page selects the series' own genre if it has a sub item and otherwise the author's, and Archive selects Archive. On phones the nav is a CSS-only menu drawer. No JavaScript is needed for any of it.
+6. The nav is defined by `groups` in `tabs.json` (editable). Every primary genre with authors gets a sub item, so no author is unreachable; a genre that no group claims is added to the last group and the build warns. The old `tabs` list only defines the filter chips on Next in series.
+7. Keep each genre page **compact**. A main genre page lists all its authors grouped by sub-genre; a sub-genre page lists just that sub-genre. Authors are sorted by **surname** (`authorSort`, "Last, First").
 8. Under each author, show a **strip of their series ordered by the year the first book came out** (oldest first). Each series gets the same stacked-cover image the author page uses, plus its first year and an owned/total count.
 
 ## Recommendations tab
