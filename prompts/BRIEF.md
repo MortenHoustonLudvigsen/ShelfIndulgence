@@ -259,3 +259,5 @@ Decision of 5 December 2026: when a link creates a new GitHub issue (Remove, Res
 - **5 December 2026.** Ownership override via issue #5: Wagers of Sin (Robert Asprin, Time Scout book 2) marked owned.
 
 - **5 December 2026.** Ownership override: Time Scout (robert-asprin/time-scout/1) marked owned via issue #4 (recorded in ownership-overrides.json).
+
+- **5 December 2026.** Ownership override via issue #7: The House That Jack Built (Robert Asprin, Time Scout book 4) marked owned.

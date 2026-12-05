@@ -1,0 +1,63 @@
+{
+ "series": "The Expert System",
+ "slug": "the-expert-system",
+ "author": "Adrian Tchaikovsky",
+ "authorSlug": "adrian-tchaikovsky",
+ "genre": "Science Fantasy",
+ "description": "Two linked novellas set in a far-future society where an 'expert system' reasons about humans: a story of outlaw AI, bio-tech and diplomacy.",
+ "firstYear": 2018,
+ "years": "2018–2021",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Expert System's Brother",
+   "year": 2018,
+   "firstEditionDate": "July 2018",
+   "publisher": "Tor.com trade paperback",
+   "coauthor": null,
+   "coverArtist": "Raphaël Lacoste",
+   "owned": false,
+   "ownedNote": null,
+   "kind": "novella",
+   "summary": "After an accident, Handry is forced to wander a world he does not understand, searching for meaning. He finds that the life he thought he knew is stranger than he imagined, and an unlikely saviour may hold some answers.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0791K4V2F",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverFile": "adrian-tchaikovsky/covers/the-expert-system/01-the-expert-system-s-brother.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "The Expert System's Champion",
+   "year": 2021,
+   "firstEditionDate": "January 2021",
+   "publisher": "Tor.com trade paperback",
+   "coauthor": null,
+   "coverArtist": "Raphaël Lacoste",
+   "owned": false,
+   "ownedNote": null,
+   "kind": "novella",
+   "summary": "Ten years after being wrenched from his family, Handry has built a life of sorts with fellow outcasts and the help of the Ancients. He wanders from village to village welcoming those whom the townships abandon, and the world's powers begin to take note.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B088Q8RZ18",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverFile": "adrian-tchaikovsky/covers/the-expert-system/02-the-expert-system-s-champion.jpg",
+   "coverSource": "Open Library scan of an edition",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "adrian-tchaikovsky/stacks/the-expert-system.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?Adrian_Tchaikovsky",
+  "https://www.isfdb.org (title pages: first editions, publishers, cover artists)",
+  "https://www.goodreads.com (series lists, cover scans)",
+  "https://openlibrary.org (cover scans, descriptions)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

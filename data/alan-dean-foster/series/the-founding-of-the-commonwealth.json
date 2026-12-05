@@ -1,0 +1,71 @@
+{
+ "series": "The Founding of the Commonwealth",
+ "author": "Alan Dean Foster",
+ "authorSlug": "alan-dean-foster",
+ "genre": "Science Fiction",
+ "description": "How humans and the thranx met and formed the Humanx Commonwealth.",
+ "firstYear": 1999,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Phylogenesis",
+   "year": "1999",
+   "publisher": "Del Rey, Ballantine",
+   "edition": "Del Rey, Ballantine hardcover",
+   "coauthor": "",
+   "coverArtist": "Mark Harrison",
+   "coverSource": "ISFDB scan of the first edition",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "The story of first contact between humans and the insect-like thranx, the beginnings of the Humanx Commonwealth. It is book 1 of The Founding of the Commonwealth, first published in 1999.",
+   "summaryWritten": true,
+   "coverFile": "alan-dean-foster/covers/the-founding-of-the-commonwealth/01-phylogenesis.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Phylogenesis+Alan+Dean+Foster&i=digital-text"
+  },
+  {
+   "n": "2",
+   "title": "Dirge",
+   "year": "2000",
+   "publisher": "Del Rey, Ballantine",
+   "edition": "Del Rey, Ballantine hardcover",
+   "coauthor": "",
+   "coverArtist": "Mark Harrison",
+   "coverSource": "ISFDB scan of the first edition",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "In the fragile early years after first contact, humans and thranx are drawn closer by a grim discovery. It is book 2 of The Founding of the Commonwealth, first published in 2000.",
+   "summaryWritten": true,
+   "coverFile": "alan-dean-foster/covers/the-founding-of-the-commonwealth/02-dirge.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Dirge+Alan+Dean+Foster&i=digital-text"
+  },
+  {
+   "n": "3",
+   "title": "Diuturnity's Dawn",
+   "year": "2002",
+   "publisher": "Del Rey, Ballantine",
+   "edition": "Del Rey, Ballantine hardcover",
+   "coauthor": "",
+   "coverArtist": "Mark Harrison",
+   "coverSource": "ISFDB scan of the first edition",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "The third Founding of the Commonwealth novel traces the risky early years of the partnership between humans and thranx. The two species move toward a lasting union.",
+   "summaryWritten": true,
+   "coverFile": "alan-dean-foster/covers/the-founding-of-the-commonwealth/03-diuturnity-s-dawn.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Diuturnity%27s+Dawn+Alan+Dean+Foster&i=digital-text"
+  }
+ ],
+ "sources": [
+  "ISFDB (https://www.isfdb.org) for series lists, first editions and cover artists",
+  "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
+  "https://www.isfdb.org/cgi-bin/ea.cgi?142",
+  "Ownership: Kindle library (amazon.com) as of 5 December 2026"
+ ]
+}

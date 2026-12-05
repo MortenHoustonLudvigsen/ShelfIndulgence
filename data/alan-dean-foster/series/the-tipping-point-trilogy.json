@@ -1,0 +1,71 @@
+{
+ "series": "The Tipping Point Trilogy",
+ "author": "Alan Dean Foster",
+ "authorSlug": "alan-dean-foster",
+ "genre": "Cyberpunk",
+ "description": "A near-future thriller trilogy set in a world where people heavily modify their bodies.",
+ "firstYear": 2010,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Human Blend",
+   "year": "2010",
+   "publisher": "Del Rey, Ballantine",
+   "edition": "Del Rey, Ballantine hardcover",
+   "coauthor": "",
+   "coverArtist": "David Stevenson",
+   "coverSource": "ISFDB scan of the first edition",
+   "group": null,
+   "owned": true,
+   "ownedNote": "",
+   "summary": "In a near future where people reshape their bodies, a thief called Whispr and a doctor stumble on a mysterious object that others will kill for. It is book 1 of The Tipping Point Trilogy, first published in 2010.",
+   "summaryWritten": true,
+   "coverFile": "alan-dean-foster/covers/the-tipping-point-trilogy/01-the-human-blend.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Human+Blend+Alan+Dean+Foster&i=digital-text"
+  },
+  {
+   "n": "2",
+   "title": "Body, Inc.",
+   "year": "2012",
+   "publisher": "Del Rey, Ballantine",
+   "edition": "Del Rey, Ballantine trade paperback",
+   "coauthor": "",
+   "coverArtist": "Carl Galian",
+   "coverSource": "ISFDB scan of the first edition",
+   "group": null,
+   "owned": true,
+   "ownedNote": "",
+   "summary": "In a future where genetic manipulation is everywhere and centuries of environmental damage have reshaped the world, the meaning of being human is changing. Whispr and Ingrid keep digging into the secret behind the object they found.",
+   "summaryWritten": true,
+   "coverFile": "alan-dean-foster/covers/the-tipping-point-trilogy/02-body-inc.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Body%2C+Inc.+Alan+Dean+Foster&i=digital-text"
+  },
+  {
+   "n": "3",
+   "title": "The Sum of Her Parts",
+   "year": "2012",
+   "publisher": "Del Rey, Ballantine",
+   "edition": "Del Rey, Ballantine trade paperback",
+   "coauthor": "",
+   "coverArtist": "David Stevenson",
+   "coverSource": "ISFDB scan of the first edition",
+   "group": null,
+   "owned": true,
+   "ownedNote": "",
+   "summary": "The conclusion of the Tipping Point trilogy, set in a near future where genetic manipulation is routine. Whispr and Dr Ingrid Seastrom face the people behind the plot they uncovered.",
+   "summaryWritten": true,
+   "coverFile": "alan-dean-foster/covers/the-tipping-point-trilogy/03-the-sum-of-her-parts.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Sum+of+Her+Parts+Alan+Dean+Foster&i=digital-text"
+  }
+ ],
+ "sources": [
+  "ISFDB (https://www.isfdb.org) for series lists, first editions and cover artists",
+  "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
+  "https://www.isfdb.org/cgi-bin/ea.cgi?142",
+  "Ownership: Kindle library (amazon.com) as of 5 December 2026"
+ ]
+}
