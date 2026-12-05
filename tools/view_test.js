@@ -86,6 +86,45 @@ const A = (name, genre, series, so, sn) => ({
   assert.strictEqual(v.seriesStatsText(5, 2, "1990\u20132000", "owned"), "2 books I own \u00b7 1990\u20132000");
 }
 
+// ---- next in series: sort, filter, counts ----
+{
+  const R = (over) => Object.assign({
+    sort: "weber, david", series: "honor harrington", genre: "military-sf",
+    behind: 3, when: 20100101, upcoming: false, outBooks: 3, soonBooks: 0
+  }, over || {});
+  const out = [
+    R({ sort: "weber, david", series: "honor harrington", behind: 8, outBooks: 8, genre: "military-sf" }),
+    R({ sort: "pratchett, terry", series: "discworld", behind: 2, outBooks: 2, genre: "fantasy" }),
+    R({ sort: "herbert, frank", series: "dune", behind: 5, outBooks: 4, soonBooks: 1, genre: "science-fiction" }),
+    R({ sort: "jordan, robert", series: "the wheel of time", behind: 1, outBooks: 1, genre: "fantasy" })
+  ];
+  const soon = [
+    R({ sort: "martin, george r. r.", series: "a song of ice and fire", behind: 2, when: 20270101, upcoming: true, outBooks: 0, soonBooks: 2, genre: "fantasy" }),
+    R({ sort: "sanderson, brandon", series: "the stormlight archive", behind: 1, when: 20260901, upcoming: true, outBooks: 0, soonBooks: 1, genre: "fantasy" })
+  ];
+  const names = (l) => l.map((r) => r.series).join(",");
+  assert.strictEqual(names(v.sortNextRows(out, "surname")), "dune,the wheel of time,discworld,honor harrington");
+  assert.strictEqual(names(v.sortNextRows(out, "series")), "discworld,dune,honor harrington,the wheel of time");
+  assert.strictEqual(names(v.sortNextRows(out, "behind")), "honor harrington,dune,discworld,the wheel of time");
+  assert.strictEqual(out[0].series, "honor harrington", "input not mutated");
+  assert.strictEqual(names(v.sortComingSoon(soon, "surname")), "the stormlight archive,a song of ice and fire", "default coming soon is soonest first");
+  assert.strictEqual(names(v.sortComingSoon(soon, "behind")), "a song of ice and fire,the stormlight archive");
+  assert.strictEqual(names(v.sortComingSoon(soon, "series")), "a song of ice and fire,the stormlight archive");
+  const all = out.concat(soon);
+  assert.deepStrictEqual(v.nextCounts(all, ""), { series: 6, out: 15, soon: 4 });
+  assert.deepStrictEqual(v.nextCounts(all, "fantasy"), { series: 4, out: 3, soon: 3 });
+  assert.deepStrictEqual(v.nextCounts(all, "military-sf"), { series: 1, out: 8, soon: 0 });
+  assert.ok(v.nextVisible(out[0], "") && !v.nextVisible(out[0], "fantasy"));
+  assert.strictEqual(v.nextSummaryText({ series: 6, out: 15, soon: 4 }), "6 series \u00b7 15 books out now \u00b7 4 coming soon");
+  assert.strictEqual(v.nextSummaryText({ series: 1, out: 1, soon: 0 }), "1 series \u00b7 1 book out now \u00b7 0 coming soon");
+  const st = new Store();
+  assert.deepStrictEqual(v.readNextPrefs(st), { sort: "surname", genre: "" });
+  v.writeNextPref(st, "sort", "behind"); v.writeNextPref(st, "genre", "fantasy");
+  assert.deepStrictEqual(v.readNextPrefs(st), { sort: "behind", genre: "fantasy" });
+  v.writeNextPref(st, "sort", "bogus"); v.writeNextPref(st, "genre", "");
+  assert.deepStrictEqual(v.readNextPrefs(st), { sort: "surname", genre: "" });
+}
+
 // ---- flipping the issue URL ----
 {
   const base = "https://github.com/MortenHoustonLudvigsen/ShelfIndulgence/issues/new?labels=owned&title=" +

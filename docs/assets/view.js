@@ -5,13 +5,14 @@
 (function (global) {
   "use strict";
 
-  var KEYS = { view: "shelfIndulgenceView", done: "shelfIndulgenceHideDone", sort: "shelfIndulgenceSort", pending: "shelfIndulgencePending" };
+  var KEYS = { view: "shelfIndulgenceView", done: "shelfIndulgenceHideDone", sort: "shelfIndulgenceSort", pending: "shelfIndulgencePending", nextSort: "shelfIndulgenceNextSort", nextGenre: "shelfIndulgenceNextGenre" };
   var SKEYS = { scroll: "shelfIndulgenceScroll", guard: "shelfIndulgenceReloadGuard" };
   var POLL_MS = 15000;
   var MIN_GAP_MS = 1500;
   var PENDING_TTL_MS = 6 * 60 * 60 * 1000;
   var SCROLL_TTL_MS = 60 * 1000;
   var SORTS = ["surname", "genre", "books"];
+  var NEXT_SORTS = ["surname", "series", "behind"];
 
   /* ---------- storage helpers ---------- */
   function sget(st, k) { try { return st.getItem(k); } catch (e) { return null; } }
@@ -72,6 +73,60 @@
       return cmpStr(a.sort, b.sort);
     });
     return copy;
+  }
+  function readNextPrefs(storage) {
+    var sort = sget(storage, KEYS.nextSort);
+    var genre = sget(storage, KEYS.nextGenre);
+    return {
+      sort: NEXT_SORTS.indexOf(sort) >= 0 ? sort : "surname",
+      genre: genre || ""
+    };
+  }
+  function writeNextPref(storage, name, value) {
+    if (name === "sort") sset(storage, KEYS.nextSort, NEXT_SORTS.indexOf(value) >= 0 ? value : "surname");
+    else if (name === "genre") {
+      if (value) sset(storage, KEYS.nextGenre, value);
+      else sdel(storage, KEYS.nextGenre);
+    }
+  }
+  function sortNextRows(list, mode) {
+    var copy = list.slice();
+    copy.sort(function (a, b) {
+      if (mode === "series") {
+        var s = cmpStr(a.series, b.series);
+        if (s) return s;
+      } else if (mode === "behind") {
+        if (a.behind !== b.behind) return b.behind - a.behind;
+      }
+      var au = cmpStr(a.sort, b.sort);
+      if (au) return au;
+      return cmpStr(a.series, b.series);
+    });
+    return copy;
+  }
+  function sortComingSoon(list, mode) {
+    if (mode !== "series" && mode !== "behind") {
+      var copy = list.slice();
+      copy.sort(function (a, b) {
+        var aw = a.when || 99999999, bw = b.when || 99999999;
+        if (aw !== bw) return aw - bw;
+        var au = cmpStr(a.sort, b.sort);
+        if (au) return au;
+        return cmpStr(a.series, b.series);
+      });
+      return copy;
+    }
+    return sortNextRows(list, mode);
+  }
+  function nextVisible(r, genre) { return !genre || r.genre === genre; }
+  function nextCounts(list, genre) {
+    var vis = list.filter(function (r) { return nextVisible(r, genre); });
+    var out = 0, soon = 0;
+    vis.forEach(function (r) { out += r.outBooks; soon += r.soonBooks; });
+    return { series: vis.length, out: out, soon: soon };
+  }
+  function nextSummaryText(c) {
+    return c.series + " series · " + c.out + " book" + (c.out === 1 ? "" : "s") + " out now · " + c.soon + " coming soon";
   }
   function plural(n, w) { return n + " " + w + (n === 1 ? "" : "s"); }
   function tabCountsText(list, st) {
@@ -453,6 +508,103 @@
     return false;
   }
 
+  function initNext(doc, storage) {
+    var root = doc.getElementById("next-in-series");
+    if (!root) return null;
+    var toolbar = root.querySelector("[data-next-toolbar]");
+    var sortSel = root.querySelector("[data-next-sort]");
+    var chips = qsa(root, "[data-next-chips] button[data-next-genre]");
+    var summary = root.querySelector("[data-next-summary]");
+    var summaryBase = summary ? summary.textContent : "";
+    var empty = emptyNote(doc, toolbar || summary, "next-empty", "No series in this genre.");
+    var sections = {
+      out: root.querySelector('[data-next-section="out"]'),
+      soon: root.querySelector('[data-next-section="soon"]')
+    };
+    var lists = {
+      out: sections.out && sections.out.querySelector(".nlist"),
+      soon: sections.soon && sections.soon.querySelector(".nlist")
+    };
+    function rowModel(el) {
+      return {
+        el: el,
+        genre: el.getAttribute("data-genre") || "",
+        sort: el.getAttribute("data-sort") || "",
+        series: el.getAttribute("data-series") || "",
+        behind: num(el, "data-behind"),
+        when: num(el, "data-when"),
+        upcoming: el.getAttribute("data-upcoming") === "1",
+        outBooks: num(el, "data-out-books"),
+        soonBooks: num(el, "data-soon-books")
+      };
+    }
+    var allRows = qsa(root, "[data-next-row]").map(rowModel);
+    var groups = {
+      out: allRows.filter(function (r) { return !r.upcoming; }),
+      soon: allRows.filter(function (r) { return r.upcoming; })
+    };
+    var state = readNextPrefs(storage);
+    function paintChips() {
+      chips.forEach(function (b) {
+        b.setAttribute("aria-pressed", (b.getAttribute("data-next-genre") || "") === state.genre ? "true" : "false");
+      });
+    }
+    function render() {
+      var genre = state.genre;
+      var any = false;
+      ["out", "soon"].forEach(function (kind) {
+        var list = lists[kind];
+        var sec = sections[kind];
+        var ordered = (kind === "soon" ? sortComingSoon : sortNextRows)(groups[kind], state.sort);
+        var visible = 0;
+        ordered.forEach(function (r) {
+          var vis = nextVisible(r, genre);
+          toggleHide(r.el, !vis);
+          if (vis) {
+            visible++;
+            any = true;
+            if (list) list.appendChild(r.el);
+          }
+        });
+        if (sec) toggleHide(sec, visible === 0);
+      });
+      if (summary) {
+        if (!genre) summary.textContent = summaryBase;
+        else {
+          var c = nextCounts(allRows, genre);
+          var lab = "";
+          chips.forEach(function (b) {
+            if ((b.getAttribute("data-next-genre") || "") === genre) lab = b.textContent;
+          });
+          summary.textContent = nextSummaryText(c) + (lab ? " in " + lab : "") + ".";
+        }
+      }
+      empty.hidden = any || !genre;
+      if (sortSel) sortSel.value = state.sort;
+      paintChips();
+    }
+    if (toolbar) toolbar.hidden = false;
+    return {
+      render: render,
+      bind: function () {
+        if (sortSel) {
+          sortSel.addEventListener("change", function () {
+            state.sort = NEXT_SORTS.indexOf(sortSel.value) >= 0 ? sortSel.value : "surname";
+            writeNextPref(storage, "sort", state.sort);
+            render();
+          });
+        }
+        chips.forEach(function (b) {
+          b.addEventListener("click", function () {
+            state.genre = b.getAttribute("data-next-genre") || "";
+            writeNextPref(storage, "genre", state.genre);
+            render();
+          });
+        });
+      }
+    };
+  }
+
   function init(doc, win) {
     var storage = win.localStorage, session = win.sessionStorage;
     var prefs = readPrefs(storage);
@@ -462,6 +614,7 @@
     if (kind === "tab") page = initTab(doc, storage, getPrefs);
     else if (kind === "author") page = initAuthor(doc, storage, getPrefs);
     else if (kind === "series") page = initSeries(doc, storage, getPrefs);
+    else if (kind === "recs") page = initNext(doc, storage);
 
     function paintToggle() {
       qsa(doc, ".view-toggle button[data-view]").forEach(function (b) {
@@ -554,6 +707,9 @@
     KEYS: KEYS, SKEYS: SKEYS, POLL_MS: POLL_MS,
     readPrefs: readPrefs, writePref: writePref, applyClasses: applyClasses,
     isDone: isDone, seriesVisible: seriesVisible, authorVisible: authorVisible, sortAuthors: sortAuthors,
+    NEXT_SORTS: NEXT_SORTS, readNextPrefs: readNextPrefs, writeNextPref: writeNextPref,
+    sortNextRows: sortNextRows, sortComingSoon: sortComingSoon, nextVisible: nextVisible,
+    nextCounts: nextCounts, nextSummaryText: nextSummaryText,
     tabCountsText: tabCountsText, authorMetaText: authorMetaText, seriesStatsText: seriesStatsText,
     flipIssueUrl: flipIssueUrl, loadPending: loadPending, recordPending: recordPending, settlePending: settlePending,
     createFresh: createFresh, createPoller: createPoller, isTypingElement: isTypingElement,
