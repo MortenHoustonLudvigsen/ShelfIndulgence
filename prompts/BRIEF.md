@@ -75,7 +75,7 @@ The same pattern is used on the Archive tab, with two links per item:
 
 **Flow** (the routine, after Morten submits the issue):
 
-At the start of each run the routine posts a "picked up issue #N" message in chat, then proceeds with the matching verb below.
+At the start of each run the routine posts a "picked up" comment on the GitHub issue, with a time estimate, then proceeds with the matching verb below. Routine runs can only message the chat at the end, so the acknowledgement goes on the issue rather than in chat.
 
 1. **Remove** — move the item into `data/archive/` (same JSON format, plus metadata: `type`, original location, `removedDate`, `reason`), add it to `exclusions.json` under `removed`, rebuild, push, and close the issue. Archived covers are stored at a modest size (about 320 px).
 2. **Restore** — move the item back from the archive to its original location, clear it from `exclusions.json` `removed`, rebuild, push, and close the issue.
@@ -249,7 +249,7 @@ If the weekly work is done differently from this brief, update the brief and tha
 
 ## Decisions log
 
-- **5 December 2026.** The weekly new-book check was rewritten to the seven-step procedure in `prompts/weekly-update.md`: check every site author's series and standalones for published or officially announced books; honour `exclusions.json` and `data/archive/`; refresh Kindle owned marks, then apply `ownership-overrides.json` last so a manual Mark owned / Mark not owned toggle always wins over the Kindle data; refresh Recommendations and drop picks whose author is already on the site; if anything changed, add a dated line here, pull `--rebase`, assemble, commit `Weekly update <date>` and push, waiting if another change is in progress; the link check must pass and the `data/` ls-tree count must not drop; report in chat, or stay silent if nothing changed. The *Shelf Indulgence remove requests* routine now posts a "picked up issue #N" chat message at the start of each run. Ownership overrides continue to win over the Kindle data, as specified under Ownership.
+- **5 December 2026.** The weekly new-book check was rewritten to the seven-step procedure in `prompts/weekly-update.md`: check every site author's series and standalones for published or officially announced books; honour `exclusions.json` and `data/archive/`; refresh Kindle owned marks, then apply `ownership-overrides.json` last so a manual Mark owned / Mark not owned toggle always wins over the Kindle data; refresh Recommendations and drop picks whose author is already on the site; if anything changed, add a dated line here, pull `--rebase`, assemble, commit `Weekly update <date>` and push, waiting if another change is in progress; the link check must pass and the `data/` ls-tree count must not drop; report in chat, or stay silent if nothing changed. The *Shelf Indulgence remove requests* routine now posts a "picked up" comment on the GitHub issue at the start of each run, with a time estimate, because routine runs can only message the chat at the end. Ownership overrides continue to win over the Kindle data, as specified under Ownership.
 
 ## Issue links open in a new tab
 
