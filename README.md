@@ -1,6 +1,6 @@
 # Shelf Indulgence
 
-This is Morten's personal book library as a static website: authors, every series they wrote, every book with its first-edition cover, what he owns, and real maps where they exist. GitHub Pages serves it from `docs/`.
+This is Morten's personal book library as a static website: authors, every series they wrote (except romance), every book with its first-edition cover, what he owns, and real maps where they exist. Romance is out of scope, including science-fiction and paranormal romance where romance is the core genre; authors who write mostly romance are left out entirely. GitHub Pages serves it from `docs/`.
 
 - `index.html` groups authors by primary genre and sorts them by surname. Each author has a strip of series ordered by first publication year.
 - `authors/<author>.html` lists all of that author's series.

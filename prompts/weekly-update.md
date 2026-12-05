@@ -10,7 +10,7 @@ Every week:
    - Add a new book to its series JSON with year, publisher, cover artist, a paraphrased (or, if needed, written) summary, `amazonUrl`, and its cover image. Generate a typographic cover with `tools/make_cover.py` only when no real cover can be found, and set `coverGenerated` / `summaryWritten` as the brief requires.
    - Add a whole new series by an existing author too; that is covered by the "all series" rule.
 2. **Ownership.** If Morten has supplied a fresh Kindle library export, re-derive `/workspace/owned-by-series.json` and update `owned` / `ownedNote` on every book. Never commit the raw export.
-3. **New authors.** Do not add any. **Never re-add Nora Roberts** (removed 5 December 2026; see the exclusion list in the brief). If Morten's library suggests a new author, list them in the report with a short description of what they have written, and ask.
+3. **New authors and romance.** Do not add any new authors. **Never re-add Nora Roberts** (removed 5 December 2026; see the exclusion list in the brief). Do not add romance books or series, including science-fiction and paranormal romance where romance is the core genre; if an author is mostly romance, leave them out entirely. If Morten's library suggests a new author, list them in the report with a short description of what they have written, and ask — unless they are excluded as a romance author, in which case just note that they were skipped.
 4. **Rebuild and publish** from `/workspace/library`:
 
    ```

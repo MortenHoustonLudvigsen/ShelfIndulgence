@@ -21,11 +21,12 @@ Work happens on the box under `/workspace/library/`. `site_build/assemble_repo.p
 ## Authors
 
 - **Ask Morten before adding a new author.** Give each candidate a short description of what they have written, so he remembers them. Do not add anyone on your own initiative.
-- **Once an author is on the site, include all of their series**, not just the ones Morten owns. Fold tiny related sub-series into the parent series where ISFDB groups them. Gather one-book "series" on a single "<Author>: Single-Book Series" page if needed. Skip anthologies the author only contributed a story to, and skip standalone (non-series) novels, except for the optional text list on the author page.
+- **Once an author is on the site, include all of their series**, not just the ones Morten owns — except romance, which is never included (see below). Fold tiny related sub-series into the parent series where ISFDB groups them. Gather one-book "series" on a single "<Author>: Single-Book Series" page if needed. Skip anthologies the author only contributed a story to, and skip standalone (non-series) novels, except for the optional text list on the author page.
 - Very prolific authors (for example Mercedes Lackey, Alan Dean Foster, David Weber, Terry Pratchett) still get every series, with shorter summaries. Group huge universes sensibly (Discworld, Valdemar, Humanx Commonwealth and similar), and split a series across pages if it is too big for one.
+- **No romance books.** The library does not include romance, including science-fiction and paranormal romance where romance is the core genre. If an author writes mostly romance, leave them out entirely. Otherwise drop only their romance series. Park removed author or series data on the box under `/workspace/library/_removed/` and do not put it in the public repo.
 - **Exclusion list — do not add or re-add these authors:**
   - **Nora Roberts** — removed at Morten's request on 5 December 2026. Her data is set aside on the box under `/workspace/library/_removed/nora-roberts/` and must stay out of the public repo. The weekly check must not put her back.
-- Usual genre labels: Science Fiction, Military Science Fiction, Space Opera, Hard Science Fiction, Science Fantasy, Epic Fantasy, Comic Fantasy, Urban Fantasy, Romance, Erotica, Cyberpunk, Historical Fiction, Science Fiction Thriller, Fantasy. Use a consistent label; add a new one only when none of these fit.
+- Usual genre labels: Science Fiction, Military Science Fiction, Space Opera, Hard Science Fiction, Science Fantasy, Epic Fantasy, Comic Fantasy, Urban Fantasy, Erotica, Cyberpunk, Historical Fiction, Science Fiction Thriller, Fantasy. Use a consistent label; add a new one only when none of these fit. Do not use Romance: those books are out of scope.
 
 ## Covers, blurbs and Amazon links
 
