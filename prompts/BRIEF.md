@@ -16,13 +16,13 @@ Work happens on the box under `/workspace/library/`. `site_build/assemble_repo.p
 
 1. **Main page** (`index.html`), titled Shelf Indulgence. Keep it compact. Authors are grouped into sections by **primary genre** (the genre they write in most) and, within each genre, sorted by **surname** (`authorSort`, "Last, First"). Under each author, their series are listed in order of the first book's publication year (oldest first), each with the stacked-cover image, the first year, and an owned/total count.
 2. **Author page** (`authors/<author-slug>.html`). Breadcrumb: Shelf Indulgence › Author. Lists every series, each with a short spoiler-free description, the stacked-cover image, book count, owned count and years. Series are grouped by that series' genre and, within a group, sorted by first-book year, then by title ignoring a leading "The", "A" or "An". Standalone novels may appear as a short text list only (no pages).
-3. **Series page** (`series/<author-slug>/<series-slug>.html`). Breadcrumb: Shelf Indulgence › Author › Series. Lists every book in publication or series order (the order of the `books` array). For each book: first-edition cover (earliest scan available, noted as such), year, edition or publisher, co-author, cover artist if known, OWNED / NOT OWNED badge, a short spoiler-light paraphrased blurb, and an Amazon link. A "Which ones I own" table and a sources note sit at the end. A map appears only where a real published map exists (for example Pern). Never invent or generate a map. Credit the source, and keep a full-resolution copy that a plain link opens.
+3. **Series page** (`series/<author-slug>/<series-slug>.html`). Breadcrumb: Shelf Indulgence › Author › Series. Lists every book in publication or series order (the order of the `books` array). For each book: first-edition cover (earliest scan available, noted as such), year, edition or publisher, co-author, cover artist if known, OWNED / NOT OWNED badge, a sub-series tag when the book has one, a short spoiler-light paraphrased blurb, and an Amazon link. A "Which ones I own" table and a sources note sit at the end. A map appears only where a real published map exists (for example Pern). Never invent or generate a map. Credit the source, and keep a full-resolution copy that a plain link opens.
 
 ## Authors
 
 - **Ask Morten before adding a new author.** Give each candidate a short description of what they have written, so he remembers them. Do not add anyone on your own initiative.
 - **Once an author is on the site, include all of their series**, not just the ones Morten owns — except romance, which is never included (see below). Fold tiny related sub-series into the parent series where ISFDB groups them. Gather one-book "series" on a single "<Author>: Single-Book Series" page if needed. Skip anthologies the author only contributed a story to, and skip standalone (non-series) novels, except for the optional text list on the author page.
-- Very prolific authors (for example Mercedes Lackey, Alan Dean Foster, David Weber, Terry Pratchett) still get every series, with shorter summaries. Group huge universes sensibly (Discworld, Valdemar, Humanx Commonwealth and similar), and split a series across pages if it is too big for one.
+- Very prolific authors (for example Mercedes Lackey, Alan Dean Foster, David Weber, Terry Pratchett) still get every series, with shorter summaries. Group huge universes sensibly (Valdemar, Humanx Commonwealth and similar), and split a series across pages if it is too big for one. Exception (5 December 2026): Morten asked for Discworld to be kept as one series, listed in publication order, with a per-book `subseries` tag (Rincewind, Witches, Death, City Watch, Tiffany Aching, Moist von Lipwig, Industrial Revolution, Wizards, or Standalone).
 - **No romance books.** The library does not include romance, including science-fiction and paranormal romance where romance is the core genre. If an author writes mostly romance, leave them out entirely. Otherwise drop only their romance series. Park removed author or series data on the box under `/workspace/library/_removed/` and do not put it in the public repo.
 - **Exclusion list — do not add or re-add these authors:**
   - **Nora Roberts** — removed at Morten's request on 5 December 2026. Her data is set aside on the box under `/workspace/library/_removed/nora-roberts/` and must stay out of the public repo. The weekly check must not put her back.
@@ -73,7 +73,7 @@ Main-page extras: `/workspace/library/rows/<author-slug>.json` (optional fallbac
 
 `series` is a list of series slugs in first-book-year order. Extra keys (for example leftover `canvasId`) are ignored.
 
-`series/<series-slug>.json` (extra keys such as `pageTitle`, `summary`, `years`, `notes`, `extras`, `ownershipNote`, `coverStack` are allowed and used where present):
+`series/<series-slug>.json` (extra keys such as `pageTitle`, `summary`, `years`, `notes`, `extras`, `ownershipNote`, `coverStack` are allowed and used where present). A book may include `subseries`, shown as a small tag on the series page:
 
 ```json
 {
@@ -94,6 +94,7 @@ Main-page extras: `/workspace/library/rows/<author-slug>.json` (optional fallbac
     "coverArtist": "John Schoenherr",
     "owned": true,
     "ownedNote": null,
+    "subseries": "City Watch",
     "summary": "Paraphrased spoiler-light blurb.",
     "coverFile": "<path to the individual cover>",
     "amazonUrl": "https://www.amazon.com/dp/…",

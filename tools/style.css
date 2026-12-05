@@ -123,6 +123,8 @@ section p a, .sources a { word-break: break-word; }
 
 /* per-book Amazon link (plain link, same tab) */
 .tags { margin: 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.subtag { display: inline-block; font-size: 12px; font-weight: 600; color: var(--ink2);
+  border: 1px solid var(--rule2); border-radius: 999px; padding: 2px 9px; }
 .amz { font-size: 13px; font-weight: 600; color: var(--ink3); text-decoration: none; border-bottom: 1px solid var(--rule2); padding-bottom: 1px; }
 .amz::after { content: " \2197"; font-size: 11px; }
 .amz:hover, .amz:focus-visible { color: var(--accent, #2a5bd7); border-bottom-color: currentColor; }

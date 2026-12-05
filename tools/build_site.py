@@ -287,10 +287,11 @@ def build_series(a, s):
             artist = f'<p class="muted small">Cover: {esc(b["coverArtist"])}</p>' if b.get("coverArtist") else ""
             onote = f'<p class="muted small">{esc(b["ownedNote"])}</p>' if b.get("ownedNote") else ""
             amz = f' <a class="amz" href="{esc(b["amazonUrl"])}">Amazon</a>' if b.get("amazonUrl") else ""
+            sub = f'<span class="subtag">{esc(b["subseries"])}</span>' if b.get("subseries") else ""
             stip = ' title="Blurb written for this library from published sources"' if b.get("summaryWritten") else ""
             gcls = " gen" if gen else ""
             out.append(f'<li class="book"><div class="cover{gcls}">{img}</div><div class="binfo">'
-                       f'<h3>{num}{esc(b["title"])}</h3><p class="bmeta">{book_meta(b)}</p><p class="tags">{bdg}{amz}</p>{onote}'
+                       f'<h3>{num}{esc(b["title"])}</h3><p class="bmeta">{book_meta(b)}</p><p class="tags">{bdg}{sub}{amz}</p>{onote}'
                        f'<p class="summary"{stip}>{esc(b.get("summary",""))}</p>{artist}</div></li>')
         out.append("</ol></section>")
     if s.get("extras"):

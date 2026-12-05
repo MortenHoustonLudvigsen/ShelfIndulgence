@@ -24,7 +24,7 @@ Every rule Morten has set for the library. When a rule here and an older note di
     - Gather one-book "series" on a single "<Author>: Single-Book Series" page if needed.
 11. **No romance books.** Do not include romance, including science-fiction and paranormal romance where romance is the core genre. If an author writes mostly romance, leave them out entirely. Otherwise drop only their romance series. Park removed author or series data on the box under `/workspace/library/_removed/` and keep it out of the public repo.
 12. Leave out standalone novels and anthologies the author only contributed a story to. An author page may list their standalones as a short text list, without pages.
-13. Very prolific authors still get every series covered, with shorter summaries. Group huge universes sensibly (Discworld, Valdemar, Humanx Commonwealth and similar), and split a series across pages if it is too big for one. Examples: Mercedes Lackey, Alan Dean Foster, David Weber, Terry Pratchett.
+13. Very prolific authors still get every series covered, with shorter summaries. Group huge universes sensibly (Valdemar, Humanx Commonwealth and similar), and split a series across pages if it is too big for one. Examples: Mercedes Lackey, Alan Dean Foster, David Weber, Terry Pratchett. Exception (5 December 2026): Morten asked for Discworld to be kept as one series, listed in publication order, with a per-book `subseries` tag rather than separate sub-series pages.
 14. On an author page, group the series by genre and, within a group, sort them by first-book year, then by title ignoring a leading "The", "A" or "An".
 15. **Exclusion list — do not add or re-add:**
     - **Nora Roberts**, removed at Morten's request on 5 December 2026. Her data is set aside on the box under `/workspace/library/_removed/nora-roberts/` and must stay out of the public repo. The weekly check must not put her back.
@@ -36,6 +36,7 @@ Every rule Morten has set for the library. When a rule here and an older note di
     - edition or publisher;
     - co-author;
     - cover artist, if known;
+    - a sub-series tag, when the book has a `subseries` field;
     - a short spoiler-light paraphrased blurb;
     - an Amazon link.
 17. **Missing cover → generate one.** If no real cover scan can be found, generate a simple, tasteful typographic cover with `tools/make_cover.py`: title, author, series and number, genre palette, 2:3 at 600×900. Save it as the book's `coverFile` and set `"coverGenerated": true`. The site marks it only with a subtle tooltip.
