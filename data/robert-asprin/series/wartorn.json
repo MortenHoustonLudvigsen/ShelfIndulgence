@@ -1,0 +1,61 @@
+{
+ "series": "Wartorn",
+ "slug": "wartorn",
+ "author": "Robert Asprin",
+ "authorSlug": "robert-asprin",
+ "genre": "Fantasy",
+ "description": "A war fantasy with Eric Del Carlo about a world broken by conflict and a returned soldier caught between its factions.",
+ "firstYear": 2005,
+ "years": "2005–2006",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Resurrection",
+   "year": 2005,
+   "firstEditionDate": "January 2005",
+   "publisher": "Ace Books paperback",
+   "coauthor": "Eric Del Carlo",
+   "coverArtist": "Duane O. Myers",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A legendary warlord who died two centuries earlier is resurrected in a host body by a scheming magician and leads an unstoppable army against the city-states of Isthmus, unless the warrior-priests of the Temple of the Green Men give up their vow of noninterference. With Eric Del Carlo.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/0441012353",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (print edition ISBN)",
+   "coverFile": "robert-asprin/covers/wartorn/01-resurrection.jpg",
+   "coverSource": "Open Library scan of an edition",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Obliteration",
+   "year": 2006,
+   "firstEditionDate": "February 2006",
+   "publisher": "Ace Books paperback",
+   "coauthor": "Eric Del Carlo",
+   "coverArtist": "Duane O. Myers",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The warlord's resurrected spy returns to the battlefield in the body of a courtesan to extract information, while a general frees himself from the warlord's control. With Eric Del Carlo.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/0441013473",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (print edition ISBN)",
+   "coverFile": "robert-asprin/covers/wartorn/02-obliteration.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "robert-asprin/stacks/wartorn.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?Robert_Asprin",
+  "https://www.isfdb.org (title pages: first editions, publishers, cover artists)",
+  "https://www.goodreads.com (series lists, cover scans)",
+  "https://openlibrary.org (cover scans, descriptions)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

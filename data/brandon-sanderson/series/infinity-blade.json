@@ -1,0 +1,63 @@
+{
+ "series": "Infinity Blade",
+ "slug": "infinity-blade",
+ "author": "Brandon Sanderson",
+ "authorSlug": "brandon-sanderson",
+ "genre": "Fantasy",
+ "description": "Two tie-in novellas for the Infinity Blade mobile game, following a hero's fight to end the immortal God King.",
+ "firstYear": 2011,
+ "years": "2011–2013",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Infinity Blade: Awakening",
+   "year": 2011,
+   "firstEditionDate": "October 2011",
+   "publisher": "Chair Entertainment Group ebook",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "kind": "novella",
+   "summary": "A tie-in novella for the Infinity Blade video game. Siris, a young knight trained for one thing, fights through the God King's army to face him in single combat, as his forebears tried before him, and discovers that there is more to the world than he knows.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/2809441146",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (print edition ISBN)",
+   "coverFile": "brandon-sanderson/covers/infinity-blade/01-infinity-blade-awakening.jpg",
+   "coverSource": "early-edition scan (Amazon image of an ISFDB ISBN)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Infinity Blade: Redemption",
+   "year": 2013,
+   "firstEditionDate": "September 2013",
+   "publisher": "Chair Entertainment Group ebook",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "kind": "novella",
+   "summary": "A second novella in the same world, after Siris and the God King have been betrayed. Siris, freed from prison, must unravel plots, rally a rebellion and face the Worker of Secrets, the creator of the Infinity Blade itself.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/2809441146",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (print edition ISBN)",
+   "coverFile": "brandon-sanderson/covers/infinity-blade/02-infinity-blade-redemption.jpg",
+   "coverSource": "early-edition scan (Amazon image of an ISFDB ISBN)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "brandon-sanderson/stacks/infinity-blade.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?Brandon_Sanderson",
+  "https://www.isfdb.org (title pages: first editions, publishers, cover artists)",
+  "https://www.goodreads.com (series lists, cover scans)",
+  "https://openlibrary.org (cover scans, descriptions)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

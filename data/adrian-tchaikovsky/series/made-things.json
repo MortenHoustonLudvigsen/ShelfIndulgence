@@ -1,0 +1,63 @@
+{
+ "series": "Made Things",
+ "slug": "made-things",
+ "author": "Adrian Tchaikovsky",
+ "authorSlug": "adrian-tchaikovsky",
+ "genre": "Fantasy",
+ "description": "Short fantasy about Coppelia, a puppet thief in a city of mechanicals, and the people who come after her. Set in a world of sentient puppets and small-time cons.",
+ "firstYear": 2019,
+ "years": "2019",
+ "maps": [],
+ "books": [
+  {
+   "n": "0.5",
+   "title": "Precious Little Things",
+   "year": 2019,
+   "firstEditionDate": "November 2019",
+   "publisher": "Tor ( A Tor.com Original ) ebook",
+   "coauthor": null,
+   "coverArtist": "Red Nose Studio",
+   "owned": false,
+   "ownedNote": null,
+   "kind": "novelette",
+   "summary": "A short prequel to Made Things, first published as a special edition for guests and also on Tor.com.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/s?k=Precious+Little+Things+Adrian+Tchaikovsky&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle-store search URL (no product page verified)",
+   "coverFile": "adrian-tchaikovsky/covers/made-things/01-precious-little-things.jpg",
+   "coverSource": "Open Library scan of an edition",
+   "coverGenerated": false
+  },
+  {
+   "n": "1",
+   "title": "Made Things",
+   "year": 2019,
+   "firstEditionDate": "November 2019",
+   "publisher": "Tor.com trade paperback",
+   "coauthor": null,
+   "coverArtist": "Red Nose Studio",
+   "owned": false,
+   "ownedNote": null,
+   "kind": "novella",
+   "summary": "Coppelia is a street thief and low-level con artist who has something other thieves don't: tiny puppet-like friends of wood and metal. When a surprising discovery shakes their world, she and her friends must reexamine everything they believe. A magical novella.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B07NPM6M86",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverFile": "adrian-tchaikovsky/covers/made-things/02-made-things.jpg",
+   "coverSource": "early-edition scan (Amazon image of an ISFDB ISBN)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "adrian-tchaikovsky/stacks/made-things.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?Adrian_Tchaikovsky",
+  "https://www.isfdb.org (title pages: first editions, publishers, cover artists)",
+  "https://www.goodreads.com (series lists, cover scans)",
+  "https://openlibrary.org (cover scans, descriptions)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

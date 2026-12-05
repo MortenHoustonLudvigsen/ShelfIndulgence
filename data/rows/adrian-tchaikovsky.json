@@ -1,0 +1,239 @@
+{
+ "name": "Adrian Tchaikovsky",
+ "authorSort": "Tchaikovsky, Adrian",
+ "primaryGenre": "Science Fiction",
+ "description": "British author who moves between insect-kinden epic fantasy (Shadows of the Apt) and big-idea science fiction such as Children of Time, The Final Architecture and Dogs of War.",
+ "genres": [
+  "Science Fiction",
+  "Epic Fantasy",
+  "Science Fantasy",
+  "Fantasy",
+  "Space Opera"
+ ],
+ "seriesCount": 11,
+ "seriesPages": 11,
+ "booksTotal": 48,
+ "booksOwned": 1,
+ "thumbnailAsset": "adrian-tchaikovsky/stacks/shadows-of-the-apt.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "Shadows of the Apt",
+   "slug": "shadows-of-the-apt",
+   "firstYear": 2008,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 13,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "adrian-tchaikovsky/stacks/shadows-of-the-apt.png",
+    "path": "adrian-tchaikovsky/stacks/shadows-of-the-apt.png"
+   },
+   "covers": [
+    "adrian-tchaikovsky/covers/shadows-of-the-apt-1-empire-in-black-and-gold.jpg",
+    "adrian-tchaikovsky/covers/shadows-of-the-apt-2-dragonfly-falling.jpg",
+    "adrian-tchaikovsky/covers/shadows-of-the-apt-3-blood-of-the-mantis.jpg"
+   ]
+  },
+  {
+   "name": "Children of Time",
+   "slug": "children-of-time",
+   "firstYear": 2015,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "adrian-tchaikovsky/stacks/children-of-time.png",
+    "path": "adrian-tchaikovsky/stacks/children-of-time.png"
+   },
+   "covers": [
+    "adrian-tchaikovsky/covers/children-of-time-1-children-of-time.jpg",
+    "adrian-tchaikovsky/covers/children-of-time-2-children-of-ruin.jpg",
+    "adrian-tchaikovsky/covers/children-of-time-3-children-of-memory.jpg"
+   ]
+  },
+  {
+   "name": "Echoes of the Fall",
+   "slug": "echoes-of-the-fall",
+   "firstYear": 2016,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "adrian-tchaikovsky/stacks/echoes-of-the-fall.png",
+    "path": "adrian-tchaikovsky/stacks/echoes-of-the-fall.png"
+   },
+   "covers": [
+    "adrian-tchaikovsky/covers/echoes-of-the-fall-1-the-tiger-and-the-wolf.jpg",
+    "adrian-tchaikovsky/covers/echoes-of-the-fall-2-the-bear-and-the-serpent.jpg",
+    "adrian-tchaikovsky/covers/echoes-of-the-fall-3-the-hyena-and-the-hawk.jpg"
+   ]
+  },
+  {
+   "name": "Dogs of War",
+   "slug": "dogs-of-war",
+   "firstYear": 2017,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "adrian-tchaikovsky/stacks/dogs-of-war.png",
+    "path": "adrian-tchaikovsky/stacks/dogs-of-war.png"
+   },
+   "covers": [
+    "adrian-tchaikovsky/covers/dogs-of-war-1-dogs-of-war.jpg",
+    "adrian-tchaikovsky/covers/dogs-of-war-2-bear-head.jpg",
+    "adrian-tchaikovsky/covers/dogs-of-war-3-bee-speaker.jpg"
+   ]
+  },
+  {
+   "name": "Terrible Worlds",
+   "slug": "terrible-worlds",
+   "firstYear": 2017,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 9,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "adrian-tchaikovsky/stacks/terrible-worlds.png",
+    "path": "adrian-tchaikovsky/stacks/terrible-worlds.png"
+   },
+   "covers": [
+    "adrian-tchaikovsky/covers/terrible-worlds-d1-walking-to-aldebaran.jpg",
+    "adrian-tchaikovsky/covers/terrible-worlds-d2-one-day-all-this-will-be-yours.jpg",
+    "adrian-tchaikovsky/covers/terrible-worlds-d3-and-put-away-childish-things.jpg"
+   ]
+  },
+  {
+   "name": "The Expert System",
+   "slug": "the-expert-system",
+   "firstYear": 2018,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "adrian-tchaikovsky/stacks/the-expert-system.png",
+    "path": "adrian-tchaikovsky/stacks/the-expert-system.png"
+   },
+   "covers": [
+    "adrian-tchaikovsky/covers/the-expert-system-1-the-expert-system-s-brother.jpg",
+    "adrian-tchaikovsky/covers/the-expert-system-2-the-expert-system-s-champion.jpg"
+   ]
+  },
+  {
+   "name": "Tchaikovsky: Single-Book Series",
+   "slug": "tchaikovsky-single-book-series",
+   "firstYear": 2018,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "adrian-tchaikovsky/stacks/tchaikovsky-single-book-series.png",
+    "path": "adrian-tchaikovsky/stacks/tchaikovsky-single-book-series.png"
+   },
+   "covers": [
+    "adrian-tchaikovsky/covers/tchaikovsky-single-book-series-1-redemption-s-blade.jpg",
+    "adrian-tchaikovsky/covers/tchaikovsky-single-book-series-1-service-model.jpg",
+    "adrian-tchaikovsky/covers/tchaikovsky-single-book-series-1-shroud.jpg"
+   ]
+  },
+  {
+   "name": "Made Things",
+   "slug": "made-things",
+   "firstYear": 2019,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "adrian-tchaikovsky/stacks/made-things.png",
+    "path": "adrian-tchaikovsky/stacks/made-things.png"
+   },
+   "covers": [
+    "adrian-tchaikovsky/covers/made-things-0-5-precious-little-things.jpg",
+    "adrian-tchaikovsky/covers/made-things-1-made-things.jpg"
+   ]
+  },
+  {
+   "name": "Elder Race",
+   "slug": "elder-race",
+   "firstYear": 2021,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "adrian-tchaikovsky/stacks/elder-race.png",
+    "path": "adrian-tchaikovsky/stacks/elder-race.png"
+   },
+   "covers": [
+    "adrian-tchaikovsky/covers/elder-race-1-elder-race.jpg",
+    "adrian-tchaikovsky/covers/elder-race-2-engines-of-reason.jpg"
+   ]
+  },
+  {
+   "name": "The Final Architecture",
+   "slug": "the-final-architecture",
+   "firstYear": 2021,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "adrian-tchaikovsky/stacks/the-final-architecture.png",
+    "path": "adrian-tchaikovsky/stacks/the-final-architecture.png"
+   },
+   "covers": [
+    "adrian-tchaikovsky/covers/the-final-architecture-1-shards-of-earth.jpg",
+    "adrian-tchaikovsky/covers/the-final-architecture-2-eyes-of-the-void.jpg",
+    "adrian-tchaikovsky/covers/the-final-architecture-3-lords-of-uncreation.jpg"
+   ]
+  },
+  {
+   "name": "The Tyrant Philosophers",
+   "slug": "the-tyrant-philosophers",
+   "firstYear": 2022,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "adrian-tchaikovsky/stacks/the-tyrant-philosophers.png",
+    "path": "adrian-tchaikovsky/stacks/the-tyrant-philosophers.png"
+   },
+   "covers": [
+    "adrian-tchaikovsky/covers/the-tyrant-philosophers-1-city-of-last-chances.jpg",
+    "adrian-tchaikovsky/covers/the-tyrant-philosophers-2-house-of-open-wounds.jpg",
+    "adrian-tchaikovsky/covers/the-tyrant-philosophers-3-days-of-shattered-faith.jpg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "name": "Raymond E. Feist",
+ "authorSort": "Feist, Raymond E.",
+ "primaryGenre": "Epic Fantasy",
+ "description": "American epic-fantasy author best known for the Riftwar Cycle, the long-running saga of the world of Midkemia and its link to the empire of Kelewan, which began with Magician in 1982.",
+ "genres": [
+  "Epic Fantasy"
+ ],
+ "seriesCount": 12,
+ "seriesPages": 12,
+ "booksTotal": 33,
+ "booksOwned": 1,
+ "thumbnailAsset": "raymond-e-feist/stacks/riftwar-saga.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "The Riftwar Saga",
+   "slug": "riftwar-saga",
+   "firstYear": 1982,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "raymond-e-feist/stacks/riftwar-saga.png",
+    "path": "raymond-e-feist/stacks/riftwar-saga.png"
+   },
+   "covers": [
+    "raymond-e-feist/covers/riftwar-saga-1-magician.jpg",
+    "raymond-e-feist/covers/riftwar-saga-2-silverthorn.jpg",
+    "raymond-e-feist/covers/riftwar-saga-3-a-darkness-at-sethanon.jpg"
+   ]
+  },
+  {
+   "name": "The Empire Trilogy",
+   "slug": "empire-trilogy",
+   "firstYear": 1987,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "raymond-e-feist/stacks/empire-trilogy.png",
+    "path": "raymond-e-feist/stacks/empire-trilogy.png"
+   },
+   "covers": [
+    "raymond-e-feist/covers/empire-trilogy-1-daughter-of-the-empire.jpg",
+    "raymond-e-feist/covers/empire-trilogy-2-servant-of-the-empire.jpg",
+    "raymond-e-feist/covers/empire-trilogy-3-mistress-of-the-empire.jpg"
+   ]
+  },
+  {
+   "name": "Krondor's Sons",
+   "slug": "krondors-sons",
+   "firstYear": 1989,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "raymond-e-feist/stacks/krondors-sons.png",
+    "path": "raymond-e-feist/stacks/krondors-sons.png"
+   },
+   "covers": [
+    "raymond-e-feist/covers/krondors-sons-1-prince-of-the-blood.jpg",
+    "raymond-e-feist/covers/krondors-sons-2-the-king-s-buccaneer.jpg"
+   ]
+  },
+  {
+   "name": "The Serpentwar Saga",
+   "slug": "serpentwar-saga",
+   "firstYear": 1994,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "raymond-e-feist/stacks/serpentwar-saga.png",
+    "path": "raymond-e-feist/stacks/serpentwar-saga.png"
+   },
+   "covers": [
+    "raymond-e-feist/covers/serpentwar-saga-1-shadow-of-a-dark-queen.jpg",
+    "raymond-e-feist/covers/serpentwar-saga-2-rise-of-a-merchant-prince.jpg",
+    "raymond-e-feist/covers/serpentwar-saga-3-rage-of-a-demon-king.jpg"
+   ]
+  },
+  {
+   "name": "The Riftwar Legacy",
+   "slug": "the-riftwar-legacy",
+   "firstYear": 1998,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "raymond-e-feist/stacks/the-riftwar-legacy.png",
+    "path": "raymond-e-feist/stacks/the-riftwar-legacy.png"
+   },
+   "covers": [
+    "raymond-e-feist/covers/the-riftwar-legacy-1-krondor-the-betrayal.jpg",
+    "raymond-e-feist/covers/the-riftwar-legacy-2-krondor-the-assassins.jpg",
+    "raymond-e-feist/covers/the-riftwar-legacy-3-krondor-tear-of-the-gods.jpg"
+   ]
+  },
+  {
+   "name": "Legends of the Riftwar",
+   "slug": "legends-of-the-riftwar",
+   "firstYear": 2001,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "raymond-e-feist/stacks/legends-of-the-riftwar.png",
+    "path": "raymond-e-feist/stacks/legends-of-the-riftwar.png"
+   },
+   "covers": [
+    "raymond-e-feist/covers/legends-of-the-riftwar-1-honoured-enemy.jpg",
+    "raymond-e-feist/covers/legends-of-the-riftwar-2-murder-in-lamut.jpg",
+    "raymond-e-feist/covers/legends-of-the-riftwar-3-jimmy-the-hand.jpg"
+   ]
+  },
+  {
+   "name": "Conclave of Shadows",
+   "slug": "conclave-of-shadows",
+   "firstYear": 2002,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "raymond-e-feist/stacks/conclave-of-shadows.png",
+    "path": "raymond-e-feist/stacks/conclave-of-shadows.png"
+   },
+   "covers": [
+    "raymond-e-feist/covers/conclave-of-shadows-1-talon-of-the-silver-hawk.jpg",
+    "raymond-e-feist/covers/conclave-of-shadows-2-king-of-foxes.jpg",
+    "raymond-e-feist/covers/conclave-of-shadows-3-exile-s-return.jpg"
+   ]
+  },
+  {
+   "name": "The Darkwar Saga",
+   "slug": "darkwar-saga",
+   "firstYear": 2005,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "raymond-e-feist/stacks/darkwar-saga.png",
+    "path": "raymond-e-feist/stacks/darkwar-saga.png"
+   },
+   "covers": [
+    "raymond-e-feist/covers/darkwar-saga-1-flight-of-the-nighthawks.jpg",
+    "raymond-e-feist/covers/darkwar-saga-2-into-a-dark-realm.jpg",
+    "raymond-e-feist/covers/darkwar-saga-3-wrath-of-a-mad-god.jpg"
+   ]
+  },
+  {
+   "name": "The Demonwar Saga",
+   "slug": "demonwar-saga",
+   "firstYear": 2009,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "raymond-e-feist/stacks/demonwar-saga.png",
+    "path": "raymond-e-feist/stacks/demonwar-saga.png"
+   },
+   "covers": [
+    "raymond-e-feist/covers/demonwar-saga-1-rides-a-dread-legion.jpg",
+    "raymond-e-feist/covers/demonwar-saga-2-at-the-gates-of-darkness.jpg"
+   ]
+  },
+  {
+   "name": "The Chaoswar Saga",
+   "slug": "chaoswar-saga",
+   "firstYear": 2011,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "raymond-e-feist/stacks/chaoswar-saga.png",
+    "path": "raymond-e-feist/stacks/chaoswar-saga.png"
+   },
+   "covers": [
+    "raymond-e-feist/covers/chaoswar-saga-1-a-kingdom-besieged.jpg",
+    "raymond-e-feist/covers/chaoswar-saga-2-a-crown-imperilled.jpg",
+    "raymond-e-feist/covers/chaoswar-saga-3-magician-s-end.jpg"
+   ]
+  },
+  {
+   "name": "The Firemane Saga",
+   "slug": "the-firemane-saga",
+   "firstYear": 2018,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "raymond-e-feist/stacks/the-firemane-saga.png",
+    "path": "raymond-e-feist/stacks/the-firemane-saga.png"
+   },
+   "covers": [
+    "raymond-e-feist/covers/the-firemane-saga-1-king-of-ashes.jpg",
+    "raymond-e-feist/covers/the-firemane-saga-2-queen-of-storms.jpg",
+    "raymond-e-feist/covers/the-firemane-saga-3-master-of-furies.jpg"
+   ]
+  },
+  {
+   "name": "Feist: Single-Book Series",
+   "slug": "feist-single-book-series",
+   "firstYear": 2024,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 1,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "raymond-e-feist/stacks/feist-single-book-series.png",
+    "path": "raymond-e-feist/stacks/feist-single-book-series.png"
+   },
+   "covers": [
+    "raymond-e-feist/covers/feist-single-book-series-1-a-darkness-returns.jpg"
+   ]
+  }
+ ]
+}
