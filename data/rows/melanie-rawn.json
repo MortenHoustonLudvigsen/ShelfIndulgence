@@ -7,9 +7,9 @@
     "Epic Fantasy",
     "Fantasy"
   ],
-  "seriesCount": 3,
+  "seriesCount": 4,
   "seriesPages": 0,
-  "booksTotal": 13,
+  "booksTotal": 15,
   "booksOwned": 8,
   "thumbnailAsset": "melanie-rawn/stacks/melanie-rawn-dragonprince.png",
   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/fcf61595-2bcd-462e-9bb4-d71f5a83763f",
@@ -51,6 +51,24 @@
       "covers": [
         "melanie-rawn/covers/exiles-1-the-ruins-of-ambrai.jpg",
         "melanie-rawn/covers/exiles-2-the-mageborn-traitor.jpg"
+      ]
+    },
+    {
+      "name": "Spellbinder",
+      "slug": "spellbinder",
+      "firstYear": 2006,
+      "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/fcf61595-2bcd-462e-9bb4-d71f5a83763f",
+      "canvasId": null,
+      "booksTotal": 2,
+      "booksOwned": 0,
+      "coverStack": {
+        "asset": null,
+        "file": "melanie-rawn/stacks/melanie-rawn-spellbinder.png",
+        "path": "melanie-rawn/stacks/melanie-rawn-spellbinder.png"
+      },
+      "covers": [
+        "melanie-rawn/covers/spellbinder-1-spellbinder-a-love-story-with-magical-in.jpg",
+        "melanie-rawn/covers/spellbinder-2-fire-raiser.jpg"
       ]
     },
     {
