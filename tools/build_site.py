@@ -6,8 +6,9 @@ Input:  /workspace/library/<author-slug>/author.json
         /workspace/library/rows/<author-slug>.json   (optional fallback for description/genre)
         /workspace/library/exclusions.json           (removed + permanently deleted items)
         /workspace/library/archive/                  (archived items for the Archive tab)
-Output: site/index.html, site/genre-*.html, site/archive.html,
-        site/authors/<a>.html, site/series/<a>/<s>.html, site/style.css, site/img/...
+Output: site/index.html, site/genre-*.html, site/archive.html, site/settings.html,
+        site/authors/<a>.html, site/series/<a>/<s>.html, site/style.css,
+        site/assets/actions.js, site/img/...
 Usage:  python3 build_site.py [--data DIR] [--out DIR] [--clean] [--date "5 December 2026"]
 See /workspace/library/SITE.md.
 """
@@ -296,10 +297,12 @@ def load():
     authors = []
     for af in sorted(glob.glob(str(LIB / "*" / "author.json"))):
         adir = Path(af).parent; aslug = adir.name
-        if aslug in ("repo", "site", "archive"): continue
+        if aslug in ("repo", "site", "archive") or aslug.startswith("_"): continue
         if author_excluded(aslug): continue
         try: a = json.load(open(af))
         except Exception as e: warnings.append(f"{af}: bad JSON {e}"); continue
+        if not a.get("name"):
+            warnings.append(f"{aslug}: author.json missing name, skipped"); continue
         row = rows.get(aslug, {})
         a.setdefault("slug", aslug)
         for k in ("authorSort", "primaryGenre", "description"):
@@ -348,15 +351,46 @@ def page(title, rel, body, desc=""):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="stylesheet" href="{rel}style.css">
+<script src="{rel}assets/actions.js" defer></script>
 </head>
 <body>
 <main class="wrap">
 {body}
 </main>
-<footer class="foot wrap">{SITE_TITLE} · last updated {esc(UPDATED)} · owned marks from my Kindle library (amazon.com), with manual toggles</footer>
+<footer class="foot wrap">{SITE_TITLE} · last updated {esc(UPDATED)} · owned marks from my Kindle library (amazon.com), with manual toggles · <a href="{rel}settings.html">Settings</a></footer>
 </body>
 </html>
 """
+
+def build_settings():
+    body = (
+        crumbs([("Shelf Indulgence", "index.html"), ("Settings", "")])
+        + """
+<h1>Settings</h1>
+<p class="lede">Save a GitHub personal access token in this browser so Remove, Restore, Delete permanently, Add author, Mark owned and Mark not owned can create the issue directly, without opening the new-issue page. With no token saved, those links still open the pre-filled form in a new tab.</p>
+<form id="shelf-token-form" class="settings-form" action="#" method="post">
+<label class="settings-label" for="shelf-token">Personal access token</label>
+<input type="password" id="shelf-token" name="token" autocomplete="off" spellcheck="false" aria-describedby="shelf-token-help">
+<div class="settings-actions">
+<button type="submit" id="shelf-token-save">Save</button>
+<button type="button" id="shelf-token-remove">Remove</button>
+<button type="button" id="shelf-token-test">Test</button>
+</div>
+</form>
+<p id="shelf-token-status" class="note" role="status"></p>
+<h2>How to create a token</h2>
+<ol class="settings-steps">
+<li>Open <a href="https://github.com/settings/personal-access-tokens/new" rel="noopener">https://github.com/settings/personal-access-tokens/new</a> and sign in as <strong>MortenHoustonLudvigsen</strong>.</li>
+<li>Give the token a name (for example, “Shelf Indulgence actions”) and pick an expiry.</li>
+<li>Under <strong>Repository access</strong>, choose <strong>Only select repositories</strong> and select <strong>ShelfIndulgence</strong>.</li>
+<li>Under <strong>Permissions</strong>, set <strong>Issues</strong> to <strong>Read and write</strong>. Metadata read access is granted automatically.</li>
+<li>Generate the token, copy it, paste it above, and click Save. Use Test to confirm it can read the repository.</li>
+</ol>
+<p id="shelf-token-help" class="note">The token is stored only in this browser’s localStorage (key <code>shelfIndulgenceToken</code>). It is never written to the site or the repo. Other pages on <code>mortenhoustonludvigsen.github.io</code> could read it, so only use this on a machine you trust.</p>
+"""
+    )
+    return page(f"Settings · {SITE_TITLE}", "", body, "Store a GitHub token so action links can create issues without opening the form.")
+
 
 def crumbs(items):
     parts = []
@@ -925,6 +959,8 @@ def main():
     authors = load()
     prepare_images(authors)
     shutil.copy(HERE / "style.css", OUT / "style.css")
+    assets = OUT / "assets"; assets.mkdir(exist_ok=True)
+    shutil.copy(HERE / "actions.js", assets / "actions.js")
     (OUT / ".nojekyll").write_text("")
     (OUT / "robots.txt").write_text("User-agent: *\nDisallow: /\n")
     tabs = load_tabs(authors)
@@ -932,9 +968,10 @@ def main():
     prepare_recs_images(recs)
     archive = load_archive()
     prepare_archive_images(archive)
-    written = {"index.html", "archive.html"}
+    written = {"index.html", "archive.html", "settings.html"}
     (OUT / "index.html").write_text(build_recommendations(authors, tabs, recs))
     (OUT / "archive.html").write_text(build_archive(tabs, archive))
+    (OUT / "settings.html").write_text(build_settings())
     for t in tabs:
         name = tab_href(t["slug"]); written.add(name)
         (OUT / name).write_text(build_genre_tab(t, tabs))
@@ -949,7 +986,7 @@ def main():
         if f.relative_to(OUT).as_posix() not in written: f.unlink()
     ns = sum(len(a["seriesData"]) for a in authors); nb = sum(len(s["books"]) for a in authors for s in a["seriesData"])
     na = sum(len(archive[k]) for k in ("authors", "series", "books", "recommendations"))
-    print(f"{len(authors)} authors, {ns} series, {nb} books -> {len(written)} pages ({len(tabs)} genre tabs + Recommendations + Archive, {na} archived) in {OUT}")
+    print(f"{len(authors)} authors, {ns} series, {nb} books -> {len(written)} pages ({len(tabs)} genre tabs + Recommendations + Archive + Settings, {na} archived) in {OUT}")
     if warnings:
         print(f"{len(warnings)} warning(s):"); [print("  - " + w) for w in warnings]
 

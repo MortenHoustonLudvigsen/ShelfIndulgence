@@ -2,11 +2,11 @@
  "name": "Frank Herbert",
  "authorSort": "Herbert, Frank",
  "primaryGenre": "Science Fiction",
- "description": "Author of Dune, the landmark novel of the desert planet Arrakis and its spice, and five sequels. He also wrote the Pandora books with Bill Ransom and the ConSentiency novels about saboteur Jorj X. McKie.",
+ "description": "Author of Dune, the landmark novel of the desert planet Arrakis and its spice, and five sequels. Brian Herbert and Kevin J. Anderson's continuation and prequel novels are folded into the Dune series page. He also wrote the Pandora books with Bill Ransom and the ConSentiency novels about saboteur Jorj X. McKie.",
  "genres": [
   "Science Fiction"
  ],
- "seriesCount": 4,
+ "seriesCount": 3,
  "seriesPages": 0,
  "booksTotal": 29,
  "booksOwned": 8,
@@ -21,12 +21,12 @@
    "firstYear": 1965,
    "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/6588e7df-09b9-4d72-a6c8-04d8fefd5654",
    "canvasId": null,
-   "booksTotal": 6,
-   "booksOwned": 6,
+   "booksTotal": 23,
+   "booksOwned": 8,
    "coverStack": {
     "asset": null,
-    "file": "frank-herbert/stacks/frank-herbert-dune.png",
-    "path": "frank-herbert/stacks/frank-herbert-dune.png"
+    "file": "frank-herbert/stacks/dune.png",
+    "path": "frank-herbert/stacks/dune.png"
    },
    "covers": [
     "frank-herbert/covers/dune-1-dune.jpg",
@@ -69,25 +69,6 @@
    "covers": [
     "frank-herbert/covers/consentiency-1-whipping-star.jpg",
     "frank-herbert/covers/consentiency-2-the-dosadi-experiment.jpg"
-   ]
-  },
-  {
-   "name": "Dune Expanded Universe (Brian Herbert and Kevin J. Anderson)",
-   "slug": "dune-expanded-universe-brian-herbert-and-kevin-j-anderson",
-   "firstYear": 1999,
-   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/6588e7df-09b9-4d72-a6c8-04d8fefd5654",
-   "canvasId": null,
-   "booksTotal": 17,
-   "booksOwned": 2,
-   "coverStack": {
-    "asset": null,
-    "file": "frank-herbert/stacks/frank-herbert-duneexp.png",
-    "path": "frank-herbert/stacks/frank-herbert-duneexp.png"
-   },
-   "covers": [
-    "frank-herbert/covers/duneexp-1-house-atreides.jpg",
-    "frank-herbert/covers/duneexp-2-house-harkonnen.jpg",
-    "frank-herbert/covers/duneexp-3-house-corrino.jpg"
    ]
   }
  ]

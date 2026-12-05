@@ -4,9 +4,9 @@ This brief is the living source of truth for Morten's book library. Read it full
 
 ## What it is
 
-**Shelf Indulgence** is a simple static HTML site: no frames, no JavaScript, and no `target` attributes except on GitHub issue links (see the 5 December 2026 exception below). GitHub Pages serves `main` `/docs` of the public repo [MortenHoustonLudvigsen/ShelfIndulgence](https://github.com/MortenHoustonLudvigsen/ShelfIndulgence) at https://mortenhoustonludvigsen.github.io/ShelfIndulgence/. Every page has `noindex` (and `robots.txt` disallows crawlers).
+**Shelf Indulgence** is a simple static HTML site: no frames, no JavaScript except one deferred action script, and no `target` attributes except on GitHub issue links (see the 5 December 2026 exceptions below). GitHub Pages serves `main` `/docs` of the public repo [MortenHoustonLudvigsen/ShelfIndulgence](https://github.com/MortenHoustonLudvigsen/ShelfIndulgence) at https://mortenhoustonludvigsen.github.io/ShelfIndulgence/. Every page has `noindex` (and `robots.txt` disallows crawlers).
 
-Links are plain relative `<a href>` that open in the **same tab**. The whole row (or card) is the link; clicking anywhere on it navigates. Never use `target` (except on GitHub issue links), `on*` handlers, iframes, scripts, `grokbot://` URLs, or canvas / cursor.com links.
+Links are plain relative `<a href>` that open in the **same tab**. The whole row (or card) is the link; clicking anywhere on it navigates. Never use `target` (except on GitHub issue links), `on*` handlers, iframes, scripts other than `assets/actions.js`, `grokbot://` URLs, or canvas / cursor.com links.
 
 Data is stored as JSON plus image files. A script builds the site. Prompts, rules and other documentation live in the repo (`prompts/`, `rules/`, `README.md`) but are **not** part of the generated site and must never be copied into `docs/`. The raw Amazon Kindle export CSV never goes in the public repo (it is gitignored).
 
@@ -14,7 +14,7 @@ Work happens on the box under `/workspace/library/`. `site_build/assemble_repo.p
 
 ## Three levels
 
-1. **Main page, in tabs.** The main page is a row of tabs, one page per tab, with the same tab bar at the top of each (the current tab has `aria-current="page"` and is highlighted; the bar scrolls sideways on phones). There are no scripts: each tab is its own HTML file, linked in the same browser tab.
+1. **Main page, in tabs.** The main page is a row of tabs, one page per tab, with the same tab bar at the top of each (the current tab has `aria-current="page"` and is highlighted; the bar scrolls sideways on phones). The tab bar itself uses no scripts: each tab is its own HTML file, linked in the same browser tab.
    - **Recommendations** is the first tab and is `index.html` (see "Recommendations" below).
    - After it come the genre tabs `genre-<slug>.html`. Primary genres are merged into a handful of tabs, defined in `tabs.json` (editable: `slug`, `title`, `genres`, `intro`; a genre that no tab claims falls into an "Other" tab and the build warns). Current tabs: Military SF; Space Opera & Hard SF (Space Opera, Hard Science Fiction, Cyberpunk); Science Fiction (Science Fiction, Science Fiction Thriller, Science Fantasy); Fantasy (Epic Fantasy, Comic Fantasy, Fantasy, Urban Fantasy); Historical & Other.
    - **Archive** is the last tab (`archive.html`). It lists authors, series, books and recommendations that have been removed from the live shelves (see "Remove, restore and delete" below). Archived items do not appear on genre, author or series pages, or in Recommendations, and archived authors do not count toward totals.
@@ -215,8 +215,8 @@ Image paths may be absolute on the box, or relative to the data root in the repo
 
 On the box:
 
-- `site_build/build_site.py` generates the site from the JSON and images (`--data`, `--out`, `--clean`, `--date` for the footer). It resizes covers to 320 px WebP, makes map previews plus a full-resolution copy, and composes a cover stack when one is missing. It warns about missing covers or maps.
-- `site_build/check_links.py` confirms that every internal `href` / `src` resolves, that there are no frames, scripts, unexpected `target` attributes, `on*` handlers, or canvas links, and that GitHub issue URLs are well-formed, with `target="_blank" rel="noopener"` (assignee, label `remove`/`restore`/`delete`/`add`/`ownership`, title and body). It expects the Archive tab on the shared tab bar.
+- `site_build/build_site.py` generates the site from the JSON and images (`--data`, `--out`, `--clean`, `--date` for the footer). It resizes covers to 320 px WebP, makes map previews plus a full-resolution copy, and composes a cover stack when one is missing. It warns about missing covers or maps. It also writes `settings.html` and copies `assets/actions.js` (the one allowed script, included on every page with `defer`).
+- `site_build/check_links.py` confirms that every internal `href` / `src` resolves, that there are no frames, unexpected scripts, unexpected `target` attributes, `on*` handlers, or canvas links, and that GitHub issue URLs are well-formed, with `target="_blank" rel="noopener"` (assignee, label `remove`/`restore`/`delete`/`add`/`ownership`, title and body). It allows exactly one deferred script, `assets/actions.js` (and the Settings page’s use of it), and still fails on any other script, frames or inline handlers. It expects the Archive tab on the shared tab bar.
 - `site_build/stacks.py` composes the fanned three-cover stack.
 - `site_build/shots.sh` takes headless-Chrome screenshots (Recommendations, a genre tab, an author and a series page, and the Archive; desktop and phone widths) into `/workspace/library/site_shots/`.
 - `tools/make_cover.py` generates typographic stand-in covers.
@@ -261,3 +261,5 @@ Decision of 5 December 2026: when a link creates a new GitHub issue (Remove, Res
 - **5 December 2026.** Ownership override: Time Scout (robert-asprin/time-scout/1) marked owned via issue #4 (recorded in ownership-overrides.json).
 
 - **5 December 2026.** Ownership override via issue #7: The House That Jack Built (Robert Asprin, Time Scout book 4) marked owned.
+
+- **5 December 2026.** Morten asked whether GitHub issues could be created without opening the issue page, and approved “Yes, allow the script and token.” This is a deliberate exception to the no-scripts rule. Every page includes one deferred script, `assets/actions.js`. If this browser’s `localStorage` has a token under `shelfIndulgenceToken`, clicks on Remove, Restore, Delete permanently, Add author, Mark owned and Mark not owned POST to the GitHub Issues API (with `assignees: ['MortenHoustonLudvigsen']`, because the routine triggers on issue-assigned) instead of opening the form; on success the link becomes “Sent ✓ #<n>”. With no token, those links still open the pre-filled form in a new tab. A Settings page (`settings.html`), linked small in the footer, not as a tab, is where the token is pasted, tested, saved or removed. The token is stored only in that browser’s localStorage; other sites on mortenhoustonludvigsen.github.io could read it. `check_links.py` allows exactly this script file (and the Settings page’s use of it) and still fails on any other script, frames or inline handlers.

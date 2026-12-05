@@ -49,7 +49,15 @@ def main():
     missing, authors = [], []
     for aj in sorted(glob.glob(str(LIB / "*" / "author.json"))):
         adir = Path(aj).parent; a = adir.name
-        if a in ("repo", "site"): continue
+        if a in ("repo", "site", "archive") or a.startswith("_"): continue
+        try:
+            meta = json.load(open(aj))
+        except Exception:
+            print(f"skip {a}: unreadable author.json"); continue
+        if not meta.get("name"):
+            print(f"skip {a}: author.json has no name"); continue
+        if not glob.glob(str(adir / "series" / "*.json")):
+            print(f"skip {a}: no series JSON (incomplete)"); continue
         authors.append(a)
         (DATA / a / "series").mkdir(parents=True)
         shutil.copy2(aj, DATA / a / "author.json")
@@ -94,7 +102,7 @@ def main():
     abs_left = [f for f in glob.glob(str(DATA / "**" / "*.json"), recursive=True) if "/workspace/" in open(f).read()]
     # tools
     tools = REPO / "tools"; tools.mkdir(parents=True, exist_ok=True)
-    for f in ("build_site.py", "stacks.py", "style.css", "check_links.py", "shots.sh", "assemble_repo.py", "export_mccaffrey_mixon.py"):
+    for f in ("build_site.py", "stacks.py", "style.css", "check_links.py", "shots.sh", "assemble_repo.py", "export_mccaffrey_mixon.py", "actions.js", "actions_test.js"):
         if (HERE / f).exists(): shutil.copy2(HERE / f, tools / f)
     shutil.copy2(LIB / "tools" / "make_cover.py", tools / "make_cover.py")   # shared cover generator
     # build docs

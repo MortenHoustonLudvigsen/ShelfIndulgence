@@ -4,7 +4,7 @@ Every rule Morten has set for the library. When a rule here and an older note di
 
 ## Name and structure
 1. The library is called **Shelf Indulgence**. Never "My Library", including back links and breadcrumbs.
-2. It is a simple **static HTML site**: no frames, no JavaScript, and no `target` attributes except on GitHub issue links (decision of 5 December 2026). GitHub Pages serves `main` `/docs` of MortenHoustonLudvigsen/ShelfIndulgence at https://mortenhoustonludvigsen.github.io/ShelfIndulgence/.
+2. It is a simple **static HTML site**: no frames, no JavaScript except the one deferred action script `assets/actions.js` (decision of 5 December 2026; Morten approved “Yes, allow the script and token.”), and no `target` attributes except on GitHub issue links (also 5 December 2026). GitHub Pages serves `main` `/docs` of MortenHoustonLudvigsen/ShelfIndulgence at https://mortenhoustonludvigsen.github.io/ShelfIndulgence/.
 3. It has **three levels**:
    - the main page (`index.html`);
    - one page per author (`authors/<author>.html`);
@@ -12,7 +12,7 @@ Every rule Morten has set for the library. When a rule here and an older note di
 4. Breadcrumbs follow those levels: "Shelf Indulgence › Author › Series".
 
 ## Main page
-5. The main page is a row of **tabs**, one HTML page per tab with the same tab bar on each (current tab highlighted with `aria-current`, bar scrolls sideways on phones; no scripts). **Recommendations** is the first tab (`index.html`); the rest are genre tabs (`genre-<slug>.html`); **Archive** is the last tab (`archive.html`).
+5. The main page is a row of **tabs**, one HTML page per tab with the same tab bar on each (current tab highlighted with `aria-current`, bar scrolls sideways on phones; the tab bar itself uses no scripts). **Recommendations** is the first tab (`index.html`); the rest are genre tabs (`genre-<slug>.html`); **Archive** is the last tab (`archive.html`).
 6. The tab mapping is defined in `tabs.json` (editable). Several primary genres are merged into each tab so there are only about five or six genre tabs. A genre that no tab claims goes to an "Other" tab and the build warns.
 7. Keep each genre tab **compact**. Authors are grouped by their **primary genre** and, within a genre, sorted by **surname** (`authorSort`, "Last, First").
 8. Under each author, show a **strip of their series ordered by the year the first book came out** (oldest first). Each series gets the same stacked-cover image the author page uses, plus its first year and an owned/total count.
@@ -61,9 +61,9 @@ Every rule Morten has set for the library. When a rule here and an older note di
     - Usual sources: ISFDB, Wikipedia, Open Library, publisher and author sites, Goodreads.
 
 ## Links and publishing
-29. Every in-library link is a **plain relative `<a href>` that opens in the same tab**. No `target` (except as below), no JavaScript, no iframes, no `on*` handlers, no `grokbot://` URLs, and no canvas or cursor.com links. The whole row or card is the link. Remove / Restore / Delete permanently / Add author / Mark owned / Mark not owned links are also plain `<a>` tags and must never be nested inside another `<a>`. Exception (5 December 2026): those GitHub issue links open in a **new tab** (`target="_blank" rel="noopener"`). All other navigation stays in the same tab.
+29. Every in-library link is a **plain relative `<a href>` that opens in the same tab**. No `target` (except as below), no JavaScript except `assets/actions.js`, no iframes, no `on*` handlers, no `grokbot://` URLs, and no canvas or cursor.com links. The whole row or card is the link. Remove / Restore / Delete permanently / Add author / Mark owned / Mark not owned links are also plain `<a>` tags and must never be nested inside another `<a>`. Exception (5 December 2026): those GitHub issue links open in a **new tab** (`target="_blank" rel="noopener"`). All other navigation stays in the same tab. A second exception (5 December 2026, with Morten’s approval): if a token is saved on the Settings page, `assets/actions.js` (included on every page with `defer`) intercepts those issue links and creates the issue through the GitHub API instead of opening the form. With no token, the links behave as before. Settings (`settings.html`) is linked small in the footer, not as a tab.
 30. The site is private in spirit. Every page has `<meta name="robots" content="noindex">`, and `robots.txt` disallows all.
-31. Every page footer shows the date the site was last updated.
+31. Every page footer shows the date the site was last updated, and a small Settings link.
 32. Prompts and documentation live in the repo (`prompts/`, `rules/`, `README.md`) but must not be copied into `docs/`.
 33. **Publish** from `/workspace/library` with `site_build/assemble_repo.py`, then `git commit` and `git push` in `repo/`. Use `bash -lc` so the token in `GITHUB_SHELF_TOKEN` is available. Never print, echo or commit that token.
 
@@ -72,7 +72,7 @@ Every rule Morten has set for the library. When a rule here and an older note di
 35. The **Archive** tab lists archived items (name, type, date, reason, thumbnail) with **Restore** (`labels=restore`, `shelf-restore`) and **Delete permanently** (`labels=delete`, `shelf-delete`) links, plus a short warning next to permanent deletion.
     - Restore moves the item back and clears the `removed` exclusion.
     - Delete permanently removes it from the archive and adds it to `exclusions.json` `permanent`, so the weekly check will never re-add it.
-36. `check_links.py` must accept these GitHub issue URLs only when they are well-formed (assignee, label `remove`/`restore`/`delete`/`add`/`ownership`, title, body) and must still require every internal link to resolve.
+36. `check_links.py` must accept these GitHub issue URLs only when they are well-formed (assignee, label `remove`/`restore`/`delete`/`add`/`ownership`, title, body) and must still require every internal link to resolve. It allows exactly one deferred script, `assets/actions.js` (and the Settings page’s use of it), and must still fail on any other script, frames or inline handlers.
 37. **Add author** (5 December 2026). Each pick in "New authors and series I might like" has an **Add author** link (a small positive link, not grey like Remove) that opens a pre-filled issue (`assignees=MortenHoustonLudvigsen`, `labels=add`, title `Add author: <Name>`, fenced `shelf-add` body with `type`, `name`, `slug` and `recommendation id`). **Clicking Add counts as Morten's approval** to add that author. The routine builds the author fully as the brief requires (every series except romance, owned flags, covers, blurbs, Amazon links, tab mapping), removes the pick from `recommendations.json`, rebuilds, pushes, and closes the issue.
 
 38. **Ownership toggle** (5 December 2026). Every book on a series page, and every book row that shows an owned state (including Recommendations "Next in series"), has a **Mark owned** or **Mark not owned** link next to Remove. It opens a pre-filled issue (`assignees=MortenHoustonLudvigsen`, `labels=ownership`, title prefix exactly `Mark owned:` or `Mark not owned:`, fenced `shelf-own` body with `type: book`, author, series, book, and `owned: true|false` as the desired new state). The routine writes `data/ownership-overrides.json` (book id → `{owned, date, issue}`). The build and any Kindle refresh apply that file last, so manual toggles always win. Overrides are reflected in badges, owned/total counts and Recommendations (an owned book leaves Next in series; a not-owned one can enter it).

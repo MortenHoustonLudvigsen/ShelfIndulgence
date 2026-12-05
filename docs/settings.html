@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<title>Settings · Shelf Indulgence</title>
+<meta name="description" content="Store a GitHub token so action links can create issues without opening the form.">
+<link rel="stylesheet" href="style.css">
+<script src="assets/actions.js" defer></script>
+</head>
+<body>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Shelf Indulgence</a><span class="sep">›</span><span aria-current="page">Settings</span></nav>
+<h1>Settings</h1>
+<p class="lede">Save a GitHub personal access token in this browser so Remove, Restore, Delete permanently, Add author, Mark owned and Mark not owned can create the issue directly, without opening the new-issue page. With no token saved, those links still open the pre-filled form in a new tab.</p>
+<form id="shelf-token-form" class="settings-form" action="#" method="post">
+<label class="settings-label" for="shelf-token">Personal access token</label>
+<input type="password" id="shelf-token" name="token" autocomplete="off" spellcheck="false" aria-describedby="shelf-token-help">
+<div class="settings-actions">
+<button type="submit" id="shelf-token-save">Save</button>
+<button type="button" id="shelf-token-remove">Remove</button>
+<button type="button" id="shelf-token-test">Test</button>
+</div>
+</form>
+<p id="shelf-token-status" class="note" role="status"></p>
+<h2>How to create a token</h2>
+<ol class="settings-steps">
+<li>Open <a href="https://github.com/settings/personal-access-tokens/new" rel="noopener">https://github.com/settings/personal-access-tokens/new</a> and sign in as <strong>MortenHoustonLudvigsen</strong>.</li>
+<li>Give the token a name (for example, “Shelf Indulgence actions”) and pick an expiry.</li>
+<li>Under <strong>Repository access</strong>, choose <strong>Only select repositories</strong> and select <strong>ShelfIndulgence</strong>.</li>
+<li>Under <strong>Permissions</strong>, set <strong>Issues</strong> to <strong>Read and write</strong>. Metadata read access is granted automatically.</li>
+<li>Generate the token, copy it, paste it above, and click Save. Use Test to confirm it can read the repository.</li>
+</ol>
+<p id="shelf-token-help" class="note">The token is stored only in this browser’s localStorage (key <code>shelfIndulgenceToken</code>). It is never written to the site or the repo. Other pages on <code>mortenhoustonludvigsen.github.io</code> could read it, so only use this on a machine you trust.</p>
+
+</main>
+<footer class="foot wrap">Shelf Indulgence · last updated 5 December 2026 · owned marks from my Kindle library (amazon.com), with manual toggles · <a href="settings.html">Settings</a></footer>
+</body>
+</html>

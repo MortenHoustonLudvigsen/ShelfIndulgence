@@ -270,3 +270,25 @@ details.rec-genre > summary .small { font-weight: 400; margin-left: 6px; }
 .own-toggle:hover, .own-toggle:focus-visible { color: var(--accent); text-decoration: underline; }
 .rside .own-toggle { margin-left: 12px; }
 .tags .own-toggle { margin-left: 8px; }
+
+/* footer Settings link: small, muted, same tab */
+.foot a { color: var(--ink3); }
+.foot a:hover, .foot a:focus-visible { color: var(--accent); }
+
+/* Settings page */
+.settings-form { margin: 18px 0 10px; max-width: 640px; display: flex; flex-direction: column; gap: 8px; }
+.settings-label { font-size: 14px; font-weight: 650; }
+.settings-form input[type=password] {
+  width: 100%; max-width: 640px; padding: 8px 10px; border: 1px solid var(--rule2);
+  border-radius: 8px; background: var(--paper); color: var(--ink); font: inherit;
+}
+.settings-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.settings-form button {
+  font: inherit; font-size: 14px; padding: 8px 12px; border-radius: 8px;
+  border: 1px solid var(--rule2); background: var(--paper); color: var(--ink); cursor: pointer;
+}
+.settings-form button[type=submit] { background: var(--accent); color: #fff; border-color: transparent; }
+.settings-form button:hover, .settings-form button:focus-visible { text-decoration: underline; }
+.settings-steps { max-width: 720px; color: var(--ink2); }
+.settings-steps li { margin: 6px 0; }
+.shelf-token-msg { font-size: 12px; color: var(--ink3); margin-left: 8px; }

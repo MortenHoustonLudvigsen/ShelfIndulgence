@@ -2,7 +2,7 @@
  "name": "Frank Herbert",
  "authorSort": "Herbert, Frank",
  "primaryGenre": "Science Fiction",
- "description": "Author of Dune, the landmark novel of the desert planet Arrakis and its spice, and five sequels. He also wrote the Pandora books with Bill Ransom and the ConSentiency novels about saboteur Jorj X. McKie.",
+ "description": "Author of Dune, the landmark novel of the desert planet Arrakis and its spice, and five sequels. Brian Herbert and Kevin J. Anderson's continuation and prequel novels are folded into the Dune series page. He also wrote the Pandora books with Bill Ransom and the ConSentiency novels about saboteur Jorj X. McKie.",
  "standalones": [
   "The Dragon in the Sea (1956)",
   "The Green Brain (1966)",
@@ -18,7 +18,6 @@
  "series": [
   "dune",
   "the-pandora-sequence",
-  "the-consentiency-jorj-x-mckie",
-  "dune-expanded-universe-brian-herbert-and-kevin-j-anderson"
+  "the-consentiency-jorj-x-mckie"
  ]
 }

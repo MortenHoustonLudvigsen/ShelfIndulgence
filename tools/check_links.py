@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Check every internal href/src in /workspace/library/site resolves to a file, and that pages use
-no frames, scripts, unexpected target= attributes or absolute links back to cursor.com canvases.
+no frames, unexpected scripts, unexpected target= attributes or absolute links back to cursor.com canvases.
 
 External http(s) links are allowed. GitHub new-issue URLs (Remove / Restore / Delete permanently)
 must be well-formed: the ShelfIndulgence issues/new form, assigned to MortenHoustonLudvigsen,
@@ -15,14 +15,16 @@ SITE = Path(sys.argv[1] if len(sys.argv) > 1 else "/workspace/library/site")
 ISSUE_PREFIX = "https://github.com/MortenHoustonLudvigsen/ShelfIndulgence/issues/new"
 ALLOWED_LABELS = {"remove", "restore", "delete", "add", "ownership"}
 ASSIGNEE = "MortenHoustonLudvigsen"
+ALLOWED_SCRIPTS = {"assets/actions.js"}
 
 class P(HTMLParser):
     def __init__(self):
-        super().__init__(); self.refs = []; self.bad = []; self.ids = set()
+        super().__init__(); self.refs = []; self.bad = []; self.ids = set(); self.scripts = []
         self._stack = []; self._a_depth = 0
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
-        if tag in ("iframe", "frame", "frameset", "script"): self.bad.append(f"<{tag}>")
+        if tag in ("iframe", "frame", "frameset"): self.bad.append(f"<{tag}>")
+        if tag == "script": self.scripts.append((a, tag))
         if any(k.startswith("on") for k in a): self.bad.append(f"inline handler on <{tag}>")
         if "id" in a: self.ids.add(a["id"])
         if tag == "a":
@@ -62,6 +64,22 @@ for f in sorted(SITE.rglob("*.html")):
 for f, p in parsed.items():
     rel = f.relative_to(SITE)
     for b in p.bad: errors.append(f"{rel}: {b}")
+    for attrs, _tag in p.scripts:
+        src = (attrs.get("src") or "").strip()
+        if not src:
+            errors.append(f"{rel}: inline <script>"); continue
+        if "defer" not in attrs:
+            errors.append(f"{rel}: <script> {src} missing defer")
+        u = urlparse(src)
+        if u.scheme:
+            errors.append(f"{rel}: unexpected script src {src}"); continue
+        target = (f.parent / unquote(u.path)).resolve()
+        try:
+            script_rel = target.relative_to(SITE.resolve()).as_posix()
+        except ValueError:
+            errors.append(f"{rel}: script escapes site root {src}"); continue
+        if script_rel not in ALLOWED_SCRIPTS:
+            errors.append(f"{rel}: unexpected script {src}")
     for tag, ref, target, relattr in p.refs:
         u = urlparse(ref)
         is_issue = (u.netloc == "github.com" and u.path.rstrip("/").endswith("/issues/new"))
@@ -111,4 +129,4 @@ print(f"{pages} pages, {checked} internal links/images checked, {len(external)} 
 if orphans: print("orphan pages:", orphans)
 if errors:
     print(f"{len(errors)} problem(s):"); [print("  " + e) for e in errors[:200]]; sys.exit(1)
-print("OK: all internal links resolve; no frames, scripts or unexpected target attributes")
+print("OK: all internal links resolve; no frames, unexpected scripts or unexpected target attributes")
