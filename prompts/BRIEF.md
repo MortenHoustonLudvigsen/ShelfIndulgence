@@ -255,3 +255,4 @@ If the weekly work is done differently from this brief, update the brief and tha
 
 Decision of 5 December 2026: when a link creates a new GitHub issue (Remove, Restore, Delete permanently, Add author, Mark owned, Mark not owned), it must open in a **new tab** (`target="_blank" rel="noopener"`). This is the only exception to the same-tab rule. All other site navigation — tabs, author and series pages, Amazon links, source links, stretched-link rows — still opens in the same tab, with no `target` attribute. `check_links.py` requires `target="_blank" rel="noopener"` on well-formed issue URLs and still forbids `target` on every other link.
 - **5 December 2026.** Nora Roberts deleted permanently from the Archive via issue #2 (added to `permanent` exclusions; the weekly check must never re-add her).
+- **5 December 2026.** Abby Weeks deleted permanently from the Archive via issue #3 (added to `permanent` exclusions; the weekly check must never re-add her).
