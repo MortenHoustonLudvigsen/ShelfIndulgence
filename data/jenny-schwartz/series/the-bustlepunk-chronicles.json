@@ -1,0 +1,71 @@
+{
+ "series": "The Bustlepunk Chronicles",
+ "author": "Jenny Schwartz",
+ "authorSlug": "jenny-schwartz",
+ "genre": "Romance",
+ "description": "Steampunk romance novellas about a suffragette and an American inventor in colonial Western Australia.",
+ "firstYear": 2011,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Wanted: One Scoundrel",
+   "year": "2011",
+   "publisher": "Carina Press",
+   "edition": "Carina Press kindle edition",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "A steampunk romance novella: suffragette Esme Smith in colonial Western Australia wants a scoundrel to argue her views in men-only clubs. It is book 1 of The Bustlepunk Chronicles, first published in 2011.",
+   "summaryWritten": true,
+   "coverFile": "jenny-schwartz/covers/the-bustlepunk-chronicles/01-wanted-one-scoundrel.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/dp/B005Z1CFSE"
+  },
+  {
+   "n": "2",
+   "title": "Courting Trouble",
+   "year": "2012",
+   "publisher": "Carina Press",
+   "edition": "Carina Press kindle edition",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "Swan River Colony, Australia, 1895: suffragette Esme Smith wants respect, and her beau, the American inventor Jed Reeve, keeps trying to protect her. With the courtship stalled, Esme wonders whether a modern woman can share her life without losing herself.",
+   "summaryWritten": true,
+   "coverFile": "jenny-schwartz/covers/the-bustlepunk-chronicles/02-courting-trouble.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/dp/B008O53T88"
+  },
+  {
+   "n": "3",
+   "title": "Curses and Confetti",
+   "year": "2014",
+   "publisher": "Jenny Schwartz",
+   "edition": "Jenny Schwartz kindle edition",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "Esme Smith and Jed Reeve's wedding is set to be the event of the year, until the Gypsy Oracle comes to town, a man is killed and Jed is compromised. Esme has to save her man and survive Grandma.",
+   "summaryWritten": true,
+   "coverFile": "jenny-schwartz/covers/the-bustlepunk-chronicles/03-curses-and-confetti.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/dp/B00NXFPTZK"
+  }
+ ],
+ "sources": [
+  "ISFDB (https://www.isfdb.org) for series lists, first editions and cover artists",
+  "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
+  "https://www.goodreads.com/author/list/1330145.Jenny_Schwartz",
+  "Ownership: Kindle library (amazon.com) as of 5 December 2026"
+ ]
+}

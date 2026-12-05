@@ -1,0 +1,81 @@
+{
+ "series": "Dragon Jousters",
+ "author": "Mercedes Lackey",
+ "authorSlug": "mercedes-lackey",
+ "genre": "Epic Fantasy",
+ "description": "A serf boy in an Egyptian-style kingdom steals a dragon egg and raises the dragon to escape and fight.",
+ "firstYear": 2003,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Joust",
+   "year": 2003,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Vetch, a serf in a land at war, secretly raises a dragon of his own while working for a dragon rider of the enemy.",
+   "coverFile": "mercedes-lackey/covers/lackey-dragon-jousters/01-joust.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Joust+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "Alta",
+   "year": 2004,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Vetch, now free and calling himself Kiron, trains dragons and riders for his own people, the Altans.",
+   "coverFile": "mercedes-lackey/covers/lackey-dragon-jousters/02-alta.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Alta+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "3",
+   "title": "Sanctuary",
+   "year": 2005,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Kiron and the Altan jousters build up their own wing of dragons and look for a new home and allies.",
+   "coverFile": "mercedes-lackey/covers/lackey-dragon-jousters/03-sanctuary.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Sanctuary+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "4",
+   "title": "Aerie",
+   "year": 2006,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Kiron and the dragon riders take on the corrupt priests and the enemy forces in the final Dragon Jousters book.",
+   "coverFile": "mercedes-lackey/covers/lackey-dragon-jousters/04-aerie.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Aerie+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

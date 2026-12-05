@@ -1,0 +1,144 @@
+{
+ "name": "Abby Weeks",
+ "authorSort": "Weeks, Abby",
+ "primaryGenre": "Erotica",
+ "description": "Erotic fiction serials, mostly short episodes about secret lives in wealthy communities.",
+ "genres": [
+  "Erotica"
+ ],
+ "seriesCount": 7,
+ "seriesPages": 7,
+ "booksTotal": 33,
+ "booksOwned": 5,
+ "thumbnailAsset": "abby-weeks/stacks/weeks-arrangement.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "The Arrangement",
+   "firstYear": 2013,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 5,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "abby-weeks/stacks/weeks-arrangement.png"
+   },
+   "covers": [
+    "abby-weeks/covers/weeks-arrangement-the-arrangement-1.jpg",
+    "abby-weeks/covers/weeks-arrangement-the-arrangement-2.jpg",
+    "abby-weeks/covers/weeks-arrangement-the-arrangement-3.jpg"
+   ]
+  },
+  {
+   "name": "The Assignment",
+   "firstYear": 2013,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "abby-weeks/stacks/weeks-assignment.png"
+   },
+   "covers": [
+    "abby-weeks/covers/weeks-assignment-the-assignment-1.jpg",
+    "abby-weeks/covers/weeks-assignment-the-assignment-2.jpg",
+    "abby-weeks/covers/weeks-assignment-the-assignment-3.jpg"
+   ]
+  },
+  {
+   "name": "The Neighbor",
+   "firstYear": 2013,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 6,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "abby-weeks/stacks/weeks-neighbor.png"
+   },
+   "covers": [
+    "abby-weeks/covers/weeks-neighbor-the-neighbor.jpg",
+    "abby-weeks/covers/weeks-neighbor-the-neighbor-2.jpg",
+    "abby-weeks/covers/weeks-neighbor-the-neighbor-3.jpg"
+   ]
+  },
+  {
+   "name": "Alpha: Who Is Holden West?",
+   "firstYear": 2014,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "abby-weeks/stacks/weeks-alpha.png"
+   },
+   "covers": [
+    "abby-weeks/covers/weeks-alpha-alpha-part-1.jpg",
+    "abby-weeks/covers/weeks-alpha-alpha-part-2.jpg",
+    "abby-weeks/covers/weeks-alpha-alpha-part-3.jpg"
+   ]
+  },
+  {
+   "name": "The Darkness Trilogy",
+   "firstYear": 2014,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "abby-weeks/stacks/weeks-darkness.png"
+   },
+   "covers": [
+    "abby-weeks/covers/weeks-darkness-tangled-rose.jpg",
+    "abby-weeks/covers/weeks-darkness-tainted-rose.jpg",
+    "abby-weeks/covers/weeks-darkness-twisted-rose.jpg"
+   ]
+  },
+  {
+   "name": "The Wives of Beverly Row",
+   "firstYear": 2014,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 6,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "abby-weeks/stacks/weeks-wives.png"
+   },
+   "covers": [
+    "abby-weeks/covers/weeks-wives-the-wives-of-beverly-row-1.jpg",
+    "abby-weeks/covers/weeks-wives-the-wives-of-beverly-row-2.jpg",
+    "abby-weeks/covers/weeks-wives-the-wives-of-beverly-row-3.jpg"
+   ]
+  },
+  {
+   "name": "Wolfpack Trilogy",
+   "firstYear": 2015,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "abby-weeks/stacks/weeks-wolfpack.png"
+   },
+   "covers": [
+    "abby-weeks/covers/weeks-wolfpack-given-to-the-pack.jpg",
+    "abby-weeks/covers/weeks-wolfpack-taken-by-the-pack-wolf-shifter-menage.jpg",
+    "abby-weeks/covers/weeks-wolfpack-loved-by-the-pack.jpg"
+   ]
+  }
+ ]
+}

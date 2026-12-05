@@ -1,0 +1,81 @@
+{
+ "series": "Doubled Edge (Elizabethan Elves)",
+ "author": "Mercedes Lackey",
+ "authorSlug": "mercedes-lackey",
+ "genre": "Fantasy",
+ "description": "Elizabethan England's royal court, shadowed by elven politics in the Underhill realm. Co-written with Roberta Gellis.",
+ "firstYear": 2004,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "This Scepter'd Isle",
+   "year": 2004,
+   "publisher": null,
+   "coauthor": "Roberta Gellis",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Elves of Elfhame Avalon secretly watch over the young Lady Elizabeth during the reign of Henry VIII. Co-written with Roberta Gellis.",
+   "coverFile": "mercedes-lackey/covers/lackey-doubled-edge/01-this-scepter-d-isle.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=This+Scepter%27d+Isle+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "Ill Met by Moonlight",
+   "year": 2005,
+   "publisher": null,
+   "coauthor": "Roberta Gellis",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The Sidhe and their human allies protect Elizabeth as England's future hangs on her survival. Co-written with Roberta Gellis.",
+   "coverFile": "mercedes-lackey/covers/lackey-doubled-edge/02-ill-met-by-moonlight.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Ill+Met+by+Moonlight+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "3",
+   "title": "By Slanderous Tongues",
+   "year": 2007,
+   "publisher": null,
+   "coauthor": "Roberta Gellis",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "With Henry VIII dead, Elizabeth's elven protectors guard her from those plotting around the boy king Edward VI. Co-written with Roberta Gellis.",
+   "coverFile": "mercedes-lackey/covers/lackey-doubled-edge/03-by-slanderous-tongues.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=By+Slanderous+Tongues+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "4",
+   "title": "And Less than Kind",
+   "year": 2008,
+   "publisher": null,
+   "coauthor": "Roberta Gellis",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "As Edward VI dies and Lady Jane Grey is set up as queen, the elves help Elizabeth stay alive. Co-written with Roberta Gellis.",
+   "coverFile": "mercedes-lackey/covers/lackey-doubled-edge/04-and-less-than-kind.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=And+Less+than+Kind+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

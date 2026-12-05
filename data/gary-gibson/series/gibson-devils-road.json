@@ -1,0 +1,49 @@
+{
+ "series": "Devil's Road",
+ "author": "Gary Gibson",
+ "authorSlug": "gary-gibson",
+ "genre": "Science Fiction",
+ "description": "A getaway driver races through a lawless zone to investigate a mysterious vortex.",
+ "firstYear": 2020,
+ "maps": [],
+ "books": [
+  {
+   "n": "0.5",
+   "title": "Our Lady of Holy Death: A Prequel to Devil's Road",
+   "year": null,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A prequel novella: an old friend and rival from the Devil's Run asks getaway driver Dutch McGuire for help in San Salvador, and she ends up trapped in his trouble.",
+   "coverFile": "gary-gibson/covers/gibson-devils-road/01-our-lady-of-holy-death-a-prequel-to-devil-s-road.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Our+Lady+of+Holy+Death%3A+A+Prequel+to+Devil%27s+Road+Gary+Gibson&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "1",
+   "title": "Devil’s Road",
+   "year": 2020,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Broken out of jail by an unstable oligarch, former getaway driver Dutch McGuire must investigate a mysterious vortex at the heart of Teijouan to win her freedom. Her cover is a deadly road race.",
+   "coverFile": "gary-gibson/covers/gibson-devils-road/02-devil-s-road.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Devil%E2%80%99s+Road+Gary+Gibson&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

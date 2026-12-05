@@ -1,0 +1,65 @@
+{
+ "series": "The Interdependency",
+ "author": "John Scalzi",
+ "authorSlug": "john-scalzi",
+ "genre": "Space Opera",
+ "description": "A human empire depends on the Flow, a current between stars, and the Flow is collapsing.",
+ "firstYear": 2017,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Collapsing Empire",
+   "year": 2017,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "In a new universe, human worlds are linked only by the Flow, an extra-dimensional current between stars. As new Emperox Cardenia takes the throne, a scientist learns the Flow is collapsing, and rival houses scheme for power.",
+   "coverFile": "john-scalzi/covers/scalzi-interdependency/01-the-collapsing-empire.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Collapsing+Empire+John+Scalzi&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "The Consuming Fire",
+   "year": 2018,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "The Flow is disappearing, threatening to strand entire systems. Emperox Grayland II tries to prepare her people while powerful nobles plot to overthrow her.",
+   "coverFile": "john-scalzi/covers/scalzi-interdependency/02-the-consuming-fire.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Consuming+Fire+John+Scalzi&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "3",
+   "title": "The Last Emperox",
+   "year": 2020,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "The Flow's collapse speeds up and billions face being cut off. Grayland II fights to save as many as possible as her enemies make their final move. The trilogy's conclusion.",
+   "coverFile": "john-scalzi/covers/scalzi-interdependency/03-the-last-emperox.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Last+Emperox+John+Scalzi&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

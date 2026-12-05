@@ -1,0 +1,65 @@
+{
+ "series": "Stark's War (as John G. Hemry)",
+ "author": "Jack Campbell",
+ "authorSlug": "jack-campbell",
+ "genre": "Military Science Fiction",
+ "description": "As John G. Hemry: a sergeant leads a soldiers' revolt during a war on the Moon.",
+ "firstYear": 2000,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Stark's War",
+   "year": 2000,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Written as John G. Hemry. In a war for control of the Moon, Sergeant Ethan Stark tries to keep his squad alive in an airless battlefield while his commanders make it harder.",
+   "coverFile": "jack-campbell/covers/campbell-starks-war/01-stark-s-war.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Stark%27s+War+John+G.+Hemry&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "Stark's Command",
+   "year": 2001,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "After US forces on the Moon overthrow their officers, Sergeant Stark is put in command. Now he has to fight the enemy and govern his own troops.",
+   "coverFile": "jack-campbell/covers/campbell-starks-war/02-stark-s-command.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Stark%27s+Command+John+G.+Hemry&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "3",
+   "title": "Stark's Crusade",
+   "year": 2002,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The trilogy's final book: Stark and his soldiers must decide their future while Earth tries to take them back under control.",
+   "coverFile": "jack-campbell/covers/campbell-starks-war/03-stark-s-crusade.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Stark%27s+Crusade+John+G.+Hemry&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "name": "A. G. Riddle",
+ "authorSort": "Riddle, A. G.",
+ "primaryGenre": "Science Fiction Thriller",
+ "description": "Science fiction thrillers about human origins, pandemics and the end of the world.",
+ "standalones": [
+  "Departure",
+  "Lost in Time",
+  "Quantum Radio"
+ ],
+ "series": [
+  "riddle-origin",
+  "riddle-extinction",
+  "riddle-long-winter"
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "series": "The Shoal Sequence",
+ "author": "Gary Gibson",
+ "authorSlug": "gary-gibson",
+ "genre": "Space Opera",
+ "description": "Only the alien Shoal know how to travel faster than light, and a pilot uncovers the terrible secret they have hidden.",
+ "firstYear": 2007,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Stealing Light",
+   "year": 2007,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "In the 25th century only the alien Shoal know the secret of faster-than-light travel, which gives them control of all trade and exploration. Pilot Dakota Merrick, who has a machine-head implant, is hired for a job that uncovers the terrible secret the Shoal have hidden for a quarter of a million years.",
+   "coverFile": "gary-gibson/covers/gibson-shoal/01-stealing-light.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Stealing+Light+Gary+Gibson&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "Nova War",
+   "year": 2009,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Dakota now knows the Shoal's secret and tries to stop it spreading, and to stop the Nova War. A Shoal member is found adrift near a Bandati colony, far from home, and the war begins to spread.",
+   "coverFile": "gary-gibson/covers/gibson-shoal/02-nova-war.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Nova+War+Gary+Gibson&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "3",
+   "title": "Empire of Light",
+   "year": 2010,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "The Nova War spreads across the galaxy as the Emissaries reach human space and force the Shoal into retreat. When Dakota leaves to follow a lead, her ally Corso is left to face the danger at home.",
+   "coverFile": "gary-gibson/covers/gibson-shoal/03-empire-of-light.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Empire+of+Light+Gary+Gibson&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "4",
+   "title": "Marauder",
+   "year": 2013,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A later novel in the same universe. Pilot Megan Jacinth must find her friend Bash, whom she left for dead, because his unique skills may be the only way to save a world, even if it costs her life.",
+   "coverFile": "gary-gibson/covers/gibson-shoal/04-marauder.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Marauder+Gary+Gibson&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

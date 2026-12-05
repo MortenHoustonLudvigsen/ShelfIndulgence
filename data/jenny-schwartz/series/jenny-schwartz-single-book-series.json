@@ -1,0 +1,35 @@
+{
+ "series": "Jenny Schwartz: Single-Book Series",
+ "author": "Jenny Schwartz",
+ "authorSlug": "jenny-schwartz",
+ "genre": "Romance",
+ "description": "Raid, the only book in the Kidnapped Brides series.",
+ "firstYear": 2017,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Raid",
+   "year": "2017",
+   "publisher": "Amazon Digital Services",
+   "edition": "Amazon Digital Services kindle edition",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": "Kidnapped Brides",
+   "owned": false,
+   "ownedNote": "",
+   "summary": "No Nomad can ignore a summons from the Oracle to submit to a raiding party sent to find their one true love. Alexa Maven, imprisoned by the information broker Fagan, has learned to think of love as a lie, until Mikal Fforde comes for her.",
+   "summaryWritten": true,
+   "coverFile": "jenny-schwartz/covers/jenny-schwartz-single-book-series/01-raid.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Raid+Jenny+Schwartz&i=digital-text"
+  }
+ ],
+ "sources": [
+  "ISFDB (https://www.isfdb.org) for series lists, first editions and cover artists",
+  "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
+  "https://www.goodreads.com/author/list/1330145.Jenny_Schwartz",
+  "Ownership: Kindle library (amazon.com) as of 5 December 2026"
+ ]
+}

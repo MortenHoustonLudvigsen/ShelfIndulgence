@@ -1,0 +1,65 @@
+{
+ "series": "Diana Tregarde",
+ "author": "Mercedes Lackey",
+ "authorSlug": "mercedes-lackey",
+ "genre": "Urban Fantasy",
+ "description": "Witch and romance writer Diana Tregarde solves supernatural crimes in 1980s America.",
+ "firstYear": 1989,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Burning Water",
+   "year": 1989,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Witch and romance writer Diana Tregarde helps a Dallas detective hunt whoever is committing ritual murders tied to an Aztec god.",
+   "coverFile": "mercedes-lackey/covers/lackey-diana-tregarde/01-burning-water.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Burning+Water+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "Children of the Night",
+   "year": 1990,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Diana takes a job in a New York occult shop and has to face a vampire-like creature that feeds on life and her friends.",
+   "coverFile": "mercedes-lackey/covers/lackey-diana-tregarde/02-children-of-the-night.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Children+of+the+Night+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "3",
+   "title": "Jinx High",
+   "year": 1991,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Diana goes to a Tulsa high school to find out why a teenage boy's life is suddenly full of bad luck and danger.",
+   "coverFile": "mercedes-lackey/covers/lackey-diana-tregarde/03-jinx-high.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Jinx+High+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

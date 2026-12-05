@@ -1,0 +1,81 @@
+{
+ "series": "Shadow Grail",
+ "author": "Mercedes Lackey",
+ "authorSlug": "mercedes-lackey",
+ "genre": "Urban Fantasy",
+ "description": "Orphaned teenagers at Oakhurst, a school for young magicians, uncover deadly secrets. With Rosemary Edghill.",
+ "firstYear": 2010,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Legacies",
+   "year": 2010,
+   "publisher": null,
+   "coauthor": "Rosemary Edghill",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Spirit White, the sole survivor of a car crash that killed her family, is sent to Oakhurst Academy, a school for young magicians with deadly secrets. Co-written with Rosemary Edghill.",
+   "coverFile": "mercedes-lackey/covers/lackey-shadow-grail/01-legacies.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Legacies+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "Conspiracies",
+   "year": 2011,
+   "publisher": null,
+   "coauthor": "Rosemary Edghill",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Spirit and her friends dig into the disappearances of students at Oakhurst. Co-written with Rosemary Edghill.",
+   "coverFile": "mercedes-lackey/covers/lackey-shadow-grail/02-conspiracies.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Conspiracies+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "3",
+   "title": "Sacrifices",
+   "year": 2013,
+   "publisher": null,
+   "coauthor": "Rosemary Edghill",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Spirit's group closes in on the truth behind Oakhurst's headmaster and his plans. Co-written with Rosemary Edghill.",
+   "coverFile": "mercedes-lackey/covers/lackey-shadow-grail/03-sacrifices.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Sacrifices+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "4",
+   "title": "Victories",
+   "year": 2014,
+   "publisher": null,
+   "coauthor": "Rosemary Edghill",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Spirit and her friends fight to stop the threat to Oakhurst and the world, ending Shadow Grail. Co-written with Rosemary Edghill.",
+   "coverFile": "mercedes-lackey/covers/lackey-shadow-grail/04-victories.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Victories+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

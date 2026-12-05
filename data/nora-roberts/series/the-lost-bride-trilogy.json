@@ -34,10 +34,12 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "Sonya continues to learn the history of Lost Bride Manor and the curse tied to it.",
+   "summary": "Sonya MacTavish has settled into her inherited Victorian manor on the Maine coast, with its footsteps in the night, slamming doors and dreams of the brides who once lived and died there. When she finds an antique mirror that seems to hold the house's darkest secrets, she is drawn to learn what it can tell her about how the seven brides died. Breaking the curse will take the help of her friends and family.",
    "group": null,
    "coverFile": "nora-roberts/covers/the-lost-bride-trilogy/02-the-mirror.jpg",
-   "coverGenerated": true
+   "coverGenerated": true,
+   "summaryOriginal": "Sonya continues to learn the history of Lost Bride Manor and the curse tied to it.",
+   "summaryWritten": true
   },
   {
    "n": "3",
@@ -50,14 +52,17 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "Sonya and her friends face the final confrontation with the curse of Lost Bride Manor.",
+   "summary": "The trilogy's conclusion. Poole Manor has seen the deaths of seven brides and the theft of seven wedding rings, and Sonya, her boyfriend Trey and their friends are forced to witness the ghosts' torment as the evil presence reenacts it. Searching the house for her ancestors' hidden story, Sonya prepares for a battle across two realms against the witch in the black dress who wants the manor for herself.",
    "group": null,
-   "coverFile": "nora-roberts/covers/the-lost-bride-trilogy/03-the-seven-rings.jpg"
+   "coverFile": "nora-roberts/covers/the-lost-bride-trilogy/03-the-seven-rings.jpg",
+   "summaryOriginal": "Sonya and her friends face the final confrontation with the curse of Lost Bride Manor.",
+   "summaryWritten": true
   }
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Nora_Roberts_bibliography",
-  "https://openlibrary.org"
+  "https://openlibrary.org",
+  "https://www.fantasticfiction.com/r/nora-roberts/"
  ],
  "canvasUrls": [
   "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/cc62d3e7-339b-48e0-b4f5-5bcf631eca6a"

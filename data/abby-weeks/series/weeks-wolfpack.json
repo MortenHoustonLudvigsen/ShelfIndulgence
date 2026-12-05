@@ -1,0 +1,65 @@
+{
+ "series": "Wolfpack Trilogy",
+ "author": "Abby Weeks",
+ "authorSlug": "abby-weeks",
+ "genre": "Erotica",
+ "description": "A paranormal romance about a woman and a pack of wolf shifters in Alaska.",
+ "firstYear": 2015,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Given to the Pack",
+   "year": 2015,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Aisha, mocked and mistreated by her boyfriend, moves to Alaska and meets a pack of wolf shifters who see her very differently. A paranormal erotic romance.",
+   "coverFile": "abby-weeks/covers/weeks-wolfpack/01-given-to-the-pack.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Given+to+the+Pack+Abby+Weeks&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "Taken by the Pack: Wolf Shifter Menage",
+   "year": 2015,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Aisha's new life with the shifter pack continues as her past tries to pull her back.",
+   "coverFile": "abby-weeks/covers/weeks-wolfpack/02-taken-by-the-pack-wolf-shifter-menage.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Taken+by+the+Pack%3A+Wolf+Shifter+Menage+Abby+Weeks&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "3",
+   "title": "Loved by the Pack",
+   "year": 2015,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The trilogy's conclusion: after everything she has been through, Aisha finds where she belongs with the pack.",
+   "coverFile": "abby-weeks/covers/weeks-wolfpack/03-loved-by-the-pack.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Loved+by+the+Pack+Abby+Weeks&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

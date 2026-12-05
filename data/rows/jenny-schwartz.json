@@ -1,0 +1,322 @@
+{
+ "name": "Jenny Schwartz",
+ "authorSort": "Schwartz, Jenny",
+ "primaryGenre": "Science Fiction",
+ "description": "Light science fiction romance and space opera, urban fantasy with magic and shifters, and contemporary romance set in Texas and Australia.",
+ "genres": [
+  "Science Fiction",
+  "Romance",
+  "Urban Fantasy"
+ ],
+ "seriesCount": 17,
+ "booksTotal": 68,
+ "booksOwned": 5,
+ "thumbnailAsset": "thumbs/jenny-schwartz.jpg",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/0d9f5678-d79b-462d-b42f-6a0054f885c4",
+ "canvasId": "0d9f5678-d79b-462d-b42f-6a0054f885c4",
+ "series": [
+  {
+   "name": "Out of the Bottle",
+   "slug": "out-of-the-bottle",
+   "firstYear": 2010,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": "jenny-schwartz/stacks/out-of-the-bottle.png",
+   "covers": [
+    "jenny-schwartz/covers/js-bottle-the-price-of-freedom.jpg",
+    "jenny-schwartz/covers/js-bottle-angel-thief.jpg",
+    "jenny-schwartz/covers/js-bottle-three-wishes.jpg"
+   ],
+   "genre": "Romance",
+   "years": "2010–2011",
+   "seriesJson": "jenny-schwartz/series/out-of-the-bottle.json"
+  },
+  {
+   "name": "The Bustlepunk Chronicles",
+   "slug": "the-bustlepunk-chronicles",
+   "firstYear": 2011,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": "jenny-schwartz/stacks/the-bustlepunk-chronicles.png",
+   "covers": [
+    "jenny-schwartz/covers/js-bustle-wanted-one-scoundrel.jpg",
+    "jenny-schwartz/covers/js-bustle-courting-trouble.jpg",
+    "jenny-schwartz/covers/js-bustle-curses-and-confetti.jpg"
+   ],
+   "genre": "Romance",
+   "years": "2011–2014",
+   "seriesJson": "jenny-schwartz/series/the-bustlepunk-chronicles.json"
+  },
+  {
+   "name": "Jardin Bay",
+   "slug": "jardin-bay",
+   "firstYear": 2013,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": "jenny-schwartz/stacks/jardin-bay.png",
+   "covers": [
+    "jenny-schwartz/covers/js-jardin-its-love-dude.jpg",
+    "jenny-schwartz/covers/js-jardin-hero-duty.jpg",
+    "jenny-schwartz/covers/js-jardin-kiss-it-better.jpg"
+   ],
+   "genre": "Romance",
+   "years": "2013–2014",
+   "seriesJson": "jenny-schwartz/series/jardin-bay.json"
+  },
+  {
+   "name": "Love, Coast to Coast",
+   "slug": "love-coast-to-coast",
+   "firstYear": 2013,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": "jenny-schwartz/stacks/love-coast-to-coast.png",
+   "covers": [
+    "jenny-schwartz/covers/js-coast-mistaken-engagement.jpg",
+    "jenny-schwartz/covers/js-coast-memories-of-love.jpg",
+    "jenny-schwartz/covers/js-coast-second-chance-island.jpg"
+   ],
+   "genre": "Romance",
+   "years": "2013–2015",
+   "seriesJson": "jenny-schwartz/series/love-coast-to-coast.json"
+  },
+  {
+   "name": "The Collegium",
+   "slug": "the-collegium",
+   "firstYear": 2014,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 7,
+   "booksOwned": 0,
+   "coverStack": "jenny-schwartz/stacks/the-collegium.png",
+   "covers": [
+    "jenny-schwartz/covers/js-collegium-demon-hunter.jpg",
+    "jenny-schwartz/covers/js-collegium-djinn-justice.jpg",
+    "jenny-schwartz/covers/js-collegium-dragon-knight.jpg"
+   ],
+   "genre": "Urban Fantasy",
+   "years": "2014–2016",
+   "seriesJson": "jenny-schwartz/series/the-collegium.json"
+  },
+  {
+   "name": "Texas Kisses",
+   "slug": "texas-kisses",
+   "firstYear": 2015,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": "jenny-schwartz/stacks/texas-kisses.png",
+   "covers": [
+    "jenny-schwartz/covers/js-texas-kiss-me-quick.jpg",
+    "jenny-schwartz/covers/js-texas-first-kiss.jpg",
+    "jenny-schwartz/covers/js-texas-summer-kiss.jpg"
+   ],
+   "genre": "Romance",
+   "years": "2015",
+   "seriesJson": "jenny-schwartz/series/texas-kisses.json"
+  },
+  {
+   "name": "Old School",
+   "slug": "old-school",
+   "firstYear": 2016,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 7,
+   "booksOwned": 0,
+   "coverStack": "jenny-schwartz/stacks/old-school.png",
+   "covers": [
+    "jenny-schwartz/covers/js-oldschool-phoenix-blood.jpg",
+    "jenny-schwartz/covers/js-oldschool-fantastical-island.jpg",
+    "jenny-schwartz/covers/js-oldschool-storm-road.jpg"
+   ],
+   "genre": "Urban Fantasy",
+   "years": "2016–2018",
+   "seriesJson": "jenny-schwartz/series/old-school.json"
+  },
+  {
+   "name": "Jenny Schwartz: Single-Book Series",
+   "slug": "jenny-schwartz-single-book-series",
+   "firstYear": 2017,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 1,
+   "booksOwned": 0,
+   "coverStack": "jenny-schwartz/stacks/jenny-schwartz-single-book-series.png",
+   "covers": [
+    "jenny-schwartz/covers/js-single-raid.jpg"
+   ],
+   "genre": "Romance",
+   "years": "2017",
+   "seriesJson": "jenny-schwartz/series/jenny-schwartz-single-book-series.json"
+  },
+  {
+   "name": "Shamans & Shifters Space Opera",
+   "slug": "shamans-shifters-space-opera",
+   "firstYear": 2017,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": "jenny-schwartz/stacks/shamans-shifters-space-opera.png",
+   "covers": [
+    "jenny-schwartz/covers/js-shamans-her-robot-wolf.jpg",
+    "jenny-schwartz/covers/js-shamans-cosmic-catalyst.jpg",
+    "jenny-schwartz/covers/js-shamans-shattered-earth.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "2017–2018",
+   "seriesJson": "jenny-schwartz/series/shamans-shifters-space-opera.json"
+  },
+  {
+   "name": "Interstellar Sheriff",
+   "slug": "interstellar-sheriff",
+   "firstYear": 2018,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": "jenny-schwartz/stacks/interstellar-sheriff.png",
+   "covers": [
+    "jenny-schwartz/covers/js-sheriff-space-deputy.jpg",
+    "jenny-schwartz/covers/js-sheriff-space-rodeo.jpg",
+    "jenny-schwartz/covers/js-sheriff-space-specter.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "2018–2021",
+   "seriesJson": "jenny-schwartz/series/interstellar-sheriff.json"
+  },
+  {
+   "name": "Faerene Apocalypse",
+   "slug": "faerene-apocalypse",
+   "firstYear": 2019,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": "jenny-schwartz/stacks/faerene-apocalypse.png",
+   "covers": [
+    "jenny-schwartz/covers/js-faerene-stray-magic.jpg",
+    "jenny-schwartz/covers/js-faerene-bound-magic.jpg",
+    "jenny-schwartz/covers/js-faerene-loyal-magic.jpg"
+   ],
+   "genre": "Urban Fantasy",
+   "years": "2019–2020",
+   "seriesJson": "jenny-schwartz/series/faerene-apocalypse.json"
+  },
+  {
+   "name": "Uncertain Sanctuary",
+   "slug": "uncertain-sanctuary",
+   "firstYear": 2020,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": "jenny-schwartz/stacks/uncertain-sanctuary.png",
+   "covers": [
+    "jenny-schwartz/covers/js-uncertain-the-house-that-walked-between-worlds.jpg",
+    "jenny-schwartz/covers/js-uncertain-house-in-hiding.jpg",
+    "jenny-schwartz/covers/js-uncertain-the-house-that-fought.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "2020",
+   "seriesJson": "jenny-schwartz/series/uncertain-sanctuary.json"
+  },
+  {
+   "name": "The Adventures of a Xeno-Archaeologist",
+   "slug": "the-adventures-of-a-xeno-archaeologist",
+   "firstYear": 2021,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 5,
+   "coverStack": "jenny-schwartz/stacks/the-adventures-of-a-xeno-archaeologist.png",
+   "covers": [
+    "jenny-schwartz/covers/js-xeno-astray.jpg",
+    "jenny-schwartz/covers/js-xeno-doubt.jpg",
+    "jenny-schwartz/covers/js-xeno-rebel.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "2021–2022",
+   "seriesJson": "jenny-schwartz/series/the-adventures-of-a-xeno-archaeologist.json"
+  },
+  {
+   "name": "Hidden Sanctuary",
+   "slug": "hidden-sanctuary",
+   "firstYear": 2022,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": "jenny-schwartz/stacks/hidden-sanctuary.png",
+   "covers": [
+    "jenny-schwartz/covers/js-hidden-any-house-in-a-storm.jpg",
+    "jenny-schwartz/covers/js-hidden-a-house-by-any-other-name.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "2022–2024",
+   "seriesJson": "jenny-schwartz/series/hidden-sanctuary.json"
+  },
+  {
+   "name": "Pax Galactica",
+   "slug": "pax-galactica",
+   "firstYear": 2022,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": "jenny-schwartz/stacks/pax-galactica.png",
+   "covers": [
+    "jenny-schwartz/covers/js-pax-doctor-galaxy.jpg",
+    "jenny-schwartz/covers/js-pax-i-spy-an-alien.jpg",
+    "jenny-schwartz/covers/js-pax-alien-haunts.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "2022–2024",
+   "seriesJson": "jenny-schwartz/series/pax-galactica.json"
+  },
+  {
+   "name": "The Delphic Dame",
+   "slug": "the-delphic-dame",
+   "firstYear": 2023,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": "jenny-schwartz/stacks/the-delphic-dame.png",
+   "covers": [
+    "jenny-schwartz/covers/js-delphic-salvage.jpg",
+    "jenny-schwartz/covers/js-delphic-scarper.jpg",
+    "jenny-schwartz/covers/js-delphic-shield.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "2023",
+   "seriesJson": "jenny-schwartz/series/the-delphic-dame.json"
+  },
+  {
+   "name": "Caldryn Parliament",
+   "slug": "caldryn-parliament",
+   "firstYear": 2025,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": "jenny-schwartz/stacks/caldryn-parliament.png",
+   "covers": [
+    "jenny-schwartz/covers/js-caldryn-stars-die.jpg",
+    "jenny-schwartz/covers/js-caldryn-hexes-fly.jpg",
+    "jenny-schwartz/covers/js-caldryn-rogues-lie.jpg"
+   ],
+   "genre": "Science Fiction",
+   "years": "2025–2027",
+   "seriesJson": "jenny-schwartz/series/caldryn-parliament.json"
+  }
+ ]
+}

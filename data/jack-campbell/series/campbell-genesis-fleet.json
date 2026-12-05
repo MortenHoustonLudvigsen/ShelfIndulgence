@@ -1,0 +1,65 @@
+{
+ "series": "The Genesis Fleet",
+ "author": "Jack Campbell",
+ "authorSlug": "jack-campbell",
+ "genre": "Military Science Fiction",
+ "description": "A prequel about the founding of the Alliance, as young colonies learn to defend themselves.",
+ "firstYear": 2017,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Vanguard",
+   "year": 2017,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A prequel to The Lost Fleet about the founding of the Alliance. As Earth's colonies spread to new stars, a young fleet officer, Rob Geary, and Marine Mele Darcy defend their colony when a neighbor attacks.",
+   "coverFile": "jack-campbell/covers/campbell-genesis-fleet/01-vanguard.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Vanguard+Jack+Campbell&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "Ascendant",
+   "year": 2018,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Rob Geary, soon to be a father of two, goes back on active duty with Marine Mele Darcy aboard the Saber, the last survivor of Glenlyon's fleet. Other distant colonies need their help.",
+   "coverFile": "jack-campbell/covers/campbell-genesis-fleet/02-ascendant.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Ascendant+Jack+Campbell&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "3",
+   "title": "Triumphant",
+   "year": 2019,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A young officer and a Marine stand together to defend their neighbors and their colony. The new worlds learn they must join forces, setting the stage for the Alliance.",
+   "coverFile": "jack-campbell/covers/campbell-genesis-fleet/03-triumphant.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Triumphant+Jack+Campbell&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

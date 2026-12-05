@@ -1,0 +1,65 @@
+{
+ "series": "The Lost Fleet: Outlands",
+ "author": "Jack Campbell",
+ "authorSlug": "jack-campbell",
+ "genre": "Military Science Fiction",
+ "description": "Geary's third arc, as threats from inside the Alliance join new dangers far from explored space.",
+ "firstYear": 2021,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Boundless",
+   "year": 2021,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Geary believed in the Alliance, even when he found evidence that some of its leaders wanted him gone. Now he may have saved the Alliance only to see it fall apart.",
+   "coverFile": "jack-campbell/covers/campbell-outlands/01-boundless.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Boundless+Jack+Campbell&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "2",
+   "title": "Resolute",
+   "year": 2022,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Geary has to deal with dangers inside the Alliance and outside it. Some political factions are still trying to get rid of him while new threats appear.",
+   "coverFile": "jack-campbell/covers/campbell-outlands/02-resolute.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Resolute+Jack+Campbell&i=digital-text",
+   "amazonUrlType": "search"
+  },
+  {
+   "n": "3",
+   "title": "Implacable",
+   "year": 2023,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": null,
+   "summary": "Farther from explored space than any human before, Geary and the fleet face a crisis. He comes to fear that humanity's greatest threat may be itself.",
+   "coverFile": "jack-campbell/covers/campbell-outlands/03-implacable.jpg",
+   "coverGenerated": false,
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Implacable+Jack+Campbell&i=digital-text",
+   "amazonUrlType": "search"
+  }
+ ],
+ "sources": [
+  "https://www.goodreads.com (series lists, first-publication years, cover scans)",
+  "Morten's Kindle library (amazon.com), 5 December 2026",
+  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
+  "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
+ ]
+}

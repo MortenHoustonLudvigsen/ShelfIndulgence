@@ -274,9 +274,11 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "Eve clashes with a secret government agency during a murder investigation.",
+   "summary": "Reva Ewing, a former Secret Service agent now in security at Roarke Enterprises, is found standing over the bodies of her husband, the artist Blair Bissel, and her best friend. Eve doesn't believe it was simple jealousy, because Bissel's computer files were deliberately corrupted. Roarke and Reva have been working on a secret government program against techno-terrorists, and the hackers behind this are willing to kill to protect their secret.",
    "group": null,
-   "coverFile": "nora-roberts/covers/in-death-as-j-d-robb/18-divided-in-death.jpg"
+   "coverFile": "nora-roberts/covers/in-death-as-j-d-robb/18-divided-in-death.jpg",
+   "summaryOriginal": "Eve clashes with a secret government agency during a murder investigation.",
+   "summaryWritten": true
   },
   {
    "n": "19",
@@ -379,9 +381,11 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "A killer Eve faced years earlier returns to New York.",
+   "summary": "A young woman's body, tortured and carefully posed, turns up in East River Park, and Eve is thrown back nine years to the killer the media called the Groom, who murdered four women in fifteen days. The victim worked for Roarke, and the scene is staged with products from his companies, making the case personal. Eve knows the Groom already has his next victim, and that he would most like to take her.",
    "group": null,
-   "coverFile": "nora-roberts/covers/in-death-as-j-d-robb/25-creation-in-death.jpg"
+   "coverFile": "nora-roberts/covers/in-death-as-j-d-robb/25-creation-in-death.jpg",
+   "summaryOriginal": "A killer Eve faced years earlier returns to New York.",
+   "summaryWritten": true
   },
   {
    "n": "26",
@@ -724,9 +728,11 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "A murder connected to a friend's family pulls Eve Dallas into a dangerous investigation on the streets of New York.",
+   "summary": "Eve and Roarke hire child psychologist Rochelle Pickering for their new school and youth shelter. The same night, her brother Lyle, who had worked hard to escape addiction and gang life, is found dead with a syringe in his lap, but it wasn't an overdose: he was poisoned. A neighbor's report of a pink-haired girl fleeing the scene leads Eve and Roarke into Lyle's old gang territory.",
    "group": null,
-   "coverFile": "nora-roberts/covers/in-death-as-j-d-robb/48-connections-in-death.jpg"
+   "coverFile": "nora-roberts/covers/in-death-as-j-d-robb/48-connections-in-death.jpg",
+   "summaryOriginal": "A murder connected to a friend's family pulls Eve Dallas into a dangerous investigation on the streets of New York.",
+   "summaryWritten": true
   },
   {
    "n": "49",
@@ -889,9 +895,11 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "A new murder investigation for Eve Dallas, the 59th In Death novel.",
+   "summary": "On a hot August night, a pre-wedding girls' night out at the Down and Dirty club ends with one of the brides garroted in a private room. Despite a crowd of partygoers, useful witnesses are scarce, and the room brings back memories of an assault Eve once survived there. The planning behind the crime points to a killer who mixes hidden passion with cold calculation.",
    "group": null,
-   "coverFile": "nora-roberts/covers/in-death-as-j-d-robb/59-passions-in-death.jpg"
+   "coverFile": "nora-roberts/covers/in-death-as-j-d-robb/59-passions-in-death.jpg",
+   "summaryOriginal": "A new murder investigation for Eve Dallas, the 59th In Death novel.",
+   "summaryWritten": true
   },
   {
    "n": "60",
@@ -904,9 +912,11 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "A new murder investigation for Eve Dallas and Roarke in 2061 New York.",
+   "summary": "An elderly man traveling as Giovanni Rossi lands in New York in answer to an old comrade's summons and dies minutes after getting into a waiting car. A link to the Urban Wars of the 2020s leads Eve to Summerset, Roarke's major-domo, who reveals that he too belonged to the secret group called The Twelve. A message from the killer claims other members are already dead, and Summerset is one of those who remain.",
    "group": null,
-   "coverFile": "nora-roberts/covers/in-death-as-j-d-robb/60-bonded-in-death.jpg"
+   "coverFile": "nora-roberts/covers/in-death-as-j-d-robb/60-bonded-in-death.jpg",
+   "summaryOriginal": "A new murder investigation for Eve Dallas and Roarke in 2061 New York.",
+   "summaryWritten": true
   },
   {
    "n": "61",
@@ -934,10 +944,12 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "A theft and a murder lead Eve Dallas into a new investigation.",
+   "summary": "Multibillionaire Nathan Barrister is found dead, struck with a block of amethyst, beside an open vault full of priceless paintings, jewelry and other treasures. Only one item seems to be missing. Eve has to work out whether this is a burglar caught in the act or something much bigger, involving crimes old and new.",
    "group": null,
    "coverFile": "nora-roberts/covers/in-death-as-j-d-robb/62-stolen-in-death.jpg",
-   "coverGenerated": true
+   "coverGenerated": true,
+   "summaryOriginal": "A theft and a murder lead Eve Dallas into a new investigation.",
+   "summaryWritten": true
   },
   {
    "n": "63",
@@ -950,15 +962,18 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "The 63rd In Death novel, published in September 2026.",
+   "summary": "A wealthy biotech executive is beaten to death in his home office with such savagery that the killer seems either unnaturally strong or consumed by rage. Eve sees a deeply personal crime, but she can't ignore the victim's suspicious Cayman Islands account or the secretive company he worked for. When more victims turn up, she must peel back layer after layer of secrets behind the murders.",
    "group": null,
    "coverFile": "nora-roberts/covers/in-death-as-j-d-robb/63-fury-in-death.jpg",
-   "coverGenerated": true
+   "coverGenerated": true,
+   "summaryOriginal": "The 63rd In Death novel, published in September 2026.",
+   "summaryWritten": true
   }
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Nora_Roberts_bibliography",
-  "https://openlibrary.org"
+  "https://openlibrary.org",
+  "https://www.fantasticfiction.com/r/j-d-robb/"
  ],
  "canvasUrls": [
   "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/9ef7ba5a-7a4d-41fb-8cac-da7e242ccbb2",

@@ -1,0 +1,145 @@
+{
+ "name": "John Spearman",
+ "authorSort": "Spearman, John",
+ "primaryGenre": "Military Science Fiction",
+ "description": "Age-of-sail style naval science fiction, plus the sword-and-intrigue fantasy of FitzDuncan and Dexter Falk.",
+ "genres": [
+  "Military Science Fiction",
+  "Fantasy"
+ ],
+ "seriesCount": 7,
+ "seriesPages": 7,
+ "booksTotal": 37,
+ "booksOwned": 4,
+ "thumbnailAsset": "john-spearman/stacks/spearman-halberd.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "Captain Halberd",
+   "firstYear": 2017,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 4,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-spearman/stacks/spearman-halberd.png"
+   },
+   "covers": [
+    "john-spearman/covers/spearman-halberd-gallantry-in-action.jpg",
+    "john-spearman/covers/spearman-halberd-in-harm-s-way.jpg",
+    "john-spearman/covers/spearman-halberd-true-allegiance.jpg"
+   ]
+  },
+  {
+   "name": "FitzDuncan",
+   "firstYear": 2021,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 10,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-spearman/stacks/spearman-fitzduncan.png"
+   },
+   "covers": [
+    "john-spearman/covers/spearman-fitzduncan-fitzduncan.jpg",
+    "john-spearman/covers/spearman-fitzduncan-fitzduncan-s-alchemy.jpg",
+    "john-spearman/covers/spearman-fitzduncan-fitzduncan-s-enlightenment.jpg"
+   ]
+  },
+  {
+   "name": "Sandy Pike",
+   "firstYear": 2021,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-spearman/stacks/spearman-sandy-pike.png"
+   },
+   "covers": [
+    "john-spearman/covers/spearman-sandy-pike-pike-s-potential.jpg",
+    "john-spearman/covers/spearman-sandy-pike-pike-s-passage.jpg",
+    "john-spearman/covers/spearman-sandy-pike-pike-s-progress.jpg"
+   ]
+  },
+  {
+   "name": "Perseverance Andrews (Commander Andrews)",
+   "firstYear": 2022,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-spearman/stacks/spearman-andrews.png"
+   },
+   "covers": [
+    "john-spearman/covers/spearman-andrews-the-defense-of-the-commonwealth.jpg",
+    "john-spearman/covers/spearman-andrews-the-courage-of-the-commonwealth.jpg",
+    "john-spearman/covers/spearman-andrews-the-resolve-of-the-commonwealth.jpg"
+   ]
+  },
+  {
+   "name": "Mercenary Navy",
+   "firstYear": 2024,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-spearman/stacks/spearman-mercenary-navy.png"
+   },
+   "covers": [
+    "john-spearman/covers/spearman-mercenary-navy-rawlins-redemption.jpg",
+    "john-spearman/covers/spearman-mercenary-navy-swiftsure-ascendant.jpg",
+    "john-spearman/covers/spearman-mercenary-navy-tenuous-defense.jpg"
+   ]
+  },
+  {
+   "name": "Orion Spur",
+   "firstYear": 2025,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 6,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-spearman/stacks/spearman-orion-spur.png"
+   },
+   "covers": [
+    "john-spearman/covers/spearman-orion-spur-misfortune-s-favorite.jpg",
+    "john-spearman/covers/spearman-orion-spur-scourge-of-the-scyllans.jpg",
+    "john-spearman/covers/spearman-orion-spur-fondness-for-adversity.jpg"
+   ]
+  },
+  {
+   "name": "Dexter Falk",
+   "firstYear": 2026,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 7,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "john-spearman/stacks/spearman-dexter-falk.png"
+   },
+   "covers": [
+    "john-spearman/covers/spearman-dexter-falk-the-thane-s-daughter.jpg",
+    "john-spearman/covers/spearman-dexter-falk-the-veil-of-shadow.jpg",
+    "john-spearman/covers/spearman-dexter-falk-torsten-s-hoard.jpg"
+   ]
+  }
+ ]
+}

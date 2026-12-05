@@ -34,10 +34,12 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "Fallon Swift grows up on a farm in a changed world and prepares for the role she is destined to play.",
+   "summary": "Fallon Swift, nearly thirteen, has grown up on a quiet farm in a world remade by the Doom, the sickness that killed billions. Outside, Raiders and fanatical Purity Warriors hunt people with gifts like hers, and her identity as The One cannot stay hidden much longer. In a hidden shelter in the forest, the centuries-old sorcerer Mallick begins her training in healing, combat and magick, among faeries, elves and shapeshifters.",
    "group": null,
    "coverFile": "nora-roberts/covers/chronicles-of-the-one/02-of-blood-bone.jpg",
-   "coverGenerated": true
+   "coverGenerated": true,
+   "summaryOriginal": "Fallon Swift grows up on a farm in a changed world and prepares for the role she is destined to play.",
+   "summaryWritten": true
   },
   {
    "n": "3",
@@ -50,14 +52,17 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "Fallon Swift leads the fight against the forces of darkness in the final book.",
+   "summary": "The conclusion of the trilogy. Fallon Swift can no longer stand by while Magicks are hunted by the Purity Warriors or rounded up for government experiments. To restore the ancient shield that once held back the dark, she must build an army, face her nemesis and take the fight to the enemy.",
    "group": null,
-   "coverFile": "nora-roberts/covers/chronicles-of-the-one/03-the-rise-of-magicks.jpg"
+   "coverFile": "nora-roberts/covers/chronicles-of-the-one/03-the-rise-of-magicks.jpg",
+   "summaryOriginal": "Fallon Swift leads the fight against the forces of darkness in the final book.",
+   "summaryWritten": true
   }
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Nora_Roberts_bibliography",
-  "https://openlibrary.org"
+  "https://openlibrary.org",
+  "https://www.fantasticfiction.com/r/nora-roberts/"
  ],
  "canvasUrls": [
   "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/4966780e-3d35-4fab-9d7f-5db56f7b93db"

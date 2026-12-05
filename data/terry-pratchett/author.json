@@ -1,0 +1,25 @@
+{
+ "name": "Terry Pratchett",
+ "authorSort": "Pratchett, Terry",
+ "primaryGenre": "Comic Fantasy",
+ "description": "Comic fantasy, above all the Discworld novels, plus the Bromeliad and Johnny Maxwell books for younger readers and The Long Earth with Stephen Baxter.",
+ "standalones": [
+  "The Dark Side of the Sun (1976)",
+  "Strata (1981)",
+  "Nation (2008)",
+  "Dodger (2012)"
+ ],
+ "series": [
+  "terry-pratchett-single-book-series",
+  "discworld-rincewind-and-the-wizards",
+  "discworld-death",
+  "discworld-the-witches",
+  "discworld-standalone-novels",
+  "discworld-the-city-watch",
+  "the-bromeliad-nomes",
+  "discworld-moist-von-lipwig-and-the-industrial-revolution",
+  "johnny-maxwell",
+  "discworld-tiffany-aching",
+  "the-long-earth"
+ ]
+}

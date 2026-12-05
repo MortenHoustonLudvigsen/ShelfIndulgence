@@ -19,9 +19,11 @@
    "coverArtist": "Marc Simonetti",
    "owned": false,
    "ownedNote": null,
-   "summary": "Smuggler and mercenary Arkarin Blackhawk and the crew of the Wolf's Claw live on the fringes of the Far Stars, until a job draws them into politics.",
+   "summary": "Smuggler and mercenary Arkarin Blackhawk and the crew of the Wolf's Claw live on the fringes of the Far Stars, the one sector beyond the Empire's rule. Sent to rescue the kidnapped daughter of his old friend Marshal Augustin Lucerne, Blackhawk is forced down on a planet torn by civil war, where he uncovers secret imperial meddling. Lucerne wants him in his fight to unite the Far Stars, but Blackhawk, haunted by his past, refuses to join.",
    "group": "Far Stars",
-   "coverFile": "jay-allan/covers/far-stars/01-shadow-of-empire.jpg"
+   "coverFile": "jay-allan/covers/far-stars/01-shadow-of-empire.jpg",
+   "summaryOriginal": "Smuggler and mercenary Arkarin Blackhawk and the crew of the Wolf's Claw live on the fringes of the Far Stars, until a job draws them into politics.",
+   "summaryWritten": true
   },
   {
    "n": "2",
@@ -34,9 +36,11 @@
    "coverArtist": "Marc Simonetti",
    "owned": false,
    "ownedNote": null,
-   "summary": "Blackhawk and his crew are drawn, unwillingly, into a campaign to unite the Far Stars against the Empire.",
+   "summary": "With Lucerne's daughter Astra rescued, Blackhawk keeps resisting the marshal's pleas for help, afraid that power will drag him back to his old dark ways. Evidence that the imperial governor is manipulating the Far Stars' conflicts changes his mind. He and his crew set out to gather the proof Lucerne needs to unite the feuding worlds, and they discover just how far the governor's schemes reach.",
    "group": "Far Stars",
-   "coverFile": "jay-allan/covers/far-stars/02-enemy-in-the-dark.jpg"
+   "coverFile": "jay-allan/covers/far-stars/02-enemy-in-the-dark.jpg",
+   "summaryOriginal": "Blackhawk and his crew are drawn, unwillingly, into a campaign to unite the Far Stars against the Empire.",
+   "summaryWritten": true
   },
   {
    "n": "3",
@@ -49,9 +53,11 @@
    "coverArtist": "Marc Simonetti",
    "owned": false,
    "ownedNote": null,
-   "summary": "The struggle to unite the Far Stars Confederation comes to a head.",
+   "summary": "Imperial Governor Vos is conquering world after world, and plans to assassinate Marshal Lucerne so that his generals tear the new Confederation apart fighting over his legacy. Blackhawk is the other obstacle in Vos's way. If Blackhawk takes command, the brutal imperial general he once was might rise again, and he might also be the only man who can save the Far Stars.",
    "group": "Far Stars",
-   "coverFile": "jay-allan/covers/far-stars/03-funeral-games.jpg"
+   "coverFile": "jay-allan/covers/far-stars/03-funeral-games.jpg",
+   "summaryOriginal": "The struggle to unite the Far Stars Confederation comes to a head.",
+   "summaryWritten": true
   },
   {
    "n": "4",
@@ -64,9 +70,11 @@
    "coverArtist": "Dave Seeley",
    "owned": false,
    "ownedNote": null,
-   "summary": "Blackhawk faces new threats after the Far Stars Confederation is formed.",
+   "summary": "The imperial foothold in the Far Stars is gone, and Astra Lucerne leads her father's Confederation while Blackhawk and his crew slip back into the shadows. He loves Astra but keeps his distance, fearing the volatile imperial conditioning inside him. Then a petty smuggler makes a discovery that could let the Emperor strike back, and the two must join forces again.",
    "group": "Far Stars",
-   "coverFile": "jay-allan/covers/far-stars/04-the-emperor-s-fist.jpg"
+   "coverFile": "jay-allan/covers/far-stars/04-the-emperor-s-fist.jpg",
+   "summaryOriginal": "Blackhawk faces new threats after the Far Stars Confederation is formed.",
+   "summaryWritten": true
   },
   {
    "n": "1",
@@ -79,14 +87,17 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "A Far Stars Legends story about Arkarin Blackhawk's past.",
+   "summary": "A prequel set twenty years before the Far Stars trilogy, telling Arkarin Blackhawk's origin story. A genetically engineered warrior fleeing a dark past, Blackhawk arrives on Celtiboria, a world wrecked by centuries of war between rival Warlords. There he meets Augustin Lucerne, an honorable Warlord fighting to save his planet, and must choose whether to keep drifting or fight at his side.",
    "group": "Far Stars Legends",
-   "coverFile": "jay-allan/covers/far-stars/05-blackhawk.jpg"
+   "coverFile": "jay-allan/covers/far-stars/05-blackhawk.jpg",
+   "summaryOriginal": "A Far Stars Legends story about Arkarin Blackhawk's past.",
+   "summaryWritten": true
   }
  ],
  "sources": [
   "https://www.isfdb.org/cgi-bin/pe.cgi?80639",
-  "https://openlibrary.org"
+  "https://openlibrary.org",
+  "https://www.fantasticfiction.com/a/jay-allan/"
  ],
  "canvasUrls": [
   "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/0fe3f121-53c6-4b28-9573-d5274a5a7384"
