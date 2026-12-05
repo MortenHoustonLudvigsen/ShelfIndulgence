@@ -34,11 +34,11 @@
    "title": "Fantasy",
    "genres": [
     "Epic Fantasy",
-    "Comic Fantasy",
+    "Fantasy Humour",
     "Fantasy",
     "Urban Fantasy"
    ],
-   "intro": "Epic quests and sharp-witted comic fantasy."
+   "intro": "Epic quests and sharp-witted fantasy humour."
   },
   {
    "slug": "historical-other",
@@ -109,7 +109,7 @@
    "slug": "fantasy",
    "title": "Fantasy",
    "short": "Fantasy",
-   "intro": "Epic quests and sharp-witted comic fantasy, grouped by sub-genre.",
+   "intro": "Epic quests and sharp-witted fantasy humour, grouped by sub-genre.",
    "extra": [],
    "subs": [
     {
@@ -118,9 +118,9 @@
      "slug": "epic"
     },
     {
-     "genre": "Comic Fantasy",
-     "short": "Comic",
-     "slug": "comic"
+     "genre": "Fantasy Humour",
+     "short": "Humour",
+     "slug": "humour"
     },
     {
      "genre": "Urban Fantasy",

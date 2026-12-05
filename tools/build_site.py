@@ -587,9 +587,9 @@ def page(title, rel, body, desc="", kind="", nav=None):
     return external_tabs(_page(title, rel, body, desc, kind, nav))
 
 def _page(title, rel, body, desc="", kind="", nav=None):
-    """kind: tab | author | series | recs | archive | settings. The Owned/All toggle only applies to the first three.
+    """kind: home | tab | author | series | recs | archive | settings. The Owned/All toggle applies to home, genre, author and series pages.
     nav: selection for the left navigation (see nav_html)."""
-    na = kind not in ("tab", "author", "series")
+    na = kind not in ("tab", "author", "series", "home")
     tcls = "view-toggle view-na" if na else "view-toggle"
     ttip = ' title="Applies to genre pages, author pages and series pages"' if na else ""
     nav_markup, here = nav_html(rel, nav)
@@ -604,6 +604,11 @@ def _page(title, rel, body, desc="", kind="", nav=None):
 <meta name="build" content="{BUILD_TOKEN}">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
+<meta name="theme-color" content="#fbfaf8">
+<link rel="icon" href="{rel}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{rel}favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="{rel}apple-touch-icon.png">
+<link rel="manifest" href="{rel}site.webmanifest">
 <link rel="stylesheet" href="{rel}style.css?v={BUILD_TOKEN}">
 <script src="{rel}assets/view.js?v={BUILD_TOKEN}"></script>
 <script src="{rel}assets/actions.js?v={BUILD_TOKEN}" defer></script>
@@ -715,7 +720,7 @@ def load_tabs(authors):
     return [t for t in tabs if t["authors"]]
 
 def tab_href(slug):
-    if slug == "recommendations": return "index.html"
+    if slug == "recommendations": return "recommendations.html"
     if slug == "archive": return "archive.html"
     return f"genre-{slug}.html"
 
@@ -726,6 +731,7 @@ GROUP_BY_EXTRA = {}   # series-only genre (e.g. Science Fantasy) -> group
 REC_SUBS = [("next-in-series", "Next in series", "Next in series I have started"),
             ("unstarted", "Not started", "Series I have not started, by authors I already read"),
             ("new-authors", "New authors", "New authors and series I might like")]
+REC_PAGE = {"next-in-series": "next-in-series.html", "unstarted": "not-started.html", "new-authors": "new-authors.html"}
 
 def load_nav(authors):
     """Left navigation from tabs.json 'groups': main items with one sub item per primary genre that has authors."""
@@ -794,15 +800,18 @@ def nav_html(rel, sel):
             li.append(f'<li>{a(shref, st, stitle, sub_on, sub_on and page, "nav-subitem")}</li>')
         li.append("</ul></details></li>")
         return "".join(li)
-    items = [group("recommendations", "Recommendations", "Recommendations", "index.html",
-                   [(k, s, t, f"index.html#{k}") for k, s, t in REC_SUBS])]
+    items = []
     for g in NAV:
         items.append(group(g["slug"], g["short"], g["title"], g["href"],
                            [(s["slug"], s["short"], s["title"], s["href"]) for s in g["subs"]]))
+    items.append(group("recommendations", "Recommendations", "Recommendations", "recommendations.html",
+                       [(k, st, t, REC_PAGE[k]) for k, st, t in REC_SUBS]))
     arch = sel.get("group") == "archive"
     if arch: label.append("Archive")
     items.append(f'<li class="nav-end">{a("archive.html", "Archive", "Archive: removed items", arch, arch and page, "nav-main")}</li>')
-    return ('<nav class="sidenav" id="sidenav" aria-label="Library sections"><ul class="nav-list">' + "".join(items) + "</ul></nav>",
+    brand = f'<a class="nav-brand" href="{rel}index.html" title="{esc(SITE_TITLE)} — home">{esc(SITE_TITLE)}</a>'
+    return ('<nav class="sidenav" id="sidenav" aria-label="Library sections">' + brand +
+            '<ul class="nav-list">' + "".join(items) + "</ul></nav>",
             " \u203a ".join(label))
 
 def brand(lede=None):
@@ -961,7 +970,7 @@ def collect_next_series(authors, tabs, today, today_year):
             nxt, rest = missing[0], missing[1:]
             idx, tab = series_tab(a, s, tabs, tab_by_genre)
             rows.append({
-                "a": a, "s": s, "next": nxt, "rest": rest, "missing": missing,
+                "a": a, "s": s, "next": nxt, "rest": rest, "missing": missing, "books": s["books"],
                 "tab": tab, "tab_idx": idx,
                 "behind": len(missing),
                 "upcoming": is_upcoming(nxt, today, today_year),
@@ -1004,10 +1013,26 @@ def book_tip(b):
         year = str(y) if y else "year unknown"
     return f'{num}{b.get("title") or ""}, {year}'.strip(", ")
 
-def next_cover_link(a, s, b, today, today_year, i):
+def strip_book_id(a, s, b, fallback=""):
+    if a and s:
+        return rec_id_next(a, s, b)
+    return fallback or slugify(b.get("title") or "book")
+
+def strip_book_href(a, s, b, series_href=None):
+    return b.get("amazonUrl") or series_href or (f'series/{a["slug"]}/{s["slug"]}.html' if a and s else "")
+
+def cover_strip_groups(books):
+    """Split books in series order into (owned, first three unowned, remaining unowned).
+    When there are no owned books, open starts at the first cover (no leading offset)."""
+    owned, unowned = [], []
+    for b in books or []:
+        (owned if b.get("owned") else unowned).append(b)
+    return owned, unowned[:3], unowned[3:]
+
+def next_cover_link(a, s, b, today, today_year, group, i, z, series_href=None, fallback_id=""):
     cov = b.get("_cover")
     tip = book_tip(b)
-    href = b.get("amazonUrl") or f'series/{a["slug"]}/{s["slug"]}.html'
+    href = strip_book_href(a, s, b, series_href)
     if cov:
         img = (f'<img src="{cov[0]}" alt="{esc(tip)}" width="{cov[1]//2}" height="{cov[2]//2}" '
                f'loading="lazy" decoding="async">')
@@ -1017,37 +1042,79 @@ def next_cover_link(a, s, b, today, today_year, i):
         label = f' aria-label="{esc(tip)}"'
     badge = '<span class="cbadge">Upcoming</span>' if is_upcoming(b, today, today_year) else ""
     bk, bp = book_fmt(b)
-    return (f'<li style="--i:{i}" data-book="{esc(rec_id_next(a, s, b))}" data-k="{1 if bk else 0}" data-p="{1 if bp else 0}">'
+    bid = strip_book_id(a, s, b, fallback_id)
+    return (f'<li class="is-{group}" style="--i:{i};--z:{z}" data-book="{esc(bid)}" '
+            f'data-k="{1 if bk else 0}" data-p="{1 if bp else 0}">'
             f'<a class="rlink ccover" href="{esc(href)}" title="{esc(tip)}"{label}>'
             f'{img}{badge}{fmt_overlay(bk, bp, "sm")}</a></li>')
 
-def next_cover_strip(a, s, books, today, today_year):
-    n = len(books)
-    items = "".join(next_cover_link(a, s, b, today, today_year, i) for i, b in enumerate(books))
-    packed = " is-packed" if n > 3 else ""
-    extra = max(n - 3, 0)
-    first = book_tip(books[0]) if books else ""
-    aria = f'{n} unowned book{"s" if n != 1 else ""} in {s["series"]}, starting with {first}'
-    return (f'<ol class="cstrip{packed}" style="--n:{n};--extra:{extra}" aria-label="{esc(aria)}">'
-            f'{items}</ol>')
+def cover_strip(books, a=None, s=None, today=None, today_year=None, series_href=None, fallback_id=""):
+    """Horizontal strip of every book, in series order.
 
-def next_series_row(row, today, today_year, new_years):
-    a, s, b, missing = row["a"], row["s"], row["next"], row["missing"]
-    rid, amz, own, rm = rec_book_actions(a, s, b)
-    strip = next_cover_strip(a, s, missing, today, today_year)
-    href = f'series/{a["slug"]}/{s["slug"]}.html'
+    Owned covers are tightly overlapped (with E/P badges). Then the first three
+    unowned covers sit side by side, not overlapped. Then any further unowned
+    covers overlap. When no book is owned, the first unowned cover starts at the
+    left edge: no leading overlap offset or margin. Width is bounded by --max.
+    """
+    owned, open_, rest = cover_strip_groups(books)
+    n, n_owned, n_open, n_rest = len(books or []), len(owned), len(open_), len(rest)
+    items, gi = [], 0
+    for group, group_books in (("owned", owned), ("open", open_), ("rest", rest)):
+        for i, b in enumerate(group_books):
+            items.append(next_cover_link(a, s, b, today, today_year, group, i, n - gi, series_href, fallback_id))
+            gi += 1
+    ggap = "6px" if owned and (open_ or rest) else "0px"
+    series = (s.get("series") if s else "") or "this series"
+    first = book_tip((open_ or rest or owned or [{}])[0]) if (open_ or rest or owned) else ""
+    n_un = n_open + n_rest
+    aria = f"{n} book{'s' if n != 1 else ''} in {series}, {n_un} not owned" + (f", next {first}" if n_un and first else "")
+    style = (f"--n:{n};--owned:{n_owned};--open:{n_open};--rest:{n_rest};--ggap:{ggap}")
+    return (f'<ol class="cstrip" style="{style}" data-owned-n="{n_owned}" data-open-n="{n_open}" '
+            f'data-rest-n="{n_rest}" aria-label="{esc(aria)}">{"".join(items)}</ol>')
+
+def recs_row(row, today, today_year, new_years, next_verb="Next"):
+    """Shared compact row used by Next in series, Not started and New authors."""
+    a, s, b = row.get("a"), row.get("s"), row["next"]
+    href = row["href"]
+    title = row["title"]
+    strip = cover_strip(row["books"], a, s, today, today_year, href, row.get("id") or "")
+    why_bits = []
+    if row.get("why"):
+        why_bits.append(esc(row["why"]))
+    if row.get("why_html"):
+        why_bits.append(row["why_html"])
+    why = f'<span class="rwhy">{" · ".join(why_bits)}</span>' if why_bits else ""
+    bk = bp = False
+    bid = row.get("id") or ""
+    if a and s and b:
+        bid = bid or rec_id_next(a, s, b)
+        bk, bp = book_fmt(b)
+    k_attr = f' data-book="{esc(bid)}" data-k="{1 if bk else 0}" data-p="{1 if bp else 0}"' if bid else ""
     return (
-        f'<li class="rrow next-row" data-next-row data-book="{esc(rid)}" data-k="{1 if book_fmt(b)[0] else 0}" data-p="{1 if book_fmt(b)[1] else 0}" '
-        f'data-genre="{esc(row["tab"]["slug"])}" data-sort="{esc(a["authorSort"].casefold())}" '
-        f'data-series="{esc(sort_key_title(s["series"]))}" data-behind="{row["behind"]}" '
+        f'<li class="rrow next-row" data-next-row{k_attr} '
+        f'data-genre="{esc(row["tab"]["slug"])}" data-sort="{esc(row["sort"])}" '
+        f'data-series="{esc(row["series_sort"])}" data-behind="{row["behind"]}" '
         f'data-when="{row["when"]}" data-upcoming="{1 if row["upcoming"] else 0}" '
         f'data-out-books="{row["out_books"]}" data-soon-books="{row["soon_books"]}">'
         f'{strip}<span class="rbody">'
-        f'<a class="rmain stretch" href="{href}">{esc(s["series"])}</a>'
-        f'<span class="rsub">{esc(a["name"])} · {esc(row["tab"]["title"])}</span>'
-        f'<span class="rnext">Next: {rec_book_line(b, today, today_year, new_years)}</span>'
-        f'</span><span class="rside">{amz}{own}{rm}</span></li>'
+        f'<a class="rmain stretch" href="{esc(href)}">{esc(title)}</a>'
+        f'<span class="rsub">{esc(row["author"])} · {esc(row["tab"]["title"])}</span>'
+        f'<span class="rnext">{esc(next_verb)}: {rec_book_line(b, today, today_year, new_years)}</span>'
+        f'{why}</span><span class="rside">{row["actions"]}</span></li>'
     )
+
+def next_series_row(row, today, today_year, new_years):
+    a, s, b = row["a"], row["s"], row["next"]
+    rid, amz, own, rm = rec_book_actions(a, s, b)
+    return recs_row({
+        "a": a, "s": s, "next": b, "books": row["books"],
+        "href": f'series/{a["slug"]}/{s["slug"]}.html', "title": s["series"],
+        "author": a["name"], "tab": row["tab"],
+        "sort": a["authorSort"].casefold(), "series_sort": sort_key_title(s["series"]),
+        "behind": row["behind"], "when": row["when"], "upcoming": row["upcoming"],
+        "out_books": row["out_books"], "soon_books": row["soon_books"],
+        "actions": amz + own + rm, "id": rid,
+    }, today, today_year, new_years, "Next")
 
 
 def build_unstarted(recs, authors):
@@ -1071,35 +1138,10 @@ def host_of(u):
     h = re.sub(r"^https?://(www\.)?", "", u).split("/")[0]
     return SRC_NAMES.get(h, h)
 
-def build_recommendations(authors, tabs, recs):
-    today = datetime.date.today()
-    today_year = today.year
-    new_years = int(recs.get("newBookYears", 2))
-    out = [brand("Books worth reading next, picked from what I already own.")]
-    # a: next in series — one row per series, Out now / Coming soon
-    rows = collect_next_series(authors, tabs, today, today_year)
-    out_now = sorted((r for r in rows if not r["upcoming"]),
-                     key=lambda r: (r["a"]["authorSort"].casefold(), r["s"]["firstYear"], sort_key_title(r["s"]["series"])))
-    coming = sorted((r for r in rows if r["upcoming"]),
-                    key=lambda r: (r["when"] or 99999999, r["a"]["authorSort"].casefold(), sort_key_title(r["s"]["series"])))
-    nseries = len(rows)
-    n_out = sum(r["out_books"] for r in rows)
-    n_soon = sum(r["soon_books"] for r in rows)
-    used_tabs = []
-    seen = set()
-    for r in sorted(rows, key=lambda x: x["tab_idx"]):
-        slug = r["tab"]["slug"]
-        if slug not in seen:
-            seen.add(slug)
-            used_tabs.append(r["tab"])
+def recs_toolbar(used_tabs):
     chips = '<button type="button" data-next-genre="" aria-pressed="true">All</button>' + "".join(
         f'<button type="button" data-next-genre="{esc(t["slug"])}">{esc(t["title"])}</button>' for t in used_tabs)
-    out.append(
-        f'<section id="next-in-series"><h2>Next in series I have started</h2>'
-        f'<p class="note" data-next-summary data-series="{nseries}" data-out="{n_out}" data-soon="{n_soon}">'
-        f'{nseries} series · {n_out} book{"s" if n_out != 1 else ""} out now · {n_soon} coming soon. '
-        f'One row per series shows the next book I do not own, with covers of the rest. '
-        f'Tap a row for its series page.</p>'
+    return (
         f'<div class="toolbar next-toolbar" data-next-toolbar hidden>'
         f'<div class="next-chips" data-next-chips role="group" aria-label="Filter by genre">{chips}</div>'
         f'<label>Sort <select data-next-sort>'
@@ -1108,67 +1150,462 @@ def build_recommendations(authors, tabs, recs):
         f'<option value="behind">Most books behind</option>'
         f'</select></label></div>'
     )
-    def next_block(title, sid, kind, items, empty):
+
+def recs_used_tabs(rows):
+    used, seen = [], set()
+    for r in sorted(rows, key=lambda x: x.get("tab_idx", 99)):
+        slug = r["tab"]["slug"]
+        if slug not in seen:
+            seen.add(slug)
+            used.append(r["tab"])
+    return used
+
+def recs_crumbs(current, rel=""):
+    return crumbs([
+        (SITE_TITLE, rel + "index.html"),
+        ("Recommendations", rel + "recommendations.html"),
+        (current, None),
+    ])
+
+def next_section_body(rows, today, today_year, new_years, recs):
+    out_now = sorted((r for r in rows if not r["upcoming"]),
+                     key=lambda r: (r["a"]["authorSort"].casefold(), r["s"]["firstYear"], sort_key_title(r["s"]["series"])))
+    coming = sorted((r for r in rows if r["upcoming"]),
+                    key=lambda r: (r["when"] or 99999999, r["a"]["authorSort"].casefold(), sort_key_title(r["s"]["series"])))
+    def block(title, sid, kind, items, empty):
         body = "".join(next_series_row(r, today, today_year, new_years) for r in items)
         inner = f'<ul class="nlist">{body}</ul>' if items else f'<p class="note next-empty">{empty}</p>'
         return (f'<section class="next-block" id="{sid}" data-next-section="{kind}">'
-                f'<h3>{title}</h3>{inner}</section>')
-    out.append(next_block("Out now", "next-out", "out", out_now, "Nothing waiting on the shelf."))
-    out.append(next_block("Coming soon", "next-soon", "soon", coming, "None announced just now."))
-    out.append("</section>")
-    # b: unstarted series by authors already here
-    ub = build_unstarted(recs, authors)
-    out.append(f'<section id="unstarted"><h2>Series I have not started, by authors I already read</h2>'
-               f'<p class="note">{len(ub)} series with no book owned yet, chosen to fit what is already on my shelf.</p><div class="rows">')
-    for a, s, reason, t, p in ub:
-        rm = issue_link("remove", f'Remove recommendation: {s["series"]}', {
-            "type": "recommendation", "author": a["slug"], "series": s["slug"],
-            "section": "unstarted", "id": p["_id"],
-        })
-        out.append(f'<div class="srow rrow2">{stack_html(a, s, "")}'
-                   f'<span class="sbody"><a class="stitle stretch" href="series/{a["slug"]}/{s["slug"]}.html">{esc(s["series"])}</a>'
-                   f'<span class="rsub">{esc(a["name"])} · {esc(s.get("genre") or a.get("primaryGenre") or "")}</span>'
-                   f'<span class="sdesc">{esc(s.get("description",""))}</span>'
-                   f'<span class="why"><strong>Why:</strong> {esc(reason)}</span></span>'
-                   f'<span class="sside"><span>{t} books</span><span class="years">{esc(years_of(s))}</span>{rm}</span></div>')
-    out.append("</div></section>")
-    # c: new authors
-    na = []
+                f'<h2>{title}</h2>{inner}</section>')
+    return (
+        block("Out now", "next-out", "out", out_now, "Nothing waiting on the shelf.")
+        + block("Coming soon", "next-soon", "soon", coming, "None announced just now.")
+    ), out_now, coming
+
+def unstarted_row(item, today, today_year, new_years):
+    a, s, reason, t, p, tab = item
+    books = s["books"]
+    nxt = next((b for b in books if not rec_excluded(rec_id_next(a, s, b))), books[0] if books else {"title": s["series"]})
+    rid = rec_id_next(a, s, nxt) if nxt.get("title") else p["_id"]
+    rm = issue_link("remove", f'Remove recommendation: {s["series"]}', {
+        "type": "recommendation", "author": a["slug"], "series": s["slug"],
+        "section": "unstarted", "id": p["_id"],
+    })
+    amz = f'<a class="amz rlink" href="{esc(nxt["amazonUrl"])}">Amazon</a>' if nxt.get("amazonUrl") else ""
+    own = ownership_links(a, s, nxt) if nxt.get("title") and a else ""
+    n_un = sum(1 for b in books if not b.get("owned"))
+    n_soon = sum(1 for b in books if is_upcoming(b, today, today_year))
+    return recs_row({
+        "a": a, "s": s, "next": nxt, "books": books,
+        "href": f'series/{a["slug"]}/{s["slug"]}.html', "title": s["series"],
+        "author": a["name"], "tab": tab,
+        "sort": a["authorSort"].casefold(), "series_sort": sort_key_title(s["series"]),
+        "behind": n_un, "when": book_when(nxt), "upcoming": is_upcoming(nxt, today, today_year),
+        "out_books": n_un - n_soon, "soon_books": n_soon,
+        "actions": amz + own + rm, "id": rid, "why": f"Why: {reason}" if reason else "",
+        "tab_idx": 0,
+    }, today, today_year, new_years, "First")
+
+def new_author_books(p):
+    """Books for a new-author pick's strip: a 'books' list if present, otherwise the available cover(s)."""
+    raw = p.get("books")
+    if isinstance(raw, list) and raw:
+        out = []
+        for b in raw:
+            if not isinstance(b, dict):
+                continue
+            bb = dict(b)
+            bb.setdefault("owned", False)
+            bb.setdefault("_fmt", {"k": False, "p": False})
+            if not bb.get("_cover") and b.get("_cover"):
+                bb["_cover"] = b["_cover"]
+            out.append(bb)
+        if out:
+            return out
+    return [{
+        "title": p.get("book") or p.get("series") or "Book",
+        "year": p.get("year"),
+        "n": p.get("n"),
+        "owned": False,
+        "_fmt": {"k": False, "p": False},
+        "_cover": p.get("_cover"),
+        "amazonUrl": p.get("amazonUrl"),
+        "coverGenerated": p.get("coverGenerated"),
+    }]
+
+def new_author_row(p, tab, today, today_year, new_years):
+    books = new_author_books(p)
+    nxt = books[0]
+    srcs_seen = {}
+    def src_label(u, seen=srcs_seen):
+        n = host_of(u); seen[n] = seen.get(n, 0) + 1
+        return n if seen[n] == 1 else f"{n} {seen[n]}"
+    srcs = "".join(f' <a class="amz rlink" href="{esc(u)}">{esc(src_label(u))}</a>' for u in p.get("sources", []))
+    rm = issue_link("remove", f'Remove recommendation: {p["series"]}', {
+        "type": "recommendation", "section": "new", "id": p["_id"],
+    })
+    add = issue_link("add", f'Add author: {p["author"]}', {
+        "type": "author", "name": p["author"], "slug": slugify(p["author"]),
+        "recommendation id": p["_id"],
+    })
+    amz = f'<a class="amz rlink" href="{esc(p["amazonUrl"])}">Amazon</a>' if p.get("amazonUrl") else ""
+    why = f'Because I like {p["because"]}' if p.get("because") else ""
+    why_html = f'Sources:{srcs}' if srcs else ""
+    n = len(books)
+    return recs_row({
+        "a": None, "s": None, "next": nxt, "books": books,
+        "href": p.get("amazonUrl") or "", "title": p["series"],
+        "author": p["author"], "tab": tab,
+        "sort": (p.get("author") or "").casefold(), "series_sort": sort_key_title(p.get("series") or ""),
+        "behind": n, "when": book_when(nxt), "upcoming": is_upcoming(nxt, today, today_year),
+        "out_books": 0 if is_upcoming(nxt, today, today_year) else n,
+        "soon_books": n if is_upcoming(nxt, today, today_year) else 0,
+        "actions": amz + add + rm, "id": p["_id"], "why": why, "why_html": why_html,
+    }, today, today_year, new_years, "First")
+
+def collect_unstarted_rows(recs, authors, tabs, today, today_year):
+    tab_by_genre = tab_index(tabs)
+    items = []
+    for a, s, reason, t, p in build_unstarted(recs, authors):
+        idx, tab = series_tab(a, s, tabs, tab_by_genre)
+        items.append((a, s, reason, t, p, tab, idx))
+    rows = []
+    for a, s, reason, t, p, tab, idx in items:
+        row_html_src = (a, s, reason, t, p, tab)
+        r = unstarted_row(row_html_src, today, today_year, int(recs.get("newBookYears", 2)))
+        # stash tab_idx on a wrapper for chips; unstarted_row already baked the html.
+        rows.append({"html": r, "tab": tab, "tab_idx": idx})
+    return rows, items
+
+def build_next_page(authors, tabs, recs, today, today_year, new_years):
+    rows = collect_next_series(authors, tabs, today, today_year)
+    nseries, n_out, n_soon = len(rows), sum(r["out_books"] for r in rows), sum(r["soon_books"] for r in rows)
+    body, out_now, coming = next_section_body(rows, today, today_year, new_years, recs)
+    summary = (f'{nseries} series · {n_out} book{"s" if n_out != 1 else ""} out now · {n_soon} coming soon. '
+               f'One row per series names the next book I do not own. The strip shows every book: owned covers overlap, '
+               f'then the first three I do not own sit side by side, then the rest overlap. Tap a row for its series page.')
+    out = [
+        recs_crumbs("Next in series"),
+        f'<header class="hero"><h1>Next in series I have started</h1>'
+        f'<p class="note" data-next-summary data-series="{nseries}" data-out="{n_out}" data-soon="{n_soon}">{summary}</p></header>',
+        f'<div data-recs-page data-recs-kind="next">{recs_toolbar(recs_used_tabs(rows))}{body}</div>',
+        '<p class="note">Recommendations are refreshed in the weekly update. Romance is never recommended.</p>',
+    ]
+    return page(f"Next in series · {SITE_TITLE}", "", "\n".join(out),
+                "Next books in series I have started.", kind="recs",
+                nav={"group": "recommendations", "sub": "next-in-series", "page": True}), rows, out_now, coming
+
+def build_unstarted_page(recs, authors, tabs, today, today_year, new_years):
+    packed = collect_unstarted_rows(recs, authors, tabs, today, today_year)
+    wrappers, items = packed
+    n = len(items)
+    body = "".join(unstarted_row(it[:6], today, today_year, new_years) for it in items)
+    inner = f'<ul class="nlist">{body}</ul>' if items else '<p class="note next-empty">No unstarted series just now.</p>'
+    rows_for_tabs = [{"tab": it[5], "tab_idx": it[6]} for it in items]
+    summary = (f'{n} series with no book owned yet, chosen to fit what is already on my shelf. '
+               f'The strip starts at book 1: the first three covers sit side by side, then the rest overlap.')
+    out = [
+        recs_crumbs("Not started"),
+        f'<header class="hero"><h1>Series I have not started, by authors I already read</h1>'
+        f'<p class="note" data-next-summary data-series="{n}" data-out="{n}" data-soon="0">{summary}</p></header>',
+        f'<div data-recs-page data-recs-kind="unstarted">{recs_toolbar(recs_used_tabs(rows_for_tabs))}'
+        f'<section class="next-block" data-next-section="all">{inner}</section></div>',
+        '<p class="note">Recommendations are refreshed in the weekly update. Romance is never recommended.</p>',
+    ]
+    return page(f"Not started · {SITE_TITLE}", "", "\n".join(out),
+                "Unstarted series by authors already on the shelf.", kind="recs",
+                nav={"group": "recommendations", "sub": "unstarted", "page": True}), items
+
+def build_new_authors_page(recs, authors, tabs, today, today_year, new_years):
+    tab_by_genre = tab_index(tabs)
+    picks = []
     for p in recs.get("newAuthors", []):
         rid = rec_id_new(p)
         if rec_excluded(rid) or author_excluded(slugify(p.get("author") or "")):
             continue
-        na.append(dict(p, _id=rid))
-    out.append(f'<section id="new-authors"><h2>New authors and series I might like</h2>'
-               f'<p class="note">{len(na)} picks from authors who are not in Shelf Indulgence yet, based on the kinds of books I own. '
-               f'They are suggestions only; none of them has been added to the library. Rows open the Amazon page for the first book.</p><div class="rows">')
-    for p in na:
-        cov = p.get("_cover")
-        img = (f'<img class="rcover big" src="{cov[0]}" alt="Cover of {esc(p["book"])}" width="{cov[1]//2}" height="{cov[2]//2}" loading="lazy" decoding="async"'
-               + (' title="Typographic stand-in cover"' if p.get("coverGenerated") else "") + '>') if cov else '<span class="rcover big ph"></span>'
-        seen = {}
-        def src_label(u, seen=seen):
-            n = host_of(u); seen[n] = seen.get(n, 0) + 1
-            return n if seen[n] == 1 else f"{n} {seen[n]}"
-        srcs = "".join(f' <a class="amz rlink" href="{esc(u)}">{esc(src_label(u))}</a>' for u in p.get("sources", []))
-        rm = issue_link("remove", f'Remove recommendation: {p["series"]}', {
-            "type": "recommendation", "section": "new", "id": p["_id"],
-        })
-        add = issue_link("add", f'Add author: {p["author"]}', {
-            "type": "author", "name": p["author"], "slug": slugify(p["author"]),
-            "recommendation id": p["_id"],
-        })
-        out.append(f'<div class="srow nrow">{img}<span class="sbody">'
-                   f'<a class="stitle stretch" href="{esc(p["amazonUrl"])}">{esc(p["series"])}</a>'
-                   f'<span class="rsub">{esc(p["author"])} · first book: <em>{esc(p["book"])}</em> ({esc(p["year"])}) · {esc(p.get("genre",""))}</span>'
-                   f'<span class="sdesc">{esc(p["desc"])}</span>'
-                   f'<span class="why"><strong>Because I like</strong> {esc(p["because"])}</span>'
-                   f'<span class="srcs muted small">Sources:{srcs}</span>'
-                   f'<span class="rec-actions">{add}{rm}</span></span>'
-                   f'<span class="sside"><span class="amz2">Amazon ↗</span></span></div>')
-    out.append("</div></section>")
-    out.append('<p class="note">Recommendations are refreshed in the weekly update. Romance is never recommended.</p>')
-    return page(SITE_TITLE, "", "\n".join(out), "Recommended books and series.", kind="recs", nav={"group": "recommendations", "page": True})
+        g = p.get("genre") or "Other"
+        idx, tab = tab_by_genre.get(g, (len(tabs), {"slug": slugify(g), "title": g, "genres": []}))
+        picks.append((dict(p, _id=rid), tab, idx))
+    n = len(picks)
+    body = "".join(new_author_row(p, tab, today, today_year, new_years) for p, tab, idx in picks)
+    inner = f'<ul class="nlist">{body}</ul>' if picks else '<p class="note next-empty">No new-author picks just now.</p>'
+    rows_for_tabs = [{"tab": t, "tab_idx": i} for _, t, i in picks]
+    summary = (f'{n} pick{"s" if n != 1 else ""} from authors who are not in Shelf Indulgence yet, based on the kinds of books I own. '
+               f'They are suggestions only; none of them has been added to the library. The strip uses the books on file, '
+               f'or the cover we have. Rows open the Amazon page for the first book.')
+    out = [
+        recs_crumbs("New authors"),
+        f'<header class="hero"><h1>New authors and series I might like</h1>'
+        f'<p class="note" data-next-summary data-series="{n}" data-out="{n}" data-soon="0">{summary}</p></header>',
+        f'<div data-recs-page data-recs-kind="new">{recs_toolbar(recs_used_tabs(rows_for_tabs))}'
+        f'<section class="next-block" data-next-section="all">{inner}</section></div>',
+        '<p class="note">Recommendations are refreshed in the weekly update. Romance is never recommended.</p>',
+    ]
+    return page(f"New authors · {SITE_TITLE}", "", "\n".join(out),
+                "Recommended authors not yet on the shelf.", kind="recs",
+                nav={"group": "recommendations", "sub": "new-authors", "page": True}), picks
+
+def recs_preview_rows(html_rows, n=3):
+    if not html_rows:
+        return '<p class="note next-empty">None just now.</p>'
+    return f'<ul class="nlist">{"".join(html_rows[:n])}</ul>'
+
+def build_recs_overview(authors, tabs, recs, today, today_year, new_years, next_rows, unstarted_items, new_picks):
+    """Landing page for Recommendations: short previews of each section, linking to its page."""
+    def more(href, label, total, shown):
+        if total <= shown:
+            return f'<p class="preview-more"><a href="{href}">Open {label}</a></p>'
+        rest = total - shown
+        return f'<p class="preview-more"><a href="{href}">See all {total} · {rest} more</a></p>'
+    next_html = [next_series_row(r, today, today_year, new_years) for r in
+                 sorted((r for r in next_rows if not r["upcoming"]),
+                        key=lambda r: (r["a"]["authorSort"].casefold(), sort_key_title(r["s"]["series"])))]
+    un_html = [unstarted_row(it[:6], today, today_year, new_years) for it in unstarted_items]
+    new_html = [new_author_row(p, tab, today, today_year, new_years) for p, tab, idx in new_picks]
+    n_next, n_un, n_new, shown = len(next_rows), len(unstarted_items), len(new_picks), 3
+    out = [
+        brand("Books worth reading next, picked from what I already own."),
+        f'<section class="recs-preview" id="next-in-series">'
+        f'<h2><a href="next-in-series.html">Next in series I have started</a></h2>'
+        f'<p class="note">{n_next} series where I own at least one book and have some still to go.</p>'
+        f'{recs_preview_rows(next_html, shown)}{more("next-in-series.html", "Next in series", n_next, shown)}</section>',
+        f'<section class="recs-preview" id="unstarted">'
+        f'<h2><a href="not-started.html">Series I have not started, by authors I already read</a></h2>'
+        f'<p class="note">{n_un} series with no book owned yet.</p>'
+        f'{recs_preview_rows(un_html, shown)}{more("not-started.html", "Not started", n_un, shown)}</section>',
+        f'<section class="recs-preview" id="new-authors">'
+        f'<h2><a href="new-authors.html">New authors and series I might like</a></h2>'
+        f'<p class="note">{n_new} picks from authors who are not on the shelf yet.</p>'
+        f'{recs_preview_rows(new_html, shown)}{more("new-authors.html", "New authors", n_new, shown)}</section>',
+        '<p class="note">Recommendations are refreshed in the weekly update. Romance is never recommended.</p>',
+    ]
+    return page(SITE_TITLE, "", "\n".join(out), "Recommended books and series.",
+                kind="recs", nav={"group": "recommendations", "page": True})
+
+
+def library_stats(authors):
+    """Headline counts for the front page, including the ebook/paperback split."""
+    n_authors = len(authors)
+    n_series = sum(len(a["seriesData"]) for a in authors)
+    n_books = sum(len(s["books"]) for a in authors for s in a["seriesData"])
+    n_st, so = 0, 0
+    for a in authors:
+        sn, sx = standalone_counts(a)
+        n_st += sn; so += sx
+    n_books_all = n_books + n_st
+    e_only = p_only = both = 0
+    own_books = 0
+    for a in authors:
+        for s in a["seriesData"]:
+            for b in s["books"]:
+                k, ppr = book_fmt(b)
+                if not (k or ppr):
+                    continue
+                own_books += 1
+                if k and ppr: both += 1
+                elif k: e_only += 1
+                else: p_only += 1
+    # standalones are treated as ebook when marked owned (no per-format flag)
+    own_books += so
+    e_only += so
+    n_auth_own = sum(1 for a in authors if sum(counts(s)[1] for s in a["seriesData"]) + standalone_counts(a)[1] > 0)
+    n_ser_own = sum(1 for a in authors for s in a["seriesData"] if counts(s)[1] > 0)
+    return {
+        "authors": n_authors, "series": n_series, "books": n_books_all,
+        "authors_own": n_auth_own, "series_own": n_ser_own, "owned": own_books,
+        "ebook": e_only + both, "paperback": p_only + both, "both": both,
+        "ebook_only": e_only, "paper_only": p_only,
+    }
+
+def fmt_split(st):
+    bits = []
+    if st["ebook"]:
+        bits.append(f'{st["ebook"]} ebook')
+    if st["paperback"]:
+        bits.append(f'{st["paperback"]} paperback')
+    if st["both"]:
+        bits.append(f'{st["both"]} both')
+    return ", ".join(bits) if bits else "none yet"
+
+def genre_collage(grp, n=5):
+    """A short fanned row of covers that stand for a main genre."""
+    picked, seen = [], set()
+    def take(require_owned):
+        for a in grp.get("authors") or []:
+            for s in a.get("seriesData") or []:
+                key = (a["slug"], s["slug"])
+                if key in seen:
+                    continue
+                books = [b for b in s["books"] if b.get("_cover") and (b.get("owned") if require_owned else True)]
+                if not books:
+                    continue
+                seen.add(key)
+                picked.append(books[0])
+                if len(picked) >= n:
+                    return
+    take(True)
+    if len(picked) < n:
+        take(False)
+    if not picked:
+        return '<span class="gcollage ph" aria-hidden="true"></span>'
+    lis = []
+    for i, b in enumerate(picked):
+        cov = b["_cover"]
+        tip = book_tip(b)
+        k, ppr = book_fmt(b)
+        lis.append(
+            f'<span class="gcover" style="--i:{i}">'
+            f'<img src="{cov[0]}" alt="" width="{cov[1]//2}" height="{cov[2]//2}" loading="lazy" decoding="async">'
+            f'{fmt_overlay(k, ppr, "sm")}</span>'
+        )
+    return f'<span class="gcollage" style="--n:{len(picked)}" aria-hidden="true">{"".join(lis)}</span>'
+
+def genre_card(grp, st_all=None):
+    n_auth = len(grp["authors"])
+    n_ser = sum(len(a["seriesData"]) for a in grp["authors"])
+    n_books = sum(len(s["books"]) for a in grp["authors"] for s in a["seriesData"])
+    n_own = sum(counts(s)[1] for a in grp["authors"] for s in a["seriesData"])
+    n_auth_own = sum(1 for a in grp["authors"] if sum(counts(s)[1] for s in a["seriesData"]) + standalone_counts(a)[1] > 0)
+    n_ser_own = sum(1 for a in grp["authors"] for s in a["seriesData"] if counts(s)[1] > 0)
+    all_txt = f"{n_auth} authors · {n_ser} series · {n_books} books"
+    own_txt = f"{n_auth_own} authors · {n_ser_own} series · {n_own} books I own"
+    return (
+        f'<a class="gcard" href="{esc(grp["href"])}">'
+        f'{genre_collage(grp)}'
+        f'<span class="gcard-body"><span class="gcard-title">{esc(grp["title"])}</span>'
+        f'<span class="gcard-intro">{esc(grp.get("intro") or "")}</span>'
+        f'<span class="gcard-meta">{dual(esc(all_txt), esc(own_txt))}</span></span></a>'
+    )
+
+def recent_books(authors, today_year, years=2, limit=8):
+    """Recently published books (the data has publication dates, not date-added)."""
+    cutoff = (today_year - years + 1) * 10000
+    items = []
+    for a in authors:
+        for s in a.get("seriesData") or []:
+            for b in s.get("books") or []:
+                when = book_when(b)
+                if when >= cutoff:
+                    items.append((when, a, s, b))
+    items.sort(key=lambda x: (-x[0], x[1]["authorSort"].casefold()))
+    return items[:limit]
+
+def coming_soon_books(rows, limit=8):
+    """Upcoming unowned books from started series, in date order."""
+    books = []
+    for r in sorted((x for x in rows if x.get("upcoming")), key=lambda x: x.get("when") or 99999999):
+        for b in r["s"]["books"]:
+            if b.get("owned"):
+                continue
+            if is_upcoming(b, r.get("_today"), r.get("_today_year")) if False else True:
+                pass
+        # just the next upcoming book in that series (already flagged)
+        books.append((r["a"], r["s"], r["next"]))
+        if len(books) >= limit:
+            break
+    return books
+
+def build_home(authors, tabs, recs):
+    """Front page: a warm, bookish welcome, not a second Recommendations page."""
+    today = datetime.date.today()
+    today_year = today.year
+    new_years = int(recs.get("newBookYears", 2))
+    st = library_stats(authors)
+    split = fmt_split(st)
+    all_stats = f'{st["authors"]} authors · {st["series"]} series · {st["books"]} books · I own {st["owned"]}' + (f" ({split})" if split else "")
+    own_stats = f'{st["authors_own"]} authors · {st["series_own"]} series · {st["owned"]} books I own' + (f" ({split})" if split else "")
+    next_rows = collect_next_series(authors, tabs, today, today_year)
+    out_now = sorted((r for r in next_rows if not r["upcoming"]),
+                     key=lambda r: (r["a"]["authorSort"].casefold(), sort_key_title(r["s"]["series"])))
+    teaser_n = 3
+    teaser = "".join(next_series_row(r, today, today_year, new_years) for r in out_now[:teaser_n])
+    soon_books = []
+    for r in sorted((x for x in next_rows if x["upcoming"]), key=lambda x: x["when"] or 99999999):
+        soon_books.append((r["a"], r["s"], r["next"]))
+        if len(soon_books) >= 8:
+            break
+    soon_html = ""
+    if soon_books:
+        # a compact strip of upcoming covers (all unowned, so first three sit side by side)
+        fake_books = []
+        # render each as a cover in one strip: they are not one series, so a simple row
+        lis = []
+        for i, (a, s, b) in enumerate(soon_books):
+            lis.append(next_cover_link(a, s, b, today, today_year, "open" if i < 3 else "rest", i if i < 3 else i - 3, len(soon_books) - i, f'series/{a["slug"]}/{s["slug"]}.html'))
+        n, n_open, n_rest = len(soon_books), min(3, len(soon_books)), max(0, len(soon_books) - 3)
+        soon_html = (
+            f'<section class="home-soon" id="coming-soon">'
+            f'<h2>Coming soon</h2>'
+            f'<p class="note">{n} announced book{"s" if n != 1 else ""} I do not own yet, soonest first. '
+            f'<a href="next-in-series.html#next-soon">See all coming soon</a></p>'
+            f'<ol class="cstrip home-soon-strip" style="--n:{n};--owned:0;--open:{n_open};--rest:{n_rest};--ggap:0px" '
+            f'data-owned-n="0" data-open-n="{n_open}" data-rest-n="{n_rest}" '
+            f'aria-label="{n} upcoming books">{"".join(lis)}</ol></section>'
+        )
+    recent = recent_books(authors, today_year, years=new_years, limit=8)
+    recent_html = ""
+    if recent:
+        cards = []
+        for when, a, s, b in recent:
+            cov = b.get("_cover")
+            href = f'series/{a["slug"]}/{s["slug"]}.html'
+            img = (f'<img src="{cov[0]}" alt="" width="{cov[1]//2}" height="{cov[2]//2}" loading="lazy" decoding="async">'
+                   if cov else '<span class="rcover ph" aria-hidden="true"></span>')
+            k, ppr = book_fmt(b)
+            own = 1 if b.get("owned") else 0
+            cards.append(
+                f'<a class="recent-card" href="{href}" data-owned="{own}">'
+                f'<span class="cw">{img}{fmt_overlay(k, ppr, "sm")}</span>'
+                f'<span class="recent-title">{esc(b.get("title") or "")}</span>'
+                f'<span class="recent-sub">{esc(a["name"])} · {esc(s["series"])} · {esc(book_date_label(b))}</span></a>'
+            )
+        recent_html = (
+            f'<section class="home-recent" id="recently-published">'
+            f'<h2>Recently published</h2>'
+            f'<p class="note">New books from the last {new_years} years, by publication date. '
+            f'The catalogue does not record when a book was added to this site.</p>'
+            f'<div class="recent-grid">{"".join(cards)}</div></section>'
+        )
+    cards = "".join(genre_card(g) for g in NAV)
+    teaser_more = ""
+    if len(out_now) > teaser_n:
+        teaser_more = f'<p class="preview-more"><a href="next-in-series.html">See all {len(next_rows)} series I have started</a></p>'
+    elif next_rows:
+        teaser_more = '<p class="preview-more"><a href="next-in-series.html">Open Next in series</a></p>'
+    out = [
+        f'<header class="hero home-hero">'
+        f'<p class="home-kicker">A private library</p>'
+        f'<h1>{SITE_TITLE}</h1>'
+        f'<p class="lede">Science fiction and fantasy, kept for the pleasure of the next book.</p>'
+        f'<p class="home-stats" data-home-stats>{dual(esc(all_stats), esc(own_stats))}</p>'
+        f'</header>',
+        f'<section class="home-continue" id="continue-reading">'
+        f'<h2>Continue reading</h2>'
+        f'<p class="note">The next book in a few series I have already started. '
+        f'<a href="next-in-series.html">All series in progress</a></p>'
+        f'<ul class="nlist">{teaser}</ul>{teaser_more}</section>',
+        soon_html,
+        f'<section class="home-genres" id="browse-genres">'
+        f'<h2>Browse the shelves</h2>'
+        f'<p class="note">Main shelves on this library, with a handful of covers from each.</p>'
+        f'<div class="ggrid">{cards}</div></section>',
+        recent_html,
+    ]
+    return page(SITE_TITLE, "", "\n".join(x for x in out if x),
+                "Science fiction and fantasy, kept for the pleasure of the next book.",
+                kind="home", nav=None)
+
+def build_recommendations(authors, tabs, recs):
+    """Build the four Recommendations pages. Returns (overview, next, unstarted, new_authors) HTML."""
+    today = datetime.date.today()
+    today_year = today.year
+    new_years = int(recs.get("newBookYears", 2))
+    next_html, next_rows, out_now, coming = build_next_page(authors, tabs, recs, today, today_year, new_years)
+    un_html, un_items = build_unstarted_page(recs, authors, tabs, today, today_year, new_years)
+    new_html, new_picks = build_new_authors_page(recs, authors, tabs, today, today_year, new_years)
+    overview = build_recs_overview(authors, tabs, recs, today, today_year, new_years, next_rows, un_items, new_picks)
+    return overview, next_html, un_html, new_html
+
 
 def build_author(a):
     ss = a["seriesData"]
@@ -1556,6 +1993,8 @@ def main():
     shutil.copy(HERE / "actions.js", assets / "actions.js")
     shutil.copy(HERE / "search.js", assets / "search.js")
     shutil.copy(HERE / "view.js", assets / "view.js")
+    for name in ("favicon.svg", "favicon.ico", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "site.webmanifest"):
+        shutil.copy(HERE / "icons" / name, OUT / name)
     index = build_search_index(authors)
     (OUT / "search-index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")))
     (OUT / ".nojekyll").write_text("")
@@ -1566,8 +2005,14 @@ def main():
     prepare_recs_images(recs)
     archive = load_archive()
     prepare_archive_images(archive)
-    written = {"index.html", "archive.html", "settings.html"}
-    (OUT / "index.html").write_text(build_recommendations(authors, tabs, recs))
+    rec_pages = build_recommendations(authors, tabs, recs)
+    written = {"index.html", "archive.html", "settings.html", "recommendations.html",
+               "next-in-series.html", "not-started.html", "new-authors.html"}
+    (OUT / "index.html").write_text(build_home(authors, tabs, recs))
+    (OUT / "recommendations.html").write_text(rec_pages[0])
+    (OUT / "next-in-series.html").write_text(rec_pages[1])
+    (OUT / "not-started.html").write_text(rec_pages[2])
+    (OUT / "new-authors.html").write_text(rec_pages[3])
     (OUT / "archive.html").write_text(build_archive(archive))
     (OUT / "settings.html").write_text(build_settings())
     for g in NAV:
@@ -1586,7 +2031,7 @@ def main():
     build_id = finalize_build(prev_version)
     ns = sum(len(a["seriesData"]) for a in authors); nb = sum(len(s["books"]) for a in authors for s in a["seriesData"])
     na = sum(len(archive[k]) for k in ("authors", "series", "books", "recommendations"))
-    print(f"{len(authors)} authors, {ns} series, {nb} books -> {len(written)} pages ({len(NAV)} genre groups + {sum(len(g['subs']) for g in NAV)} sub-genre pages + Recommendations + Archive + Settings, {na} archived) in {OUT}; build {build_id}; search index {len(index['authors'])} authors, {len(index['series'])} series, {len(index['books'])} books+standalones")
+    print(f"{len(authors)} authors, {ns} series, {nb} books -> {len(written)} pages ({len(NAV)} genre groups + {sum(len(g['subs']) for g in NAV)} sub-genre pages + front page + Recommendations overview and 3 section pages + Archive + Settings, {na} archived) in {OUT}; build {build_id}; search index {len(index['authors'])} authors, {len(index['series'])} series, {len(index['books'])} books+standalones")
     if warnings:
         print(f"{len(warnings)} warning(s):"); [print("  - " + w) for w in warnings]
 

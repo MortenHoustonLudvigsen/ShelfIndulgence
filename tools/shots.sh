@@ -11,7 +11,7 @@ shot recommendations-phone.png 412,7200 index.html
 shot genre-military-sf-phone.png 412,2400 genre-military-sf.html
 shot author-mccaffrey-phone.png 412,2000 authors/anne-mccaffrey.html
 shot pern-phone.png 412,3600 series/anne-mccaffrey/dragonriders-of-pern.html
-shot recommendations-new-authors-desktop.png 1280,2800 index.html#new-authors
-shot recommendations-new-authors-phone.png 412,3200 index.html#new-authors
+shot recommendations-new-authors-desktop.png 1280,2800 new-authors.html
+shot recommendations-new-authors-phone.png 412,3200 new-authors.html
 shot archive-desktop.png 1280,3600 archive.html
 shot archive-phone.png 412,4000 archive.html

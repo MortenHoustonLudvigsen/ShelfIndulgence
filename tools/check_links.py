@@ -206,16 +206,55 @@ for f in sorted(SITE.rglob("*.html")):
     nsel = len(re.findall(r'class="[^"]*\bsel\b[^"]*"', nav))
     ncur = nav.count('aria-current="page"')
     top = "/" not in rel_name
-    if rel_name == "settings.html":
+    if rel_name in ("settings.html", "index.html"):
         if nsel: errors.append(f"{rel_name}: nothing should be selected in the nav")
+        if ncur: errors.append(f"{rel_name}: the front page / settings should not mark a nav item as the current page")
     elif top:
         if ncur != 1: errors.append(f"{rel_name}: nav must mark exactly one current page (found {ncur})")
     else:
         if ncur or nsel < 1: errors.append(f"{rel_name}: author/series page must show a selected nav item without marking a page")
         if not re.search(r'<details open>(?:(?!</details>).)*class="[^"]*\bsel\b', nav, re.S): errors.append(f"{rel_name}: the selected item's group is not expanded")
 if len(set(navs.values())) > 1: errors.append("left nav differs between pages (beyond selection state)")
-for need in ("index.html", "archive.html"):
+for need in ("index.html", "archive.html", "recommendations.html", "next-in-series.html", "not-started.html", "new-authors.html",
+            "favicon.svg", "favicon.ico", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "site.webmanifest"):
     if not (SITE / need).exists(): errors.append(f"{need} is missing")
+# every page links the icons with a prefix that works under /ShelfIndulgence/ (and in subfolders)
+ICON_HREFS = ("favicon.svg", "favicon.ico", "apple-touch-icon.png", "site.webmanifest")
+for f, p in parsed.items():
+    rel = f.relative_to(SITE).as_posix()
+    pfx = "../" * (len(Path(rel).parts) - 1)
+    have = {urlparse(ref).path for tag, ref, target, relattr in p.refs}
+    for name in ICON_HREFS:
+        if pfx + name not in have:
+            errors.append(f"{rel}: missing {name} link (expected {pfx}{name})")
+man_path = SITE / "site.webmanifest"
+if man_path.exists():
+    try:
+        man = json.loads(man_path.read_text())
+        if man.get("name") != "Shelf Indulgence":
+            errors.append(f"site.webmanifest: name should be Shelf Indulgence, got {man.get('name')!r}")
+        if not man.get("theme_color"):
+            errors.append("site.webmanifest: missing theme_color")
+        for icon in man.get("icons") or []:
+            src = icon.get("src") or ""
+            if src and not (SITE / src).exists():
+                errors.append(f"site.webmanifest: missing icon {src}")
+        if not (man.get("icons") or []):
+            errors.append("site.webmanifest: no icons")
+    except Exception as e:
+        errors.append(f"site.webmanifest is not valid JSON: {e}")
+for f in parsed:
+    rel = f.relative_to(SITE).as_posix()
+    txt = f.read_text()
+    if '<nav class="sidenav"' in txt:
+        nav = re.search(r'<nav class="sidenav".*?</nav>', txt, re.S).group(0)
+        if re.search(r'index\.html#(?:next-in-series|unstarted|new-authors)', nav):
+            errors.append(f"{rel}: Recommendations nav still uses in-page anchors instead of section pages")
+        if "genre-fantasy-comic.html" in nav or re.search(r'>Comic<', nav):
+            errors.append(f"{rel}: nav still uses the old Comic Fantasy slug or label")
+    for tag, ref, target, relattr in parsed[f].refs:
+        if "genre-fantasy-comic" in (ref or ""):
+            errors.append(f"{rel}: still links to the old Comic Fantasy page {ref}")
 # orphans: html pages not linked from anywhere
 linked = set()
 for f, p in parsed.items():

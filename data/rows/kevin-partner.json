@@ -6,7 +6,7 @@
  "genres": [
   "Science Fiction Thriller",
   "Space Opera",
-  "Comic Fantasy",
+  "Fantasy Humour",
   "Fantasy"
  ],
  "seriesCount": 9,
@@ -48,7 +48,7 @@
     "kevin-partner/covers/partner-faerie-trolls-and-tribulations.jpg",
     "kevin-partner/covers/partner-faerie-denizens-and-dragons.jpg"
    ],
-   "genre": "Comic Fantasy",
+   "genre": "Fantasy Humour",
    "years": "2018",
    "seriesJson": "kevin-partner/series/the-faerie-king-trilogy.json"
   },

@@ -125,7 +125,9 @@
     vis.forEach(function (r) { out += r.outBooks; soon += r.soonBooks; });
     return { series: vis.length, out: out, soon: soon };
   }
-  function nextSummaryText(c) {
+  function nextSummaryText(c, kind) {
+    if (kind === "unstarted") return c.series + " series";
+    if (kind === "new") return c.series + " pick" + (c.series === 1 ? "" : "s");
     return c.series + " series · " + c.out + " book" + (c.out === 1 ? "" : "s") + " out now · " + c.soon + " coming soon";
   }
   function plural(n, w) { return n + " " + w + (n === 1 ? "" : "s"); }
@@ -558,22 +560,25 @@
   }
 
   function initNext(doc, storage) {
-    var root = doc.getElementById("next-in-series");
+    var root = doc.querySelector("[data-recs-page]");
     if (!root) return null;
+    var kind = root.getAttribute("data-recs-kind") || "next";
     var toolbar = root.querySelector("[data-next-toolbar]");
     var sortSel = root.querySelector("[data-next-sort]");
     var chips = qsa(root, "[data-next-chips] button[data-next-genre]");
-    var summary = root.querySelector("[data-next-summary]");
+    var summary = doc.querySelector("[data-next-summary]");
     var summaryBase = summary ? summary.textContent : "";
     var empty = emptyNote(doc, toolbar || summary, "next-empty", "No series in this genre.");
-    var sections = {
+    var allSec = root.querySelector('[data-next-section="all"]');
+    var sections = allSec ? { all: allSec } : {
       out: root.querySelector('[data-next-section="out"]'),
       soon: root.querySelector('[data-next-section="soon"]')
     };
-    var lists = {
-      out: sections.out && sections.out.querySelector(".nlist"),
-      soon: sections.soon && sections.soon.querySelector(".nlist")
-    };
+    var lists = {};
+    Object.keys(sections).forEach(function (k) {
+      lists[k] = sections[k] && sections[k].querySelector(".nlist");
+    });
+    var sectionOrder = allSec ? ["all"] : ["out", "soon"];
     function rowModel(el) {
       return {
         el: el,
@@ -588,10 +593,12 @@
       };
     }
     var allRows = qsa(root, "[data-next-row]").map(rowModel);
-    var groups = {
-      out: allRows.filter(function (r) { return !r.upcoming; }),
-      soon: allRows.filter(function (r) { return r.upcoming; })
-    };
+    var groups = {};
+    if (allSec) groups.all = allRows;
+    else {
+      groups.out = allRows.filter(function (r) { return !r.upcoming; });
+      groups.soon = allRows.filter(function (r) { return r.upcoming; });
+    }
     var state = readNextPrefs(storage);
     function paintChips() {
       chips.forEach(function (b) {
@@ -601,10 +608,10 @@
     function render() {
       var genre = state.genre;
       var any = false;
-      ["out", "soon"].forEach(function (kind) {
-        var list = lists[kind];
-        var sec = sections[kind];
-        var ordered = (kind === "soon" ? sortComingSoon : sortNextRows)(groups[kind], state.sort);
+      sectionOrder.forEach(function (secKind) {
+        var list = lists[secKind];
+        var sec = sections[secKind];
+        var ordered = (secKind === "soon" ? sortComingSoon : sortNextRows)(groups[secKind] || [], state.sort);
         var visible = 0;
         ordered.forEach(function (r) {
           var vis = nextVisible(r, genre);
@@ -625,7 +632,7 @@
           chips.forEach(function (b) {
             if ((b.getAttribute("data-next-genre") || "") === genre) lab = b.textContent;
           });
-          summary.textContent = nextSummaryText(c) + (lab ? " in " + lab : "") + ".";
+          summary.textContent = nextSummaryText(c, kind) + (lab ? " in " + lab : "") + ".";
         }
       }
       empty.hidden = any || !genre;
@@ -664,6 +671,7 @@
     else if (kind === "author") page = initAuthor(doc, storage, getPrefs);
     else if (kind === "series") page = initSeries(doc, storage, getPrefs);
     else if (kind === "recs") page = initNext(doc, storage);
+    else if (kind === "home") page = { render: function () {}, bind: function () {} };
 
     function paintToggle() {
       qsa(doc, ".view-toggle button[data-view]").forEach(function (b) {

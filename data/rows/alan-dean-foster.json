@@ -5,7 +5,7 @@
  "description": "Science fiction set in the Humanx Commonwealth, including Pip and Flinx, the comic fantasy of Spellsinger, and a long run of film novelizations from Star Wars to Alien.",
  "genres": [
   "Science Fiction",
-  "Comic Fantasy",
+  "Fantasy Humour",
   "Fantasy",
   "Military Science Fiction",
   "Cyberpunk"
@@ -157,7 +157,7 @@
     "alan-dean-foster/covers/spellsinger-the-hour-of-the-gate.jpg",
     "alan-dean-foster/covers/spellsinger-the-day-of-the-dissonance.jpg"
    ],
-   "genre": "Comic Fantasy",
+   "genre": "Fantasy Humour",
    "years": "1983–1994",
    "seriesJson": "alan-dean-foster/series/spellsinger.json"
   },

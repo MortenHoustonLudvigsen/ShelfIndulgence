@@ -1,0 +1,30 @@
+{
+  "name": "Shelf Indulgence",
+  "short_name": "Shelf Indulgence",
+  "description": "Science fiction and fantasy, kept for the pleasure of the next book.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#1b1b1f",
+  "theme_color": "#fbfaf8",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    }
+  ]
+}

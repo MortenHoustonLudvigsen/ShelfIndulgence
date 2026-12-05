@@ -1,10 +1,10 @@
 {
  "name": "Terry Pratchett",
  "authorSort": "Pratchett, Terry",
- "primaryGenre": "Comic Fantasy",
+ "primaryGenre": "Fantasy Humour",
  "description": "Comic fantasy, above all the Discworld novels, plus the Bromeliad and Johnny Maxwell books for younger readers and The Long Earth with Stephen Baxter.",
  "genres": [
-  "Comic Fantasy",
+  "Fantasy Humour",
   "Fantasy",
   "Science Fiction"
  ],
@@ -28,7 +28,7 @@
     "terry-pratchett/covers/pratchett-single-the-carpet-people.jpg",
     "terry-pratchett/covers/pratchett-single-good-omens.jpg"
    ],
-   "genre": "Comic Fantasy",
+   "genre": "Fantasy Humour",
    "years": "1971–1990",
    "seriesJson": "terry-pratchett/series/terry-pratchett-single-book-series.json"
   },
@@ -46,7 +46,7 @@
     "terry-pratchett/covers/dw-rincewind-the-light-fantastic.jpg",
     "terry-pratchett/covers/dw-witches-equal-rites.jpg"
    ],
-   "genre": "Comic Fantasy",
+   "genre": "Fantasy Humour",
    "years": "1983–2015",
    "seriesJson": "terry-pratchett/series/discworld.json"
   },
