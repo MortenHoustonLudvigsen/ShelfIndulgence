@@ -846,23 +846,46 @@ def rec_book_line(b, today, today_year, new_years):
     flag = rec_flag(b, today, today_year, new_years)
     return f'{num}{esc(b["title"])} · {book_date_label(b)}{(" " + flag) if flag else ""}'
 
-def next_more_row(a, s, b, today, today_year, new_years):
-    rid, amz, own, rm = rec_book_actions(a, s, b)
-    return (f'<li class="mrow" data-book="{esc(rid)}"><span class="mbody">{rec_book_line(b, today, today_year, new_years)}</span>'
-            f'<span class="mside">{amz}{own}{rm}</span></li>')
+def book_tip(b):
+    """Plain tooltip: '#n Title, year'."""
+    num = f'#{b["n"]} ' if b.get("n") not in (None, "") else ""
+    d = b.get("firstEditionDate") or b.get("date")
+    if d and re.match(r"^\d{4}-\d{2}-\d{2}", str(d)):
+        year = fmt_date(str(d)[:10])
+    else:
+        y = book_year(b)
+        year = str(y) if y else "year unknown"
+    return f'{num}{b.get("title") or ""}, {year}'.strip(", ")
+
+def next_cover_link(a, s, b, today, today_year, i):
+    cov = b.get("_cover")
+    tip = book_tip(b)
+    href = b.get("amazonUrl") or f'series/{a["slug"]}/{s["slug"]}.html'
+    if cov:
+        img = (f'<img src="{cov[0]}" alt="{esc(tip)}" width="{cov[1]//2}" height="{cov[2]//2}" '
+               f'loading="lazy" decoding="async">')
+        label = ""
+    else:
+        img = '<span class="rcover ph" aria-hidden="true"></span>'
+        label = f' aria-label="{esc(tip)}"'
+    badge = '<span class="cbadge">Upcoming</span>' if is_upcoming(b, today, today_year) else ""
+    return (f'<li style="--i:{i}"><a class="rlink ccover" href="{esc(href)}" title="{esc(tip)}"{label}>'
+            f'{img}{badge}</a></li>')
+
+def next_cover_strip(a, s, books, today, today_year):
+    n = len(books)
+    items = "".join(next_cover_link(a, s, b, today, today_year, i) for i, b in enumerate(books))
+    packed = " is-packed" if n > 3 else ""
+    extra = max(n - 3, 0)
+    first = book_tip(books[0]) if books else ""
+    aria = f'{n} unowned book{"s" if n != 1 else ""} in {s["series"]}, starting with {first}'
+    return (f'<ol class="cstrip{packed}" style="--n:{n};--extra:{extra}" aria-label="{esc(aria)}">'
+            f'{items}</ol>')
 
 def next_series_row(row, today, today_year, new_years):
-    a, s, b, rest = row["a"], row["s"], row["next"], row["rest"]
-    cov = b.get("_cover")
-    img = (f'<img class="rcover" src="{cov[0]}" alt="" width="{cov[1]//2}" height="{cov[2]//2}" loading="lazy" decoding="async">'
-           if cov else '<span class="rcover ph"></span>')
+    a, s, b, missing = row["a"], row["s"], row["next"], row["missing"]
     rid, amz, own, rm = rec_book_actions(a, s, b)
-    more = ""
-    if rest:
-        n = len(rest)
-        items = "".join(next_more_row(a, s, x, today, today_year, new_years) for x in rest)
-        more = (f'<details class="next-more"><summary>+{n} more</summary>'
-                f'<ul class="mlist">{items}</ul></details>')
+    strip = next_cover_strip(a, s, missing, today, today_year)
     href = f'series/{a["slug"]}/{s["slug"]}.html'
     return (
         f'<li class="rrow next-row" data-next-row data-book="{esc(rid)}" '
@@ -870,11 +893,11 @@ def next_series_row(row, today, today_year, new_years):
         f'data-series="{esc(sort_key_title(s["series"]))}" data-behind="{row["behind"]}" '
         f'data-when="{row["when"]}" data-upcoming="{1 if row["upcoming"] else 0}" '
         f'data-out-books="{row["out_books"]}" data-soon-books="{row["soon_books"]}">'
-        f'{img}<span class="rbody">'
+        f'{strip}<span class="rbody">'
         f'<a class="rmain stretch" href="{href}">{esc(s["series"])}</a>'
         f'<span class="rsub">{esc(a["name"])} · {esc(row["tab"]["title"])}</span>'
         f'<span class="rnext">Next: {rec_book_line(b, today, today_year, new_years)}</span>'
-        f'</span><span class="rside">{amz}{own}{rm}</span>{more}</li>'
+        f'</span><span class="rside">{amz}{own}{rm}</span></li>'
     )
 
 
@@ -926,7 +949,7 @@ def build_recommendations(authors, tabs, recs):
         f'<section id="next-in-series"><h2>Next in series I have started</h2>'
         f'<p class="note" data-next-summary data-series="{nseries}" data-out="{n_out}" data-soon="{n_soon}">'
         f'{nseries} series · {n_out} book{"s" if n_out != 1 else ""} out now · {n_soon} coming soon. '
-        f'One row per series shows the next book I do not own. Open “+N more” for the rest. '
+        f'One row per series shows the next book I do not own, with covers of the rest. '
         f'Tap a row for its series page.</p>'
         f'<div class="toolbar next-toolbar" data-next-toolbar hidden>'
         f'<div class="next-chips" data-next-chips role="group" aria-label="Filter by genre">{chips}</div>'
