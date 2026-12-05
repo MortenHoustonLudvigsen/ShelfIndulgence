@@ -42,6 +42,17 @@ for f, p in parsed.items():
             if frag not in parsed.get(target, parsed.get(Path(target), P())).ids and frag not in P().ids:
                 tp = parsed.get(target)
                 if tp is None or frag not in tp.ids: errors.append(f"{rel}: missing anchor #{frag} in {ref}")
+# tab bar: identical on index.html and every genre-*.html, with exactly one aria-current tab on each page
+tab_pages = [f for f in sorted(SITE.glob("*.html")) if f.name == "index.html" or f.name.startswith("genre-")]
+bars = {}
+for f in tab_pages:
+    m = re.search(r'<nav class="tabs".*?</nav>', f.read_text(), re.S)
+    if not m: errors.append(f"{f.name}: missing tab bar"); continue
+    bar = m.group(0)
+    if bar.count('aria-current="page"') != 1: errors.append(f"{f.name}: tab bar must mark exactly one current tab")
+    bars[f.name] = re.sub(r' aria-current="page"', "", bar)
+if len(set(bars.values())) > 1: errors.append("tab bars differ between pages")
+if tab_pages and (SITE / "index.html") not in tab_pages: errors.append("index.html (Recommendations) is missing")
 # orphans: html pages not linked from anywhere
 linked = set()
 for f, p in parsed.items():

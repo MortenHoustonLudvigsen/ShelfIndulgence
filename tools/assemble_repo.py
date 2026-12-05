@@ -3,7 +3,7 @@
 
     python3 assemble_repo.py [--repo /workspace/library/repo] [--date "5 December 2026"]
 
-Copies author/series/rows JSON into repo/data with every file path rewritten to be
+Copies author/series/rows JSON, tabs.json, recommendations.json and the recommendation covers into repo/data with every file path rewritten to be
 relative to repo/data, normalises cover images (max 600 px wide, JPEG q86 unless
 already small), copies maps at full resolution and pre-built cover stacks, copies the
 tools, then builds the site into repo/docs and runs the link checker.
@@ -82,6 +82,11 @@ def main():
         txt = open(r).read().replace('"/workspace/library/', '"')   # box paths -> relative to data/
         open(DATA / "rows" / Path(r).name, "w").write(txt)
     shutil.copy2("/workspace/owned-by-series.json", DATA / "owned-by-series.json")
+    # editable tab mapping + curated recommendations (paths in recommendations.json are relative to data/)
+    for f in ("tabs.json", "recommendations.json"):
+        if (LIB / f).exists(): shutil.copy2(LIB / f, DATA / f)
+    rc = LIB / "recommendations" / "covers"
+    if rc.is_dir(): shutil.copytree(rc, DATA / "recommendations" / "covers")
     # leftover absolute paths?
     abs_left = [f for f in glob.glob(str(DATA / "**" / "*.json"), recursive=True) if "/workspace/" in open(f).read()]
     # tools

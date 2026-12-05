@@ -2,7 +2,8 @@
 
 This is Morten's personal book library as a static website: authors, every series they wrote (except romance), every book with its first-edition cover, what he owns, and real maps where they exist. Romance is out of scope, including science-fiction and paranormal romance where romance is the core genre; authors who write mostly romance are left out entirely. GitHub Pages serves it from `docs/`.
 
-- `index.html` groups authors by primary genre and sorts them by surname. Each author has a strip of series ordered by first publication year.
+- `index.html` is the **Recommendations** tab: new or unowned books in series I have started, series I have not started by authors already here, and new authors worth trying (from `data/recommendations.json`).
+- `genre-<slug>.html` are the genre tabs (mapping in `data/tabs.json`). Each groups authors by primary genre, sorted by surname, with a strip of series ordered by first publication year. The tabs are separate pages sharing a tab bar, so no JavaScript is needed.
 - `authors/<author>.html` lists all of that author's series.
 - `series/<author>/<series>.html` shows the books, covers, OWNED badges, summaries, maps, a "which ones I own" table and sources.
 
@@ -16,6 +17,8 @@ The site is plain HTML and CSS: relative links that open in the same tab, with n
 | `data/<author>/author.json` | Author: name, sort key, primary genre, description, standalones, series slugs in first-year order. |
 | `data/<author>/series/<series>.json` | Series: books, ownership, summaries, maps, sources. |
 | `data/<author>/covers/`, `maps/`, `stacks/` | Source images: covers normalised to at most 600 px wide, maps at full resolution, stacked-cover PNGs. |
+| `data/tabs.json` | Tab mapping: which primary genres appear on which genre tab. Edit to regroup. |
+| `data/recommendations.json`, `data/recommendations/covers/` | Curated recommendations (series not started, new authors not in the library) and their covers. New-author picks are suggestions only. |
 | `data/rows/*.json` | Main-page rows from the earlier canvas version, used as a fallback for author fields. |
 | `data/owned-by-series.json` | Ownership derived from the Kindle library (series → owned titles). The raw purchase export is deliberately left out. |
 | `tools/` | Site generator, stylesheet, link checker, screenshot script, `make_cover.py` (typographic stand-in covers) and helpers. |

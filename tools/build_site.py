@@ -189,31 +189,178 @@ def stack_html(a, s, rel):
     if st: return f'<img class="stack" src="{rel}{st}" alt="" width="{STACK_W//2}" height="{STACK_H//2}" loading="lazy" decoding="async">'
     return f'<span class="stack ph">{esc(s["series"][:2])}</span>'
 
-def build_index(authors):
+# ---------- tabs ----------
+def load_tabs(authors):
+    """Tabs come from tabs.json (editable). Genres that no tab claims land in a fallback tab."""
+    cfg = {}
+    f = LIB / "tabs.json"
+    if f.exists():
+        try: cfg = json.load(open(f))
+        except Exception as e: warnings.append(f"tabs.json: bad JSON {e}")
+    tabs = [dict(t) for t in cfg.get("tabs", [])]
+    claimed = {g: t for t in tabs for g in t.get("genres", [])}
+    fb = cfg.get("fallback") or {"slug": "other", "title": "Other", "intro": ""}
+    for a in authors:
+        g = a.get("primaryGenre") or "Other"
+        if g not in claimed:
+            if not any(t["slug"] == fb["slug"] for t in tabs): tabs.append(dict(fb, genres=[]))
+            t = next(t for t in tabs if t["slug"] == fb["slug"]); t.setdefault("genres", []).append(g); claimed[g] = t
+            warnings.append(f"genre '{g}' ({a['name']}) is not in tabs.json; shown on the '{t['title']}' tab")
+    for t in tabs:
+        t["authors"] = [a for a in authors if claimed.get(a.get("primaryGenre") or "Other") is t]
+    return [t for t in tabs if t["authors"]]
+
+def tab_href(slug): return "index.html" if slug == "recommendations" else f"genre-{slug}.html"
+
+def tabs_nav(current, tabs):
+    items = [("recommendations", "Recommendations")] + [(t["slug"], t["title"]) for t in tabs]
+    parts = []
+    for slug, title in items:
+        cur = ' aria-current="page"' if slug == current else ""
+        parts.append(f'<a href="{tab_href(slug)}"{cur}>{esc(title)}</a>')
+    return '<nav class="tabs" aria-label="Library sections">' + "".join(parts) + "</nav>"
+
+def brand(lede=None):
+    return f'<header class="hero"><h1>{SITE_TITLE}</h1>' + (f'<p class="lede">{esc(lede)}</p>' if lede else "") + "</header>"
+
+def author_block(a):
+    ss = sorted(a["seriesData"], key=lambda s: (s["firstYear"], sort_key_title(s["series"])))
+    tb = sum(counts(s)[0] for s in ss); to = sum(counts(s)[1] for s in ss)
+    out = [f'<article class="author"><a class="author-head" href="authors/{a["slug"]}.html">'
+           f'<span class="name">{esc(a["name"])} <span class="chev">›</span></span>'
+           f'<span class="meta">{len(ss)} series · {to} of {tb} books owned</span>'
+           f'<span class="desc">{esc(a.get("description",""))}</span></a>', '<div class="strip">']
+    for s in ss:
+        t, o = counts(s)
+        out.append(f'<a class="card" href="series/{a["slug"]}/{s["slug"]}.html">{stack_html(a, s, "")}'
+                   f'<span class="ctitle">{esc(s["series"])}</span>'
+                   f'<span class="cmeta">{s["firstYear"]} · {o}/{t}</span>{bar(o, t)}</a>')
+    out.append("</div></article>")
+    return "\n".join(out)
+
+def build_genre_tab(tab, tabs):
+    n = len(tab["authors"])
+    ns = sum(len(a["seriesData"]) for a in tab["authors"])
+    out = [brand(), tabs_nav(tab["slug"], tabs),
+           f'<h2 class="tabtitle">{esc(tab["title"])} <span class="muted small">{n} author{"s" if n != 1 else ""} · {ns} series</span></h2>']
+    if tab.get("intro"): out.append(f'<p class="lede">{esc(tab["intro"])}</p>')
     genres = {}
-    for a in authors: genres.setdefault(a.get("primaryGenre") or "Other", []).append(a)
-    out = [f'<header class="hero"><h1>{SITE_TITLE}</h1><p class="lede">The authors I read, grouped by their main genre and sorted by surname, each with their series in the order they began. Tap an author or a series to open it.</p></header>']
-    toc = " · ".join(f'<a href="#{slugify(g)}">{esc(g)}</a>' for g in sorted(genres))
-    if len(genres) > 3: out.append(f'<nav class="toc">{toc}</nav>')
+    for a in tab["authors"]: genres.setdefault(a.get("primaryGenre") or "Other", []).append(a)
+    multi = len(genres) > 1
     for g in sorted(genres):
-        out.append(f'<section class="genre" id="{slugify(g)}"><h2>{esc(g)}</h2>')
-        for a in sorted(genres[g], key=lambda a: a["authorSort"].casefold()):
-            ss = sorted(a["seriesData"], key=lambda s: (s["firstYear"], sort_key_title(s["series"])))
-            tb = sum(counts(s)[0] for s in ss); to = sum(counts(s)[1] for s in ss)
-            out.append(f'<article class="author"><a class="author-head" href="authors/{a["slug"]}.html">'
-                       f'<span class="name">{esc(a["name"])} <span class="chev">›</span></span>'
-                       f'<span class="meta">{len(ss)} series · {to} of {tb} books owned</span>'
-                       f'<span class="desc">{esc(a.get("description",""))}</span></a>')
-            out.append('<div class="strip">')
-            for s in ss:
-                t, o = counts(s)
-                out.append(f'<a class="card" href="series/{a["slug"]}/{s["slug"]}.html">{stack_html(a, s, "")}'
-                           f'<span class="ctitle">{esc(s["series"])}</span>'
-                           f'<span class="cmeta">{s["firstYear"]} · {o}/{t}</span>{bar(o, t)}</a>')
-            out.append("</div></article>")
+        out.append(f'<section class="genre" id="{slugify(g)}">' + (f'<h3 class="subgenre">{esc(g)}</h3>' if multi else ""))
+        for a in sorted(genres[g], key=lambda a: a["authorSort"].casefold()): out.append(author_block(a))
         out.append("</section>")
     out.append('<p class="note">Each author is listed under the genre most of their books belong to. Series run left to right by the year their first book came out; the numbers are books owned out of books in the series.</p>')
-    return page(SITE_TITLE, "", "\n".join(out), "My reading library: authors and their book series.")
+    return page(f'{tab["title"]} · {SITE_TITLE}', "", "\n".join(out), f'{tab["title"]}: authors and their book series.')
+
+# ---------- recommendations ----------
+def load_recs():
+    f = LIB / "recommendations.json"
+    if not f.exists(): return {}
+    try: return json.load(open(f))
+    except Exception as e: warnings.append(f"recommendations.json: bad JSON {e}"); return {}
+
+def book_year(b): return as_int(b.get("year"))
+
+def missing_books(authors, today_year, new_years):
+    """Unowned books in series where at least one book is owned, newest first."""
+    rows = []
+    for a in authors:
+        for s in a["seriesData"]:
+            if not any(b.get("owned") for b in s["books"]): continue
+            for i, b in enumerate(s["books"]):
+                if b.get("owned"): continue
+                y = book_year(b)
+                rows.append(dict(a=a, s=s, b=b, y=y, i=i))
+    rows.sort(key=lambda r: (-(r["y"] or 0), r["a"]["authorSort"].casefold(), r["s"]["series"], -r["i"]))
+    return rows
+
+def rec_book_row(r, today_year, new_years):
+    a, s, b, y = r["a"], r["s"], r["b"], r["y"]
+    cov = b.get("_cover")
+    img = (f'<img class="rcover" src="{cov[0]}" alt="" width="{cov[1]//2}" height="{cov[2]//2}" loading="lazy" decoding="async">'
+           if cov else '<span class="rcover ph"></span>')
+    flag = ""
+    if y and y > today_year: flag = '<span class="badge new">Upcoming</span>'
+    elif y and y > today_year - new_years: flag = '<span class="badge new">New</span>'
+    num = f'#{esc(b["n"])} ' if b.get("n") else ""
+    amz = f'<a class="amz rlink" href="{esc(b["amazonUrl"])}">Amazon</a>' if b.get("amazonUrl") else ""
+    return (f'<li class="rrow">{img}<span class="rbody"><a class="rmain stretch" href="series/{a["slug"]}/{s["slug"]}.html">{esc(b["title"])}</a>'
+            f'<span class="rsub">{esc(a["name"])} · {esc(s["series"])} {num}· {esc(y or "year unknown")}</span></span>'
+            f'<span class="rside">{flag}{amz}</span></li>')
+
+def build_unstarted(recs, authors):
+    by = {a["slug"]: a for a in authors}
+    out = []
+    for p in recs.get("unstarted", []):
+        a = by.get(p["author"]); s = next((x for x in a["seriesData"] if x["slug"] == p["series"]), None) if a else None
+        if not s: warnings.append(f"recommendations: unstarted pick {p['author']}/{p['series']} not found"); continue
+        t, o = counts(s)
+        if o: warnings.append(f"recommendations: {p['author']}/{p['series']} now has owned books; skipped"); continue
+        out.append((a, s, p.get("reason", ""), t))
+    return out
+
+SRC_NAMES = {"en.wikipedia.org": "Wikipedia", "isfdb.org": "ISFDB", "goodreads.com": "Goodreads", "penguinrandomhouse.com": "Publisher"}
+
+def host_of(u):
+    h = re.sub(r"^https?://(www\.)?", "", u).split("/")[0]
+    return SRC_NAMES.get(h, h)
+
+def build_recommendations(authors, tabs, recs):
+    today_year = datetime.date.today().year
+    new_years = int(recs.get("newBookYears", 2))
+    maxshow = int(recs.get("maxMissingShown", 40))
+    out = [brand("Books worth reading next, picked from what I already own."), tabs_nav("recommendations", tabs)]
+    # a: next in series
+    rows = missing_books(authors, today_year, new_years)
+    nseries = len({(r["a"]["slug"], r["s"]["slug"]) for r in rows})
+    out.append(f'<section id="next-in-series"><h2>Next in series I have started</h2>'
+               f'<p class="note">{len(rows)} books I do not own yet, from {nseries} series where I own at least one book, newest first. '
+               f'Anything from the last {new_years} years, or not yet published, is flagged. Tap a row for its series page.</p><ul class="rlist">')
+    for r in rows[:maxshow]: out.append(rec_book_row(r, today_year, new_years))
+    out.append("</ul>")
+    if len(rows) > maxshow:
+        out.append(f'<details class="more"><summary>Show the other {len(rows) - maxshow} older books</summary><ul class="rlist">')
+        for r in rows[maxshow:]: out.append(rec_book_row(r, today_year, new_years))
+        out.append("</ul></details>")
+    out.append("</section>")
+    # b: unstarted series by authors already here
+    ub = build_unstarted(recs, authors)
+    out.append(f'<section id="unstarted"><h2>Series I have not started, by authors I already read</h2>'
+               f'<p class="note">{len(ub)} series with no book owned yet, chosen to fit what is already on my shelf.</p><div class="rows">')
+    for a, s, reason, t in ub:
+        out.append(f'<div class="srow rrow2">{stack_html(a, s, "")}'
+                   f'<span class="sbody"><a class="stitle stretch" href="series/{a["slug"]}/{s["slug"]}.html">{esc(s["series"])}</a>'
+                   f'<span class="rsub">{esc(a["name"])} · {esc(s.get("genre") or a.get("primaryGenre") or "")}</span>'
+                   f'<span class="sdesc">{esc(s.get("description",""))}</span>'
+                   f'<span class="why"><strong>Why:</strong> {esc(reason)}</span></span>'
+                   f'<span class="sside"><span>{t} books</span><span class="years">{esc(years_of(s))}</span></span></div>')
+    out.append("</div></section>")
+    # c: new authors
+    na = recs.get("newAuthors", [])
+    out.append(f'<section id="new-authors"><h2>New authors and series I might like</h2>'
+               f'<p class="note">{len(na)} picks from authors who are not in Shelf Indulgence yet, based on the kinds of books I own. '
+               f'They are suggestions only; none of them has been added to the library. Rows open the Amazon page for the first book.</p><div class="rows">')
+    for p in na:
+        cov = p.get("_cover")
+        img = (f'<img class="rcover big" src="{cov[0]}" alt="Cover of {esc(p["book"])}" width="{cov[1]//2}" height="{cov[2]//2}" loading="lazy" decoding="async"'
+               + (' title="Typographic stand-in cover"' if p.get("coverGenerated") else "") + '>') if cov else '<span class="rcover big ph"></span>'
+        seen = {}
+        def src_label(u):
+            n = host_of(u); seen[n] = seen.get(n, 0) + 1
+            return n if seen[n] == 1 else f"{n} {seen[n]}"
+        srcs = "".join(f' <a class="amz rlink" href="{esc(u)}">{esc(src_label(u))}</a>' for u in p.get("sources", []))
+        out.append(f'<div class="srow nrow">{img}<span class="sbody">'
+                   f'<a class="stitle stretch" href="{esc(p["amazonUrl"])}">{esc(p["series"])}</a>'
+                   f'<span class="rsub">{esc(p["author"])} · first book: <em>{esc(p["book"])}</em> ({esc(p["year"])}) · {esc(p.get("genre",""))}</span>'
+                   f'<span class="sdesc">{esc(p["desc"])}</span>'
+                   f'<span class="why"><strong>Because I like</strong> {esc(p["because"])}</span>'
+                   f'<span class="srcs muted small">Sources:{srcs}</span></span>'
+                   f'<span class="sside"><span class="amz2">Amazon ↗</span></span></div>')
+    out.append("</div></section>")
+    out.append('<p class="note">Recommendations are refreshed in the weekly update. Romance is never recommended.</p>')
+    return page(SITE_TITLE, "", "\n".join(out), "Recommended books and series.")
 
 def build_author(a):
     ss = a["seriesData"]
@@ -317,6 +464,14 @@ def build_series(a, s):
             f"<li>{linkify(x if isinstance(x, str) else (x.get('title','') + ' ' + x.get('url','')).strip())}</li>" for x in srcs) + "</ul></section>")
     return page(f'{s["series"]} · {a["name"]} · {SITE_TITLE}', rel, "\n".join(out), s.get("description", ""))
 
+def prepare_recs_images(recs):
+    for p in recs.get("newAuthors", []):
+        cf = ok(p.get("coverFile"))
+        if not cf: warnings.append(f"recommendations: missing cover for {p.get('book')}"); continue
+        rel = Path("img") / "recommendations" / f"{slugify(p['book'])[:40]}.webp"
+        sz = img_cover(cf, OUT / rel)
+        if sz: p["_cover"] = (rel.as_posix(), sz[0] // 2, sz[1] // 2)
+
 def prepare_images(authors):
     for a in authors:
         for s in a["seriesData"]:
@@ -370,8 +525,14 @@ def main():
     shutil.copy(HERE / "style.css", OUT / "style.css")
     (OUT / ".nojekyll").write_text("")
     (OUT / "robots.txt").write_text("User-agent: *\nDisallow: /\n")
+    tabs = load_tabs(authors)
+    recs = load_recs()
+    prepare_recs_images(recs)
     written = {"index.html"}
-    (OUT / "index.html").write_text(build_index(authors))
+    (OUT / "index.html").write_text(build_recommendations(authors, tabs, recs))
+    for t in tabs:
+        name = tab_href(t["slug"]); written.add(name)
+        (OUT / name).write_text(build_genre_tab(t, tabs))
     for a in authors:
         p = OUT / "authors" / f'{a["slug"]}.html'; p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(build_author(a)); written.add(p.relative_to(OUT).as_posix())
@@ -379,10 +540,10 @@ def main():
             p = OUT / "series" / a["slug"] / f'{s["slug"]}.html'; p.parent.mkdir(parents=True, exist_ok=True)
             p.write_text(build_series(a, s)); written.add(p.relative_to(OUT).as_posix())
     # remove stale html pages from authors/series that no longer exist
-    for f in list(OUT.glob("authors/*.html")) + list(OUT.glob("series/*/*.html")):
+    for f in list(OUT.glob("authors/*.html")) + list(OUT.glob("series/*/*.html")) + list(OUT.glob("genre-*.html")):
         if f.relative_to(OUT).as_posix() not in written: f.unlink()
     ns = sum(len(a["seriesData"]) for a in authors); nb = sum(len(s["books"]) for a in authors for s in a["seriesData"])
-    print(f"{len(authors)} authors, {ns} series, {nb} books -> {len(written)} pages in {OUT}")
+    print(f"{len(authors)} authors, {ns} series, {nb} books -> {len(written)} pages ({len(tabs)} genre tabs + Recommendations) in {OUT}")
     if warnings:
         print(f"{len(warnings)} warning(s):"); [print("  - " + w) for w in warnings]
 
