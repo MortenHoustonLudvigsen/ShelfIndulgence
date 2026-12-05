@@ -9,8 +9,16 @@
 <meta name="description" content="Recommended books and series.">
 <link rel="stylesheet" href="style.css">
 <script src="assets/actions.js" defer></script>
+<script src="assets/search.js" defer></script>
 </head>
 <body>
+<header class="site-head wrap">
+<form class="site-search" id="site-search" role="search" method="get" action="index.html" data-root="">
+<label class="vh" for="site-search-q">Search the library</label>
+<input type="search" id="site-search-q" name="q" placeholder="Search authors, series and books" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list" aria-haspopup="listbox">
+<ul id="site-search-list" class="site-search-list" role="listbox" hidden></ul>
+</form>
+</header>
 <main class="wrap">
 <header class="hero"><h1>Shelf Indulgence</h1><p class="lede">Books worth reading next, picked from what I already own.</p></header>
 <nav class="tabs" aria-label="Library sections"><a href="index.html" aria-current="page">Recommendations</a><a href="genre-military-sf.html">Military SF</a><a href="genre-space-opera-hard-sf.html">Space Opera &amp; Hard SF</a><a href="genre-science-fiction.html">Science Fiction</a><a href="genre-fantasy.html">Fantasy</a><a href="genre-historical-other.html">Historical &amp; Other</a><a href="genre-other.html">Other</a><a href="archive.html">Archive</a></nav>

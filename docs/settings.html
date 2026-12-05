@@ -9,8 +9,16 @@
 <meta name="description" content="Store a GitHub token so action links can create issues without opening the form.">
 <link rel="stylesheet" href="style.css">
 <script src="assets/actions.js" defer></script>
+<script src="assets/search.js" defer></script>
 </head>
 <body>
+<header class="site-head wrap">
+<form class="site-search" id="site-search" role="search" method="get" action="index.html" data-root="">
+<label class="vh" for="site-search-q">Search the library</label>
+<input type="search" id="site-search-q" name="q" placeholder="Search authors, series and books" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list" aria-haspopup="listbox">
+<ul id="site-search-list" class="site-search-list" role="listbox" hidden></ul>
+</form>
+</header>
 <main class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Shelf Indulgence</a><span class="sep">›</span><span aria-current="page">Settings</span></nav>
 <h1>Settings</h1>

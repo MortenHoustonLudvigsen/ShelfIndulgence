@@ -292,3 +292,38 @@ details.rec-genre > summary .small { font-weight: 400; margin-left: 6px; }
 .settings-steps { max-width: 720px; color: var(--ink2); }
 .settings-steps li { margin: 6px 0; }
 .shelf-token-msg { font-size: 12px; color: var(--ink3); margin-left: 8px; }
+
+/* visually hidden labels */
+.vh { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+/* site-wide as-you-type search */
+.site-head { padding-top: 14px; padding-bottom: 0; display: flex; justify-content: flex-end; }
+.site-search { position: relative; width: 100%; max-width: 420px; }
+.site-search input[type=search] {
+  width: 100%; padding: 8px 12px; border: 1px solid var(--rule2); border-radius: 999px;
+  background: var(--paper); color: var(--ink); font: inherit; font-size: 15px;
+}
+.site-search input[type=search]:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+.site-search-list {
+  position: absolute; z-index: 40; left: 0; right: 0; top: calc(100% + 6px);
+  margin: 0; padding: 6px 0; list-style: none;
+  background: var(--paper); border: 1px solid var(--rule2); border-radius: 12px;
+  box-shadow: var(--shadow); max-height: min(70vh, 480px); overflow-y: auto;
+}
+.site-search-list[hidden] { display: none; }
+.site-search-group {
+  padding: 8px 14px 4px; font-size: 11px; font-weight: 700; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--ink3);
+}
+.site-search-option {
+  display: flex; flex-direction: column; gap: 1px; padding: 8px 14px; cursor: pointer; color: var(--ink);
+}
+.site-search-option[aria-selected="true"], .site-search-option:hover { background: var(--hover); }
+.site-search-title { font-weight: 650; font-size: 15px; }
+.site-search-sub { font-size: 13px; color: var(--ink3); }
+.site-search-msg { padding: 10px 14px; color: var(--ink3); font-size: 14px; }
+@media (max-width: 640px) {
+  .site-head { justify-content: stretch; padding-top: 12px; }
+  .site-search { max-width: none; }
+  .site-search-list { max-height: min(60vh, 420px); }
+}

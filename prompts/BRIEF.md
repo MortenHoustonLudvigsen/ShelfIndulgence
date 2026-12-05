@@ -266,3 +266,4 @@ Decision of 5 December 2026: when a link creates a new GitHub issue (Remove, Res
 - **5 December 2026.** Interstellar Sheriff (Jenny Schwartz) deleted permanently from the Archive via issue #9 (added to `permanent` exclusions; the weekly check must never re-add it).
 - **5 December 2026.** Love, Coast to Coast (Jenny Schwartz) deleted permanently from the Archive via issue #11 (added to `permanent` exclusions; the weekly check must never re-add it).
 - **5 December 2026.** Old School (Jenny Schwartz) deleted permanently from the Archive via issue #12 (added to `permanent` exclusions; the weekly check must never re-add it).
+- **5 December 2026.** Pax Galactica (Jenny Schwartz) deleted permanently from the Archive via issue #15 (added to `permanent` exclusions; the weekly check must never re-add it).

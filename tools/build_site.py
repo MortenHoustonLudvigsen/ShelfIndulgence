@@ -8,7 +8,7 @@ Input:  /workspace/library/<author-slug>/author.json
         /workspace/library/archive/                  (archived items for the Archive tab)
 Output: site/index.html, site/genre-*.html, site/archive.html, site/settings.html,
         site/authors/<a>.html, site/series/<a>/<s>.html, site/style.css,
-        site/assets/actions.js, site/img/...
+        site/assets/actions.js, site/assets/search.js, site/search-index.json, site/img/...
 Usage:  python3 build_site.py [--data DIR] [--out DIR] [--clean] [--date "5 December 2026"]
 See /workspace/library/SITE.md.
 """
@@ -179,6 +179,91 @@ def issue_link(verb, title, fields, css=None, text=None):
     text = text if text is not None else ISSUE_TEXT[verb]
     return (f'<a class="{css}" href="{esc(issue_url(title, verb, fields))}" '
             f'target="_blank" rel="noopener" title="{esc(title)}">{esc(text)}</a>')
+
+
+def surname_of(a):
+    sort = (a.get("authorSort") or "").strip()
+    if "," in sort:
+        return sort.split(",", 1)[0].strip()
+    parts = (a.get("name") or "").split()
+    return parts[-1] if parts else ""
+
+def book_dom_id(b, used):
+    """Stable HTML id for a book row, unique within the page."""
+    base = "book-" + slugify(book_key(b))
+    bid, n = base, 2
+    while bid in used:
+        bid = f"{base}-{n}"; n += 1
+    used.add(bid)
+    return bid
+
+def standalone_title(x):
+    """Parse a standalones list entry (string or dict) into title, optional owned."""
+    if isinstance(x, dict):
+        title = x.get("title") or x.get("name") or ""
+        owned = x.get("owned")
+        return title, owned
+    s = str(x or "").strip()
+    owned = None
+    if re.search(r"(?:—|-)?\s*owned\s*$", s, re.I) or re.search(r"\(owned\)\s*$", s, re.I):
+        owned = True
+        s = re.sub(r"\s*[—-]\s*owned\s*$", "", s, flags=re.I)
+        s = re.sub(r"\s*\(owned\)\s*$", "", s, flags=re.I).strip()
+    return s, owned
+
+def build_search_index(authors):
+    """Compact catalogue index for as-you-type search. Excludes archived/excluded items
+    because `authors` is already filtered by load()."""
+    idx = {"authors": [], "series": [], "books": []}
+    for a in authors:
+        aname = a.get("name") or a["slug"]
+        idx["authors"].append({
+            "name": aname,
+            "surname": surname_of(a),
+            "genre": a.get("primaryGenre") or "",
+            "url": f'authors/{a["slug"]}.html',
+        })
+        for s in a.get("seriesData") or []:
+            idx["series"].append({
+                "name": s.get("series") or s["slug"],
+                "author": aname,
+                "year": s.get("firstYear") or None,
+                "url": f'series/{a["slug"]}/{s["slug"]}.html',
+            })
+            used = set()
+            for b in s.get("books") or []:
+                bid = book_dom_id(b, used)
+                rec = {
+                    "title": b.get("title") or "",
+                    "series": s.get("series") or s["slug"],
+                    "author": aname,
+                    "owned": bool(b.get("owned")),
+                    "url": f'series/{a["slug"]}/{s["slug"]}.html#{bid}',
+                }
+                if b.get("n") not in (None, ""):
+                    rec["n"] = str(b["n"])
+                idx["books"].append(rec)
+        used_st = set()
+        for x in a.get("standalones") or []:
+            title, owned = standalone_title(x)
+            if not title:
+                continue
+            sid = "standalone-" + slugify(title)
+            n = 2; base = sid
+            while sid in used_st:
+                sid = f"{base}-{n}"; n += 1
+            used_st.add(sid)
+            rec = {
+                "title": title,
+                "series": "",
+                "author": aname,
+                "standalone": True,
+                "url": f'authors/{a["slug"]}.html#{sid}',
+            }
+            if owned is not None:
+                rec["owned"] = bool(owned)
+            idx["books"].append(rec)
+    return idx
 
 def ownership_link(a, s, b):
     """Mark owned / Mark not owned: the desired new state goes in the shelf-own block."""
@@ -352,8 +437,16 @@ def page(title, rel, body, desc=""):
 <meta name="description" content="{esc(desc)}">
 <link rel="stylesheet" href="{rel}style.css">
 <script src="{rel}assets/actions.js" defer></script>
+<script src="{rel}assets/search.js" defer></script>
 </head>
 <body>
+<header class="site-head wrap">
+<form class="site-search" id="site-search" role="search" method="get" action="{rel}index.html" data-root="{rel}">
+<label class="vh" for="site-search-q">Search the library</label>
+<input type="search" id="site-search-q" name="q" placeholder="Search authors, series and books" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list" aria-haspopup="listbox">
+<ul id="site-search-list" class="site-search-list" role="listbox" hidden></ul>
+</form>
+</header>
 <main class="wrap">
 {body}
 </main>
@@ -670,8 +763,23 @@ def build_author(a):
         out.append("</div></section>")
     st = a.get("standalones") or []
     if st:
-        out.append('<section><h2>Standalone novels</h2><ul class="plain">' + "".join(
-            f"<li>{esc(x if isinstance(x, str) else (x.get('title','') + (' (' + str(x.get('year')) + ')' if x.get('year') else '')))}</li>" for x in st) + "</ul></section>")
+        used_st = set()
+        items = []
+        for x in st:
+            if isinstance(x, dict):
+                label = x.get("title") or ""
+                if x.get("year"):
+                    label = f'{label} ({x.get("year")})' if label else str(x.get("year"))
+            else:
+                label = str(x)
+            title, _owned = standalone_title(x)
+            sid = "standalone-" + slugify(title or label or "book")
+            n = 2; base = sid
+            while sid in used_st:
+                sid = f"{base}-{n}"; n += 1
+            used_st.add(sid)
+            items.append(f'<li id="{esc(sid)}">{esc(label)}</li>')
+        out.append('<section id="standalones"><h2>Standalone novels</h2><ul class="plain">' + "".join(items) + "</ul></section>")
     about = a.get("about") or []
     if isinstance(about, str): about = [about]
     if about:
@@ -712,10 +820,12 @@ def build_series(a, s):
         if not groups or groups[-1][0] != g: groups.append((g, []))
         groups[-1][1].append(b)
     heading_default = f'{s["series"]}, in reading order'
+    used_ids = set()
     for gi, (g, bs) in enumerate(groups):
         h = g if (g and (len(groups) > 1 or g != s["series"])) else heading_default
         out.append(f'<section><h2>{esc(h)}</h2><ol class="books">')
         for b in bs:
+            bid = book_dom_id(b, used_ids)
             cov = b.get("_cover")
             gen = b.get("coverGenerated")
             alt = ("Typographic stand-in cover" if gen else "Cover") + " of " + esc(b["title"])
@@ -734,7 +844,7 @@ def build_series(a, s):
             own = ownership_link(a, s, b)
             stip = ' title="Blurb written for this library from published sources"' if b.get("summaryWritten") else ""
             gcls = " gen" if gen else ""
-            out.append(f'<li class="book"><div class="cover{gcls}">{img}</div><div class="binfo">'
+            out.append(f'<li class="book" id="{esc(bid)}"><div class="cover{gcls}">{img}</div><div class="binfo">'
                        f'<h3>{num}{esc(b["title"])}</h3><p class="bmeta">{book_meta(b)}</p><p class="tags">{bdg}{sub}{amz}{own}{brm}</p>{onote}'
                        f'<p class="summary"{stip}>{esc(b.get("summary",""))}</p>{artist}</div></li>')
         out.append("</ol></section>")
@@ -961,6 +1071,9 @@ def main():
     shutil.copy(HERE / "style.css", OUT / "style.css")
     assets = OUT / "assets"; assets.mkdir(exist_ok=True)
     shutil.copy(HERE / "actions.js", assets / "actions.js")
+    shutil.copy(HERE / "search.js", assets / "search.js")
+    index = build_search_index(authors)
+    (OUT / "search-index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")))
     (OUT / ".nojekyll").write_text("")
     (OUT / "robots.txt").write_text("User-agent: *\nDisallow: /\n")
     tabs = load_tabs(authors)
@@ -986,7 +1099,7 @@ def main():
         if f.relative_to(OUT).as_posix() not in written: f.unlink()
     ns = sum(len(a["seriesData"]) for a in authors); nb = sum(len(s["books"]) for a in authors for s in a["seriesData"])
     na = sum(len(archive[k]) for k in ("authors", "series", "books", "recommendations"))
-    print(f"{len(authors)} authors, {ns} series, {nb} books -> {len(written)} pages ({len(tabs)} genre tabs + Recommendations + Archive + Settings, {na} archived) in {OUT}")
+    print(f"{len(authors)} authors, {ns} series, {nb} books -> {len(written)} pages ({len(tabs)} genre tabs + Recommendations + Archive + Settings, {na} archived) in {OUT}; search index {len(index['authors'])} authors, {len(index['series'])} series, {len(index['books'])} books+standalones")
     if warnings:
         print(f"{len(warnings)} warning(s):"); [print("  - " + w) for w in warnings]
 

@@ -6,7 +6,7 @@ External http(s) links are allowed. GitHub new-issue URLs (Remove / Restore / De
 must be well-formed: the ShelfIndulgence issues/new form, assigned to MortenHoustonLudvigsen,
 with a labels=remove|restore|delete|add|ownership parameter and a title and body.
 """
-import re, sys
+import json, re, sys
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlparse, unquote, parse_qs
@@ -15,7 +15,7 @@ SITE = Path(sys.argv[1] if len(sys.argv) > 1 else "/workspace/library/site")
 ISSUE_PREFIX = "https://github.com/MortenHoustonLudvigsen/ShelfIndulgence/issues/new"
 ALLOWED_LABELS = {"remove", "restore", "delete", "add", "ownership"}
 ASSIGNEE = "MortenHoustonLudvigsen"
-ALLOWED_SCRIPTS = {"assets/actions.js"}
+ALLOWED_SCRIPTS = {"assets/actions.js", "assets/search.js"}
 
 class P(HTMLParser):
     def __init__(self):
@@ -105,6 +105,36 @@ for f, p in parsed.items():
             if frag not in parsed.get(target, parsed.get(Path(target), P())).ids and frag not in P().ids:
                 tp = parsed.get(target)
                 if tp is None or frag not in tp.ids: errors.append(f"{rel}: missing anchor #{frag} in {ref}")
+# search index: must exist, be valid JSON, and every url (plus fragment) must resolve
+idx_path = SITE / "search-index.json"
+if not idx_path.exists():
+    errors.append("search-index.json is missing")
+else:
+    try:
+        idx = json.loads(idx_path.read_text())
+    except Exception as e:
+        idx = None
+        errors.append(f"search-index.json is not valid JSON: {e}")
+    if isinstance(idx, dict):
+        counts = {k: len(idx.get(k) or []) for k in ("authors", "series", "books")}
+        print(f"search-index.json: {counts['authors']} authors, {counts['series']} series, {counts['books']} books+standalones")
+        for kind, items in (("authors", idx.get("authors") or []), ("series", idx.get("series") or []), ("books", idx.get("books") or [])):
+            for i, item in enumerate(items):
+                url = (item or {}).get("url") or ""
+                if not url:
+                    errors.append(f"search-index.json: {kind}[{i}] missing url"); continue
+                path, frag = url.split("#", 1) if "#" in url else (url, "")
+                target = (SITE / path).resolve()
+                if not target.exists() or not str(target).startswith(str(SITE.resolve())):
+                    errors.append(f"search-index.json: broken {kind} url {url}"); continue
+                if frag:
+                    tp = parsed.get(target)
+                    if tp is None:
+                        # keys in parsed are Path objects; resolve comparison
+                        tp = next((p for f, p in parsed.items() if f.resolve() == target), None)
+                    if tp is None or frag not in tp.ids:
+                        errors.append(f"search-index.json: missing anchor #{frag} in {path}")
+
 # tab bar: identical on index.html, archive.html and every genre-*.html, with exactly one aria-current tab on each page
 tab_pages = [f for f in sorted(SITE.glob("*.html"))
              if f.name in ("index.html", "archive.html") or f.name.startswith("genre-")]
