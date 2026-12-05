@@ -16,7 +16,7 @@
    "coverArtist": null,
    "owned": true,
    "ownedNote": null,
-   "summary": "Vetch, a serf in a land at war, secretly raises a dragon of his own while working for a dragon rider of the enemy.",
+   "summary": "Vetch is an Altan serf on land his family once owned, kept alive only by his anger at the Tian conquerors. Assigned as a dragon-boy to a Tian jouster, he learns the secrets of how dragons are controlled, and secretly raises a dragon of his own.",
    "coverFile": "mercedes-lackey/covers/lackey-dragon-jousters/01-joust.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -32,7 +32,7 @@
    "coverArtist": null,
    "owned": true,
    "ownedNote": null,
-   "summary": "Vetch, now free and calling himself Kiron, trains dragons and riders for his own people, the Altans.",
+   "summary": "Vetch escapes on his dragon Avatre to Alta, the land of his birth, and takes the name Kiron. There he hopes to teach his people to raise and train free dragons and build a force to resist Tia.",
    "coverFile": "mercedes-lackey/covers/lackey-dragon-jousters/02-alta.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -48,7 +48,7 @@
    "coverArtist": null,
    "owned": true,
    "ownedNote": null,
-   "summary": "Kiron and the Altan jousters build up their own wing of dragons and look for a new home and allies.",
+   "summary": "Kiron has been accepted among the Altan jousters, but dangers grow at home and abroad. He and his allies search for a refuge across the desert, a lost city where free dragons can be raised.",
    "coverFile": "mercedes-lackey/covers/lackey-dragon-jousters/03-sanctuary.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -64,7 +64,7 @@
    "coverArtist": null,
    "owned": true,
    "ownedNote": null,
-   "summary": "Kiron and the dragon riders take on the corrupt priests and the enemy forces in the final Dragon Jousters book.",
+   "summary": "Kiron has united the dragon riders and freed their world from war and the magi's domination. But the corrupt magi are not entirely defeated, and a final confrontation awaits. The fourth and final Dragon Jousters book.",
    "coverFile": "mercedes-lackey/covers/lackey-dragon-jousters/04-aerie.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -75,7 +75,6 @@
  "sources": [
   "https://www.goodreads.com (series lists, first-publication years, cover scans)",
   "Morten's Kindle library (amazon.com), 5 December 2026",
-  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
   "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
  ]
 }

@@ -16,7 +16,7 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "Kevin, a bard's apprentice, gets caught up in a quest with an exiled elf in this novel based on the Bard's Tale computer game. Co-written with Josepha Sherman.",
+   "summary": "When the Count's niece is kidnapped by elves, Kevin, a bard's apprentice, agrees to find her, not knowing that she is not really the Count's niece and the elves are not really elves. A comic fantasy based on the Bard's Tale computer game. Co-written with Josepha Sherman.",
    "coverFile": "mercedes-lackey/covers/lackey-shorter/01-castle-of-deception.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -32,7 +32,7 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "A young lord goes on a quest in a land of frost and fire, in the Bard's Tale world. Co-written with Ru Emerson.",
+   "summary": "Gawaine, a young human, and his master Naitachal, a Dark Elf who gave up necromancy to become the first elven Bard, face evil forces and temptations on a perilous quest. A Bard's Tale novel co-written with Ru Emerson.",
    "coverFile": "mercedes-lackey/covers/lackey-shorter/02-fortress-of-frost-and-fire.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -48,7 +48,7 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "A Bard's Tale adventure in which a soldier enters a dungeon to rescue enslaved souls. Co-written with Mark Shepherd.",
+   "summary": "Prince Alaire, training under the Dark Elf bard Naitachal, is sent on a diplomatic mission to find out why a once-peaceful neighboring kingdom that has banned magic is preparing for war. A Bard's Tale novel co-written with Mark Shepherd.",
    "coverFile": "mercedes-lackey/covers/lackey-shorter/03-prison-of-souls.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -64,7 +64,7 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "Jennifer Talldeer, an Osage private investigator who works with spirits, looks into stolen sacred items and a death on a construction site.",
+   "summary": "Jennifer Talldeer, of Osage and Cherokee descent and granddaughter of a medicine man, is a private investigator who tracks down stolen Native artifacts while learning a warrior's magic against tribal custom. A case involving a construction site on sacred ground pulls her into spiritual danger.",
    "coverFile": "mercedes-lackey/covers/lackey-shorter/04-sacred-ground.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -80,7 +80,7 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "Princess Clarice, one of twelve daughters, disguises herself as a swordsman and sails into adventure. Co-written with James Mallory.",
+   "summary": "The small kingdom of Swansgaard has twelve princesses and a prince, and each daughter must make her own way in the world. Princess Clarice disguises herself as a swordsman, sails on a ship that is taken by pirates, and finds adventure and romance. Co-written with James Mallory.",
    "coverFile": "mercedes-lackey/covers/lackey-shorter/05-the-house-of-the-four-winds.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -91,7 +91,6 @@
  "sources": [
   "https://www.goodreads.com (series lists, first-publication years, cover scans)",
   "Morten's Kindle library (amazon.com), 5 December 2026",
-  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
   "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
  ]
 }

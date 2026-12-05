@@ -50,7 +50,7 @@
    "ownedNote": null,
    "summary": "The move to Sunny Oaks has not gone as Janey expected, and she finds herself in deeper than she imagined. The longest installment so far.",
    "coverFile": "abby-weeks/covers/weeks-neighbor/03-the-neighbor-3.jpg",
-   "coverGenerated": false,
+   "coverGenerated": true,
    "summaryWritten": true,
    "amazonUrl": "https://www.amazon.com/s?k=The+Neighbor+3+Abby+Weeks&i=digital-text",
    "amazonUrlType": "search"
@@ -96,7 +96,7 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "The finale of The Neighbor, bringing Janey's story to a close.",
+   "summary": "The final episode of The Neighbor brings Janey's story to its close. Like the rest of the serial it centers on voyeurism and the thrill of being watched by a stranger, themes the author says draw on her own experiences. Erotica for adult readers.",
    "coverFile": "abby-weeks/covers/weeks-neighbor/06-the-neighbor-6.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -108,7 +108,6 @@
   "https://www.goodreads.com (series lists, first-publication years, cover scans)",
   "Morten's Kindle library (amazon.com), 5 December 2026",
   "Covers marked coverGenerated are simple typographic covers made for this library because no cover scan was found.",
-  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
   "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
  ]
 }

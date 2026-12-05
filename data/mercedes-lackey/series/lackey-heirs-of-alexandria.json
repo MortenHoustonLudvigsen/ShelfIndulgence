@@ -16,7 +16,7 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "In an alternate Renaissance Venice where magic is real, a young courtesan, a mage and a mercenary fight a dark power. Co-written with Eric Flint and Dave Freer.",
+   "summary": "In 1537, in an alternate history where magic is real and the Library of Alexandria survived, Venice is rich, tolerant and riddled with intrigue. A young courtesan, a novice priest-mage and a band of unlikely allies must defend the city from the demon Chernobog. Co-written with Eric Flint and Dave Freer.",
    "coverFile": "mercedes-lackey/covers/lackey-heirs-of-alexandria/01-the-shadow-of-the-lion.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -32,7 +32,7 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "The heroes of Venice defend Corfu from a siege and dark sorcery. Co-written with Eric Flint and Dave Freer.",
+   "summary": "Chernobog was thwarted in Venice but not destroyed, and now he targets the Venetian island of Corfu. The heroes help defend it against a siege and dark sorcery. Co-written with Eric Flint and Dave Freer.",
    "coverFile": "mercedes-lackey/covers/lackey-heirs-of-alexandria/02-this-rough-magic.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -48,7 +48,7 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "Prince Manfred and Erik travel into eastern Europe, where war and magic threaten the region. Co-written with Eric Flint and Dave Freer.",
+   "summary": "Prince Manfred and his bodyguard Erik travel into eastern Europe, where war and supernatural enemies threaten the region. They face Chernobog's forces again. Co-written with Eric Flint and Dave Freer.",
    "coverFile": "mercedes-lackey/covers/lackey-heirs-of-alexandria/03-much-fall-of-blood.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -64,7 +64,7 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "Manfred and Erik face trouble and a magical threat in Constantinople. Co-written with Eric Flint and Dave Freer.",
+   "summary": "In an alternate 16th century, Constantinople is under siege by Venice and its allies, and the power of the goddess Hekate is at work in the city. Manfred and Erik are drawn into the struggle. Co-written with Eric Flint and Dave Freer.",
    "coverFile": "mercedes-lackey/covers/lackey-heirs-of-alexandria/04-burdens-of-the-dead.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -80,7 +80,7 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "Plague and dark magic strike the alternate Europe of the series, and the heroes try to contain them. Co-written with Eric Flint and Dave Freer.",
+   "summary": "Lucia del Maino, the illegitimate daughter of Milan's overthrown duke, awakens the snake-god of plague. As disease and dark magic spread through the alternate Europe of the series, the heroes try to contain them. Co-written with Eric Flint and Dave Freer.",
    "coverFile": "mercedes-lackey/covers/lackey-heirs-of-alexandria/05-all-the-plagues-of-hell.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -91,7 +91,6 @@
  "sources": [
   "https://www.goodreads.com (series lists, first-publication years, cover scans)",
   "Morten's Kindle library (amazon.com), 5 December 2026",
-  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
   "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
  ]
 }

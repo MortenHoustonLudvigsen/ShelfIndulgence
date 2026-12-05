@@ -16,7 +16,7 @@
    "coverArtist": null,
    "owned": true,
    "ownedNote": null,
-   "summary": "Stories of the Empire's Exploration Command, which keeps pushing out the frontier with few resources while the war rages elsewhere.",
+   "summary": "While most of the fleet fights the Ca'cadasans, another branch of the Imperial Navy keeps pushing back the frontiers. Short on every resource except intelligence and courage, the ships of Exploration Command face the unknown on their own.",
    "coverFile": "doug-dandridge/covers/dandridge-exodus-tales/01-exploration-command.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -32,7 +32,7 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "Six tales of the dangers on the Empire's frontier, from nature and runaway science to environmental disaster.",
+   "summary": "The Ca'cadasans are not the only danger in wartime. Six tales of threats on the frontiers of the Empire, from nature, runaway science and environmental disaster.",
    "coverFile": "doug-dandridge/covers/dandridge-exodus-tales/02-beasts-of-the-frontier.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -48,7 +48,7 @@
    "coverArtist": null,
    "owned": true,
    "ownedNote": null,
-   "summary": "More tales from the Exodus universe, set around the edges of the great war.",
+   "summary": "Stories set in the Supersystem, the heart of human space and the seat of government on the world Capitulum. Supposedly the safest place in the Empire, it has dangers of its own.",
    "coverFile": "doug-dandridge/covers/dandridge-exodus-tales/03-capitulum.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
@@ -59,7 +59,6 @@
  "sources": [
   "https://www.goodreads.com (series lists, first-publication years, cover scans)",
   "Morten's Kindle library (amazon.com), 5 December 2026",
-  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
   "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
  ]
 }

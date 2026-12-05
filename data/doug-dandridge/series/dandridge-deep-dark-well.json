@@ -74,7 +74,7 @@
   {
    "n": "Theocracy 2",
    "title": "Theocracy: Book 2",
-   "year": null,
+   "year": 2018,
    "publisher": null,
    "coauthor": null,
    "coverArtist": null,
@@ -82,16 +82,15 @@
    "ownedNote": null,
    "summary": "Patrick O'Brian, a monk from the renaissance-level moon of Vasus, is thrust into a galaxy he barely understands. He learns that his world is only years away from disaster and tries to help it prepare.",
    "coverFile": "doug-dandridge/covers/dandridge-deep-dark-well/05-theocracy-book-2.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B07B6HNY91",
+   "amazonUrlType": "product",
    "coverGenerated": false,
-   "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Theocracy%3A+Book+2+Doug+Dandridge&i=digital-text",
-   "amazonUrlType": "search"
+   "summaryWritten": true
   }
  ],
  "sources": [
   "https://www.goodreads.com (series lists, first-publication years, cover scans)",
   "Morten's Kindle library (amazon.com), 5 December 2026",
-  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
   "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
  ]
 }

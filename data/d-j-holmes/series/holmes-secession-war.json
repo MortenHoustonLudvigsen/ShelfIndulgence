@@ -10,7 +10,7 @@
   {
    "n": "1",
    "title": "Embers of Rebellion",
-   "year": null,
+   "year": 2025,
    "publisher": null,
    "coauthor": null,
    "coverArtist": null,
@@ -18,10 +18,10 @@
    "ownedNote": null,
    "summary": "For more than two thousand years humanity has lived under the rigid peace of the Human Republic. On the Rim worlds, resentment of its tyranny finally sparks rebellion.",
    "coverFile": "d-j-holmes/covers/holmes-secession-war/01-embers-of-rebellion.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B0FR8XNMVM",
+   "amazonUrlType": "product",
    "coverGenerated": false,
-   "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Embers+of+Rebellion+D.+J.+Holmes&i=digital-text",
-   "amazonUrlType": "search"
+   "summaryWritten": true
   },
   {
    "n": "2",
@@ -58,7 +58,7 @@
   {
    "n": "4",
    "title": "Weight of Victory",
-   "year": null,
+   "year": 2026,
    "publisher": null,
    "coauthor": null,
    "coverArtist": null,
@@ -66,10 +66,10 @@
    "ownedNote": null,
    "summary": "The invasion fleet has been turned back and Newport is saved, but the Senate will never accept the loss of the Rim. The war for independence goes on.",
    "coverFile": "d-j-holmes/covers/holmes-secession-war/04-weight-of-victory.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B0H1N2LPLP",
+   "amazonUrlType": "product",
    "coverGenerated": false,
-   "summaryWritten": true,
-   "amazonUrl": "https://www.amazon.com/s?k=Weight+of+Victory+D.+J.+Holmes&i=digital-text",
-   "amazonUrlType": "search"
+   "summaryWritten": true
   },
   {
    "n": "5",
@@ -91,7 +91,6 @@
  "sources": [
   "https://www.goodreads.com (series lists, first-publication years, cover scans)",
   "Morten's Kindle library (amazon.com), 5 December 2026",
-  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
   "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
  ]
 }

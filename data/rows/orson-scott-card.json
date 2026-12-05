@@ -1,0 +1,264 @@
+{
+ "name": "Orson Scott Card",
+ "authorSort": "Card, Orson Scott",
+ "primaryGenre": "Science Fiction",
+ "description": "Author of Ender's Game and the many books of the Ender universe, including the Shadow and Formic Wars series. He also wrote the alternate-history Alvin Maker fantasies, the Homecoming saga and the Mither Mages books.",
+ "genres": [
+  "Science Fiction",
+  "Fantasy",
+  "Historical Fiction"
+ ],
+ "seriesCount": 13,
+ "seriesPages": 0,
+ "booksTotal": 49,
+ "booksOwned": 5,
+ "thumbnailAsset": "orson-scott-card/stacks/orson-scott-card-worthing.png",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/09b97787-2710-40a8-9550-96c22ab4a7ff",
+ "canvasId": "09b97787-2710-40a8-9550-96c22ab4a7ff",
+ "note": "Series canvases were not built (the static site replaces them); series url points to the author page canvas, which is still a stub. Static-site data: /workspace/library/orson-scott-card/series/*.json",
+ "series": [
+  {
+   "name": "The Worthing Saga",
+   "slug": "the-worthing-saga",
+   "firstYear": 1979,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/09b97787-2710-40a8-9550-96c22ab4a7ff",
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "orson-scott-card/stacks/orson-scott-card-worthing.png",
+    "path": "orson-scott-card/stacks/orson-scott-card-worthing.png"
+   },
+   "covers": [
+    "orson-scott-card/covers/worthing-x-capitol.jpg",
+    "orson-scott-card/covers/worthing-x-hot-sleep.jpg",
+    "orson-scott-card/covers/worthing-x-the-worthing-chronicle.jpg"
+   ]
+  },
+  {
+   "name": "The Ender Quintet",
+   "slug": "the-ender-quintet",
+   "firstYear": 1985,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/09b97787-2710-40a8-9550-96c22ab4a7ff",
+   "canvasId": null,
+   "booksTotal": 6,
+   "booksOwned": 5,
+   "coverStack": {
+    "asset": null,
+    "file": "orson-scott-card/stacks/orson-scott-card-ender.png",
+    "path": "orson-scott-card/stacks/orson-scott-card-ender.png"
+   },
+   "covers": [
+    "orson-scott-card/covers/ender-1-ender-s-game.jpg",
+    "orson-scott-card/covers/ender-2-speaker-for-the-dead.jpg",
+    "orson-scott-card/covers/ender-3-xenocide.jpg"
+   ]
+  },
+  {
+   "name": "The Tales of Alvin Maker",
+   "slug": "the-tales-of-alvin-maker",
+   "firstYear": 1987,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/09b97787-2710-40a8-9550-96c22ab4a7ff",
+   "canvasId": null,
+   "booksTotal": 7,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "orson-scott-card/stacks/orson-scott-card-alvin.png",
+    "path": "orson-scott-card/stacks/orson-scott-card-alvin.png"
+   },
+   "covers": [
+    "orson-scott-card/covers/alvin-1-seventh-son.jpg",
+    "orson-scott-card/covers/alvin-2-red-prophet.jpg",
+    "orson-scott-card/covers/alvin-3-prentice-alvin.jpg"
+   ]
+  },
+  {
+   "name": "The Homecoming Saga",
+   "slug": "the-homecoming-saga",
+   "firstYear": 1992,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/09b97787-2710-40a8-9550-96c22ab4a7ff",
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "orson-scott-card/stacks/orson-scott-card-homecoming.png",
+    "path": "orson-scott-card/stacks/orson-scott-card-homecoming.png"
+   },
+   "covers": [
+    "orson-scott-card/covers/homecoming-1-the-memory-of-earth.jpg",
+    "orson-scott-card/covers/homecoming-2-the-call-of-earth.jpg",
+    "orson-scott-card/covers/homecoming-3-the-ships-of-earth.jpg"
+   ]
+  },
+  {
+   "name": "Orson Scott Card: Single-Book Series",
+   "slug": "orson-scott-card-single-book-series",
+   "firstYear": 1994,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/09b97787-2710-40a8-9550-96c22ab4a7ff",
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "orson-scott-card/stacks/orson-scott-card-singles.png",
+    "path": "orson-scott-card/stacks/orson-scott-card-singles.png"
+   },
+   "covers": [
+    "orson-scott-card/covers/singles-1-pastwatch-the-redemption-of-christopher-.jpg",
+    "orson-scott-card/covers/singles-1-lovelock.jpg"
+   ]
+  },
+  {
+   "name": "The Shadow Series and Fleet School",
+   "slug": "the-shadow-series-and-fleet-school",
+   "firstYear": 1999,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/09b97787-2710-40a8-9550-96c22ab4a7ff",
+   "canvasId": null,
+   "booksTotal": 6,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "orson-scott-card/stacks/orson-scott-card-shadow.png",
+    "path": "orson-scott-card/stacks/orson-scott-card-shadow.png"
+   },
+   "covers": [
+    "orson-scott-card/covers/shadow-1-ender-s-shadow.jpg",
+    "orson-scott-card/covers/shadow-2-shadow-of-the-hegemon.jpg",
+    "orson-scott-card/covers/shadow-3-shadow-puppets.jpg"
+   ]
+  },
+  {
+   "name": "Women of Genesis",
+   "slug": "women-of-genesis",
+   "firstYear": 2000,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/09b97787-2710-40a8-9550-96c22ab4a7ff",
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "orson-scott-card/stacks/orson-scott-card-genesis.png",
+    "path": "orson-scott-card/stacks/orson-scott-card-genesis.png"
+   },
+   "covers": [
+    "orson-scott-card/covers/genesis-1-sarah.jpg",
+    "orson-scott-card/covers/genesis-2-rebekah.jpg",
+    "orson-scott-card/covers/genesis-3-rachel-leah.jpg"
+   ]
+  },
+  {
+   "name": "Empire",
+   "slug": "empire",
+   "firstYear": 2006,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/09b97787-2710-40a8-9550-96c22ab4a7ff",
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "orson-scott-card/stacks/orson-scott-card-empire.png",
+    "path": "orson-scott-card/stacks/orson-scott-card-empire.png"
+   },
+   "covers": [
+    "orson-scott-card/covers/empire-1-empire.jpg",
+    "orson-scott-card/covers/empire-2-hidden-empire.jpg"
+   ]
+  },
+  {
+   "name": "Mither Mages",
+   "slug": "mither-mages",
+   "firstYear": 2010,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/09b97787-2710-40a8-9550-96c22ab4a7ff",
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "orson-scott-card/stacks/orson-scott-card-mither.png",
+    "path": "orson-scott-card/stacks/orson-scott-card-mither.png"
+   },
+   "covers": [
+    "orson-scott-card/covers/mither-1-the-lost-gate.jpg",
+    "orson-scott-card/covers/mither-2-the-gate-thief.jpg",
+    "orson-scott-card/covers/mither-3-gatefather.jpg"
+   ]
+  },
+  {
+   "name": "The Pathfinder Trilogy",
+   "slug": "the-pathfinder-trilogy",
+   "firstYear": 2010,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/09b97787-2710-40a8-9550-96c22ab4a7ff",
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "orson-scott-card/stacks/orson-scott-card-pathfinder.png",
+    "path": "orson-scott-card/stacks/orson-scott-card-pathfinder.png"
+   },
+   "covers": [
+    "orson-scott-card/covers/pathfinder-1-pathfinder.jpg",
+    "orson-scott-card/covers/pathfinder-2-ruins.jpg",
+    "orson-scott-card/covers/pathfinder-3-visitors.jpg"
+   ]
+  },
+  {
+   "name": "The Formic Wars",
+   "slug": "the-formic-wars",
+   "firstYear": 2012,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/09b97787-2710-40a8-9550-96c22ab4a7ff",
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "orson-scott-card/stacks/orson-scott-card-formic.png",
+    "path": "orson-scott-card/stacks/orson-scott-card-formic.png"
+   },
+   "covers": [
+    "orson-scott-card/covers/formic-1-earth-unaware.jpg",
+    "orson-scott-card/covers/formic-2-earth-afire.jpg",
+    "orson-scott-card/covers/formic-3-earth-awakens.jpg"
+   ]
+  },
+  {
+   "name": "Micropowers",
+   "slug": "micropowers",
+   "firstYear": 2019,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/09b97787-2710-40a8-9550-96c22ab4a7ff",
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "orson-scott-card/stacks/orson-scott-card-micropowers.png",
+    "path": "orson-scott-card/stacks/orson-scott-card-micropowers.png"
+   },
+   "covers": [
+    "orson-scott-card/covers/micropowers-1-lost-and-found.jpg",
+    "orson-scott-card/covers/micropowers-2-duplex.jpg"
+   ]
+  },
+  {
+   "name": "The Side Step Trilogy",
+   "slug": "the-side-step-trilogy",
+   "firstYear": 2022,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/09b97787-2710-40a8-9550-96c22ab4a7ff",
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "orson-scott-card/stacks/orson-scott-card-sidestep.png",
+    "path": "orson-scott-card/stacks/orson-scott-card-sidestep.png"
+   },
+   "covers": [
+    "orson-scott-card/covers/sidestep-1-wakers.jpg",
+    "orson-scott-card/covers/sidestep-2-reawakening.jpg"
+   ]
+  }
+ ]
+}

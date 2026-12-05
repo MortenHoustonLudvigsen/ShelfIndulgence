@@ -32,9 +32,9 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "The second part of Holden West's serial story; the publisher gave no separate description.",
+   "summary": "The second of five parts of the Alpha serial about Holden West, a wealthy man who is not what he seems. The publisher gave no separate description for this episode, so little more is known than its place in the story.",
    "coverFile": "abby-weeks/covers/weeks-alpha/02-alpha-part-2.jpg",
-   "coverGenerated": false,
+   "coverGenerated": true,
    "summaryWritten": true,
    "amazonUrl": "https://www.amazon.com/s?k=Alpha%2C+Part+2+Abby+Weeks&i=digital-text",
    "amazonUrlType": "search"
@@ -48,9 +48,9 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "The third part of the Alpha serial, continuing Holden West's story.",
+   "summary": "The third of five parts of the Alpha serial. No separate description was published, so only its place in Holden West's story is known.",
    "coverFile": "abby-weeks/covers/weeks-alpha/03-alpha-part-3.jpg",
-   "coverGenerated": false,
+   "coverGenerated": true,
    "summaryWritten": true,
    "amazonUrl": "https://www.amazon.com/s?k=Alpha%2C+Part+3+Abby+Weeks&i=digital-text",
    "amazonUrlType": "search"
@@ -64,9 +64,9 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "The fourth part of the Alpha serial, leading toward the finale.",
+   "summary": "The fourth of five parts of the Alpha serial, leading toward the finale. No separate description was published for this episode.",
    "coverFile": "abby-weeks/covers/weeks-alpha/04-alpha-part-4.jpg",
-   "coverGenerated": false,
+   "coverGenerated": true,
    "summaryWritten": true,
    "amazonUrl": "https://www.amazon.com/s?k=Alpha%2C+Part+4+Abby+Weeks&i=digital-text",
    "amazonUrlType": "search"
@@ -80,9 +80,9 @@
    "coverArtist": null,
    "owned": false,
    "ownedNote": null,
-   "summary": "The fifth and final part of the Alpha serial.",
+   "summary": "The fifth and final part of the Alpha serial, which concludes Holden West's story. No separate description was published for this episode.",
    "coverFile": "abby-weeks/covers/weeks-alpha/05-alpha-part-5.jpg",
-   "coverGenerated": false,
+   "coverGenerated": true,
    "summaryWritten": true,
    "amazonUrl": "https://www.amazon.com/s?k=Alpha%2C+Part+5+Abby+Weeks&i=digital-text",
    "amazonUrlType": "search"
@@ -92,7 +92,6 @@
   "https://www.goodreads.com (series lists, first-publication years, cover scans)",
   "Morten's Kindle library (amazon.com), 5 December 2026",
   "Covers marked coverGenerated are simple typographic covers made for this library because no cover scan was found.",
-  "Summaries are paraphrased from publisher descriptions; Amazon links are Kindle-store search links (no ASINs were available or verifiable).",
   "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
  ]
 }
