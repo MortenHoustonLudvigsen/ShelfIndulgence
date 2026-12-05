@@ -5,10 +5,6 @@
     "series": [
       {
         "author": "jenny-schwartz",
-        "series": "interstellar-sheriff"
-      },
-      {
-        "author": "jenny-schwartz",
         "series": "jardin-bay"
       },
       {
@@ -60,7 +56,12 @@
       "nora-roberts",
       "abby-weeks"
     ],
-    "series": [],
+    "series": [
+      {
+        "author": "jenny-schwartz",
+        "series": "interstellar-sheriff"
+      }
+    ],
     "books": [],
     "recommendations": []
   }
