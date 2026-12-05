@@ -1,23 +1,27 @@
 {
-  "_comment": "Manual ownership toggles from the site (Mark owned / Mark not owned). The build and any Kindle refresh apply these last, so they always win over Kindle-derived owned flags. Keys are author-slug/series-slug/<book n or title-slug>. Each value is an object: owned (true or false), date (YYYY-MM-DD), and issue (GitHub issue number or null).",
+  "_comment": "Manual ownership toggles from the site, per format. Keys are author-slug/series-slug/<book n or title-slug>. Each value is an object with optional 'kindle' and 'paperback' (true or false; a missing key means no override for that format), 'date' (YYYY-MM-DD) and 'issue' (GitHub issue number or null). Overrides are applied last, per format, and always win over the Kindle library data, kindle-purchases.json and paperback-purchases.json. Legacy {\"owned\": x} values are read as {\"kindle\": x}. Time Scout 1-4 (issues 4-7) were migrated on 2026-12-05 as paperback only: Morten confirmed they are not on Kindle.",
   "overrides": {
     "robert-asprin/time-scout/1": {
-      "owned": true,
+      "kindle": false,
+      "paperback": true,
       "date": "2026-12-05",
       "issue": 4
     },
     "robert-asprin/time-scout/2": {
-      "owned": true,
+      "kindle": false,
+      "paperback": true,
       "date": "2026-12-05",
       "issue": 5
     },
     "robert-asprin/time-scout/4": {
-      "owned": true,
+      "kindle": false,
+      "paperback": true,
       "date": "2026-12-05",
       "issue": 7
     },
     "robert-asprin/time-scout/3": {
-      "owned": true,
+      "kindle": false,
+      "paperback": true,
       "date": "2026-12-05",
       "issue": 6
     }

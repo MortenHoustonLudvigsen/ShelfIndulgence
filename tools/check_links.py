@@ -43,6 +43,7 @@ class P(HTMLParser):
         if self._stack and self._stack[-1] == tag:
             self._stack.pop()
 
+SITE_HOST = "mortenhoustonludvigsen.github.io"
 def check_issue_url(rel, ref, errors):
     u = urlparse(ref)
     if u.scheme + "://" + u.netloc + u.path != ISSUE_PREFIX:
@@ -87,11 +88,16 @@ for f, p in parsed.items():
     for tag, ref, target, relattr in p.refs:
         u = urlparse(ref)
         is_issue = (u.netloc == "github.com" and u.path.rstrip("/").endswith("/issues/new"))
-        if is_issue:
-            if target != "_blank":
-                errors.append(f"{rel}: issue link missing target=_blank")
-            if "noopener" not in relattr.split():
-                errors.append(f"{rel}: issue link missing rel=noopener")
+        if tag == "a":
+            # one rule: links to anything off the site open in a NEW tab, links within the site stay in the SAME tab
+            off_site = u.scheme in ("http", "https") and (u.hostname or "").lower() != SITE_HOST
+            if off_site:
+                if target != "_blank":
+                    errors.append(f"{rel}: external link must open in a new tab (target=_blank) {ref.split('?')[0]}")
+                if "noopener" not in relattr.split():
+                    errors.append(f"{rel}: external link missing rel=noopener {ref.split('?')[0]}")
+            elif target:
+                errors.append(f"{rel}: internal link must stay in the same tab (no target=) {ref.split('?')[0]}")
         elif target:
             errors.append(f"{rel}: target= on <{tag}> {ref.split('?')[0]}")
         if u.scheme in ("http", "https", "mailto"):
@@ -136,7 +142,16 @@ for f, p in parsed.items():
         h = a.get("href") or ""
         qs = parse_qs(urlparse(h).query)
         title = (qs.get("title") or [""])[0]
-        if a.get("data-want") not in ("0", "1") or not (title.startswith("Mark owned:") or title.startswith("Mark not owned:")):
+        body = (qs.get("body") or [""])[0]
+        fmt = a.get("data-fmt")
+        want = a.get("data-want")
+        prefixes = {"kindle": ("Mark owned:", "Mark not owned:"), "paperback": ("Mark paperback:", "Not paperback:")}.get(fmt)
+        ok = want in ("0", "1") and prefixes is not None
+        if ok:
+            ok = title.startswith(prefixes[0] if want == "1" else prefixes[1])
+            ok = ok and "```shelf-own" in body and f"format: {fmt}" in body
+            ok = ok and f"owned: {'true' if want == '1' else 'false'}" in body
+        if not ok:
             errors.append(f"{rel}: malformed ownership link {h.split('?')[0]}")
 for f in SITE.glob("*.css"):
     if "@@BUILD@@" in f.read_text(): errors.append(f"{f.name}: unreplaced build token")

@@ -15,7 +15,7 @@ See /workspace/library/SITE.md.
 """
 import json, glob, os, re, sys, html, shutil, datetime, hashlib
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlparse
 from PIL import Image, ImageFile
 
 ImageFile.LOAD_TRUNCATED_IMAGES = True
@@ -146,12 +146,12 @@ ISSUE_NOTES = {
     "restore": "Submit this issue to restore it to Shelf Indulgence.",
     "delete": "Submit this issue to delete it permanently from Shelf Indulgence. This cannot be undone.",
     "add": "Submit this issue to add this author to Shelf Indulgence.",
-    "own": "Submit this issue to update whether I own this book in Shelf Indulgence.",
+    "own": "Submit this issue to update whether I own this book, on Kindle or as a paperback, in Shelf Indulgence.",
 }
 ISSUE_FENCES = {"remove": "shelf-remove", "restore": "shelf-restore", "delete": "shelf-delete", "add": "shelf-add", "own": "shelf-own"}
 ISSUE_LABELS = {"remove": "remove", "restore": "restore", "delete": "delete", "add": "add", "own": "ownership"}
 ISSUE_TEXT = {"remove": "Remove", "restore": "Restore", "delete": "Delete permanently", "add": "Add author"}
-ISSUE_FIELDS = ("type", "author", "series", "book", "section", "id", "name", "slug", "recommendation id", "owned")
+ISSUE_FIELDS = ("type", "author", "series", "book", "section", "id", "name", "slug", "recommendation id", "format", "owned")
 
 def issue_body(verb, fields):
     lines = []
@@ -248,6 +248,7 @@ def build_search_index(authors):
                 "year": s.get("firstYear") or None,
                 "o": counts(s)[1],
                 "url": f'series/{a["slug"]}/{s["slug"]}.html',
+                **({"f": fmt_code(*(c > 0 for c in series_fmt_counts(s)))} if counts(s)[1] else {}),
             })
             used = set()
             for b in s.get("books") or []:
@@ -259,6 +260,8 @@ def build_search_index(authors):
                     "owned": bool(b.get("owned")),
                     "url": f'series/{a["slug"]}/{s["slug"]}.html#{bid}',
                 }
+                if b.get("owned"):
+                    rec["f"] = fmt_code(*book_fmt(b))
                 if b.get("n") not in (None, ""):
                     rec["n"] = str(b["n"])
                 idx["books"].append(rec)
@@ -281,19 +284,71 @@ def build_search_index(authors):
             }
             if owned is not None:
                 rec["owned"] = bool(owned)
+                if owned:
+                    rec["f"] = "k"
             idx["books"].append(rec)
     return idx
 
-def ownership_link(a, s, b):
-    """Mark owned / Mark not owned: the desired new state goes in the shelf-own block."""
-    want = not bool(b.get("owned"))
-    label = "Mark owned" if want else "Mark not owned"
-    title = f'{label}: {b["title"]} ({s["series"]})'
+def book_fmt(b):
+    f = b.get("_fmt") or {}
+    return bool(f.get("k")), bool(f.get("p"))
+
+FMT_UI = {   # per format: link text and issue-title prefix for (mark, unmark)
+    "kindle": {"key": "k", "mark": ("Mark ebook", "Mark owned"), "unmark": ("Not ebook", "Mark not owned")},
+    "paperback": {"key": "p", "mark": ("Mark paperback", "Mark paperback"), "unmark": ("Not paperback", "Not paperback")},
+}
+
+def ownership_link(a, s, b, fmt="kindle"):
+    """Mark ebook / Not ebook (fmt kindle, which means any ebook) or Mark paperback / Not paperback (fmt paperback).
+    The desired new state for that format goes in the shelf-own block (owned: true|false)."""
+    ui = FMT_UI[fmt]
+    have = book_fmt(b)[0 if fmt == "kindle" else 1]
+    want = not have
+    text, prefix = ui["mark"] if want else ui["unmark"]
+    title = f'{prefix}: {b["title"]} ({s["series"]})'
     return issue_link("own", title, {
         "type": "book", "author": a["slug"], "series": s["slug"],
-        "book": book_field(b), "owned": want,
-    }, css="own-toggle", text=label,
-        extra=f' data-own="{esc(rec_id_next(a, s, b))}" data-want="{1 if want else 0}"')
+        "book": book_field(b), "format": fmt, "owned": want,
+    }, css="own-toggle", text=text,
+        extra=f' data-own="{esc(rec_id_next(a, s, b))}" data-fmt="{fmt}" data-want="{1 if want else 0}"')
+
+def ownership_links(a, s, b):
+    return ownership_link(a, s, b, "kindle") + ownership_link(a, s, b, "paperback")
+
+# ---- format overlays (corner badges on covers) ----
+def fmt_code(k, p):
+    return ("k" if k else "") + ("p" if p else "")
+
+def fmt_text(k, p):
+    if k and p: return "Owned: ebook + paperback"
+    if k: return "Owned: ebook"
+    if p: return "Owned: paperback"
+    return ""
+
+def fmt_chips(k, p):
+    return ('<i class="fk" aria-hidden="true">E</i>' if k else "") + ('<i class="fp" aria-hidden="true">P</i>' if p else "")
+
+def fmt_overlay(k, p, size="", tip=None):
+    """Corner badge for a cover. Always rendered (empty when not owned) so assets/view.js can fill it
+    after an instant flip. size: '' (normal), 'sm' (small covers), 'xs' (smallest: shows dots)."""
+    text = tip if (tip and (k or p)) else fmt_text(k, p)
+    cls = "fmt" + (f" {size}" if size else "")
+    if not (k or p):
+        return f'<span class="{cls}" data-fmt="" aria-hidden="true"></span>'
+    return f'<span class="{cls}" data-fmt="{fmt_code(k, p)}" role="img" aria-label="{esc(text)}" title="{esc(text)}">{fmt_chips(k, p)}</span>'
+
+def series_fmt_counts(s):
+    ks = sum(1 for b in s["books"] if book_fmt(b)[0])
+    ps = sum(1 for b in s["books"] if book_fmt(b)[1])
+    return ks, ps
+
+def series_overlay(s, size=""):
+    """Series-level badge for stacked thumbnails: formats owned anywhere in the series."""
+    ks, ps = series_fmt_counts(s)
+    t = len(s["books"])
+    bits = ([f"ebook {ks}"] if ks else []) + ([f"paperback {ps}"] if ps else [])
+    tip = f'Owned: {", ".join(bits)} of {t} books' if bits else None
+    return fmt_overlay(ks > 0, ps > 0, size, tip)
 
 def rec_id_next(a, s, b):
     return f'{a["slug"]}/{s["slug"]}/{book_key(b)}'
@@ -351,53 +406,113 @@ def img_map(src, dst_view: Path, dst_full: Path):
     return view, full, dst_full.stat().st_size
 
 # ---------- data ----------
+FORMATS = ("kindle", "paperback")
+FORMAT_LABEL = {"kindle": "Kindle", "paperback": "paperback"}
+PURCH = {"kindle": {}, "paperback": {}}        # format -> {book id: purchase entry}
+PURCH_ASIN = {"kindle": {}, "paperback": {}}   # format -> {ASIN: purchase entry} (fallback match)
+
+def _read_json(path, label):
+    try:
+        return json.load(open(path))
+    except Exception as e:
+        warnings.append(f"{label}: bad JSON {e}")
+        return None
+
+def load_purchases():
+    """data/kindle-purchases.json and data/paperback-purchases.json: purchases matched to books.
+    Either a list or {"purchases": [...]}; each entry has title, asin, orderDate, gmailMessageId,
+    bookId (author-slug/series-slug/<n or title-slug>, null when unmatched)."""
+    for fmt in FORMATS:
+        PURCH[fmt] = {}; PURCH_ASIN[fmt] = {}
+        f = LIB / f"{fmt}-purchases.json"
+        if not f.exists():
+            continue
+        cfg = _read_json(f, f"{fmt}-purchases.json")
+        raw = cfg.get("purchases", []) if isinstance(cfg, dict) else cfg
+        for e in raw if isinstance(raw, list) else []:
+            if not isinstance(e, dict):
+                continue
+            bid = e.get("bookId") or e.get("matchedBookId")
+            if bid:
+                PURCH[fmt][str(bid)] = e
+            elif e.get("asin"):
+                PURCH_ASIN[fmt][str(e["asin"]).upper()] = e
+
 def load_ownership_overrides():
-    """Load data/ownership-overrides.json. Keys are author/series/<n or title-slug>."""
+    """Load data/ownership-overrides.json. Keys are author/series/<n or title-slug>.
+    Values: {"kindle": true|false, "paperback": true|false, "date", "issue"}; each format key is
+    optional. A legacy {"owned": x} value means the Kindle format."""
     global OWN
     OWN = {}
     f = LIB / "ownership-overrides.json"
     if not f.exists():
         return
-    try:
-        cfg = json.load(open(f))
-    except Exception as e:
-        warnings.append(f"ownership-overrides.json: bad JSON {e}")
+    cfg = _read_json(f, "ownership-overrides.json")
+    if cfg is None:
         return
     raw = cfg.get("overrides", cfg)
+    def norm(v):
+        if isinstance(v, bool):
+            return {"kindle": v}
+        d = dict(v)
+        if "owned" in d:                      # legacy: owned means Kindle
+            d.setdefault("kindle", d.pop("owned"))
+        return d
     if isinstance(raw, dict):
         for k, v in raw.items():
             if not k or str(k).startswith("_"):
                 continue
-            OWN[k] = {"owned": v} if isinstance(v, bool) else dict(v)
+            OWN[k] = norm(v)
     elif isinstance(raw, list):
         for v in raw:
             if not isinstance(v, dict):
                 continue
             k = v.get("id") or f'{v.get("author","")}/{v.get("series","")}/{v.get("book","")}'
-            OWN[k] = v
+            OWN[k] = norm(v)
 
-def apply_ownership_overrides(authors):
-    """Apply manual toggles last, so they always win over Kindle-derived owned flags."""
+def book_id_keys(a, s, b):
+    return [
+        f'{a["slug"]}/{s["slug"]}/{book_key(b)}',
+        f'{a["slug"]}/{s["slug"]}/{b.get("n")}',
+        f'{a["slug"]}/{s["slug"]}/{b.get("title")}',
+    ]
+
+def amazon_asin(b):
+    m = re.search(r"/dp/([A-Z0-9]{10})", b.get("amazonUrl") or "", re.I)
+    return m.group(1).upper() if m else None
+
+def apply_formats(authors):
+    """Per book, which formats are owned. Precedence, per format (later wins):
+    Kindle (= Kindle or any other ebook): series JSON 'owned' (Kindle library) < kindle-purchases.json < ownership-overrides kindle.
+    Paperback: paperback-purchases.json < ownership-overrides paperback.
+    Then b['owned'] = Kindle or paperback, so every 'owned' on the site means any format."""
     for a in authors:
         for s in a["seriesData"]:
             for b in s["books"]:
-                keys = [
-                    f'{a["slug"]}/{s["slug"]}/{book_key(b)}',
-                    f'{a["slug"]}/{s["slug"]}/{b.get("n")}',
-                    f'{a["slug"]}/{s["slug"]}/{b.get("title")}',
-                ]
+                keys = book_id_keys(a, s, b)
+                asin = amazon_asin(b)
+                have = {"kindle": bool(b.get("owned")), "paperback": False}
+                ksrc = ["library"] if have["kindle"] else []
+                for fmt in FORMATS:
+                    if any(k in PURCH[fmt] for k in keys) or (asin and asin in PURCH_ASIN[fmt]):
+                        have[fmt] = True
+                        if fmt == "kindle": ksrc.append("purchase")
                 hit = next((OWN[k] for k in keys if k in OWN), None)
-                if hit is None:
-                    continue
-                want = hit.get("owned") if isinstance(hit, dict) else hit
-                if want is None:
-                    continue
-                b["owned"] = bool(want)
-                b["_ownedOverride"] = True
+                if hit:
+                    for fmt in FORMATS:
+                        if hit.get(fmt) is not None:
+                            have[fmt] = bool(hit[fmt])
+                            if fmt == "kindle":
+                                ksrc = ["override"] if hit[fmt] else []
+                    b["_ownedOverride"] = True
+                b["_ksrc"] = ksrc
+                b["_fmt"] = {"k": have["kindle"], "p": have["paperback"]}
+                b["owned"] = have["kindle"] or have["paperback"]
 
 def load():
     load_exclusions()
     load_ownership_overrides()
+    load_purchases()
     rows = {Path(f).stem: json.load(open(f)) for f in glob.glob(str(LIB / "rows" / "*.json"))}
     authors = []
     for af in sorted(glob.glob(str(LIB / "*" / "author.json"))):
@@ -432,7 +547,7 @@ def load():
             warnings.append(f"{aslug}: no series data, skipped"); continue
         a["seriesData"] = series
         authors.append(a)
-    apply_ownership_overrides(authors)
+    apply_formats(authors)
     return authors
 
 def counts(s):
@@ -445,7 +560,33 @@ def years_of(s):
     return str(ys[0]) if ys[0] == ys[-1] else f"{ys[0]}–{ys[-1]}"
 
 # ---------- html ----------
+SITE_HOST = "mortenhoustonludvigsen.github.io"
+
+def external_tabs(markup):
+    """One link rule. Every <a> that points off the site (http/https to another host: Amazon, GitHub issues
+    and repo links, map sources, author sites) gets target="_blank" rel="noopener". Links within the site
+    (relative, or this site's own host) are left alone, so they open in the same tab. The link check
+    enforces both halves."""
+    def fix(m):
+        tag = m.group(0)
+        h = re.search(r'\shref="([^"]*)"', tag)
+        if not h: return tag
+        u = urlparse(html.unescape(h.group(1)))
+        if u.scheme not in ("http", "https") or (u.hostname or "").lower() == SITE_HOST: return tag
+        if not re.search(r'\starget=', tag):
+            tag = tag[:-1] + ' target="_blank">'
+        r = re.search(r'\srel="([^"]*)"', tag)
+        if not r:
+            tag = tag[:-1] + ' rel="noopener">'
+        elif "noopener" not in r.group(1).split():
+            tag = tag.replace(r.group(0), ' rel="' + (r.group(1) + " noopener").strip() + '"', 1)
+        return tag
+    return re.sub(r"<a\b[^>]*>", fix, markup)
+
 def page(title, rel, body, desc="", kind="", nav=None):
+    return external_tabs(_page(title, rel, body, desc, kind, nav))
+
+def _page(title, rel, body, desc="", kind="", nav=None):
     """kind: tab | author | series | recs | archive | settings. The Owned/All toggle only applies to the first three.
     nav: selection for the left navigation (see nav_html)."""
     na = kind not in ("tab", "author", "series")
@@ -491,7 +632,7 @@ def page(title, rel, body, desc="", kind="", nav=None):
 <main class="wrap">
 {body}
 </main>
-<footer class="foot wrap">{SITE_TITLE} · last updated {esc(UPDATED)} · owned marks from my Kindle library (amazon.com), with manual toggles · <a href="{rel}settings.html">Settings</a></footer>
+<footer class="foot wrap">{SITE_TITLE} · last updated {esc(UPDATED)} · owned marks from my Kindle library (amazon.com), book purchases and manual toggles; E = ebook (Kindle or other), P = paperback · <a href="{rel}settings.html">Settings</a></footer>
 </div>
 </div>
 </body>
@@ -535,7 +676,12 @@ def crumbs(items):
     return '<nav class="crumbs" aria-label="Breadcrumb">' + '<span class="sep">›</span>'.join(parts) + "</nav>"
 
 def badge(owned):
-    return '<span class="badge own">Owned</span>' if owned else '<span class="badge no">Not owned</span>'
+    """Owned / Not owned for items that only carry a Kindle flag (shorter works)."""
+    return badge_fmt(bool(owned), False)
+
+def badge_fmt(k, p):
+    if k or p: return f'<span class="badge own">{esc(fmt_text(k, p))}</span>'
+    return '<span class="badge no">Not owned</span>'
 
 def bar(o, t):
     pct = round(100 * o / t) if t else 0
@@ -543,8 +689,9 @@ def bar(o, t):
 
 def stack_html(a, s, rel):
     st = s.get("_stack")
-    if st: return f'<img class="stack" src="{rel}{st}" alt="" width="{STACK_W//2}" height="{STACK_H//2}" loading="lazy" decoding="async">'
-    return f'<span class="stack ph">{esc(s["series"][:2])}</span>'
+    ov = series_overlay(s)
+    if st: return f'<span class="stackw"><img class="stack" src="{rel}{st}" alt="" width="{STACK_W//2}" height="{STACK_H//2}" loading="lazy" decoding="async">{ov}</span>'
+    return f'<span class="stackw"><span class="stack ph">{esc(s["series"][:2])}</span>{ov}</span>'
 
 # ---------- tabs ----------
 def load_tabs(authors):
@@ -837,7 +984,7 @@ def rec_book_actions(a, s, b):
         "type": "recommendation", "author": a["slug"], "series": s["slug"],
         "book": book_field(b), "section": "next", "id": rid,
     })
-    own = ownership_link(a, s, b)
+    own = ownership_links(a, s, b)
     return rid, amz, own, rm
 
 
@@ -869,8 +1016,10 @@ def next_cover_link(a, s, b, today, today_year, i):
         img = '<span class="rcover ph" aria-hidden="true"></span>'
         label = f' aria-label="{esc(tip)}"'
     badge = '<span class="cbadge">Upcoming</span>' if is_upcoming(b, today, today_year) else ""
-    return (f'<li style="--i:{i}"><a class="rlink ccover" href="{esc(href)}" title="{esc(tip)}"{label}>'
-            f'{img}{badge}</a></li>')
+    bk, bp = book_fmt(b)
+    return (f'<li style="--i:{i}" data-book="{esc(rec_id_next(a, s, b))}" data-k="{1 if bk else 0}" data-p="{1 if bp else 0}">'
+            f'<a class="rlink ccover" href="{esc(href)}" title="{esc(tip)}"{label}>'
+            f'{img}{badge}{fmt_overlay(bk, bp, "sm")}</a></li>')
 
 def next_cover_strip(a, s, books, today, today_year):
     n = len(books)
@@ -888,7 +1037,7 @@ def next_series_row(row, today, today_year, new_years):
     strip = next_cover_strip(a, s, missing, today, today_year)
     href = f'series/{a["slug"]}/{s["slug"]}.html'
     return (
-        f'<li class="rrow next-row" data-next-row data-book="{esc(rid)}" '
+        f'<li class="rrow next-row" data-next-row data-book="{esc(rid)}" data-k="{1 if book_fmt(b)[0] else 0}" data-p="{1 if book_fmt(b)[1] else 0}" '
         f'data-genre="{esc(row["tab"]["slug"])}" data-sort="{esc(a["authorSort"].casefold())}" '
         f'data-series="{esc(sort_key_title(s["series"]))}" data-behind="{row["behind"]}" '
         f'data-when="{row["when"]}" data-upcoming="{1 if row["upcoming"] else 0}" '
@@ -1117,7 +1266,8 @@ def build_series(a, s):
             gtip = ' title="No cover scan found; typographic stand-in"' if gen else ""
             img = (f'<img src="{rel}{cov[0]}" alt="{alt}"{gtip} width="{cov[1]}" height="{cov[2]}" loading="lazy" decoding="async">'
                    if cov else f'<span class="noimg">{esc(b["title"])}</span>')
-            bdg = badge(b.get("owned"))
+            bk, bp = book_fmt(b)
+            bdg = badge_fmt(bk, bp)
             num = f'<span class="num">{esc(b["n"])}</span>' if b.get("n") else ""
             artist = f'<p class="muted small">Cover: {esc(b["coverArtist"])}</p>' if b.get("coverArtist") else ""
             onote = f'<p class="muted small">{esc(b["ownedNote"])}</p>' if b.get("ownedNote") else ""
@@ -1126,10 +1276,10 @@ def build_series(a, s):
             brm = issue_link("remove", f'Remove book: {b["title"]} ({s["series"]})', {
                 "type": "book", "author": a["slug"], "series": s["slug"], "book": book_field(b),
             })
-            own = ownership_link(a, s, b)
+            own = ownership_links(a, s, b)
             stip = ' title="Blurb written for this library from published sources"' if b.get("summaryWritten") else ""
             gcls = " gen" if gen else ""
-            out.append(f'<li class="book" id="{esc(bid)}" data-book="{esc(rec_id_next(a, s, b))}" data-owned="{1 if b.get("owned") else 0}"><div class="cover{gcls}">{img}</div><div class="binfo">'
+            out.append(f'<li class="book" id="{esc(bid)}" data-book="{esc(rec_id_next(a, s, b))}" data-owned="{1 if b.get("owned") else 0}" data-k="{1 if bk else 0}" data-p="{1 if bp else 0}"><div class="cover{gcls}">{img}{fmt_overlay(bk, bp)}</div><div class="binfo">'
                        f'<h3>{num}{esc(b["title"])}</h3><p class="bmeta">{book_meta(b)}</p><p class="tags">{bdg}{sub}{amz}{own}{brm}</p>{onote}'
                        f'<p class="summary"{stip}>{esc(b.get("summary",""))}</p>{artist}</div></li>')
         out.append("</ol></section>")
@@ -1138,14 +1288,14 @@ def build_series(a, s):
             f'<li data-owned="{1 if x.get("owned") else 0}"><span class="year">{esc(x.get("year",""))}</span><span><strong>{esc(x.get("title",""))}</strong> '
             f'{badge(x.get("owned"))}'
             f'<br><span class="muted">{esc(x.get("detail",""))}</span></span></li>' for x in s["extras"]) + "</ul></section>")
-    rows = "".join(f'<tr data-book="{esc(rec_id_next(a, s, b))}" data-owned="{1 if b.get("owned") else 0}"><td>{esc(b.get("n",""))}</td><td>{esc(b["title"])}</td><td>{esc(as_int(b.get("year")) or "")}</td>'
-                   f'<td>{badge(b.get("owned"))}</td></tr>'
+    rows = "".join(f'<tr data-book="{esc(rec_id_next(a, s, b))}" data-owned="{1 if b.get("owned") else 0}" data-k="{1 if book_fmt(b)[0] else 0}" data-p="{1 if book_fmt(b)[1] else 0}"><td>{esc(b.get("n",""))}</td><td>{esc(b["title"])}</td><td>{esc(as_int(b.get("year")) or "")}</td>'
+                   f'<td>{badge_fmt(*book_fmt(b))}</td></tr>'
                    for b in s["books"])
     note = s.get("ownershipNote") or (
-        f"{o} of {t} owned, as of {UPDATED}. Marks come from my Kindle library (amazon.com); "
-        f"manual toggles on this site override them."
+        f"{o} of {t} owned in at least one format ({series_fmt_counts(s)[0]} ebook, {series_fmt_counts(s)[1]} in paperback), as of {UPDATED}. "
+        f"Ebook marks come from my Kindle library (amazon.com); other ebooks, paperbacks and manual toggles come from purchases and toggles on this site."
     )
-    out.append(f'<section><h2>Which ones I own</h2><div class="tablewrap"><table><thead><tr><th>#</th><th>Title</th><th>Year</th><th>Kindle</th></tr></thead><tbody>{rows}</tbody></table></div><p class="muted">{esc(note)}</p></section>')
+    out.append(f'<section><h2>Which ones I own</h2><div class="tablewrap"><table><thead><tr><th>#</th><th>Title</th><th>Year</th><th>Owned</th></tr></thead><tbody>{rows}</tbody></table></div><p class="muted">{esc(note)}</p></section>')
     notes = s.get("notes") or []
     if notes:
         out.append('<section><h2>About this list</h2>')
@@ -1245,6 +1395,27 @@ def archive_name(item, typ):
         return f"{name} ({item.get('series')})"
     return name
 
+def archive_fmt(item):
+    """(kindle, paperback, tip) for an archived item. Optional fields in _archive.json:
+    'formats' (list of kindle/paperback), or 'owned' (true means Kindle), or 'books' with those fields."""
+    fm = item.get("formats")
+    if isinstance(fm, str): fm = [fm]
+    if fm is not None:
+        return "kindle" in fm, "paperback" in fm, None
+    books = item.get("books")
+    if isinstance(books, list) and books:
+        ks = ps = 0
+        for b in books:
+            if not isinstance(b, dict): continue
+            f = b.get("formats")
+            if isinstance(f, str): f = [f]
+            if f is not None:
+                ks += "kindle" in f; ps += "paperback" in f
+            elif b.get("owned"): ks += 1
+        bits = ([f"ebook {ks}"] if ks else []) + ([f"paperback {ps}"] if ps else [])
+        return ks > 0, ps > 0, (f'Owned: {", ".join(bits)} of {len(books)} books' if bits else None)
+    return bool(item.get("owned")), False, None
+
 def archive_row(item):
     typ, fields = archive_fields(item)
     name = item.get("name") or item.get("title") or typ
@@ -1252,6 +1423,8 @@ def archive_row(item):
     th = item.get("_thumb")
     img = (f'<img class="rcover big" src="{th[0]}" alt="" width="{th[1]}" height="{th[2]}" loading="lazy" decoding="async">'
            if th else '<span class="rcover big ph"></span>')
+    ak, ap, atip = archive_fmt(item)
+    img = f'<span class="cw">{img}{fmt_overlay(ak, ap, "", atip)}</span>'
     when = fmt_date(item.get("removedDate") or "")
     typelabel = typ.replace("-", " ").capitalize()
     sub = typelabel + (f" · removed {when}" if when else "")

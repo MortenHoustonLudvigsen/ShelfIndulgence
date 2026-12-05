@@ -155,10 +155,24 @@
   }
 
   /* ---------- ownership flips ---------- */
-  function flipIssueUrl(href, wantNew) {
+  var FMT_UI = {
+    kindle: { re: /^Mark (?:not )?owned:/, mark: "Mark owned:", unmark: "Mark not owned:", markText: "Mark ebook", unmarkText: "Not ebook", key: "k" },
+    paperback: { re: /^(?:Mark|Not) paperback:/, mark: "Mark paperback:", unmark: "Not paperback:", markText: "Mark paperback", unmarkText: "Not paperback", key: "p" }
+  };
+  function fmtName(fmt) { return fmt === "paperback" ? "paperback" : "kindle"; }
+  /* Overlay text for a format pair, e.g. "Owned: ebook + paperback"; "" when neither. */
+  function fmtText(k, p) {
+    if (k && p) return "Owned: ebook + paperback";
+    if (k) return "Owned: ebook";
+    if (p) return "Owned: paperback";
+    return "";
+  }
+  function flipIssueUrl(href, wantNew, fmt) {
+    var ui = FMT_UI[fmtName(fmt)];
     var u = new URL(href, "https://github.com");
-    var title = (u.searchParams.get("title") || "").replace(/^Mark (?:not )?owned:/, wantNew ? "Mark owned:" : "Mark not owned:");
-    var body = (u.searchParams.get("body") || "").replace(/^owned: (?:true|false)$/m, "owned: " + (wantNew ? "true" : "false"));
+    var title = (u.searchParams.get("title") || "").replace(ui.re, wantNew ? ui.mark : ui.unmark);
+    var body = (u.searchParams.get("body") || "");
+    body = body.replace(/^owned: (?:true|false)$/m, "owned: " + (wantNew ? "true" : "false"));
     u.searchParams.set("title", title);
     u.searchParams.set("body", body);
     return u.toString();
@@ -176,9 +190,11 @@
     if (Object.keys(map).length) sset(storage, KEYS.pending, JSON.stringify(map));
     else sdel(storage, KEYS.pending);
   }
-  function recordPending(storage, id, want, now, build) {
+  /* Pending flips are keyed by book id (Kindle, as before) or "id#p" (paperback). */
+  function pendingKey(id, fmt) { return fmtName(fmt) === "paperback" ? id + "#p" : id; }
+  function recordPending(storage, id, want, now, build, fmt) {
     var m = loadPending(storage, now);
-    m[id] = { want: !!want, ts: now, build: build || "" };
+    m[pendingKey(id, fmt)] = { want: !!want, ts: now, build: build || "" };
     savePending(storage, m);
     return m;
   }
@@ -424,29 +440,59 @@
 
   function cssAttr(v) { return String(v).replace(/["\\]/g, "\\$&"); }
 
-  /* Apply an owned / not owned state to every row for this book id on the page. */
+  function flagOf(el, name) { return el.getAttribute(name) === "1"; }
+  /* Redraw a corner overlay (.fmt) from the k/p flags. */
+  function paintOverlay(doc, el, k, p) {
+    var code = (k ? "k" : "") + (p ? "p" : ""), text = fmtText(k, p);
+    el.setAttribute("data-fmt", code);
+    el.textContent = "";
+    if (!code) {
+      el.removeAttribute("title"); el.removeAttribute("role"); el.removeAttribute("aria-label");
+      el.setAttribute("aria-hidden", "true");
+      return;
+    }
+    el.removeAttribute("aria-hidden");
+    el.setAttribute("role", "img");
+    el.setAttribute("aria-label", text);
+    el.setAttribute("title", text);
+    [["k", k, "fk", "E"], ["p", p, "fp", "P"]].forEach(function (c) {
+      if (!c[1]) return;
+      var i = doc.createElement("i");
+      i.className = c[2]; i.setAttribute("aria-hidden", "true"); i.textContent = c[3];
+      el.appendChild(i);
+    });
+  }
+
+  /* Apply one format's owned / not owned state to every row for this book id on the page.
+     fmt is "kindle" (default) or "paperback". 'Owned' (data-owned) means any format. */
   function applyOwnState(doc, id, want, opts) {
     opts = opts || {};
+    var fmt = fmtName(opts.fmt), ui = FMT_UI[fmt], flag = "data-" + ui.key;
     var rows = qsa(doc, '[data-book="' + cssAttr(id) + '"]');
     rows.forEach(function (row) {
+      var hasState = row.hasAttribute("data-k") || row.hasAttribute("data-p");
+      if (hasState) row.setAttribute(flag, want ? "1" : "0");
+      var k = hasState ? flagOf(row, "data-k") : false, p = hasState ? flagOf(row, "data-p") : false;
+      var any = hasState ? (k || p) : !!want;
       if (row.hasAttribute("data-owned")) {
-        row.setAttribute("data-owned", want ? "1" : "0");
+        row.setAttribute("data-owned", any ? "1" : "0");
         if (opts.instant) { row.classList.add("keep"); row.classList.add("flipped"); }
       }
       qsa(row, ".badge.own, .badge.no").forEach(function (b) {
-        b.className = want ? "badge own" : "badge no";
-        b.textContent = want ? "Owned" : "Not owned";
+        b.className = any ? "badge own" : "badge no";
+        b.textContent = any ? (fmtText(k, p) || "Owned") : "Not owned";
       });
-      if (row.classList.contains("rrow")) row.classList.toggle("own-done", !!want);
-      var a = row.querySelector("a.own-toggle[data-own]");
-      if (a) {
+      qsa(row, ".fmt").forEach(function (el) { if (el.closest("[data-book]") === row) paintOverlay(doc, el, k, p); });
+      if (row.classList.contains("rrow")) row.classList.toggle("own-done", any);
+      qsa(row, "a.own-toggle[data-own]").forEach(function (a) {
+        if (fmtName(a.getAttribute("data-fmt")) !== fmt) return;
         var newWant = !want;
         a.setAttribute("data-want", newWant ? "1" : "0");
-        a.textContent = newWant ? "Mark owned" : "Mark not owned";
-        a.setAttribute("href", flipIssueUrl(a.getAttribute("href"), newWant));
-        a.setAttribute("title", (a.getAttribute("title") || "").replace(/^Mark (?:not )?owned:/, newWant ? "Mark owned:" : "Mark not owned:"));
+        a.textContent = newWant ? ui.markText : ui.unmarkText;
+        a.setAttribute("href", flipIssueUrl(a.getAttribute("href"), newWant, fmt));
+        a.setAttribute("title", (a.getAttribute("title") || "").replace(ui.re, newWant ? ui.mark : ui.unmark));
         a.removeAttribute("data-shelf-sent");
-      }
+      });
     });
     if (opts.instant && opts.anchor && opts.number != null) {
       var chip = doc.createElement("a");
@@ -464,13 +510,16 @@
   function applyPending(doc, storage, now) {
     var map = loadPending(storage, now), changed = false;
     savePending(storage, map);                       // drop expired entries
-    Object.keys(map).forEach(function (id) {
+    Object.keys(map).forEach(function (key) {
+      var fmt = /#p$/.test(key) ? "paperback" : "kindle";
+      var id = key.replace(/#p$/, "");
       var rows = qsa(doc, '[data-book="' + cssAttr(id) + '"]');
       if (!rows.length) return;
-      var row = rows[0];
-      var cur = row.hasAttribute("data-owned") ? row.getAttribute("data-owned") === "1" : false;
-      if (settlePending(map[id], cur) === "clear") { delete map[id]; changed = true; }
-      else applyOwnState(doc, id, map[id].want, { instant: false });
+      var row = rows[0], cur;
+      if (row.hasAttribute("data-k") || row.hasAttribute("data-p")) cur = flagOf(row, "data-" + FMT_UI[fmt].key);
+      else cur = row.hasAttribute("data-owned") ? row.getAttribute("data-owned") === "1" : false;
+      if (settlePending(map[key], cur) === "clear") { delete map[key]; changed = true; }
+      else applyOwnState(doc, id, map[key].want, { instant: false, fmt: fmt });
     });
     if (changed) savePending(storage, map);
   }
@@ -691,10 +740,11 @@
     var id = a.getAttribute("data-own");
     if (!id) return false;
     var want = a.getAttribute("data-want") === "1";
+    var fmt = fmtName(a.getAttribute("data-fmt"));
     var doc = a.ownerDocument;
     var meta = doc.querySelector('meta[name="build"]');
-    recordPending(global.localStorage, id, want, Date.now(), meta ? meta.getAttribute("content") : "");
-    applyOwnState(doc, id, want, { instant: true, anchor: a, number: info.number, url: info.url });
+    recordPending(global.localStorage, id, want, Date.now(), meta ? meta.getAttribute("content") : "", fmt);
+    applyOwnState(doc, id, want, { instant: true, anchor: a, number: info.number, url: info.url, fmt: fmt });
     if (instance && instance.page) instance.page.render();
     return true;
   }
@@ -711,7 +761,7 @@
     sortNextRows: sortNextRows, sortComingSoon: sortComingSoon, nextVisible: nextVisible,
     nextCounts: nextCounts, nextSummaryText: nextSummaryText,
     tabCountsText: tabCountsText, authorMetaText: authorMetaText, seriesStatsText: seriesStatsText,
-    flipIssueUrl: flipIssueUrl, loadPending: loadPending, recordPending: recordPending, settlePending: settlePending,
+    flipIssueUrl: flipIssueUrl, fmtText: fmtText, pendingKey: pendingKey, loadPending: loadPending, recordPending: recordPending, settlePending: settlePending,
     createFresh: createFresh, createPoller: createPoller, isTypingElement: isTypingElement,
     revealHash: revealHash, applyOwnState: applyOwnState, applyPending: applyPending,
     restoreScroll: restoreScroll, saveScrollTo: saveScrollTo, onSent: onSent, init: init

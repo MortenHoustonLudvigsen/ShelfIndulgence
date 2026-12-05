@@ -4,7 +4,7 @@
     python3 assemble_repo.py [--repo /workspace/library/repo] [--date "5 December 2026"]
 
 Copies author/series/rows JSON, tabs.json, recommendations.json, exclusions.json, ownership-overrides.json,
-the recommendation covers and data/archive/ into repo/data with every file path rewritten to be
+kindle-purchases.json, paperback-purchases.json (when present), the recommendation covers and data/archive/ into repo/data with every file path rewritten to be
 relative to repo/data, normalises cover images (max 600 px wide, JPEG q86 unless
 already small), copies maps at full resolution and pre-built cover stacks, copies the
 tools, then builds the site into repo/docs and runs the link checker.
@@ -161,7 +161,8 @@ def main():
         if not owned.exists():
             raise SystemExit("assemble_repo: missing /workspace/owned-by-series.json")
         shutil.copy2(owned, DATA / "owned-by-series.json")
-        for f in ("tabs.json", "recommendations.json", "exclusions.json", "ownership-overrides.json"):
+        for f in ("tabs.json", "recommendations.json", "exclusions.json", "ownership-overrides.json",
+                  "kindle-purchases.json", "paperback-purchases.json"):
             if (LIB / f).exists(): shutil.copy2(LIB / f, DATA / f)
         rc = LIB / "recommendations" / "covers"
         if rc.is_dir(): shutil.copytree(rc, DATA / "recommendations" / "covers")

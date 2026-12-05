@@ -81,6 +81,7 @@ ul.plain { padding-left: 20px; color: var(--ink2); }
 .books { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
 .book { display: grid; grid-template-columns: 150px 1fr; gap: 20px; padding: 18px; background: var(--paper);
   border: 1px solid var(--rule); border-radius: var(--radius); box-shadow: var(--shadow); }
+.cover { position: relative; align-self: start; width: fit-content; }
 .cover img { width: 150px; height: auto; display: block; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
 .noimg { display: grid; place-items: center; width: 150px; aspect-ratio: 2 / 3; background: var(--hover); border-radius: 4px;
   color: var(--ink3); font-size: 13px; text-align: center; padding: 8px; }
@@ -469,3 +470,36 @@ html.hide-done [data-done="1"]:not(.keep) { display: none; }
 @media (max-width: 860px) { #next-in-series, #unstarted, #new-authors { scroll-margin-top: 64px; } }
 h3.subgenre a { color: inherit; }
 h3.subgenre a:hover { color: var(--accent); }
+
+/* ---------- format overlays: K = Kindle, P = paperback ---------- */
+.stackw { position: relative; display: block; width: fit-content; line-height: 0; }
+.cw { position: relative; display: block; width: fit-content; line-height: 0; }
+.fmt {
+  position: absolute; right: 4px; bottom: 4px; z-index: 3;
+  display: flex; gap: 3px; line-height: 1;
+}
+.fmt[data-fmt=""] { display: none; }
+.fmt i {
+  font: 800 11px/1 system-ui, -apple-system, "Segoe UI", sans-serif; font-style: normal; letter-spacing: .02em;
+  color: #fff; padding: 3px 5px; border-radius: 4px;
+  box-shadow: 0 0 0 1.5px #fff, 0 1px 4px rgba(0,0,0,.55);
+}
+.fmt .fk { background: #1d4ed8; }
+.fmt .fp { background: #b45309; }
+.fmt.sm { right: 2px; bottom: 2px; gap: 2px; }
+.fmt.sm i { font-size: 8px; padding: 2px 3px; border-radius: 3px; box-shadow: 0 0 0 1px #fff, 0 1px 3px rgba(0,0,0,.55); }
+/* smallest covers: a dot per format; the chip text stays in the title tooltip and aria-label */
+.fmt.xs { right: 2px; bottom: 2px; gap: 1px; }
+.fmt.xs i { font-size: 0; width: 7px; height: 7px; padding: 0; border-radius: 50%; box-shadow: 0 0 0 1px #fff, 0 1px 2px rgba(0,0,0,.6); }
+.stackw .fmt { right: 2px; bottom: 2px; }
+@media (max-width: 640px) {
+  .cstrip .fmt { right: 1px; bottom: 1px; gap: 1px; }
+  .cstrip .fmt i { font-size: 0; width: 7px; height: 7px; padding: 0; border-radius: 50%; box-shadow: 0 0 0 1px #fff, 0 1px 2px rgba(0,0,0,.6); }
+  .srow .fmt i { font-size: 9px; padding: 2px 4px; }
+  .book .fmt i { font-size: 10px; padding: 2px 4px; }
+}
+.own-toggle[data-fmt="paperback"] { margin-left: 8px; }
+.site-search-option { position: relative; }
+.site-search-option .fmt { position: static; display: inline-flex; margin-left: 6px; vertical-align: 1px; z-index: auto; }
+.site-search-option .fmt i { font-size: 9px; padding: 2px 4px; box-shadow: 0 0 0 1px var(--paper, #fff), 0 0 0 2px rgba(0,0,0,.25); }
+.site-search-title .fmt { display: inline-flex; }

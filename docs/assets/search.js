@@ -155,6 +155,33 @@
     return { title: item.title, sub: subB };
   }
 
+  /* Format overlay for a result: K (Kindle) and/or P (paperback). Books carry item.f ("k", "p", "kp");
+     series carry the union over their books. Not-owned results get none. */
+  function fmtText(code) {
+    var k = code.indexOf("k") >= 0, p = code.indexOf("p") >= 0;
+    if (k && p) return "Owned: ebook + paperback";
+    if (k) return "Owned: ebook";
+    return p ? "Owned: paperback" : "";
+  }
+  function fmtChip(doc, item, type) {
+    var code = (type === "books" || type === "series") && typeof item.f === "string" ? item.f : "";
+    var text = code ? fmtText(code) : "";
+    if (!text) return null;
+    var el = doc.createElement("span");
+    el.className = "fmt";
+    el.setAttribute("data-fmt", code);
+    el.setAttribute("role", "img");
+    el.setAttribute("aria-label", text);
+    el.setAttribute("title", text);
+    [["k", "fk", "E"], ["p", "fp", "P"]].forEach(function (c) {
+      if (code.indexOf(c[0]) < 0) return;
+      var i = doc.createElement("i");
+      i.className = c[1]; i.setAttribute("aria-hidden", "true"); i.textContent = c[2];
+      el.appendChild(i);
+    });
+    return el;
+  }
+
   function bindSearch(doc, opts) {
     var form = doc.getElementById("site-search");
     if (!form) return null;
@@ -241,6 +268,8 @@
           var t = doc.createElement("span");
           t.className = "site-search-title";
           t.textContent = bits.title;
+          var chip = fmtChip(doc, item, type);
+          if (chip) t.appendChild(chip);
           li.appendChild(t);
           if (bits.sub) {
             var s = doc.createElement("span");
@@ -379,7 +408,7 @@
     searchIndex: searchIndex,
     isOwned: isOwned,
     indexUrlFrom: indexUrlFrom,
-    optionLabel: optionLabel,
+    optionLabel: optionLabel, fmtChip: fmtChip, fmtText: fmtText,
     bindSearch: bindSearch,
     MAX_RESULTS: MAX_RESULTS
   };

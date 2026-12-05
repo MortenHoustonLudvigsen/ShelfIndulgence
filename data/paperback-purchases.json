@@ -1,0 +1,4 @@
+{
+  "_comment": "Paperback purchases matched to books, one entry per purchase. Same shape as kindle-purchases.json: title, asin (null if none), orderDate (YYYY-MM-DD), gmailMessageId, bookId (author-slug/series-slug/<book n or title-slug>, null when unmatched). Either a list or {\"purchases\": [...]}. The build marks the matched book as owned in paperback; ownership-overrides.json wins.",
+  "purchases": []
+}
