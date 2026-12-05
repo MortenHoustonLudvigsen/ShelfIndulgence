@@ -255,6 +255,43 @@ for f in parsed:
     for tag, ref, target, relattr in parsed[f].refs:
         if "genre-fantasy-comic" in (ref or ""):
             errors.append(f"{rel}: still links to the old Comic Fantasy page {ref}")
+# Amazon author / series page links: present only when a URL was known, never a search fallback,
+# and always a new-tab external link (the general external-link rule also applies).
+AMZ_SEARCH = re.compile(r"amazon\.[^/]+/s(?:/|\?|$)", re.I)
+AMZ_LABEL = re.compile(
+    r'<a\b([^>]*)>(Amazon (?:author|series) page|Amazon series)</a>', re.I)
+for f in parsed:
+    rel = f.relative_to(SITE).as_posix()
+    txt = f.read_text()
+    for m in AMZ_LABEL.finditer(txt):
+        attrs, label = m.group(1), m.group(2)
+        href = (re.search(r'\bhref="([^"]*)"', attrs) or [None, ""])[1]
+        target = (re.search(r'\btarget="([^"]*)"', attrs) or [None, ""])[1]
+        relattr = (re.search(r'\brel="([^"]*)"', attrs) or [None, ""])[1]
+        if not href.startswith("http"):
+            errors.append(f"{rel}: {label} link is not an absolute http(s) URL ({href})")
+            continue
+        if AMZ_SEARCH.search(href):
+            errors.append(f"{rel}: {label} link falls back to an Amazon search ({href})")
+        if target != "_blank":
+            errors.append(f"{rel}: {label} link must open in a new tab ({href})")
+        if "noopener" not in relattr.split():
+            errors.append(f"{rel}: {label} link missing rel=noopener ({href})")
+    if rel.startswith("authors/") and rel.count("/") == 1:
+        n = len(re.findall(r">Amazon author page</a>", txt))
+        if n > 1:
+            errors.append(f"{rel}: author page has {n} 'Amazon author page' links")
+        if n == 1 and not re.search(r'<header class="hero">[\s\S]*?>Amazon author page</a>', txt):
+            errors.append(f"{rel}: Amazon author page link should sit in the hero, next to the name")
+    if rel.startswith("series/") and rel.endswith(".html"):
+        n = len(re.findall(r'<header class="hero">[\s\S]*?>Amazon series page</a>', txt))
+        # 0 or 1 in the hero; book links are labelled "Amazon", not "Amazon series page"
+        hero = re.search(r'<header class="hero">[\s\S]*?</header>', txt)
+        if hero:
+            nh = len(re.findall(r">Amazon series page</a>", hero.group(0)))
+            if nh > 1:
+                errors.append(f"{rel}: series page hero has {nh} 'Amazon series page' links")
+
 # orphans: html pages not linked from anywhere
 linked = set()
 for f, p in parsed.items():

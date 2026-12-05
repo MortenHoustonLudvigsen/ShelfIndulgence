@@ -840,11 +840,36 @@ def author_meta_dual(a, ss, page=False):
         own_txt = f"I own {so} standalone novels" if page else f"{so} standalone novels owned"
     return dual(esc(all_txt), esc(own_txt))
 
+
+def amz_href(url):
+    """Return a usable Amazon (or other http) URL, or ''. Never invent a search fallback."""
+    if not url or not isinstance(url, str):
+        return ""
+    u = url.strip()
+    if not u:
+        return ""
+    parsed = urlparse(u)
+    if parsed.scheme not in ("http", "https") or not (parsed.hostname or ""):
+        return ""
+    path_q = (parsed.path or "") + "?" + (parsed.query or "")
+    # a search URL is not a known author/series/book page
+    if parsed.path.rstrip("/") == "/s" or parsed.path.startswith("/s/"):
+        return ""
+    return u
+
+def amz_link(url, label, cls="amz rlink", title=None):
+    href = amz_href(url)
+    if not href or not label:
+        return ""
+    t = f' title="{esc(title)}"' if title else ""
+    return f'<a class="{cls}" href="{esc(href)}"{t}>{esc(label)}</a>'
+
 def author_block(a):
     ss = sorted(a["seriesData"], key=lambda s: (s["firstYear"], sort_key_title(s["series"])))
     tb = sum(counts(s)[0] for s in ss); to = sum(counts(s)[1] for s in ss)
     sn, so = standalone_counts(a)
     rm = issue_link("remove", f'Remove author: {a["name"]}', {"type": "author", "author": a["slug"]})
+    a_amz = amz_link(a.get("amazonAuthorUrl"), "Amazon author page")
     genre = a.get("primaryGenre") or "Other"
     out = [f'<article class="author" data-sort="{esc(a["authorSort"].casefold())}" data-genre="{esc(genre)}" '
            f'data-o="{to + so}" data-t="{tb}" data-so="{so}" data-sn="{sn}">'
@@ -852,14 +877,18 @@ def author_block(a):
            f'<a class="author-head" href="authors/{a["slug"]}.html">'
            f'<span class="name">{esc(a["name"])} <span class="chev">›</span></span>'
            f'<span class="meta"><span class="gtag">{esc(genre)} · </span>{author_meta_dual(a, ss)}</span>'
-           f'<span class="desc">{esc(a.get("description",""))}</span></a>{rm}</div>'] + (['<div class="strip">'] if ss else [])
+           f'<span class="desc">{esc(a.get("description",""))}</span></a>'
+           f'<span class="ahead-side">{a_amz}{rm}</span></div>'] + (['<div class="strip">'] if ss else [])
     for s in ss:
         t, o = counts(s)
         fy = s["firstYear"]
-        out.append(f'<a class="card" href="series/{a["slug"]}/{s["slug"]}.html" data-o="{o}" data-t="{t}" data-done="{is_done(o, t)}">'
+        s_amz = amz_link(s.get("amazonSeriesUrl"), "Amazon series", title="Amazon series page")
+        out.append(f'<div class="card" data-o="{o}" data-t="{t}" data-done="{is_done(o, t)}">'
+                   f'<a class="stretch" href="series/{a["slug"]}/{s["slug"]}.html">'
                    f'{stack_html(a, s, "")}'
                    f'<span class="ctitle">{esc(s["series"])}</span>'
-                   f'<span class="cmeta">{dual(f"{fy} · {o}/{t}", f"{fy} · {o} owned")}</span>{bar(o, t)}</a>')
+                   f'<span class="cmeta">{dual(f"{fy} · {o}/{t}", f"{fy} · {o} owned")}</span>{bar(o, t)}</a>'
+                   f'{s_amz}</div>')
     out.append("</div></article>" if ss else "</article>")
     return "\n".join(out)
 
@@ -1098,9 +1127,9 @@ def recs_row(row, today, today_year, new_years, next_verb="Next"):
         f'data-out-books="{row["out_books"]}" data-soon-books="{row["soon_books"]}">'
         f'{strip}<span class="rbody">'
         f'<a class="rmain stretch" href="{esc(href)}">{esc(title)}</a>'
-        f'<span class="rsub">{esc(row["author"])} · {esc(row["tab"]["title"])}</span>'
+        f'<span class="rsub">{esc(row["author"])}{amz_link((a or {}).get("amazonAuthorUrl") if a else row.get("amazonAuthorUrl"), "Amazon author page")} · {esc(row["tab"]["title"])}</span>'
         f'<span class="rnext">{esc(next_verb)}: {rec_book_line(b, today, today_year, new_years)}</span>'
-        f'{why}</span><span class="rside">{row["actions"]}</span></li>'
+        f'{why}</span><span class="rside">{row["actions"]}{amz_link((s or {}).get("amazonSeriesUrl") if s else row.get("amazonSeriesUrl"), "Amazon series page")}</span></li>'
     )
 
 def next_series_row(row, today, today_year, new_years):
@@ -1611,8 +1640,9 @@ def build_author(a):
     ss = a["seriesData"]
     tb = sum(counts(s)[0] for s in ss); to = sum(counts(s)[1] for s in ss)
     rm = issue_link("remove", f'Remove author: {a["name"]}', {"type": "author", "author": a["slug"]})
+    a_amz = amz_link(a.get("amazonAuthorUrl"), "Amazon author page", cls="amz")
     out = [crumbs([(SITE_TITLE, "../index.html"), (a["name"], None)]),
-           f'<header class="hero"><div class="hero-top"><h1>{esc(a["name"])}</h1>{rm}</div>'
+           f'<header class="hero"><div class="hero-top"><h1>{esc(a["name"])}</h1>{a_amz}{rm}</div>'
            f'<p class="lede">{esc(a.get("description",""))}</p>'
            f'<p class="stats" data-author-stats>{author_meta_dual(a, ss, page=True)}</p></header>']
     if ss: out.append(toolbar_html())
@@ -1625,8 +1655,10 @@ def build_author(a):
             srm = issue_link("remove", f'Remove series: {s["series"]} ({a["name"]})', {
                 "type": "series", "author": a["slug"], "series": s["slug"],
             })
+            s_amz = amz_link(s.get("amazonSeriesUrl"), "Amazon series page")
             out.append(f'<div class="srow" data-o="{o}" data-t="{t}" data-done="{is_done(o, t)}">{stack_html(a, s, "../")}'
                        f'<span class="sbody"><a class="stitle stretch" href="../series/{a["slug"]}/{s["slug"]}.html">{esc(s["series"])}</a>'
+                       f'{s_amz}'
                        f'<span class="sdesc">{esc(s.get("description",""))}</span></span>'
                        f'<span class="sside"><span>{dual(f"{t} books · {o} owned", f"{o} books")}</span><span class="years">{esc(years_of(s))}</span>{bar(o, t)}{srm}</span></div>')
         out.append("</div></section>")
@@ -1674,8 +1706,10 @@ def build_series(a, s):
     rm = issue_link("remove", f'Remove series: {s["series"]} ({a["name"]})', {
         "type": "series", "author": a["slug"], "series": s["slug"],
     })
+    s_amz = amz_link(s.get("amazonSeriesUrl"), "Amazon series page", cls="amz")
+    a_amz = amz_link(a.get("amazonAuthorUrl"), "Amazon author page", cls="amz")
     out = [crumbs([(SITE_TITLE, rel + "index.html"), (a["name"], f'{rel}authors/{a["slug"]}.html'), (s["series"], None)]),
-           f'<header class="hero"><div class="hero-top"><h1>{esc(title)}</h1>{rm}</div>'
+           f'<header class="hero"><div class="hero-top"><h1>{esc(title)}</h1>{s_amz}{a_amz}{rm}</div>'
            f'<p class="lede">{esc(s.get("summary") or s.get("description",""))}</p>'
            f'<p class="stats" data-stats data-years="{esc(years_of(s))}">'
            f'{dual(f"{t} books · {yrs} · I own {o}", f"{o} books I own · {yrs}")}</p></header>']
