@@ -32,9 +32,9 @@ Add each new book in series order with year, an upcoming flag when it is announc
 
 ```
 git -C repo pull --rebase
-bash -lc 'python3 site_build/assemble_repo.py; cd repo && git add -A && git commit -qm "Weekly update <date>" && git push -q'
+cd /workspace/library && bash -lc 'set -e; python3 site_build/assemble_repo.py; cd repo; git add -A; git commit -qm "Weekly update <date>"; n=$(git ls-tree -d --name-only HEAD data/ | wc -l); o=$(git ls-tree -d --name-only origin/main data/ | wc -l); test "$n" -ge "$o"; test -f docs/index.html; git push -q'
 ```
 
-`assemble_repo.py` rebuilds `repo/data` and `repo/docs` and runs the link checker. The link check must report OK. Confirm `git ls-tree -d --name-only HEAD data/ | wc -l` has not dropped, and that `repo/docs/` did not gain `prompts/` or other documentation. Use `bash -lc` so `GITHUB_SHELF_TOKEN` is available. **Never print, echo or commit that token.** If another change is in progress, wait. If nothing changed, do not commit, and stay silent.
+`assemble_repo.py` rebuilds `repo/data` and `repo/docs` and runs the link checker. It must exit non-zero on any failure, and it must refuse to replace `data/` with a tree that has fewer immediate subdirectories than `origin/main`. The publish command above (`set -e`, then a count check against `origin/main` and a check that `docs/index.html` exists) is the only allowed publish path; do not push if those tests fail. Confirm `repo/docs/` did not gain `prompts/` or other documentation. Use `bash -lc` so `GITHUB_SHELF_TOKEN` is available. **Never print, echo or commit that token.** If another change is in progress, wait. If nothing changed, do not commit, and stay silent.
 
 **Step 7. Report** in chat: new books by series with dates, ownership changes, and recommendation changes. If nothing changed, stay silent.
