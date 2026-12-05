@@ -100,6 +100,27 @@ Update this brief whenever the flow changes.
 
 Ownership comes from Morten's Amazon Kindle library, mapped in `/workspace/owned-by-series.json` (copied to `data/owned-by-series.json` in the repo). Match titles carefully. An omnibus counts for the books it contains; note that in `ownedNote` when it applies. Never commit the raw purchase export.
 
+**Manual toggles (decision of 5 December 2026).** Every book on a series page, and every book row that shows an owned state (including Recommendations "Next in series"), has a small **Mark owned** or **Mark not owned** link next to Remove. It is a plain `<a>` (never nested inside another `<a>`; use the stretched-link sibling pattern). Clicking it opens a pre-filled GitHub issue:
+
+`https://github.com/MortenHoustonLudvigsen/ShelfIndulgence/issues/new?assignees=MortenHoustonLudvigsen&labels=ownership&title=…&body=…`
+
+- Title prefix is exactly `Mark owned: <Book> (<Series>)` or `Mark not owned: <Book> (<Series>)`.
+- Body: the line "Submit this issue to update whether I own this book in Shelf Indulgence." followed by a fenced `shelf-own` block:
+
+```
+type: book
+author: <author-slug>
+series: <series-slug>
+book: <n or title>
+owned: true
+```
+
+`owned` is the desired new state (`true` for Mark owned, `false` for Mark not owned). The `assignees=MortenHoustonLudvigsen` parameter is required, same as the other issue links. Keep `labels=ownership`; GitHub ignores the label if it does not exist.
+
+**Procedure.** The *Shelf Indulgence remove requests* routine handles these issues: write the toggle into `ownership-overrides.json` (book id → `{owned, date, issue}`), rebuild and push, and close the issue. The book id is `author-slug/series-slug/<n or title-slug>`, the same stable id used for remove recommendations.
+
+`ownership-overrides.json` (on the box at `/workspace/library/ownership-overrides.json`, in the repo at `data/ownership-overrides.json`) is applied **last** by the site build and by any Kindle ownership refresh, so a manual toggle always wins over the Kindle-derived `owned` flag. The build reflects overrides in owned badges, owned/total counts (including those shown with cover stacks), and Recommendations: a book marked owned leaves "Next in series"; a book marked not owned can enter it. Do not drop or rewrite overrides when refreshing from a Kindle export.
+
 ## Sources
 
 Usual sources for series lists, first editions, cover artists and facts: ISFDB (isfdb.org), Wikipedia, Open Library, publisher and author sites, Goodreads. Every series page carries a sources note.
@@ -116,7 +137,7 @@ On the box, each author lives in `/workspace/library/<author-slug>/`:
 <author-slug>/maps/            full-resolution published maps, when any exist
 ```
 
-Site-level files (box paths; the repo has them in `data/`): `tabs.json` (tab mapping), `recommendations.json` and `recommendations/covers/` (see Recommendations), `exclusions.json` (see below), and `archive/` (archived items for the Archive tab). Main-page extras: `/workspace/library/rows/<author-slug>.json` (optional fallback for author fields such as description and primary genre). The site build also composes a stack from up to three cover files when a series has no `coverStack` yet.
+Site-level files (box paths; the repo has them in `data/`): `tabs.json` (tab mapping), `recommendations.json` and `recommendations/covers/` (see Recommendations), `exclusions.json` (see below), `ownership-overrides.json` (manual owned-state toggles; see Ownership), and `archive/` (archived items for the Archive tab). Main-page extras: `/workspace/library/rows/<author-slug>.json` (optional fallback for author fields such as description and primary genre). The site build also composes a stack from up to three cover files when a series has no `coverStack` yet.
 
 `exclusions.json`:
 
@@ -192,11 +213,11 @@ Image paths may be absolute on the box, or relative to the data root in the repo
 On the box:
 
 - `site_build/build_site.py` generates the site from the JSON and images (`--data`, `--out`, `--clean`, `--date` for the footer). It resizes covers to 320 px WebP, makes map previews plus a full-resolution copy, and composes a cover stack when one is missing. It warns about missing covers or maps.
-- `site_build/check_links.py` confirms that every internal `href` / `src` resolves, that there are no frames, scripts, `target` attributes, `on*` handlers, or canvas links, and that Remove / Restore / Delete permanently / Add author GitHub issue URLs are well-formed (assignee, label `remove`/`restore`/`delete`/`add`, title and body). It expects the Archive tab on the shared tab bar.
+- `site_build/check_links.py` confirms that every internal `href` / `src` resolves, that there are no frames, scripts, `target` attributes, `on*` handlers, or canvas links, and that Remove / Restore / Delete permanently / Add author GitHub issue URLs are well-formed (assignee, label `remove`/`restore`/`delete`/`add`/`ownership`, title and body). It expects the Archive tab on the shared tab bar.
 - `site_build/stacks.py` composes the fanned three-cover stack.
 - `site_build/shots.sh` takes headless-Chrome screenshots (Recommendations, a genre tab, an author and a series page, and the Archive; desktop and phone widths) into `/workspace/library/site_shots/`.
 - `tools/make_cover.py` generates typographic stand-in covers.
-- `site_build/assemble_repo.py` refreshes `repo/data` (including `exclusions.json` and `archive/`) and `repo/docs` and runs the link checker. It does not run git, and it never copies the Amazon CSV or anything into `docs/` except the generated site (including `.nojekyll`).
+- `site_build/assemble_repo.py` refreshes `repo/data` (including `exclusions.json`, `ownership-overrides.json` and `archive/`) and `repo/docs` and runs the link checker. It does not run git, and it never copies the Amazon CSV or anything into `docs/` except the generated site (including `.nojekyll`).
 
 After editing data or this documentation, publish with:
 
@@ -214,7 +235,7 @@ Check after a build that `repo/docs/` still contains only the generated site, no
 A weekly routine runs on Saturdays at 09:00 (Europe/Copenhagen). It must:
 
 1. Check every author already on the site for new books (and for new series by those authors). Update the JSON, covers, blurbs and Amazon links as usual.
-2. Refresh owned marks if a fresh Kindle export is available. Never commit the raw export.
+2. Refresh owned marks if a fresh Kindle export is available. Never commit the raw export. After applying the Kindle data, apply `ownership-overrides.json` last so manual toggles always win.
 3. Not add new authors to the library. If the library suggests one, list them in the report with a short description and ask. Honour `exclusions.json`: never re-add anyone or anything listed under `removed` or `permanent`. Romance stays out (books where romance is only a subplot may stay).
 4. **Refresh the Recommendations tab.** Section 1 is computed, so new books appear on their own. Review `recommendations.json`: drop picks Morten now owns (series in `unstarted` that gained owned books, new-author picks whose series he now owns), top up `unstarted` to about 10 to 15 and `newAuthors` to about 12 to 20 with verified picks (new picks need a cover, an Amazon link and sources), and keep the "because" reasons accurate. New-author picks are recommendations only.
 5. Assemble, link-check, commit and push (same publish flow as above).

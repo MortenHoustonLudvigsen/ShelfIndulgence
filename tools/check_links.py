@@ -4,7 +4,7 @@ no frames, scripts, target= attributes or absolute links back to cursor.com canv
 
 External http(s) links are allowed. GitHub new-issue URLs (Remove / Restore / Delete permanently)
 must be well-formed: the ShelfIndulgence issues/new form, assigned to MortenHoustonLudvigsen,
-with a labels=remove|restore|delete|add parameter and a title and body.
+with a labels=remove|restore|delete|add|ownership parameter and a title and body.
 """
 import re, sys
 from pathlib import Path
@@ -13,7 +13,7 @@ from urllib.parse import urlparse, unquote, parse_qs
 
 SITE = Path(sys.argv[1] if len(sys.argv) > 1 else "/workspace/library/site")
 ISSUE_PREFIX = "https://github.com/MortenHoustonLudvigsen/ShelfIndulgence/issues/new"
-ALLOWED_LABELS = {"remove", "restore", "delete", "add"}
+ALLOWED_LABELS = {"remove", "restore", "delete", "add", "ownership"}
 ASSIGNEE = "MortenHoustonLudvigsen"
 
 class P(HTMLParser):
@@ -50,7 +50,7 @@ def check_issue_url(rel, ref, errors):
         errors.append(f"{rel}: issue link must have assignees={ASSIGNEE}")
     labels = qs.get("labels") or []
     if not labels or labels[0] not in ALLOWED_LABELS:
-        errors.append(f"{rel}: issue link must have labels=remove|restore|delete|add")
+        errors.append(f"{rel}: issue link must have labels=remove|restore|delete|add|ownership")
     if not (qs.get("title") and qs.get("title")[0].strip()):
         errors.append(f"{rel}: issue link is missing a title")
     if not (qs.get("body") and qs.get("body")[0].strip()):

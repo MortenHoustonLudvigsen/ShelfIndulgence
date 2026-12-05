@@ -33,6 +33,7 @@ ISSUE_ASSIGNEE = "MortenHoustonLudvigsen"
 warnings = []
 # Union of exclusions.json "removed" and "permanent"; filled by load_exclusions().
 EXCL = {"authors": set(), "series": set(), "books": set(), "recommendations": set()}
+OWN = {}  # book id -> {owned, date, issue} from ownership-overrides.json
 
 sys.path.insert(0, str(HERE))
 from stacks import make_stack   # composes a fanned stack of up to 3 covers
@@ -142,17 +143,23 @@ ISSUE_NOTES = {
     "restore": "Submit this issue to restore it to Shelf Indulgence.",
     "delete": "Submit this issue to delete it permanently from Shelf Indulgence. This cannot be undone.",
     "add": "Submit this issue to add this author to Shelf Indulgence.",
+    "own": "Submit this issue to update whether I own this book in Shelf Indulgence.",
 }
-ISSUE_FENCES = {"remove": "shelf-remove", "restore": "shelf-restore", "delete": "shelf-delete", "add": "shelf-add"}
-ISSUE_LABELS = {"remove": "remove", "restore": "restore", "delete": "delete", "add": "add"}
+ISSUE_FENCES = {"remove": "shelf-remove", "restore": "shelf-restore", "delete": "shelf-delete", "add": "shelf-add", "own": "shelf-own"}
+ISSUE_LABELS = {"remove": "remove", "restore": "restore", "delete": "delete", "add": "add", "own": "ownership"}
 ISSUE_TEXT = {"remove": "Remove", "restore": "Restore", "delete": "Delete permanently", "add": "Add author"}
-ISSUE_FIELDS = ("type", "author", "series", "book", "section", "id", "name", "slug", "recommendation id")
+ISSUE_FIELDS = ("type", "author", "series", "book", "section", "id", "name", "slug", "recommendation id", "owned")
 
 def issue_body(verb, fields):
     lines = []
     for k in ISSUE_FIELDS:
-        if fields.get(k) not in (None, ""):
-            lines.append(f"{k}: {fields[k]}")
+        v = fields.get(k)
+        if v is None or v == "":
+            continue
+        if isinstance(v, bool):
+            lines.append(f"{k}: {'true' if v else 'false'}")
+        else:
+            lines.append(f"{k}: {v}")
     fence = ISSUE_FENCES[verb]
     return ISSUE_NOTES[verb] + "\n\n```" + fence + "\n" + "\n".join(lines) + "\n```\n"
 
@@ -166,10 +173,21 @@ def issue_url(title, verb, fields):
     )
     return f"{ISSUE_NEW}?{q}"
 
-def issue_link(verb, title, fields, css=None):
+def issue_link(verb, title, fields, css=None, text=None):
     css = css or verb
+    text = text if text is not None else ISSUE_TEXT[verb]
     return (f'<a class="{css}" href="{esc(issue_url(title, verb, fields))}" '
-            f'title="{esc(title)}">{esc(ISSUE_TEXT[verb])}</a>')
+            f'title="{esc(title)}">{esc(text)}</a>')
+
+def ownership_link(a, s, b):
+    """Mark owned / Mark not owned: the desired new state goes in the shelf-own block."""
+    want = not bool(b.get("owned"))
+    label = "Mark owned" if want else "Mark not owned"
+    title = f'{label}: {b["title"]} ({s["series"]})'
+    return issue_link("own", title, {
+        "type": "book", "author": a["slug"], "series": s["slug"],
+        "book": book_field(b), "owned": want,
+    }, css="own-toggle", text=label)
 
 def rec_id_next(a, s, b):
     return f'{a["slug"]}/{s["slug"]}/{book_key(b)}'
@@ -227,8 +245,53 @@ def img_map(src, dst_view: Path, dst_full: Path):
     return view, full, dst_full.stat().st_size
 
 # ---------- data ----------
+def load_ownership_overrides():
+    """Load data/ownership-overrides.json. Keys are author/series/<n or title-slug>."""
+    global OWN
+    OWN = {}
+    f = LIB / "ownership-overrides.json"
+    if not f.exists():
+        return
+    try:
+        cfg = json.load(open(f))
+    except Exception as e:
+        warnings.append(f"ownership-overrides.json: bad JSON {e}")
+        return
+    raw = cfg.get("overrides", cfg)
+    if isinstance(raw, dict):
+        for k, v in raw.items():
+            if not k or str(k).startswith("_"):
+                continue
+            OWN[k] = {"owned": v} if isinstance(v, bool) else dict(v)
+    elif isinstance(raw, list):
+        for v in raw:
+            if not isinstance(v, dict):
+                continue
+            k = v.get("id") or f'{v.get("author","")}/{v.get("series","")}/{v.get("book","")}'
+            OWN[k] = v
+
+def apply_ownership_overrides(authors):
+    """Apply manual toggles last, so they always win over Kindle-derived owned flags."""
+    for a in authors:
+        for s in a["seriesData"]:
+            for b in s["books"]:
+                keys = [
+                    f'{a["slug"]}/{s["slug"]}/{book_key(b)}',
+                    f'{a["slug"]}/{s["slug"]}/{b.get("n")}',
+                    f'{a["slug"]}/{s["slug"]}/{b.get("title")}',
+                ]
+                hit = next((OWN[k] for k in keys if k in OWN), None)
+                if hit is None:
+                    continue
+                want = hit.get("owned") if isinstance(hit, dict) else hit
+                if want is None:
+                    continue
+                b["owned"] = bool(want)
+                b["_ownedOverride"] = True
+
 def load():
     load_exclusions()
+    load_ownership_overrides()
     rows = {Path(f).stem: json.load(open(f)) for f in glob.glob(str(LIB / "rows" / "*.json"))}
     authors = []
     for af in sorted(glob.glob(str(LIB / "*" / "author.json"))):
@@ -261,6 +324,7 @@ def load():
             warnings.append(f"{aslug}: no series data, skipped"); continue
         a["seriesData"] = series
         authors.append(a)
+    apply_ownership_overrides(authors)
     return authors
 
 def counts(s):
@@ -289,7 +353,7 @@ def page(title, rel, body, desc=""):
 <main class="wrap">
 {body}
 </main>
-<footer class="foot wrap">{SITE_TITLE} · last updated {esc(UPDATED)} · owned marks from my Kindle library (amazon.com)</footer>
+<footer class="foot wrap">{SITE_TITLE} · last updated {esc(UPDATED)} · owned marks from my Kindle library (amazon.com), with manual toggles</footer>
 </body>
 </html>
 """
@@ -440,9 +504,10 @@ def rec_book_row(r, today_year, new_years):
         "type": "recommendation", "author": a["slug"], "series": s["slug"],
         "book": book_field(b), "section": "next", "id": rid,
     })
+    own = ownership_link(a, s, b)
     return (f'<li class="rrow">{img}<span class="rbody"><a class="rmain stretch" href="series/{a["slug"]}/{s["slug"]}.html">{esc(b["title"])}</a>'
             f'<span class="rsub">{esc(a["name"])} · {esc(s["series"])} {num}· {esc(y or "year unknown")}</span></span>'
-            f'<span class="rside">{flag}{amz}{rm}</span></li>')
+            f'<span class="rside">{flag}{amz}{own}{rm}</span></li>')
 
 def build_unstarted(recs, authors):
     by = {a["slug"]: a for a in authors}
@@ -632,10 +697,11 @@ def build_series(a, s):
             brm = issue_link("remove", f'Remove book: {b["title"]} ({s["series"]})', {
                 "type": "book", "author": a["slug"], "series": s["slug"], "book": book_field(b),
             })
+            own = ownership_link(a, s, b)
             stip = ' title="Blurb written for this library from published sources"' if b.get("summaryWritten") else ""
             gcls = " gen" if gen else ""
             out.append(f'<li class="book"><div class="cover{gcls}">{img}</div><div class="binfo">'
-                       f'<h3>{num}{esc(b["title"])}</h3><p class="bmeta">{book_meta(b)}</p><p class="tags">{bdg}{sub}{amz}{brm}</p>{onote}'
+                       f'<h3>{num}{esc(b["title"])}</h3><p class="bmeta">{book_meta(b)}</p><p class="tags">{bdg}{sub}{amz}{own}{brm}</p>{onote}'
                        f'<p class="summary"{stip}>{esc(b.get("summary",""))}</p>{artist}</div></li>')
         out.append("</ol></section>")
     if s.get("extras"):
@@ -646,7 +712,10 @@ def build_series(a, s):
     rows = "".join(f'<tr><td>{esc(b.get("n",""))}</td><td>{esc(b["title"])}</td><td>{esc(as_int(b.get("year")) or "")}</td>'
                    f'<td>{badge(b.get("owned"))}</td></tr>'
                    for b in s["books"])
-    note = s.get("ownershipNote") or f"{o} of {t} owned on Kindle (amazon.com), as of {UPDATED}."
+    note = s.get("ownershipNote") or (
+        f"{o} of {t} owned, as of {UPDATED}. Marks come from my Kindle library (amazon.com); "
+        f"manual toggles on this site override them."
+    )
     out.append(f'<section><h2>Which ones I own</h2><div class="tablewrap"><table><thead><tr><th>#</th><th>Title</th><th>Year</th><th>Kindle</th></tr></thead><tbody>{rows}</tbody></table></div><p class="muted">{esc(note)}</p></section>')
     notes = s.get("notes") or []
     if notes:

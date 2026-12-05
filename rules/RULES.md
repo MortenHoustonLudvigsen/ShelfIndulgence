@@ -52,7 +52,7 @@ Every rule Morten has set for the library. When a rule here and an older note di
     - Otherwise a search URL: `https://www.amazon.com/s?k=<url-encoded title + author>&i=digital-text`.
     - Series pages show it as a plain "Amazon" link per book, which opens in the same tab.
 25. **Mark ownership** on every book (OWNED / NOT OWNED). Include a "Which ones I own" table.
-    - Ownership comes from Morten's Kindle library, mapped in `data/owned-by-series.json`. Match carefully.
+    - Ownership comes from Morten's Kindle library, mapped in `data/owned-by-series.json`. Match carefully. Manual toggles in `data/ownership-overrides.json` are applied last and always win (decision of 5 December 2026).
     - An omnibus counts for the books it contains; note it when that applies.
     - Never commit the raw Kindle export CSV.
 26. **Add maps only if a real published map exists.** Never invent or generate one. Credit the source, and keep a full-resolution copy that a plain link opens.
@@ -72,11 +72,13 @@ Every rule Morten has set for the library. When a rule here and an older note di
 35. The **Archive** tab lists archived items (name, type, date, reason, thumbnail) with **Restore** (`labels=restore`, `shelf-restore`) and **Delete permanently** (`labels=delete`, `shelf-delete`) links, plus a short warning next to permanent deletion.
     - Restore moves the item back and clears the `removed` exclusion.
     - Delete permanently removes it from the archive and adds it to `exclusions.json` `permanent`, so the weekly check will never re-add it.
-36. `check_links.py` must accept these GitHub issue URLs only when they are well-formed (assignee, label `remove`/`restore`/`delete`/`add`, title, body) and must still require every internal link to resolve.
+36. `check_links.py` must accept these GitHub issue URLs only when they are well-formed (assignee, label `remove`/`restore`/`delete`/`add`/`ownership`, title, body) and must still require every internal link to resolve.
 37. **Add author** (5 December 2026). Each pick in "New authors and series I might like" has an **Add author** link (a small positive link, not grey like Remove) that opens a pre-filled issue (`assignees=MortenHoustonLudvigsen`, `labels=add`, title `Add author: <Name>`, fenced `shelf-add` body with `type`, `name`, `slug` and `recommendation id`). **Clicking Add counts as Morten's approval** to add that author. The routine builds the author fully as the brief requires (every series except romance, owned flags, covers, blurbs, Amazon links, tab mapping), removes the pick from `recommendations.json`, rebuilds, pushes, and closes the issue.
 
+38. **Ownership toggle** (5 December 2026). Every book on a series page, and every book row that shows an owned state (including Recommendations "Next in series"), has a **Mark owned** or **Mark not owned** link next to Remove. It opens a pre-filled issue (`assignees=MortenHoustonLudvigsen`, `labels=ownership`, title prefix exactly `Mark owned:` or `Mark not owned:`, fenced `shelf-own` body with `type: book`, author, series, book, and `owned: true|false` as the desired new state). The routine writes `data/ownership-overrides.json` (book id → `{owned, date, issue}`). The build and any Kindle refresh apply that file last, so manual toggles always win. Overrides are reflected in badges, owned/total counts and Recommendations (an owned book leaves Next in series; a not-owned one can enter it).
+
 ## Weekly update
-38. A routine runs on **Saturdays at 09:00** (Europe/Copenhagen): check every author's series for new books, update the JSON, refresh owned marks, rebuild, link-check and push. Refresh the Recommendations tab too. Do not add new authors to the library, romance books or series, or anyone or anything on the exclusion list (`removed` or `permanent`); ask Morten instead. See `prompts/weekly-update.md`.
+39. A routine runs on **Saturdays at 09:00** (Europe/Copenhagen): check every author's series for new books, update the JSON, refresh owned marks (honouring `ownership-overrides.json` last), rebuild, link-check and push. Refresh the Recommendations tab too. Do not add new authors to the library, romance books or series, or anyone or anything on the exclusion list (`removed` or `permanent`); ask Morten instead. See `prompts/weekly-update.md`.
 
 ## Living brief
-39. `prompts/BRIEF.md` is the living source of truth. Update it (and this file) and push whenever Morten makes a decision or anything is done differently.
+40. `prompts/BRIEF.md` is the living source of truth. Update it (and this file) and push whenever Morten makes a decision or anything is done differently.

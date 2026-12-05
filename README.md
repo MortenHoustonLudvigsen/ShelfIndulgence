@@ -8,7 +8,7 @@ This is Morten's personal book library as a static website: authors, every serie
 - `authors/<author>.html` lists all of that author's series.
 - `series/<author>/<series>.html` shows the books, covers, OWNED badges, summaries, maps, a "which ones I own" table and sources.
 
-The site is plain HTML and CSS: relative links that open in the same tab, with no JavaScript, iframes or trackers. Pages carry `noindex` and `robots.txt` disallows crawlers. Small Remove links open a pre-filled GitHub issue (assigned to MortenHoustonLudvigsen) so an item can be taken off the shelf; the Archive tab can restore it or delete it permanently. On the Recommendations tab, an Add author link next to each new-author pick is Morten's approval to add that author to the library.
+The site is plain HTML and CSS: relative links that open in the same tab, with no JavaScript, iframes or trackers. Pages carry `noindex` and `robots.txt` disallows crawlers. Small Remove links open a pre-filled GitHub issue (assigned to MortenHoustonLudvigsen) so an item can be taken off the shelf; the Archive tab can restore it or delete it permanently. On the Recommendations tab, an Add author link next to each new-author pick is Morten's approval to add that author to the library. Each book has a Mark owned or Mark not owned link that opens a pre-filled issue to toggle whether I own it.
 
 ## Layout
 
@@ -24,6 +24,7 @@ The site is plain HTML and CSS: relative links that open in the same tab, with n
 | `data/archive/` | Archived author, series, book and recommendation data (same JSON shape plus `_archive.json` metadata) for the Archive tab. |
 | `data/rows/*.json` | Main-page rows from the earlier canvas version, used as a fallback for author fields. |
 | `data/owned-by-series.json` | Ownership derived from the Kindle library (series → owned titles). The raw purchase export is deliberately left out. |
+| `data/ownership-overrides.json` | Manual **Mark owned** / **Mark not owned** toggles from the site. Applied last, after Kindle marks, so they always win. |
 | `tools/` | Site generator, stylesheet, link checker, screenshot script, `make_cover.py` (typographic stand-in covers) and helpers. |
 | `rules/RULES.md` | All library rules. Read them before changing data. |
 | `prompts/` | Worker brief (`BRIEF.md`) and the draft weekly-update prompt. |
@@ -44,7 +45,7 @@ python3 tools/check_links.py docs
 
 The build turns covers into 320 px WebP, makes map previews plus a full-resolution copy, and composes a cover stack for any series that lacks one. It prints a warning for every missing cover or map.
 
-`check_links.py` confirms that every internal `href`/`src` resolves and that there are no frames, scripts, `target` attributes, `on*` handlers or canvas links. It also checks that Remove / Restore / Delete permanently / Add author links are well-formed GitHub new-issue URLs (assignee, label, title and body).
+`check_links.py` confirms that every internal `href`/`src` resolves and that there are no frames, scripts, `target` attributes, `on*` handlers or canvas links. It also checks that Remove / Restore / Delete permanently / Add author / Mark owned links are well-formed GitHub new-issue URLs (assignee, label, title and body).
 
 `tools/shots.sh` takes headless-Chrome screenshots of a few pages. Edit the paths at its top first.
 

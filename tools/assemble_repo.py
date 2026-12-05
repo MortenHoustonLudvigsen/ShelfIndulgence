@@ -3,7 +3,7 @@
 
     python3 assemble_repo.py [--repo /workspace/library/repo] [--date "5 December 2026"]
 
-Copies author/series/rows JSON, tabs.json, recommendations.json, exclusions.json,
+Copies author/series/rows JSON, tabs.json, recommendations.json, exclusions.json, ownership-overrides.json,
 the recommendation covers and data/archive/ into repo/data with every file path rewritten to be
 relative to repo/data, normalises cover images (max 600 px wide, JPEG q86 unless
 already small), copies maps at full resolution and pre-built cover stacks, copies the
@@ -84,7 +84,7 @@ def main():
         open(DATA / "rows" / Path(r).name, "w").write(txt)
     shutil.copy2("/workspace/owned-by-series.json", DATA / "owned-by-series.json")
     # editable tab mapping, curated recommendations, exclusions, archive
-    for f in ("tabs.json", "recommendations.json", "exclusions.json"):
+    for f in ("tabs.json", "recommendations.json", "exclusions.json", "ownership-overrides.json"):
         if (LIB / f).exists(): shutil.copy2(LIB / f, DATA / f)
     rc = LIB / "recommendations" / "covers"
     if rc.is_dir(): shutil.copytree(rc, DATA / "recommendations" / "covers")
