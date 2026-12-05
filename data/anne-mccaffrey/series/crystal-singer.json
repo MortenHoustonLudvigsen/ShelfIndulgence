@@ -1,0 +1,75 @@
+{
+ "series": "Crystal Singer",
+ "slug": "crystal-singer",
+ "author": "Anne McCaffrey",
+ "authorSlug": "anne-mccaffrey",
+ "genre": "Science Fiction",
+ "description": "Killashandra Ree joins the guild that cuts precious singing crystal on a dangerous planet, a job that brings wealth at a personal cost.",
+ "pageTitle": "Crystal Singer: Reading Order",
+ "summary": "Anne McCaffrey's Crystal Singer trilogy in publication order, with first-edition covers, short summaries and which ones I own.",
+ "firstYear": 1982,
+ "years": "1982–1992",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Crystal Singer",
+   "year": 1982,
+   "date": "1982",
+   "publisher": "Corgi Books paperback",
+   "coauthor": null,
+   "coverArtist": "Rob Burt",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "After failing as a singer, Killashandra Ree joins the Heptite Guild, whose members cut precious singing crystal on the dangerous planet Ballybran. The work brings wealth, but it changes those who do it.",
+   "coverFile": "anne-mccaffrey/covers/crystal-singer/01-the-crystal-singer.jpg",
+   "group": null,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Crystal+Singer+Anne+McCaffrey&i=digital-text"
+  },
+  {
+   "n": "2",
+   "title": "Killashandra",
+   "year": 1985,
+   "date": "December 1985",
+   "publisher": "Del Rey, Ballantine hardcover",
+   "coauthor": null,
+   "coverArtist": "Michael Whelan",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Killashandra is sent to repair a vital crystal organ on the planet Optheria and is drawn into adventure, intrigue and romance she did not expect.",
+   "coverFile": "anne-mccaffrey/covers/crystal-singer/02-killashandra.jpg",
+   "group": null,
+   "amazonUrl": "https://www.amazon.com/s?k=Killashandra+Anne+McCaffrey&i=digital-text"
+  },
+  {
+   "n": "3",
+   "title": "Crystal Line",
+   "year": 1992,
+   "date": "November 1992",
+   "publisher": "Bantam Books (UK) hardcover",
+   "coauthor": null,
+   "coverArtist": "Rowena Morrill",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Nearly two centuries of singing crystal have worn holes in Killashandra Ree's memory, and she clings to her partner Lars Dahl and the hope of one more good cutting. When Lars becomes Guildmaster and starts shaking up the hidebound Heptite Guild, she turns on him. Meanwhile an assignment to study the Jewel Junk, a strange crystalline mass that may be alive, raises a question that could matter to every singer.",
+   "coverFile": "anne-mccaffrey/covers/crystal-singer/03-crystal-line.jpg",
+   "group": null,
+   "summarySource": "Wikipedia (Crystal Singer), Kirkus Reviews, Publishers Weekly",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Crystal+Line+Anne+McCaffrey&i=digital-text"
+  }
+ ],
+ "extras": [],
+ "ownershipNote": "None of the 3 are in my Kindle library (amazon.com), as of 5 December 2026.",
+ "notes": [
+  {
+   "heading": "About this list",
+   "text": "The Crystal Singer grew out of four 1974–75 magazine stories; the first edition of the novel was the UK Corgi paperback (1982), and Crystal Line also appeared first in the UK from Bantam. Dates, first editions and cover artists are from the Internet Speculative Fiction Database (https://www.isfdb.org/cgi-bin/pe.cgi?1035); cover scans are from ISFDB and Open Library. Summaries are short, spoiler-light paraphrases of the publisher's descriptions. No published map of Ballybran was found, so this page has none."
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?1035"
+ ],
+ "coverStack": "anne-mccaffrey/stacks/crystal-singer.png",
+ "canvasId": "43d1fb25-79f7-4cb3-8af5-c7781c7bbfe3"
+}

@@ -1,0 +1,32 @@
+{
+ "name": "Adrian Tchaikovsky",
+ "slug": "adrian-tchaikovsky",
+ "authorSort": "Tchaikovsky, Adrian",
+ "primaryGenre": "Science Fiction",
+ "description": "British author who moves between insect-kinden epic fantasy (Shadows of the Apt) and big-idea science fiction such as Children of Time, The Final Architecture and Dogs of War.",
+ "about": [
+  "Tchaikovsky writes about as much fantasy as science fiction; science fiction has a slight edge in books, so it is his primary genre here.",
+  "After the War, Service Model and Shroud have only one Tchaikovsky book each in this library and sit on the single-book page. Short stories, the Warhammer tie-ins, the Walther Cohen stories and shared-world anthologies he contributed to are left out."
+ ],
+ "standalones": [
+  "Guns of the Dawn (2015)",
+  "Spiderlight (2016)",
+  "Cage of Souls (2019)",
+  "The Doors of Eden (2020)",
+  "Alien Clay (2024)",
+  "Green City Wars (2026)"
+ ],
+ "series": [
+  "shadows-of-the-apt",
+  "children-of-time",
+  "echoes-of-the-fall",
+  "dogs-of-war",
+  "terrible-worlds",
+  "the-expert-system",
+  "tchaikovsky-single-book-series",
+  "made-things",
+  "elder-race",
+  "the-final-architecture",
+  "the-tyrant-philosophers"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "series": "Elder Race",
+ "slug": "elder-race",
+ "author": "Adrian Tchaikovsky",
+ "authorSlug": "adrian-tchaikovsky",
+ "genre": "Science Fiction",
+ "description": "Novellas about the collision of technology and magic: a space anthropologist visits a world where a mysterious elder is thought to be a wizard.",
+ "firstYear": 2021,
+ "years": "2021–2026",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Elder Race",
+   "year": 2021,
+   "firstEditionDate": "November 2021",
+   "publisher": "Tor.com trade paperback",
+   "coauthor": null,
+   "coverArtist": "Emmanuel Shiu",
+   "owned": false,
+   "ownedNote": null,
+   "kind": "novella",
+   "summary": "A novella in which Lynesse, the lowly fourth daughter of a queen, seeks help from a wizard when a demon terrorises the land, while the story is also told from the viewpoint of an anthropologist for whom 'sorcery' is a matter of technology. It looks at what happens when science and magic meet.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B08QGJHS7N",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverFile": "adrian-tchaikovsky/covers/elder-race/01-elder-race.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Engines of Reason",
+   "year": 2026,
+   "firstEditionDate": "September 2026",
+   "publisher": "Tor.com hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "kind": "novella",
+   "summary": "A sequel novella set on a planet where stories govern identity and where science and magic are a matter of viewpoint. A fallen princess, a reluctant wizard and a precocious child must face a new threat.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0G76V39PB",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverFile": "adrian-tchaikovsky/covers/elder-race/02-engines-of-reason.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "adrian-tchaikovsky/stacks/elder-race.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?Adrian_Tchaikovsky",
+  "https://www.isfdb.org (title pages: first editions, publishers, cover artists)",
+  "https://www.goodreads.com (series lists, cover scans)",
+  "https://openlibrary.org (cover scans, descriptions)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

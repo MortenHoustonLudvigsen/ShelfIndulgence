@@ -1,0 +1,32 @@
+{
+ "name": "David Collins",
+ "slug": "david-collins",
+ "authorSort": "Collins, David",
+ "primaryGenre": "Science Fiction",
+ "description": "Indie science-fiction author, a former software engineer, best known for the long, light-hearted Artifact series about a student, an eBay purchase and a hidden alien starship.",
+ "about": [
+  "Series and standalones are taken from Amazon, Goodreads and FantasticFiction. Other series that appear on his Amazon page, such as Unwanted Starship and The Saucer Series, are by other authors."
+ ],
+ "standalones": [
+  "Prelude of Fate (2022)",
+  "After Midnight (2022)",
+  "Resurrection Crystal (2022)",
+  "Green-Sight (2022)",
+  "The Unexpected Isekai (2023)",
+  "The Green Flag (2023)",
+  "Return of the Old Gods (2024)",
+  "Carbon Copy (2024)",
+  "The Wrong Button (2024)",
+  "Silence (2025)",
+  "Trinity (2026)"
+ ],
+ "series": [
+  "starship-medusa",
+  "david-collins-single-book-series",
+  "wars-without-end",
+  "the-artifact",
+  "the-scattered-worlds",
+  "wanderers",
+  "abducted"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "series": "Quantum Logic",
+ "slug": "quantum-logic",
+ "author": "Greg Bear",
+ "authorSlug": "greg-bear",
+ "genre": "Science Fiction Thriller",
+ "description": "Near-future technothrillers about a team of FBI agents facing terrorism and a powerful private security company.",
+ "firstYear": 2005,
+ "years": "2005–2009",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Quantico",
+   "year": 2005,
+   "firstEditionDate": "November 2005",
+   "publisher": "HarperCollins (UK) hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In an America where terrorism has become routine, a team of FBI agents, using the latest technology, faces a new menace: a plague aimed at particular groups of people. A near-future technothriller about security, technology and fear.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B00J48FDBU",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverFile": "greg-bear/covers/quantum-logic/01-quantico.jpg",
+   "coverSource": "early-edition scan (Amazon image of an ISFDB ISBN)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Mariposa",
+   "year": 2009,
+   "firstEditionDate": "November 2009",
+   "publisher": "Vanguard Press hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The sequel follows the three FBI agents as they take on the Talos Corporation, a security company that is trying to destroy the federal system. A fast thriller about private armies and the limits of the law.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B00J52FMJS",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverFile": "greg-bear/covers/quantum-logic/02-mariposa.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "greg-bear/stacks/quantum-logic.png",
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/ea.cgi?Greg_Bear",
+  "https://www.isfdb.org (title pages: first editions, publishers, cover artists)",
+  "https://www.goodreads.com (series lists, cover scans)",
+  "https://openlibrary.org (cover scans, descriptions)",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

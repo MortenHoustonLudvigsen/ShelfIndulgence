@@ -1,0 +1,54 @@
+{
+ "series": "Spellbinder",
+ "author": "Melanie Rawn",
+ "authorSlug": "melanie-rawn",
+ "genre": "Fantasy",
+ "description": "Contemporary paranormal novels about Holly, a witch in New York, and her husband Evan, who are caught up in magical conspiracies.",
+ "firstYear": 2006,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Spellbinder: A Love Story with Magical Interruptions",
+   "year": 2006,
+   "firstEditionDate": "October 2006",
+   "publisher": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": "C Squared Studios , William Radcliffe , Philip J. Brittan",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In New York City, witches and wizards live quietly among everyone else. Writer Holly McClure, who would rather ignore her heritage, falls for police detective Evan Lachlan, and is pulled into a dark magical case.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B005CW6SMK",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "archive/series/melanie-rawn/spellbinder/covers/01-spellbinder-1-spellbinder-a-love-story-with-magical-in.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "Fire Raiser",
+   "year": 2009,
+   "firstEditionDate": "April 2009",
+   "publisher": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Holly and Evan have moved to her family home in the South to raise their children, with Evan as the county sheriff. Dark family secrets and a criminal ring come to light beneath small-town politics.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B00FO6K9RO",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "archive/series/melanie-rawn/spellbinder/covers/02-spellbinder-2-fire-raiser.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?27383",
+  "https://www.goodreads.com/series/74670-spellbinder",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

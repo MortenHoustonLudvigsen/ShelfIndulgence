@@ -1,0 +1,192 @@
+{
+ "name": "Raymond L. Weil",
+ "authorSort": "Weil, Raymond L.",
+ "primaryGenre": "Military Science Fiction",
+ "description": "Indie author of big-fleet military science fiction, including The Slaver Wars, Galactic Empire Wars and The Forgotten Empire, which his daughter Julie Weil Thomas co-wrote and now continues.",
+ "genres": [
+  "Military Science Fiction",
+  "Science Fiction",
+  "Fantasy"
+ ],
+ "seriesCount": 9,
+ "seriesPages": 0,
+ "booksTotal": 55,
+ "booksOwned": 4,
+ "thumbnailAsset": "raymond-l-weil/stacks/raymond-l-weil-dragondreams.png",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/579838f5-c2b1-47c8-909a-42b6e2a889b0",
+ "canvasId": "579838f5-c2b1-47c8-909a-42b6e2a889b0",
+ "note": "Series canvases were not built (the static site replaces them); series url points to the author page canvas, which is still a stub. Static-site data: /workspace/library/raymond-l-weil/series/*.json",
+ "series": [
+  {
+   "name": "Dragon Dreams",
+   "slug": "dragon-dreams",
+   "firstYear": 2011,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/579838f5-c2b1-47c8-909a-42b6e2a889b0",
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "raymond-l-weil/stacks/raymond-l-weil-dragondreams.png",
+    "path": "raymond-l-weil/stacks/raymond-l-weil-dragondreams.png"
+   },
+   "covers": [
+    "raymond-l-weil/covers/dragondreams-1-dragon-wars.jpg",
+    "raymond-l-weil/covers/dragondreams-2-gilmreth-the-awakening.jpg",
+    "raymond-l-weil/covers/dragondreams-3-snowden-the-white-dragon.jpg"
+   ]
+  },
+  {
+   "name": "Star One",
+   "slug": "star-one",
+   "firstYear": 2012,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/579838f5-c2b1-47c8-909a-42b6e2a889b0",
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "raymond-l-weil/stacks/raymond-l-weil-starone.png",
+    "path": "raymond-l-weil/stacks/raymond-l-weil-starone.png"
+   },
+   "covers": [
+    "raymond-l-weil/covers/starone-1-tycho-city-discovery.jpg",
+    "raymond-l-weil/covers/starone-2-neutron-star.jpg",
+    "raymond-l-weil/covers/starone-3-dark-star.jpg"
+   ]
+  },
+  {
+   "name": "The Slaver Wars",
+   "slug": "the-slaver-wars",
+   "firstYear": 2013,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/579838f5-c2b1-47c8-909a-42b6e2a889b0",
+   "canvasId": null,
+   "booksTotal": 7,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "raymond-l-weil/stacks/raymond-l-weil-slaverwars.png",
+    "path": "raymond-l-weil/stacks/raymond-l-weil-slaverwars.png"
+   },
+   "covers": [
+    "raymond-l-weil/covers/slaverwars-1-moon-wreck.jpg",
+    "raymond-l-weil/covers/slaverwars-2-alien-contact.jpg",
+    "raymond-l-weil/covers/slaverwars-3-fleet-academy.jpg"
+   ]
+  },
+  {
+   "name": "Galactic Empire Wars",
+   "slug": "galactic-empire-wars",
+   "firstYear": 2014,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/579838f5-c2b1-47c8-909a-42b6e2a889b0",
+   "canvasId": null,
+   "booksTotal": 6,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "raymond-l-weil/stacks/raymond-l-weil-gew.png",
+    "path": "raymond-l-weil/stacks/raymond-l-weil-gew.png"
+   },
+   "covers": [
+    "raymond-l-weil/covers/gew-1-destruction.jpg",
+    "raymond-l-weil/covers/gew-2-emergence.jpg",
+    "raymond-l-weil/covers/gew-3-rebellion.jpg"
+   ]
+  },
+  {
+   "name": "Slaver Wars: The Lost Fleet",
+   "slug": "slaver-wars-the-lost-fleet",
+   "firstYear": 2015,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/579838f5-c2b1-47c8-909a-42b6e2a889b0",
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "raymond-l-weil/stacks/raymond-l-weil-lostfleet.png",
+    "path": "raymond-l-weil/stacks/raymond-l-weil-lostfleet.png"
+   },
+   "covers": [
+    "raymond-l-weil/covers/lostfleet-1-galactic-search.jpg",
+    "raymond-l-weil/covers/lostfleet-2-into-the-darkness.jpg",
+    "raymond-l-weil/covers/lostfleet-3-oblivion-s-light.jpg"
+   ]
+  },
+  {
+   "name": "The Star Cross",
+   "slug": "the-star-cross",
+   "firstYear": 2015,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/579838f5-c2b1-47c8-909a-42b6e2a889b0",
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "raymond-l-weil/stacks/raymond-l-weil-starcross.png",
+    "path": "raymond-l-weil/stacks/raymond-l-weil-starcross.png"
+   },
+   "covers": [
+    "raymond-l-weil/covers/starcross-1-the-star-cross.jpg",
+    "raymond-l-weil/covers/starcross-2-the-dark-invaders.jpg",
+    "raymond-l-weil/covers/starcross-3-galaxy-in-peril.jpg"
+   ]
+  },
+  {
+   "name": "The Originator Wars",
+   "slug": "the-originator-wars",
+   "firstYear": 2017,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/579838f5-c2b1-47c8-909a-42b6e2a889b0",
+   "canvasId": null,
+   "booksTotal": 6,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "raymond-l-weil/stacks/raymond-l-weil-originator.png",
+    "path": "raymond-l-weil/stacks/raymond-l-weil-originator.png"
+   },
+   "covers": [
+    "raymond-l-weil/covers/originator-1-universe-in-danger.jpg",
+    "raymond-l-weil/covers/originator-2-search-for-the-lost.jpg",
+    "raymond-l-weil/covers/originator-3-conflict-unending.jpg"
+   ]
+  },
+  {
+   "name": "Earth Fall",
+   "slug": "earth-fall",
+   "firstYear": 2018,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/579838f5-c2b1-47c8-909a-42b6e2a889b0",
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "raymond-l-weil/stacks/raymond-l-weil-earthfall.png",
+    "path": "raymond-l-weil/stacks/raymond-l-weil-earthfall.png"
+   },
+   "covers": [
+    "raymond-l-weil/covers/earthfall-1-invasion.jpg",
+    "raymond-l-weil/covers/earthfall-2-to-the-stars.jpg",
+    "raymond-l-weil/covers/earthfall-3-empires-at-war.jpg"
+   ]
+  },
+  {
+   "name": "The Forgotten Empire",
+   "slug": "the-forgotten-empire",
+   "firstYear": 2020,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/579838f5-c2b1-47c8-909a-42b6e2a889b0",
+   "canvasId": null,
+   "booksTotal": 15,
+   "booksOwned": 4,
+   "coverStack": {
+    "asset": null,
+    "file": "raymond-l-weil/stacks/raymond-l-weil-forgotten.png",
+    "path": "raymond-l-weil/stacks/raymond-l-weil-forgotten.png"
+   },
+   "covers": [
+    "raymond-l-weil/covers/forgotten-1-banishment.jpg",
+    "raymond-l-weil/covers/forgotten-2-earth-ascendant.jpg",
+    "raymond-l-weil/covers/forgotten-3-the-battle-for-earth.jpg"
+   ]
+  }
+ ]
+}

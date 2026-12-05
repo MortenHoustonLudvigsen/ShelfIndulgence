@@ -1,0 +1,71 @@
+{
+ "series": "Uncertain Sanctuary",
+ "author": "Jenny Schwartz",
+ "authorSlug": "jenny-schwartz",
+ "genre": "Science Fiction",
+ "description": "A new sorcerer bound to a living House navigates the dangers of a multiverse called Reality.",
+ "firstYear": 2020,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The House That Walked Between Worlds",
+   "year": "2020",
+   "publisher": "",
+   "edition": "",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "Kira becomes the newest sorcerer of a multiverse called Reality, bound to a bleak, living fortress of a House. It is book 1 of Uncertain Sanctuary, first published in 2020.",
+   "summaryWritten": true,
+   "coverFile": "jenny-schwartz/covers/uncertain-sanctuary/01-the-house-that-walked-between-worlds.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=The+House+That+Walked+Between+Worlds+Jenny+Schwartz&i=digital-text"
+  },
+  {
+   "n": "2",
+   "title": "House in Hiding",
+   "year": "2020",
+   "publisher": "",
+   "edition": "",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "Kira is just getting a handle on being reality's newest sorcerer when the Emperor drops a bundle of trouble in her lap. For a woman who guards her privacy, far too many people know how to reach her and pull her into their problems.",
+   "summaryWritten": true,
+   "coverFile": "jenny-schwartz/covers/uncertain-sanctuary/02-house-in-hiding.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=House+in+Hiding+Jenny+Schwartz&i=digital-text"
+  },
+  {
+   "n": "3",
+   "title": "The House That Fought",
+   "year": "2020",
+   "publisher": "",
+   "edition": "",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "Still reeling from betrayal, Kira finds herself at the heart of a centuries-old conspiracy that threatens billions of lives. It is book 3 of Uncertain Sanctuary, first published in 2020.",
+   "summaryWritten": true,
+   "coverFile": "jenny-schwartz/covers/uncertain-sanctuary/03-the-house-that-fought.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=The+House+That+Fought+Jenny+Schwartz&i=digital-text"
+  }
+ ],
+ "sources": [
+  "ISFDB (https://www.isfdb.org) for series lists, first editions and cover artists",
+  "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
+  "https://www.goodreads.com/author/list/1330145.Jenny_Schwartz",
+  "Ownership: Kindle library (amazon.com) as of 5 December 2026"
+ ]
+}

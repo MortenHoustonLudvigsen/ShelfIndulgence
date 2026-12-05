@@ -1,0 +1,52 @@
+{
+ "series": "Kakuloa",
+ "author": "Alastair Mayer",
+ "authorSlug": "alastair-mayer",
+ "genre": "Science Fiction",
+ "description": "The settlement of the planet Kakuloa and the boom and bust of its squidberry industry.",
+ "firstYear": 2019,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Kakuloa: A Rising Tide",
+   "year": 2019,
+   "firstEditionDate": "2019",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "A novel of the T-Space colony world Kakuloa, where settlement spreads across the planet on the strength of the valuable squidberry industry. The first of two Kakuloa books.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Kakuloa%3A+A+Rising+Tide+Alastair+Mayer&i=digital-text",
+   "amazonSource": "search URL (no product page verified)",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "alastair-mayer/covers/kakuloa/01-kakuloa-a-rising-tide.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "2",
+   "title": "Kakuloa: The Downhill Slide",
+   "year": 2024,
+   "firstEditionDate": "2024",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "Kakuloa's economy, built on squidberries, begins to collapse when drug companies learn to synthesize the squidberry extract. The colonists must find a new way to survive.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Kakuloa%3A+The+Downhill+Slide+Alastair+Mayer&i=digital-text",
+   "amazonSource": "search URL (no product page verified)",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "alastair-mayer/covers/kakuloa/02-kakuloa-the-downhill-slide.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  }
+ ],
+ "sources": [
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

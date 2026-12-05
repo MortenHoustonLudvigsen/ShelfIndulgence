@@ -1,0 +1,156 @@
+{
+ "name": "David Collins",
+ "authorSort": "Collins, David",
+ "primaryGenre": "Science Fiction",
+ "description": "Indie science-fiction author, a former software engineer, best known for the long, light-hearted Artifact series about a student, an eBay purchase and a hidden alien starship.",
+ "genres": [
+  "Science Fiction",
+  "Hard Science Fiction",
+  "Military Science Fiction"
+ ],
+ "seriesCount": 7,
+ "seriesPages": 7,
+ "booksTotal": 30,
+ "booksOwned": 2,
+ "thumbnailAsset": "david-collins/stacks/starship-medusa.png",
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "Starship Medusa",
+   "slug": "starship-medusa",
+   "firstYear": 2022,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-collins/stacks/starship-medusa.png",
+    "path": "david-collins/stacks/starship-medusa.png"
+   },
+   "covers": [
+    "david-collins/covers/starship-medusa-1-void-ripper.jpg",
+    "david-collins/covers/starship-medusa-2-darkness-and-claws.jpg",
+    "david-collins/covers/starship-medusa-3-the-void-shaper.jpg"
+   ]
+  },
+  {
+   "name": "David Collins: Single-Book Series",
+   "slug": "david-collins-single-book-series",
+   "firstYear": 2023,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-collins/stacks/david-collins-single-book-series.png",
+    "path": "david-collins/stacks/david-collins-single-book-series.png"
+   },
+   "covers": [
+    "david-collins/covers/david-collins-single-book-series-1-the-wrong-number.jpg",
+    "david-collins/covers/david-collins-single-book-series-2-the-lord-of-darkness.jpg"
+   ]
+  },
+  {
+   "name": "Wars Without End",
+   "slug": "wars-without-end",
+   "firstYear": 2023,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-collins/stacks/wars-without-end.png",
+    "path": "david-collins/stacks/wars-without-end.png"
+   },
+   "covers": [
+    "david-collins/covers/wars-without-end-1-the-2-000-year-war.jpg",
+    "david-collins/covers/wars-without-end-2-the-second-war.jpg",
+    "david-collins/covers/wars-without-end-3-convention-war.jpg"
+   ]
+  },
+  {
+   "name": "The Artifact",
+   "slug": "the-artifact",
+   "firstYear": 2024,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 13,
+   "booksOwned": 2,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-collins/stacks/the-artifact.png",
+    "path": "david-collins/stacks/the-artifact.png"
+   },
+   "covers": [
+    "david-collins/covers/the-artifact-1-the-artifact.jpg",
+    "david-collins/covers/the-artifact-2-the-second-artifact.jpg",
+    "david-collins/covers/the-artifact-3-the-third-artifact.jpg"
+   ]
+  },
+  {
+   "name": "The Scattered Worlds",
+   "slug": "the-scattered-worlds",
+   "firstYear": 2025,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-collins/stacks/the-scattered-worlds.png",
+    "path": "david-collins/stacks/the-scattered-worlds.png"
+   },
+   "covers": [
+    "david-collins/covers/the-scattered-worlds-1-the-scattered-worlds.jpg",
+    "david-collins/covers/the-scattered-worlds-2-donuts-and-dinosaurs.jpg"
+   ]
+  },
+  {
+   "name": "Wanderers",
+   "slug": "wanderers",
+   "firstYear": 2025,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-collins/stacks/wanderers.png",
+    "path": "david-collins/stacks/wanderers.png"
+   },
+   "covers": [
+    "david-collins/covers/wanderers-1-the-girl-who-dropped-in.jpg",
+    "david-collins/covers/wanderers-2-the-girl-who-fought-back.jpg"
+   ]
+  },
+  {
+   "name": "Abducted",
+   "slug": "abducted",
+   "firstYear": 2026,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": "david-collins/stacks/abducted.png",
+    "path": "david-collins/stacks/abducted.png"
+   },
+   "covers": [
+    "david-collins/covers/abducted-1-abducted-by-aliens.jpg",
+    "david-collins/covers/abducted-2-abducted-by-humans.jpg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "series": "David Collins: Single-Book Series",
+ "slug": "david-collins-single-book-series",
+ "author": "David Collins",
+ "authorSlug": "david-collins",
+ "genre": "Science Fiction",
+ "description": "One-book starts of David Collins's other series so far: Ambassador to the Stars and Rule of Darkness.",
+ "firstYear": 2023,
+ "years": "2023",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Wrong Number",
+   "year": 2023,
+   "firstEditionDate": "2023",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "subseries": "Ambassador to the Stars",
+   "summary": "Steve White is out for a stroll beside a pond when he suddenly finds himself over 400 light-years from Earth, surrounded by insect-like aliens. He bluffs and accepts the role of Earth's Ambassador to the Pathless. A humorous science-fiction adventure, the first book of Ambassador to the Stars.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0CKM78SH2",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked)",
+   "coverFile": "david-collins/covers/david-collins-single-book-series/01-the-wrong-number.jpg",
+   "coverSource": "Amazon product image of the Kindle/print edition (not necessarily the first edition)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "The Lord of Darkness",
+   "year": 2023,
+   "firstEditionDate": "2023",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "subseries": "Rule of Darkness",
+   "summary": "A seemingly normal college student discovers that she may be the most powerful living weapon ever created, and possibly an evil galactic overlord. A lighthearted science-fiction story that begins the Rule of Darkness series.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0BTK9H3Y6",
+   "amazonUrlType": "dp",
+   "amazonSource": "verified amazon.com product page (title and author checked)",
+   "coverFile": "david-collins/covers/david-collins-single-book-series/02-the-lord-of-darkness.jpg",
+   "coverSource": "Amazon product image of the Kindle/print edition (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ],
+ "coverStack": "david-collins/stacks/david-collins-single-book-series.png",
+ "sources": [
+  "https://www.amazon.com (series and product pages)",
+  "https://www.goodreads.com/series/404964-the-artifact",
+  "https://www.fantasticfiction.com/c/david-collins/",
+  "https://www.booknotification.com/authors/david-collins/",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

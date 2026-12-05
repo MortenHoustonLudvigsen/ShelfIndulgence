@@ -1,0 +1,18 @@
+{
+ "name": "Gary Gibson",
+ "authorSort": "Gibson, Gary",
+ "primaryGenre": "Science Fiction",
+ "description": "Scottish space opera and science fiction, from the Shoal Sequence's alien secrets to colonists on dangerous worlds.",
+ "standalones": [
+  "Angel Stations (owned)",
+  "Against Gravity (owned)",
+  "Proxy"
+ ],
+ "series": [
+  "gibson-shoal",
+  "gibson-final-days",
+  "gibson-apocalypse",
+  "gibson-devils-road",
+  "gibson-echogenesis"
+ ]
+}

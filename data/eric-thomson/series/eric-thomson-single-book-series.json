@@ -1,0 +1,35 @@
+{
+ "series": "Eric Thomson: Single-Book Series",
+ "author": "Eric Thomson",
+ "authorSlug": "eric-thomson",
+ "genre": "Military Science Fiction",
+ "description": "Coins for the Dead, the first book of Tales from the Thousand Worlds (2026).",
+ "firstYear": 2026,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Coins for the Dead",
+   "year": "2026",
+   "publisher": "Sanddiver Books",
+   "edition": "Sanddiver Books hardcover",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": "Tales from the Thousand Worlds",
+   "owned": false,
+   "ownedNote": "",
+   "summary": "The first book of Eric Thomson's Tales from the Thousand Worlds, published in 2026. Publisher details were still sparse online when this list was made, so this note only records its place as the opening book.",
+   "summaryWritten": true,
+   "coverFile": "eric-thomson/covers/eric-thomson-single-book-series/01-coins-for-the-dead.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Coins+for+the+Dead+Eric+Thomson&i=digital-text"
+  }
+ ],
+ "sources": [
+  "ISFDB (https://www.isfdb.org) for series lists, first editions and cover artists",
+  "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
+  "https://www.isfdb.org/cgi-bin/ea.cgi?245163",
+  "Ownership: Kindle library (amazon.com) as of 5 December 2026"
+ ]
+}

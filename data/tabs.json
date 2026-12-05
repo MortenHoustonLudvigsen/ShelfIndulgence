@@ -1,0 +1,16 @@
+{
+  "_comment": "Editable. Each tab is one page (genre-<slug>.html); 'genres' lists the primary genres shown on it. A genre not listed here goes to the fallback tab (and the build warns). Recommendations is always the first tab (index.html).",
+  "tabs": [
+    {"slug": "military-sf", "title": "Military SF", "genres": ["Military Science Fiction"],
+     "intro": "Fleets, marines and the people who command them."},
+    {"slug": "space-opera-hard-sf", "title": "Space Opera & Hard SF", "genres": ["Space Opera", "Hard Science Fiction", "Cyberpunk"],
+     "intro": "Big ideas and bigger ships, from far-future empires to hard-science mysteries and cyberpunk."},
+    {"slug": "science-fiction", "title": "Science Fiction", "genres": ["Science Fiction", "Science Fiction Thriller", "Science Fantasy"],
+     "intro": "The wider science fiction shelf: classics, near-future thrillers and everything in between."},
+    {"slug": "fantasy", "title": "Fantasy", "genres": ["Epic Fantasy", "Comic Fantasy", "Fantasy", "Urban Fantasy"],
+     "intro": "Epic quests and sharp-witted comic fantasy."},
+    {"slug": "historical-other", "title": "Historical & Other", "genres": ["Historical Fiction", "Mystery", "Thriller"],
+     "intro": "Historical fiction and the odd one out."}
+  ],
+  "fallback": {"slug": "other", "title": "Other", "intro": "Everything else."}
+}

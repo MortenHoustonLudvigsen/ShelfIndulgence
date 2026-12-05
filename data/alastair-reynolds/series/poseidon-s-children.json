@@ -1,0 +1,73 @@
+{
+ "series": "Poseidon's Children",
+ "author": "Alastair Reynolds",
+ "authorSlug": "alastair-reynolds",
+ "genre": "Science Fiction",
+ "description": "Over centuries, the African Akinya family helps lead humanity from a rebuilt Earth out to the stars, following clues left by their matriarch.",
+ "firstYear": 2012,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Blue Remembered Earth",
+   "year": 2012,
+   "firstEditionDate": "January 2012",
+   "publisher": "Gollancz hardcover",
+   "coauthor": null,
+   "coverArtist": "Dominic Harman",
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "In 2162, Africa is a technological superpower. Geoffrey Akinya, an elephant researcher, and his sister Sunday, an artist on the Moon, follow clues left by their late grandmother, a space pioneer, across the solar system. The first Poseidon's Children book.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/0575088273",
+   "amazonSource": "verified amazon.com product page (print edition ISBN)",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "alastair-reynolds/covers/poseidon-s-children/01-blue-remembered-earth.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "2",
+   "title": "On the Steel Breeze",
+   "year": 2013,
+   "firstEditionDate": "September 2013",
+   "publisher": "Gollancz trade paperback",
+   "coauthor": null,
+   "coverArtist": "Dominic Harman",
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "Chiku Akinya exists as three clones; one is sent on a holoship to a distant world where an alien structure waits, and the others follow her journey. The second Poseidon's Children book.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/0575090464",
+   "amazonSource": "verified amazon.com product page (print edition ISBN)",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "alastair-reynolds/covers/poseidon-s-children/02-on-the-steel-breeze.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  },
+  {
+   "n": "3",
+   "title": "Poseidon's Wake",
+   "year": 2015,
+   "firstEditionDate": "April 2015",
+   "publisher": "Gollancz ebook",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "A message from a distant star calls the Akinya family's descendants to a world where humans and machines, and an ancient alien presence, must meet. The conclusion of the trilogy.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/dp/B00X5937LW",
+   "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "alastair-reynolds/covers/poseidon-s-children/03-poseidon-s-wake.jpg",
+   "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)"
+  }
+ ],
+ "sources": [
+  "https://www.isfdb.org/cgi-bin/pe.cgi?29353",
+  "https://www.goodreads.com/series/70560-poseidon-s-children",
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

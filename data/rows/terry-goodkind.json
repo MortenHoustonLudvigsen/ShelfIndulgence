@@ -1,0 +1,77 @@
+{
+ "name": "Terry Goodkind",
+ "authorSort": "Goodkind, Terry",
+ "primaryGenre": "Epic Fantasy",
+ "description": "Author of The Sword of Truth, the long epic of Richard Rahl and Kahlan Amnell, and its spin-offs about Nicci and the Children of D'Hara. Late in his career he also wrote the Angela Constantine thrillers.",
+ "genres": [
+  "Epic Fantasy",
+  "Thriller"
+ ],
+ "seriesCount": 3,
+ "seriesPages": 0,
+ "booksTotal": 29,
+ "booksOwned": 17,
+ "thumbnailAsset": "terry-goodkind/stacks/terry-goodkind-sot.png",
+ "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/dc042eef-335d-4f3a-8040-f762b0adb6a6",
+ "canvasId": "dc042eef-335d-4f3a-8040-f762b0adb6a6",
+ "note": "Series canvases were not built (the static site replaces them); series url points to the author page canvas, which is still a stub. Static-site data: /workspace/library/terry-goodkind/series/*.json",
+ "series": [
+  {
+   "name": "The Sword of Truth",
+   "slug": "the-sword-of-truth",
+   "firstYear": 1994,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/dc042eef-335d-4f3a-8040-f762b0adb6a6",
+   "canvasId": null,
+   "booksTotal": 21,
+   "booksOwned": 16,
+   "coverStack": {
+    "asset": null,
+    "file": "terry-goodkind/stacks/terry-goodkind-sot.png",
+    "path": "terry-goodkind/stacks/terry-goodkind-sot.png"
+   },
+   "covers": [
+    "terry-goodkind/covers/sot-1-wizard-s-first-rule.jpg",
+    "terry-goodkind/covers/sot-2-stone-of-tears.jpg",
+    "terry-goodkind/covers/sot-3-blood-of-the-fold.jpg"
+   ]
+  },
+  {
+   "name": "Angela Constantine",
+   "slug": "angela-constantine",
+   "firstYear": 2016,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/dc042eef-335d-4f3a-8040-f762b0adb6a6",
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "file": "terry-goodkind/stacks/terry-goodkind-angela.png",
+    "path": "terry-goodkind/stacks/terry-goodkind-angela.png"
+   },
+   "covers": [
+    "terry-goodkind/covers/angela-1-nest.jpg",
+    "terry-goodkind/covers/angela-2-the-girl-in-the-moon.jpg",
+    "terry-goodkind/covers/angela-3-trouble-s-child.jpg"
+   ]
+  },
+  {
+   "name": "The Nicci Chronicles",
+   "slug": "the-nicci-chronicles",
+   "firstYear": 2017,
+   "url": "https://cursor.com/canvas/store-68bb1765-1768-4c7d-8394-c77531ee9b78/dc042eef-335d-4f3a-8040-f762b0adb6a6",
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 1,
+   "coverStack": {
+    "asset": null,
+    "file": "terry-goodkind/stacks/terry-goodkind-nicci.png",
+    "path": "terry-goodkind/stacks/terry-goodkind-nicci.png"
+   },
+   "covers": [
+    "terry-goodkind/covers/nicci-1-death-s-mistress.jpg",
+    "terry-goodkind/covers/nicci-2-shroud-of-eternity.jpg",
+    "terry-goodkind/covers/nicci-3-siege-of-stone.jpg"
+   ]
+  }
+ ]
+}

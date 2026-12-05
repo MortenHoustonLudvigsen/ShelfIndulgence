@@ -1,0 +1,71 @@
+{
+ "series": "Jason Curtis",
+ "author": "Alastair Mayer",
+ "authorSlug": "alastair-mayer",
+ "genre": "Science Fiction",
+ "description": "Shorter T-Space adventures about Jason Curtis, the owner and pilot of a small starship.",
+ "firstYear": 2010,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Into the Fire",
+   "year": 2010,
+   "firstEditionDate": "2010",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The first adventure of owner-pilot Jason Curtis and his starship Starfire, published as an ebook in 2010. It opens Mayer's short Jason Curtis series of space adventures.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Into+the+Fire+Alastair+Mayer&i=digital-text",
+   "amazonSource": "search URL (no product page verified)",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "alastair-mayer/covers/jason-curtis/01-into-the-fire.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "2",
+   "title": "Renee",
+   "year": 2010,
+   "firstEditionDate": "2010",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "A Jason Curtis and the Starfire novelette published in 2010, continuing the adventures of the independent starship pilot.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Renee+Alastair+Mayer&i=digital-text",
+   "amazonSource": "search URL (no product page verified)",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "alastair-mayer/covers/jason-curtis/02-renee.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  },
+  {
+   "n": "3",
+   "title": "Steppenwolf",
+   "year": 2022,
+   "firstEditionDate": "2022",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": true,
+   "ownedNote": "Kindle",
+   "summary": "The third adventure of owner-pilot Jason Curtis and the Starfire, first published in the anthology The Expanding Universe 7 in 2022.",
+   "summaryWritten": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Steppenwolf+Alastair+Mayer&i=digital-text",
+   "amazonSource": "search URL (no product page verified)",
+   "coverGenerated": false,
+   "group": null,
+   "coverFile": "alastair-mayer/covers/jason-curtis/03-steppenwolf.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)"
+  }
+ ],
+ "sources": [
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+ ]
+}

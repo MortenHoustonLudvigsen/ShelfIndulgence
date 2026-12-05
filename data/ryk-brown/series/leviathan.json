@@ -1,0 +1,53 @@
+{
+ "series": "Leviathan",
+ "author": "Ryk Brown",
+ "authorSlug": "ryk-brown",
+ "genre": "Space Opera",
+ "description": "The fourth part of The Frontiers Saga, starting in 2026.",
+ "firstYear": 2026,
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Rise of the Alpha",
+   "year": "2026",
+   "publisher": "Frontiers Saga Publishing",
+   "edition": "Frontiers Saga Publishing ebook",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "first-edition ebook cover (Goodreads)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "After the empire's defeat, the Free Fleet tries to restore order, and a new threat emerges. The first book of a new 2026 series.",
+   "summaryWritten": false,
+   "coverFile": "ryk-brown/covers/leviathan/01-rise-of-the-alpha.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Rise+of+the+Alpha+Ryk+Brown&i=digital-text"
+  },
+  {
+   "n": "2",
+   "title": "Desperation",
+   "year": "2026",
+   "publisher": "Frontiers Saga Publishing",
+   "edition": "Frontiers Saga Publishing ebook",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "generated typographic cover (no scan found)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "The second novel in Ryk Brown's Leviathan series, published in 2026. Reliable plot details were not yet available when this list was made, so this note only records its place in the series.",
+   "summaryWritten": true,
+   "coverFile": "ryk-brown/covers/leviathan/02-desperation.jpg",
+   "coverGenerated": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Desperation+Ryk+Brown&i=digital-text"
+  }
+ ],
+ "sources": [
+  "ISFDB (https://www.isfdb.org) for series lists, first editions and cover artists",
+  "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
+  "https://www.isfdb.org/cgi-bin/ea.cgi?246730",
+  "Ownership: Kindle library (amazon.com) as of 5 December 2026"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "name": "Stephen Baxter",
+ "slug": "stephen-baxter",
+ "authorSort": "Baxter, Stephen",
+ "primaryGenre": "Hard Science Fiction",
+ "description": "British hard-SF author with an engineering and mathematics background, known for the vast Xeelee Sequence, the Manifold trilogy, Proxima and the alternate-history Time's Tapestry. He has also collaborated with Arthur C. Clarke and Terry Pratchett.",
+ "about": [
+  "Two Baxter series are listed on their lead author's pages: A Time Odyssey (with Arthur C. Clarke) on Arthur C. Clarke's page, and The Long Earth (with Terry Pratchett) on Terry Pratchett's page, where Long Earth books 1–3 are marked owned.",
+  "Short stories, collections (Traces, Phase Space is kept as Manifold book 4), omnibuses, chapbook novellas outside the numbered series, the Doctor Who tie-in The Wheel of Ice, the Jones & Bennet novellas (Project Hades and others), the Landfall and Old Earth stories and non-fiction are left out."
+ ],
+ "standalones": [
+  "The Light of Other Days (2000, with Arthur C. Clarke)",
+  "Evolution (2002)",
+  "The H-Bomb Girl (2007)",
+  "Galaxias (2021)",
+  "The Thousand Earths (2022)",
+  "Creation Node (2023)",
+  "Fortress Sol (2024)",
+  "Hearthspace (2025)"
+ ],
+ "series": [
+  "xeelee-sequence",
+  "baxter-single-book-series",
+  "nasa-trilogy",
+  "mammoth",
+  "manifold",
+  "destinys-children",
+  "times-tapestry",
+  "flood",
+  "northland",
+  "proxima",
+  "world-engines"
+ ]
+}
