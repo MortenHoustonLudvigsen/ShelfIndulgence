@@ -1,0 +1,57 @@
+{
+ "series": "Special Circumstances",
+ "slug": "special-circumstances",
+ "author": "John Ringo",
+ "authorSlug": "john-ringo",
+ "genre": "Urban Fantasy",
+ "description": "Urban fantasy about Barbara Everette and the unofficial hunters who deal with the things a modern agency cannot officially admit exist.",
+ "firstYear": 2006,
+ "maps": [],
+ "sources": [
+  "https://sf-encyclopedia.com/entry/ringo_john"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "Princess of Wands",
+   "year": 2006,
+   "firstEditionDate": "2006",
+   "publisher": "Baen Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Barbara Everette, a Christian soccer mom with a gift for the work, is recruited by a very unofficial agency to hunt the things that should not be walking around in the modern South.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "john-ringo/covers/special-circumstances/01-princess-of-wands.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/759635-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Princess+of+Wands+John+Ringo&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "1416509232"
+  },
+  {
+   "n": "2",
+   "title": "Queen of Wands",
+   "year": 2012,
+   "firstEditionDate": "2012",
+   "publisher": "Baen Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The Special Circumstances work continues as Barbara has to take a larger part in a war that was never going to stay a one-off case.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "john-ringo/covers/special-circumstances/02-queen-of-wands.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/8114927-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Queen+of+Wands+John+Ringo&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "1451637896"
+  }
+ ]
+}
