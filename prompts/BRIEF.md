@@ -337,3 +337,4 @@ Decision of 5 December 2026, replacing the earlier rule that only GitHub issue l
 - 2026-12-06 Ownership: margaret-weis/dragonlance-legends/3 paperback owned (issue #30).
 
 - **6 December 2026.** Ownership override via issue #26: The Paladin of the Night (Margaret Weis, Rose of the Prophet book 2) marked paperback-owned.
+- **6 December 2026.** Ownership override: The Prophet of Akhran (margaret-weis/rose-of-the-prophet/3) marked paperback owned via issue #27.
