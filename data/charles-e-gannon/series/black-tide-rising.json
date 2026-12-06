@@ -1,0 +1,60 @@
+{
+ "series": "Black Tide Rising",
+ "slug": "black-tide-rising",
+ "author": "Charles E. Gannon",
+ "authorSlug": "charles-e-gannon",
+ "coAuthorSlugs": [
+  "john-ringo"
+ ],
+ "genre": "Science Fiction",
+ "description": "A two-book spin-off from John Ringo's Black Tide Rising series, following a school voyage that has to survive the first days of a worldwide zombie plague.",
+ "firstYear": 2020,
+ "maps": [],
+ "sources": [
+  "https://sf-encyclopedia.com/entry/gannon_charles_e"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "At the End of the World",
+   "year": 2020,
+   "firstEditionDate": "2020",
+   "publisher": "Baen Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A school group on a voyage at the edge of the map has to survive the first days of the zombie plague that begins John Ringo's Black Tide Rising world. A spin-off novel by Charles E. Gannon.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "charles-e-gannon/covers/black-tide-rising/01-at-the-end-of-the-world.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781982124694-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=At+the+End+of+the+World+Charles+E.+Gannon&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781982124694"
+  },
+  {
+   "n": "2",
+   "title": "At the End of the Journey",
+   "year": 2022,
+   "firstEditionDate": "2022",
+   "publisher": "Baen Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The survivors of At the End of the World have to finish their voyage and find a place that is still worth reaching, in a world that has already changed.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "charles-e-gannon/covers/black-tide-rising/02-at-the-end-of-the-journey.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781982125226-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=At+the+End+of+the+Journey+Charles+E.+Gannon&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781982125226"
+  }
+ ]
+}

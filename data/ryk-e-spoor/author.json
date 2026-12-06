@@ -1,0 +1,21 @@
+{
+ "name": "Ryk E. Spoor",
+ "slug": "ryk-e-spoor",
+ "authorSort": "Spoor, Ryk E.",
+ "primaryGenre": "Science Fiction",
+ "description": "American novelist (born 1962) whose work ranges from the vampire-and-PI stories of Digital Knight to the interstellar games of Grand Central Arena and the archaeological first-contact Boundary novels written with Eric Flint.",
+ "standalones": [],
+ "series": [
+  "ryk-e-spoor-single-book-series",
+  "boundary",
+  "grand-central-arena",
+  "the-balanced-sword",
+  "demons-of-the-past"
+ ],
+ "amazonAuthorUrl": null,
+ "about": [
+  "Paradigms Lost (2014) is an expanded rewrite of Digital Knight and is not listed separately, to avoid doubling the same story; the owned Baen ebook is the original Digital Knight.",
+  "Boundary, written with Eric Flint, will also be listed under Flint when he is added. The short work Legend and other minor titles are omitted. SFE's 2003 date for Princess Holy Aura looks like a slip; the Baen novel was published in 2017.",
+  "Baen ebooks of Digital Knight, Boundary and Phoenix Rising are marked owned (source baen)."
+ ]
+}

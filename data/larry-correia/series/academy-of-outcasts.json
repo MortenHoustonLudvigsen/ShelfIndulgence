@@ -1,0 +1,55 @@
+{
+ "series": "Academy of Outcasts",
+ "slug": "academy-of-outcasts",
+ "author": "Larry Correia",
+ "authorSlug": "larry-correia",
+ "genre": "Fantasy",
+ "description": "A progression-fantasy series about a school for the students no other academy will take, and the war they are being trained for whether they know it or not.",
+ "firstYear": 2025,
+ "maps": [],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Larry_Correia_bibliography"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "Academy of Outcasts",
+   "year": 2025,
+   "firstEditionDate": "2025",
+   "publisher": "Aethon Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The opening novel of a new progression-fantasy series about a school that takes the students nowhere else will have, and about the kind of education that comes with enemies already in the room.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "larry-correia/covers/academy-of-outcasts/01-academy-of-outcasts.jpg",
+   "coverSource": "typographic stand-in; no English-language cover scan found",
+   "coverGenerated": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Academy+of+Outcasts+Larry+Correia&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened"
+  },
+  {
+   "n": "2",
+   "title": "Magic and Bullets",
+   "year": 2026,
+   "firstEditionDate": "2026",
+   "publisher": "Aethon Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The second Academy of Outcasts novel, in which the school, the magic and the bullets are all already in play.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "larry-correia/covers/academy-of-outcasts/02-magic-and-bullets.jpg",
+   "coverSource": "typographic stand-in; no English-language cover scan found",
+   "coverGenerated": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Magic+and+Bullets+Larry+Correia&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened"
+  }
+ ]
+}

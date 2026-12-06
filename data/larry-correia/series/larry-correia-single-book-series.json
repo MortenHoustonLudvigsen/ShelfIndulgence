@@ -1,0 +1,57 @@
+{
+ "series": "Larry Correia: Single-Book Series",
+ "slug": "larry-correia-single-book-series",
+ "author": "Larry Correia",
+ "authorSlug": "larry-correia",
+ "genre": "Fantasy",
+ "description": "Standalone and one-book series novels: the SF adventure Gun Runner, written with John D. Brown, and Servants of War, the opening Age of Ravens book with Steve Diamond.",
+ "firstYear": 2021,
+ "maps": [],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Larry_Correia_bibliography"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "Gun Runner",
+   "year": 2021,
+   "firstEditionDate": "2021",
+   "publisher": "Baen Books",
+   "coauthor": "John D. Brown",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A standalone science-fiction adventure, written with John D. Brown, about a gun runner who has to finish a job in a part of space where the customers, and the cargo, are equally dangerous.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "larry-correia/covers/larry-correia-single-book-series/01-gun-runner.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781982125165-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Gun+Runner+Larry+Correia&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781982125165"
+  },
+  {
+   "n": "2",
+   "title": "Servants of War",
+   "year": 2022,
+   "firstEditionDate": "2022",
+   "publisher": "Baen Books",
+   "coauthor": "Steve Diamond",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The first Age of Ravens novel, written with Steve Diamond: a grim military fantasy in which the servants of a long war are called back to a fight that has already outlived the people who started it. Later volumes have been announced but not yet published.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "larry-correia/covers/larry-correia-single-book-series/02-servants-of-war.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781982125943-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Servants+of+War+Larry+Correia&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781982125943"
+  }
+ ]
+}

@@ -454,6 +454,36 @@
    "date": "2026-12-06",
    "issue": null,
    "source": "baen"
+  },
+  "charles-e-gannon/caine-riordan/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "ryk-e-spoor/ryk-e-spoor-single-book-series/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "ryk-e-spoor/boundary/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "ryk-e-spoor/the-balanced-sword/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "larry-correia/monster-hunter-international/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
   }
  }
 }
