@@ -1,5 +1,5 @@
 {
- "note": "Curated recommendations. unstarted = series with no owned books by authors already on the site (build checks that they exist and have zero owned). newAuthors = authors not on the site; they appear only on the Recommendations page and are never added to the library without Morten's approval. No romance or erotica. Amazon links use the Kindle search fallback unless an ASIN was verified.",
+ "note": "Curated recommendations. unstarted = series with no owned books by authors already on the site (the build fails if a pick is missing or any book in it is owned, ebook or paperback). newAuthors = authors not on the site; they appear only on the Recommendations page and are never added to the library without Morten's approval. No romance or erotica. Amazon links use the Kindle search fallback unless an ASIN was verified.",
  "reviewed": "2026-12-06",
  "newBookYears": 2,
  "maxMissingShown": 40,
@@ -18,16 +18,6 @@
    "author": "stephen-r-donaldson",
    "series": "the-gap-cycle",
    "reason": "You own all of Thomas Covenant. This is Donaldson's dark space opera, the same intensity in a different genre."
-  },
-  {
-   "author": "david-weber",
-   "series": "empire-of-man",
-   "reason": "You like Safehold and Honor Harrington. Prince Roger and his Marines fight across an alien world, a more action-driven Weber, co-written with John Ringo."
-  },
-  {
-   "author": "david-weber",
-   "series": "war-god-bahzell",
-   "reason": "Weber's fantasy side: epic fantasy with humour, for a reader of Jordan and Safehold."
   },
   {
    "author": "jack-campbell",
@@ -76,11 +66,6 @@
   },
   {
    "author": "margaret-weis",
-   "series": "dragonlance-legends",
-   "reason": "You own the first two Dragonlance Chronicles. Legends is the next Weis and Hickman trilogy, following Raistlin and Caramon after the War of the Lance."
-  },
-  {
-   "author": "margaret-weis",
    "series": "dragonlance-lost-chronicles",
    "reason": "These three later novels fill in journeys from the original Chronicles you have started: Thorbardin, the blue dragonarmy, and Raistlin's road to Neraka."
   },
@@ -93,11 +78,6 @@
    "author": "margaret-weis",
    "series": "darksword",
    "reason": "Another early Weis and Hickman fantasy: a world where everyone is born with magic, and a child born without it is tied to a weapon that can unmake the realm."
-  },
-  {
-   "author": "margaret-weis",
-   "series": "rose-of-the-prophet",
-   "reason": "Their desert trilogy of twenty gods, mortal tribes, and a djinni caught in a war in heaven — a change of setting from Krynn, by the same two authors."
   },
   {
    "author": "margaret-weis",

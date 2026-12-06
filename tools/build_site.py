@@ -34,6 +34,7 @@ ISSUE_NEW = "https://github.com/MortenHoustonLudvigsen/ShelfIndulgence/issues/ne
 ISSUE_ASSIGNEE = "MortenHoustonLudvigsen"
 BUILD_TOKEN = "@@BUILD@@"   # replaced by the content hash once every page has been written
 warnings = []
+errors = []   # fatal consistency problems; main() exits non-zero if any remain
 # Union of exclusions.json "removed" and "permanent"; filled by load_exclusions().
 EXCL = {"authors": set(), "series": set(), "books": set(), "recommendations": set()}
 OWN = {}  # book id -> {owned, date, issue} from ownership-overrides.json
@@ -1161,6 +1162,31 @@ def build_unstarted(recs, authors):
         out.append((a, s, p.get("reason", ""), t, p))
     return out
 
+def validate_unstarted(recs, authors):
+    """Fail the build if a Not started pick is missing or now has any owned book.
+
+    Next in series is computed from ownership, so a started series dropped here
+    will appear there automatically when it still has an unowned book.
+    """
+    by = {a["slug"]: a for a in authors}
+    for p in recs.get("unstarted", []):
+        author, series = p.get("author") or "", p.get("series") or ""
+        key = f"{author}/{series}"
+        rid = rec_id_unstarted(p)
+        if rec_excluded(rid) or author_excluded(author) or series_excluded(author, series):
+            continue
+        a = by.get(author)
+        s = next((x for x in a["seriesData"] if x["slug"] == series), None) if a else None
+        if not s:
+            errors.append(f"recommendations: unstarted pick {key} not found")
+            continue
+        _t, o = counts(s)
+        if o:
+            errors.append(
+                f"recommendations: unstarted pick {key} has {o} owned book(s); "
+                "remove it from Not started (Next in series will list it if any book is still unowned)"
+            )
+
 SRC_NAMES = {"en.wikipedia.org": "Wikipedia", "isfdb.org": "ISFDB", "goodreads.com": "Goodreads", "penguinrandomhouse.com": "Publisher"}
 
 def host_of(u):
@@ -2036,6 +2062,12 @@ def main():
     tabs = load_tabs(authors)
     load_nav(authors)
     recs = load_recs()
+    validate_unstarted(recs, authors)
+    if errors:
+        print(f"{len(errors)} error(s):")
+        for e in errors:
+            print("  - " + e)
+        raise SystemExit(1)
     prepare_recs_images(recs)
     archive = load_archive()
     prepare_archive_images(archive)
