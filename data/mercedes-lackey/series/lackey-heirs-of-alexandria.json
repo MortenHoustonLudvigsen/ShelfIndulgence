@@ -43,6 +43,26 @@
   },
   {
    "n": "3",
+   "title": "A Mankind Witch",
+   "year": 2005,
+   "firstEditionDate": "2005",
+   "publisher": "Baen Books",
+   "coauthor": "Dave Freer",
+   "coverArtist": "Gary Ruddell",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A solo novel by Dave Freer in the Heirs of Alexandria world, following a northern witch and the politics of a magical, alternate Europe in which the Library of Alexandria never burned.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "mercedes-lackey/covers/lackey-heirs-of-alexandria/03-a-mankind-witch.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/0/7/0743499131-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=A+Mankind+Witch+Dave+Freer&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened"
+  },
+  {
+   "n": "4",
    "title": "Much Fall of Blood",
    "year": 2010,
    "publisher": null,
@@ -51,14 +71,14 @@
    "owned": false,
    "ownedNote": null,
    "summary": "Prince Manfred and his bodyguard Erik travel into eastern Europe, where war and supernatural enemies threaten the region. They face Chernobog's forces again. Co-written with Eric Flint and Dave Freer.",
-   "coverFile": "mercedes-lackey/covers/lackey-heirs-of-alexandria/03-much-fall-of-blood.jpg",
+   "coverFile": "mercedes-lackey/covers/lackey-heirs-of-alexandria/04-much-fall-of-blood.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
    "amazonUrl": "https://www.amazon.com/s?k=Much+Fall+of+Blood+Mercedes+Lackey&i=digital-text",
    "amazonUrlType": "search"
   },
   {
-   "n": "4",
+   "n": "5",
    "title": "Burdens of the Dead",
    "year": 2013,
    "publisher": null,
@@ -67,7 +87,7 @@
    "owned": false,
    "ownedNote": null,
    "summary": "In an alternate 16th century, Constantinople is under siege by Venice and its allies, and the power of the goddess Hekate is at work in the city. Manfred and Erik are drawn into the struggle. Co-written with Eric Flint and Dave Freer.",
-   "coverFile": "mercedes-lackey/covers/lackey-heirs-of-alexandria/04-burdens-of-the-dead.jpg",
+   "coverFile": "mercedes-lackey/covers/lackey-heirs-of-alexandria/05-burdens-of-the-dead.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
    "amazonUrl": "https://www.amazon.com/dp/B00CTOV7GG",
@@ -75,7 +95,7 @@
    "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
   },
   {
-   "n": "5",
+   "n": "6",
    "title": "All the Plagues of Hell",
    "year": 2018,
    "publisher": null,
@@ -84,7 +104,7 @@
    "owned": false,
    "ownedNote": null,
    "summary": "Lucia del Maino, the illegitimate daughter of Milan's overthrown duke, awakens the snake-god of plague. As disease and dark magic spread through the alternate Europe of the series, the heroes try to contain them. Co-written with Eric Flint and Dave Freer.",
-   "coverFile": "mercedes-lackey/covers/lackey-heirs-of-alexandria/05-all-the-plagues-of-hell.jpg",
+   "coverFile": "mercedes-lackey/covers/lackey-heirs-of-alexandria/06-all-the-plagues-of-hell.jpg",
    "coverGenerated": false,
    "summaryWritten": true,
    "amazonUrl": "https://www.amazon.com/s?k=All+the+Plagues+of+Hell+Mercedes+Lackey&i=digital-text",
@@ -96,5 +116,9 @@
   "Morten's Kindle library (amazon.com), 5 December 2026",
   "Summaries are paraphrased from publisher descriptions; Amazon links go to the Kindle product page where one was verified, otherwise to a Kindle-store search."
  ],
- "amazonSeriesUrl": null
+ "amazonSeriesUrl": null,
+ "coAuthorSlugs": [
+  "dave-freer",
+  "eric-flint"
+ ]
 }

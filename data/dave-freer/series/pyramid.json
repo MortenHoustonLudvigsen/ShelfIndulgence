@@ -1,0 +1,59 @@
+{
+ "series": "Pyramid",
+ "slug": "pyramid",
+ "author": "Dave Freer",
+ "authorSlug": "dave-freer",
+ "coAuthorSlugs": [
+  "eric-flint"
+ ],
+ "genre": "Science Fiction",
+ "description": "Comic science fiction, written with Eric Flint, in which a mysterious pyramid drops modern people into living mythologies they have to survive.",
+ "firstYear": 2001,
+ "maps": [],
+ "sources": [
+  "https://sf-encyclopedia.com/entry/freer_dave"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "Pyramid Scheme",
+   "year": 2001,
+   "firstEditionDate": "2001",
+   "publisher": "Baen Books",
+   "coauthor": "Eric Flint",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A pyramid appears in the University of Chicago's museum, and the people pulled into it find themselves inside the myths of the ancient world, where the gods are real and not especially kind. Written with Eric Flint.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "dave-freer/covers/pyramid/01-pyramid-scheme.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/405519-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Pyramid+Scheme+Dave+Freer&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "0743435923"
+  },
+  {
+   "n": "2",
+   "title": "Pyramid Power",
+   "year": 2007,
+   "firstEditionDate": "2007",
+   "publisher": "Baen Books",
+   "coauthor": "Eric Flint",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The pyramid is not finished with its prisoners, and the next set of myths is no easier to walk out of alive. Written with Eric Flint.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "dave-freer/covers/pyramid/02-pyramid-power.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/1/4/1416521305-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Pyramid+Power+Dave+Freer&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened"
+  }
+ ]
+}

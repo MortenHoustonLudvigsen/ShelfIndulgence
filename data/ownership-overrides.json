@@ -418,6 +418,42 @@
    "date": "2026-12-06",
    "issue": null,
    "source": "baen"
+  },
+  "tom-kratman/tom-kratman-single-book-series/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "tom-kratman/tom-kratman-single-book-series/2": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "tom-kratman/carrera/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "dave-freer/dave-freer-single-book-series/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "rosemary-edghill/rosemary-edghill-single-book-series/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "michael-z-williamson/freehold/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
   }
  }
 }

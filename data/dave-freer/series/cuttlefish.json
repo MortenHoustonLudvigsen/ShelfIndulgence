@@ -1,0 +1,56 @@
+{
+ "series": "Cuttlefish",
+ "slug": "cuttlefish",
+ "author": "Dave Freer",
+ "authorSlug": "dave-freer",
+ "genre": "Alternate History",
+ "description": "Steampunk alternate-history adventures following a submarine crew from the waters under a still-imperial Britain to the underground roads of the far south.",
+ "firstYear": 2012,
+ "maps": [],
+ "sources": [
+  "https://sf-encyclopedia.com/entry/freer_dave"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "Cuttlefish",
+   "year": 2012,
+   "firstEditionDate": "2012",
+   "publisher": "Pyr",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In an alternate, coal-and-steam twentieth century, a teenager is pulled into the crew of a submarine that is trying to keep a secret — and a war — from swallowing the world.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "dave-freer/covers/cuttlefish/01-cuttlefish.jpg",
+   "coverSource": "typographic stand-in; no English-language cover scan found",
+   "coverGenerated": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Cuttlefish+Dave+Freer&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened"
+  },
+  {
+   "n": "2",
+   "title": "The Steam Mole",
+   "year": 2012,
+   "firstEditionDate": "2012",
+   "publisher": "Pyr",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The Cuttlefish story continues as the fight moves into the underground 'steam mole' routes of a harsher southern continent, where daylight itself can be an enemy.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "dave-freer/covers/cuttlefish/02-the-steam-mole.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/9492572-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Steam+Mole+Dave+Freer&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781616146931"
+  }
+ ]
+}

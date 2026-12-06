@@ -1,0 +1,57 @@
+{
+ "series": "Temporal Displacement",
+ "slug": "temporal-displacement",
+ "author": "Michael Z. Williamson",
+ "authorSlug": "michael-z-williamson",
+ "genre": "Science Fiction",
+ "description": "Soldiers from the present are dropped into the deep past and have to stay alive — and decide what, if anything, they are still fighting for.",
+ "firstYear": 2015,
+ "maps": [],
+ "sources": [
+  "https://sf-encyclopedia.com/entry/williamson_michael_z"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "A Long Time Until Now",
+   "year": 2015,
+   "firstEditionDate": "2015",
+   "publisher": "Baen Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A US military unit in modern Afghanistan is thrown back into the distant past and has to survive, with the gear they have, among peoples who were never supposed to meet them.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "michael-z-williamson/covers/temporal-displacement/01-a-long-time-until-now.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781476780337-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=A+Long+Time+Until+Now+Michael+Z.+Williamson&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781476780337"
+  },
+  {
+   "n": "2",
+   "title": "That Was Now, This Is Then",
+   "year": 2021,
+   "firstEditionDate": "2021",
+   "publisher": "Baen Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The soldiers stuck in the past have to deal with a new displacement and with other people from later times who have their own ideas about who should be running this history.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "michael-z-williamson/covers/temporal-displacement/02-that-was-now-this-is-then.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781982125769-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=That+Was+Now%2C+This+Is+Then+Michael+Z.+Williamson&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781982125769"
+  }
+ ]
+}

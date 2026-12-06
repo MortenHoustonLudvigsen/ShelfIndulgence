@@ -1,0 +1,58 @@
+{
+ "series": "Rats, Bats and Vats",
+ "slug": "rats-bats-and-vats",
+ "author": "Dave Freer",
+ "authorSlug": "dave-freer",
+ "coAuthorSlugs": [
+  "eric-flint"
+ ],
+ "genre": "Military Science Fiction",
+ "description": "Comic military science fiction, written with Eric Flint, in which soldiers, vat-grown fighters and uplifted rats and bats try to survive a badly run colonial war.",
+ "firstYear": 2000,
+ "maps": [],
+ "sources": [
+  "https://sf-encyclopedia.com/entry/freer_dave"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "Rats, Bats and Vats",
+   "year": 2000,
+   "firstEditionDate": "2000",
+   "publisher": "Baen Books",
+   "coauthor": "Eric Flint",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "On a colony world at war, an ordinary soldier, a vat-bred fighter and some genetically uplifted rats and bats have to improvise a way to stay alive — and maybe win. A comic military-SF novel written with Eric Flint.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "dave-freer/covers/rats-bats-and-vats/01-rats-bats-and-vats.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/0/6/067131940X-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Rats%2C+Bats+and+Vats+Dave+Freer&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened"
+  },
+  {
+   "n": "2",
+   "title": "The Rats, the Bats and the Ugly",
+   "year": 2004,
+   "firstEditionDate": "2004",
+   "publisher": "Baen Books",
+   "coauthor": "Eric Flint",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The survivors of the first book are older, slightly wiser and still stuck with a war that officialdom would like to tidy away. Written with Eric Flint.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "dave-freer/covers/rats-bats-and-vats/02-the-rats-the-bats-and-the-ugly.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/0/7/0743488466-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Rats%2C+the+Bats+and+the+Ugly+Dave+Freer&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "series": "Dragon's Ring",
+ "slug": "dragons-ring",
+ "author": "Dave Freer",
+ "authorSlug": "dave-freer",
+ "genre": "Fantasy",
+ "description": "A two-book fantasy about a world kept in place by dragon magic, and about the girl and the dragon who may have to break it to save it.",
+ "firstYear": 2009,
+ "maps": [],
+ "sources": [
+  "https://sf-encyclopedia.com/entry/freer_dave"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "Dragon's Ring",
+   "year": 2009,
+   "firstEditionDate": "2009",
+   "publisher": "Baen Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "On a world held together by dragon magic, a half-human girl and a dragon with a plan of his own are drawn into a struggle that could unmake the place entirely.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "dave-freer/covers/dragons-ring/01-dragon-s-ring.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/11401496-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Dragon%27s+Ring+Dave+Freer&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781439134115"
+  },
+  {
+   "n": "2",
+   "title": "Dog and Dragon",
+   "year": 2012,
+   "firstEditionDate": "2012",
+   "publisher": "Baen Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The sequel to Dragon's Ring, in which the girl and her unlikely allies have to finish what the first book began, on a world that is still trying to come apart.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "dave-freer/covers/dragons-ring/02-dog-and-dragon.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781451638110-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Dog+and+Dragon+Dave+Freer&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781451638110"
+  }
+ ]
+}
