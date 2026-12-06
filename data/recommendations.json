@@ -1,323 +1,307 @@
 {
-  "note": "Curated recommendations. unstarted = series with no owned books by authors already on the site (build checks that they exist and have zero owned). newAuthors = authors not on the site; they appear only on the Recommendations page and are never added to the library without Morten's approval. No romance or erotica. Amazon links use the Kindle search fallback unless an ASIN was verified.",
-  "reviewed": "2026-12-06",
-  "newBookYears": 2,
-  "maxMissingShown": 40,
-  "unstarted": [
-    {
-      "author": "alastair-reynolds",
-      "series": "revelation-space",
-      "reason": "You own Reynolds' Poseidon's Children and Prefect Dreyfus books. This is the series that made his name: dark, big-idea space opera."
-    },
-    {
-      "author": "alastair-reynolds",
-      "series": "revenger",
-      "reason": "Another space opera from Reynolds, a swashbuckling treasure hunt among the ruins of a far-future solar system."
-    },
-    {
-      "author": "stephen-r-donaldson",
-      "series": "the-gap-cycle",
-      "reason": "You own all of Thomas Covenant. This is Donaldson's dark space opera, the same intensity in a different genre."
-    },
-    {
-      "author": "david-weber",
-      "series": "empire-of-man",
-      "reason": "You like Safehold and Honor Harrington. Prince Roger and his Marines fight across an alien world, a more action-driven Weber, co-written with John Ringo."
-    },
-    {
-      "author": "david-weber",
-      "series": "war-god-bahzell",
-      "reason": "Weber's fantasy side: epic fantasy with humour, for a reader of Jordan and Safehold."
-    },
-    {
-      "author": "jack-campbell",
-      "series": "campbell-genesis-fleet",
-      "reason": "You have read all of The Lost Fleet. This prequel shows the founding of the Alliance."
-    },
-    {
-      "author": "jack-mcdevitt",
-      "series": "alex-benedict",
-      "reason": "You own all eight Priscilla Hutchins books. Alex Benedict is McDevitt's best-known series, an antiquities-dealer mystery in the far future."
-    },
-    {
-      "author": "terry-mixon",
-      "series": "the-last-hunter",
-      "reason": "You own 15 of The Empire of Bones. Mixon's longest series (18 books, the 18th due February 2027) follows a crew of rejects restoring a legendary warship."
-    },
-    {
-      "author": "eric-thomson",
-      "series": "deckers-war",
-      "reason": "You own all of Ashes of Empire and nearly all of Siobhan Dunmoore. Decker's War is Thomson's Marine-led series."
-    },
-    {
-      "author": "william-gibson",
-      "series": "bridge-trilogy",
-      "reason": "You own the Sprawl Trilogy. The Bridge books continue Gibson's near-future cyberpunk."
-    },
-    {
-      "author": "anne-mccaffrey",
-      "series": "crystal-singer",
-      "reason": "You own Pern, The Ship Who... and the Catteni books. Crystal Singer is another McCaffrey science-fiction favourite."
-    },
-    {
-      "author": "gregory-benford",
-      "series": "bowl-of-heaven",
-      "reason": "You own Ringworld. Bowl of Heaven, by Niven and Benford, is its closest relative: a giant artifact and a starship crew."
-    },
-    {
-      "author": "alan-dean-foster",
-      "series": "spellsinger",
-      "reason": "You own Foster's Tipping Point Trilogy and read Pratchett. Spellsinger is Foster's comic fantasy about a guitarist transported to a world of talking animals."
-    },
-    {
-      "author": "john-scalzi",
-      "series": "scalzi-lock-in",
-      "reason": "You own The Interdependency. Lock In is his near-future thriller series with the same humour."
-    },
-    {
-      "author": "margaret-weis",
-      "series": "dragonlance-legends",
-      "reason": "You own the first two Dragonlance Chronicles. Legends is the next Weis and Hickman trilogy, following Raistlin and Caramon after the War of the Lance."
-    },
-    {
-      "author": "margaret-weis",
-      "series": "dragonlance-lost-chronicles",
-      "reason": "These three later novels fill in journeys from the original Chronicles you have started: Thorbardin, the blue dragonarmy, and Raistlin's road to Neraka."
-    },
-    {
-      "author": "margaret-weis",
-      "series": "the-death-gate-cycle",
-      "reason": "Weis and Hickman's seven-book original series, a sundered universe of floating worlds, fire seas and a gate between them — their other major work besides Dragonlance."
-    },
-    {
-      "author": "margaret-weis",
-      "series": "darksword",
-      "reason": "Another early Weis and Hickman fantasy: a world where everyone is born with magic, and a child born without it is tied to a weapon that can unmake the realm."
-    },
-    {
-      "author": "margaret-weis",
-      "series": "rose-of-the-prophet",
-      "reason": "Their desert trilogy of twenty gods, mortal tribes, and a djinni caught in a war in heaven — a change of setting from Krynn, by the same two authors."
-    },
-    {
-      "author": "margaret-weis",
-      "series": "dragonlance-war-of-souls",
-      "reason": "The later Dragonlance trilogy in which Krynn has lost its gods and a new war is fought among the living and the dead, by the same authors as the Chronicles you have started."
-    },
-    {
-      "author": "tracy-hickman",
-      "series": "bronze-canticles",
-      "reason": "A trilogy Tracy Hickman wrote with Laura Hickman, about three linked worlds — human, faery and goblin — closing in on one another. A different flavour from the Dragonlance books on the shelf."
-    },
-    {
-      "author": "margaret-weis",
-      "series": "star-of-the-guardians",
-      "reason": "Weis's own space-opera sequence: a fallen galactic monarchy, a hidden heir, and the Guardians who once protected the bloodline."
-    }
-  ],
-  "newAuthors": [
-    {
-      "author": "Lois McMaster Bujold",
-      "series": "Vorkosigan Saga",
-      "book": "The Warrior's Apprentice",
-      "year": 1986,
-      "genre": "Space Opera",
-      "desc": "Miles Vorkosigan, a brilliant but physically fragile young nobleman from the militaristic world of Barrayar, fails his way out of officer training and improvises himself into command of a mercenary fleet. Witty, character-driven space opera that grew into a multi-award-winning series, including five Hugos and the Best Series Hugo.",
-      "because": "the Lost Fleet and Honor Harrington: clever commanders winning with nerve and improvisation. (Chronologically the series starts with Shards of Honor, also 1986, but this is the usual place to begin.)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Vorkosigan_Saga",
-        "https://en.wikipedia.org/wiki/The_Warrior%27s_Apprentice"
-      ],
-      "amazonUrl": "https://www.amazon.com/s?k=The+Warrior%27s+Apprentice+Lois+McMaster+Bujold&i=digital-text",
-      "coverFile": "recommendations/covers/the-warrior-s-apprentice.jpg",
-      "coverGenerated": false
-    },
-    {
-      "author": "Elizabeth Moon",
-      "series": "Vatta's War",
-      "book": "Trading in Danger",
-      "year": 2003,
-      "genre": "Military Science Fiction",
-      "desc": "Kylara Vatta is thrown out of the military academy and ends up captaining an old freighter for her family's interstellar shipping business. A five-book series that Wikipedia describes as military SF in the vein of Bujold and Weber.",
-      "because": "Honor Harrington and Siobhan Dunmoore: a capable young officer, ships, logistics and a widening war.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Vatta%27s_War"
-      ],
-      "amazonUrl": "https://www.amazon.com/s?k=Trading+in+Danger+Elizabeth+Moon&i=digital-text",
-      "coverFile": "recommendations/covers/trading-in-danger.jpg",
-      "coverGenerated": false
-    },
-    {
-      "author": "Marko Kloos",
-      "series": "Frontlines",
-      "book": "Terms of Enlistment",
-      "year": 2013,
-      "genre": "Military Science Fiction",
-      "desc": "In 2108 a welfare-tenement kid, Andrew Grayson, joins the military as his best way out of the slums and finds the galaxy holds worse dangers than the gangs back home. Eight main novels (2013 to 2022), self-published first and then picked up by 47North.",
-      "because": "Jay Allan's Crimson Worlds and Nick Webb's books: grunt's-eye military SF that moves quickly.",
-      "sources": [
-        "https://www.isfdb.org/cgi-bin/pe.cgi?35727=",
-        "https://www.goodreads.com/book/show/18800655-terms-of-enlistment"
-      ],
-      "amazonUrl": "https://www.amazon.com/s?k=Terms+of+Enlistment+Marko+Kloos&i=digital-text",
-      "coverFile": "recommendations/covers/terms-of-enlistment.jpg",
-      "coverGenerated": false
-    },
-    {
-      "author": "Tanya Huff",
-      "series": "Confederation (Valor)",
-      "book": "Valor's Choice",
-      "year": 2000,
-      "genre": "Military Science Fiction",
-      "desc": "Humans serve as the Confederation's soldiers, and Staff Sergeant Torin Kerr's platoon is sent as honor guard on a diplomatic mission to the lizard-like Silsviss, with the enemy Others lurking nearby. Dry, funny and tough; five novels from 2000 to 2010, with another in 2024.",
-      "because": "Siobhan Dunmoore and Scalzi's Old Man's War: a sharp sergeant's-eye view of an alien-filled galaxy at war.",
-      "sources": [
-        "https://www.isfdb.org/cgi-bin/pe.cgi?12010=",
-        "https://www.penguinrandomhouse.com/books/332400/valors-choice-by-tanya-huff/"
-      ],
-      "amazonUrl": "https://www.amazon.com/s?k=Valor%27s+Choice+Tanya+Huff&i=digital-text",
-      "coverFile": "recommendations/covers/valor-s-choice.jpg",
-      "coverGenerated": false
-    },
-    {
-      "author": "Eric Flint",
-      "series": "1632 (Ring of Fire)",
-      "book": "1632",
-      "year": 2000,
-      "genre": "Science Fiction",
-      "desc": "A West Virginia mining town is flung into Germany in the middle of the Thirty Years' War, and its residents use modern know-how and plenty of guns to carve out a new country. The first book of a Baen alternate-history series that grew into a huge shared universe.",
-      "because": "David Weber's Safehold and Honor Harrington: Flint co-wrote Honorverse novels with Weber, and it has the same war, politics and engineering flavour.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/1632_series",
-        "https://en.wikipedia.org/wiki/1632_(novel)"
-      ],
-      "amazonUrl": "https://www.amazon.com/s?k=1632+Eric+Flint&i=digital-text",
-      "coverFile": "recommendations/covers/1632.jpg",
-      "coverGenerated": false
-    },
-    {
-      "author": "Dennis E. Taylor",
-      "series": "Bobiverse",
-      "book": "We Are Legion (We Are Bob)",
-      "year": 2016,
-      "genre": "Hard Science Fiction",
-      "desc": "Software millionaire Bob Johansson is frozen after an accident, wakes up a century later as the software mind of a space probe, and starts copying himself across the stars. Funny hard SF about self-replicating probes and a very patient narrator.",
-      "because": "Hugh Howey's Silo and Scalzi's Interdependency: ideas-driven SF with an easy, humorous voice.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Dennis_E._Taylor"
-      ],
-      "amazonUrl": "https://www.amazon.com/s?k=We+Are+Legion+%28We+Are+Bob%29+Dennis+E.+Taylor&i=digital-text",
-      "coverFile": "recommendations/covers/we-are-legion-we-are-bob.jpg",
-      "coverGenerated": false
-    },
-    {
-      "author": "Martha Wells",
-      "series": "The Murderbot Diaries",
-      "book": "All Systems Red",
-      "year": 2017,
-      "genre": "Science Fiction",
-      "desc": "A security android that has hacked its own governor module would rather watch soap operas than protect its clients, until its research team is attacked. A string of short, sarcastic novellas and novels, published by Tor.",
-      "because": "John Scalzi (Interdependency) and Terry Pratchett: dry humour, sharp politics and a narrator you root for.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/The_Murderbot_Diaries",
-        "https://en.wikipedia.org/wiki/All_Systems_Red"
-      ],
-      "amazonUrl": "https://www.amazon.com/s?k=All+Systems+Red+Martha+Wells&i=digital-text",
-      "coverFile": "recommendations/covers/all-systems-red.jpg",
-      "coverGenerated": false
-    },
-    {
-      "author": "Ann Leckie",
-      "series": "Imperial Radch",
-      "book": "Ancillary Justice",
-      "year": 2013,
-      "genre": "Space Opera",
-      "desc": "Breq, the last surviving fragment of a starship's artificial mind, seeks revenge on the ruler of an empire that treats conquered people as raw material. The Hugo, Nebula and Arthur C. Clarke winner that begins a trilogy and later books.",
-      "because": "Iain M. Banks's Culture (which you own) and Peter F. Hamilton: big-idea, AI-minded space opera.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Ancillary_Justice",
-        "https://en.wikipedia.org/wiki/Ann_Leckie"
-      ],
-      "amazonUrl": "https://www.amazon.com/s?k=Ancillary+Justice+Ann+Leckie&i=digital-text",
-      "coverFile": "recommendations/covers/ancillary-justice.jpg",
-      "coverGenerated": false
-    },
-    {
-      "author": "Dan Simmons",
-      "series": "Hyperion Cantos",
-      "book": "Hyperion",
-      "year": 1989,
-      "genre": "Space Opera",
-      "desc": "Seven pilgrims travel to the Time Tombs on Hyperion, each telling their story in a structure borrowed from The Canterbury Tales. The Hugo-winning first novel of a four-book space opera.",
-      "because": "Peter F. Hamilton, Alastair Reynolds and Frank Herbert's Dune: sweeping, literary, far-future SF.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Hyperion_Cantos",
-        "https://en.wikipedia.org/wiki/Hyperion_(Simmons_novel)"
-      ],
-      "amazonUrl": "https://www.amazon.com/s?k=Hyperion+Dan+Simmons&i=digital-text",
-      "coverFile": "recommendations/covers/hyperion.jpg",
-      "coverGenerated": false
-    },
-    {
-      "author": "Neal Asher",
-      "series": "Polity",
-      "book": "Gridlinked",
-      "year": 2001,
-      "genre": "Space Opera",
-      "desc": "Earth Central Security agent Ian Cormac investigates the destruction of a runcible, a matter-transmission gate, on a remote world. Neal Asher's first novel, mixing hard-SF inventiveness with a thriller plot, set in a universe run by AIs.",
-      "because": "Alastair Reynolds (Poseidon's Children) and Peter F. Hamilton: dark, high-tech space opera with big machines and bigger ideas.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Gridlinked"
-      ],
-      "amazonUrl": "https://www.amazon.com/s?k=Gridlinked+Neal+Asher&i=digital-text",
-      "coverFile": "recommendations/covers/gridlinked.jpg",
-      "coverGenerated": false
-    },
-    {
-      "author": "Robin Hobb",
-      "series": "Realm of the Elderlings (Farseer)",
-      "book": "Assassin's Apprentice",
-      "year": 1995,
-      "genre": "Epic Fantasy",
-      "desc": "FitzChivalry, the royal bastard, grows up in the stables of Buckkeep and is trained in secret as the king's assassin. The first of the Farseer Trilogy and of the Realm of the Elderlings, told as a long, character-driven first-person account.",
-      "because": "Stephen R. Donaldson's Covenant and Melanie Rawn: emotionally rich fantasy with deep character work.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Assassin%27s_Apprentice"
-      ],
-      "amazonUrl": "https://www.amazon.com/s?k=Assassin%27s+Apprentice+Robin+Hobb&i=digital-text",
-      "coverFile": "recommendations/covers/assassin-s-apprentice.jpg",
-      "coverGenerated": false
-    },
-    {
-      "author": "Joe Abercrombie",
-      "series": "The First Law",
-      "book": "The Blade Itself",
-      "year": 2006,
-      "genre": "Epic Fantasy",
-      "desc": "A barbarian warrior, a crippled torturer and a vain young nobleman are pulled together as a mage sets out on a dangerous errand. A cynical, funny, grim trilogy (2006 to 2008) followed by three standalone novels and the Age of Madness trilogy.",
-      "because": "Terry Goodkind and Donaldson's darker epic fantasy, with some Pratchett-style dryness.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/The_First_Law",
-        "https://isfdb.org/cgi-bin/title.cgi?351961="
-      ],
-      "amazonUrl": "https://www.amazon.com/s?k=The+Blade+Itself+Joe+Abercrombie&i=digital-text",
-      "coverFile": "recommendations/covers/the-blade-itself.jpg",
-      "coverGenerated": false
-    },
-    {
-      "author": "Ben Aaronovitch",
-      "series": "Rivers of London",
-      "book": "Midnight Riot",
-      "year": 2011,
-      "genre": "Fantasy Humour",
-      "desc": "Probationary police constable Peter Grant discovers he can see ghosts and is taken on as an apprentice by the Metropolitan Police's last wizard. Funny police-procedural urban fantasy, published in the UK as Rivers of London.",
-      "because": "Terry Pratchett's Night Watch books in Discworld: a London copper, magic and a dry sense of humour.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Midnight_Riot"
-      ],
-      "amazonUrl": "https://www.amazon.com/s?k=Midnight+Riot+Ben+Aaronovitch&i=digital-text",
-      "coverFile": "recommendations/covers/midnight-riot.jpg",
-      "coverGenerated": false
-    }
-  ]
+ "note": "Curated recommendations. unstarted = series with no owned books by authors already on the site (build checks that they exist and have zero owned). newAuthors = authors not on the site; they appear only on the Recommendations page and are never added to the library without Morten's approval. No romance or erotica. Amazon links use the Kindle search fallback unless an ASIN was verified.",
+ "reviewed": "2026-12-06",
+ "newBookYears": 2,
+ "maxMissingShown": 40,
+ "unstarted": [
+  {
+   "author": "alastair-reynolds",
+   "series": "revelation-space",
+   "reason": "You own Reynolds' Poseidon's Children and Prefect Dreyfus books. This is the series that made his name: dark, big-idea space opera."
+  },
+  {
+   "author": "alastair-reynolds",
+   "series": "revenger",
+   "reason": "Another space opera from Reynolds, a swashbuckling treasure hunt among the ruins of a far-future solar system."
+  },
+  {
+   "author": "stephen-r-donaldson",
+   "series": "the-gap-cycle",
+   "reason": "You own all of Thomas Covenant. This is Donaldson's dark space opera, the same intensity in a different genre."
+  },
+  {
+   "author": "david-weber",
+   "series": "empire-of-man",
+   "reason": "You like Safehold and Honor Harrington. Prince Roger and his Marines fight across an alien world, a more action-driven Weber, co-written with John Ringo."
+  },
+  {
+   "author": "david-weber",
+   "series": "war-god-bahzell",
+   "reason": "Weber's fantasy side: epic fantasy with humour, for a reader of Jordan and Safehold."
+  },
+  {
+   "author": "jack-campbell",
+   "series": "campbell-genesis-fleet",
+   "reason": "You have read all of The Lost Fleet. This prequel shows the founding of the Alliance."
+  },
+  {
+   "author": "jack-mcdevitt",
+   "series": "alex-benedict",
+   "reason": "You own all eight Priscilla Hutchins books. Alex Benedict is McDevitt's best-known series, an antiquities-dealer mystery in the far future."
+  },
+  {
+   "author": "terry-mixon",
+   "series": "the-last-hunter",
+   "reason": "You own 15 of The Empire of Bones. Mixon's longest series (18 books, the 18th due February 2027) follows a crew of rejects restoring a legendary warship."
+  },
+  {
+   "author": "eric-thomson",
+   "series": "deckers-war",
+   "reason": "You own all of Ashes of Empire and nearly all of Siobhan Dunmoore. Decker's War is Thomson's Marine-led series."
+  },
+  {
+   "author": "william-gibson",
+   "series": "bridge-trilogy",
+   "reason": "You own the Sprawl Trilogy. The Bridge books continue Gibson's near-future cyberpunk."
+  },
+  {
+   "author": "anne-mccaffrey",
+   "series": "crystal-singer",
+   "reason": "You own Pern, The Ship Who... and the Catteni books. Crystal Singer is another McCaffrey science-fiction favourite."
+  },
+  {
+   "author": "gregory-benford",
+   "series": "bowl-of-heaven",
+   "reason": "You own Ringworld. Bowl of Heaven, by Niven and Benford, is its closest relative: a giant artifact and a starship crew."
+  },
+  {
+   "author": "alan-dean-foster",
+   "series": "spellsinger",
+   "reason": "You own Foster's Tipping Point Trilogy and read Pratchett. Spellsinger is Foster's comic fantasy about a guitarist transported to a world of talking animals."
+  },
+  {
+   "author": "john-scalzi",
+   "series": "scalzi-lock-in",
+   "reason": "You own The Interdependency. Lock In is his near-future thriller series with the same humour."
+  },
+  {
+   "author": "margaret-weis",
+   "series": "dragonlance-legends",
+   "reason": "You own the first two Dragonlance Chronicles. Legends is the next Weis and Hickman trilogy, following Raistlin and Caramon after the War of the Lance."
+  },
+  {
+   "author": "margaret-weis",
+   "series": "dragonlance-lost-chronicles",
+   "reason": "These three later novels fill in journeys from the original Chronicles you have started: Thorbardin, the blue dragonarmy, and Raistlin's road to Neraka."
+  },
+  {
+   "author": "margaret-weis",
+   "series": "the-death-gate-cycle",
+   "reason": "Weis and Hickman's seven-book original series, a sundered universe of floating worlds, fire seas and a gate between them — their other major work besides Dragonlance."
+  },
+  {
+   "author": "margaret-weis",
+   "series": "darksword",
+   "reason": "Another early Weis and Hickman fantasy: a world where everyone is born with magic, and a child born without it is tied to a weapon that can unmake the realm."
+  },
+  {
+   "author": "margaret-weis",
+   "series": "rose-of-the-prophet",
+   "reason": "Their desert trilogy of twenty gods, mortal tribes, and a djinni caught in a war in heaven — a change of setting from Krynn, by the same two authors."
+  },
+  {
+   "author": "margaret-weis",
+   "series": "dragonlance-war-of-souls",
+   "reason": "The later Dragonlance trilogy in which Krynn has lost its gods and a new war is fought among the living and the dead, by the same authors as the Chronicles you have started."
+  },
+  {
+   "author": "tracy-hickman",
+   "series": "bronze-canticles",
+   "reason": "A trilogy Tracy Hickman wrote with Laura Hickman, about three linked worlds — human, faery and goblin — closing in on one another. A different flavour from the Dragonlance books on the shelf."
+  },
+  {
+   "author": "margaret-weis",
+   "series": "star-of-the-guardians",
+   "reason": "Weis's own space-opera sequence: a fallen galactic monarchy, a hidden heir, and the Guardians who once protected the bloodline."
+  }
+ ],
+ "newAuthors": [
+  {
+   "author": "Lois McMaster Bujold",
+   "series": "Vorkosigan Saga",
+   "book": "The Warrior's Apprentice",
+   "year": 1986,
+   "genre": "Space Opera",
+   "desc": "Miles Vorkosigan, a brilliant but physically fragile young nobleman from the militaristic world of Barrayar, fails his way out of officer training and improvises himself into command of a mercenary fleet. Witty, character-driven space opera that grew into a multi-award-winning series, including five Hugos and the Best Series Hugo.",
+   "because": "the Lost Fleet and Honor Harrington: clever commanders winning with nerve and improvisation. (Chronologically the series starts with Shards of Honor, also 1986, but this is the usual place to begin.)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vorkosigan_Saga",
+    "https://en.wikipedia.org/wiki/The_Warrior%27s_Apprentice"
+   ],
+   "amazonUrl": "https://www.amazon.com/s?k=The+Warrior%27s+Apprentice+Lois+McMaster+Bujold&i=digital-text",
+   "coverFile": "recommendations/covers/the-warrior-s-apprentice.jpg",
+   "coverGenerated": false
+  },
+  {
+   "author": "Elizabeth Moon",
+   "series": "Vatta's War",
+   "book": "Trading in Danger",
+   "year": 2003,
+   "genre": "Military Science Fiction",
+   "desc": "Kylara Vatta is thrown out of the military academy and ends up captaining an old freighter for her family's interstellar shipping business. A five-book series that Wikipedia describes as military SF in the vein of Bujold and Weber.",
+   "because": "Honor Harrington and Siobhan Dunmoore: a capable young officer, ships, logistics and a widening war.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vatta%27s_War"
+   ],
+   "amazonUrl": "https://www.amazon.com/s?k=Trading+in+Danger+Elizabeth+Moon&i=digital-text",
+   "coverFile": "recommendations/covers/trading-in-danger.jpg",
+   "coverGenerated": false
+  },
+  {
+   "author": "Marko Kloos",
+   "series": "Frontlines",
+   "book": "Terms of Enlistment",
+   "year": 2013,
+   "genre": "Military Science Fiction",
+   "desc": "In 2108 a welfare-tenement kid, Andrew Grayson, joins the military as his best way out of the slums and finds the galaxy holds worse dangers than the gangs back home. Eight main novels (2013 to 2022), self-published first and then picked up by 47North.",
+   "because": "Jay Allan's Crimson Worlds and Nick Webb's books: grunt's-eye military SF that moves quickly.",
+   "sources": [
+    "https://www.isfdb.org/cgi-bin/pe.cgi?35727=",
+    "https://www.goodreads.com/book/show/18800655-terms-of-enlistment"
+   ],
+   "amazonUrl": "https://www.amazon.com/s?k=Terms+of+Enlistment+Marko+Kloos&i=digital-text",
+   "coverFile": "recommendations/covers/terms-of-enlistment.jpg",
+   "coverGenerated": false
+  },
+  {
+   "author": "Tanya Huff",
+   "series": "Confederation (Valor)",
+   "book": "Valor's Choice",
+   "year": 2000,
+   "genre": "Military Science Fiction",
+   "desc": "Humans serve as the Confederation's soldiers, and Staff Sergeant Torin Kerr's platoon is sent as honor guard on a diplomatic mission to the lizard-like Silsviss, with the enemy Others lurking nearby. Dry, funny and tough; five novels from 2000 to 2010, with another in 2024.",
+   "because": "Siobhan Dunmoore and Scalzi's Old Man's War: a sharp sergeant's-eye view of an alien-filled galaxy at war.",
+   "sources": [
+    "https://www.isfdb.org/cgi-bin/pe.cgi?12010=",
+    "https://www.penguinrandomhouse.com/books/332400/valors-choice-by-tanya-huff/"
+   ],
+   "amazonUrl": "https://www.amazon.com/s?k=Valor%27s+Choice+Tanya+Huff&i=digital-text",
+   "coverFile": "recommendations/covers/valor-s-choice.jpg",
+   "coverGenerated": false
+  },
+  {
+   "author": "Dennis E. Taylor",
+   "series": "Bobiverse",
+   "book": "We Are Legion (We Are Bob)",
+   "year": 2016,
+   "genre": "Hard Science Fiction",
+   "desc": "Software millionaire Bob Johansson is frozen after an accident, wakes up a century later as the software mind of a space probe, and starts copying himself across the stars. Funny hard SF about self-replicating probes and a very patient narrator.",
+   "because": "Hugh Howey's Silo and Scalzi's Interdependency: ideas-driven SF with an easy, humorous voice.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dennis_E._Taylor"
+   ],
+   "amazonUrl": "https://www.amazon.com/s?k=We+Are+Legion+%28We+Are+Bob%29+Dennis+E.+Taylor&i=digital-text",
+   "coverFile": "recommendations/covers/we-are-legion-we-are-bob.jpg",
+   "coverGenerated": false
+  },
+  {
+   "author": "Martha Wells",
+   "series": "The Murderbot Diaries",
+   "book": "All Systems Red",
+   "year": 2017,
+   "genre": "Science Fiction",
+   "desc": "A security android that has hacked its own governor module would rather watch soap operas than protect its clients, until its research team is attacked. A string of short, sarcastic novellas and novels, published by Tor.",
+   "because": "John Scalzi (Interdependency) and Terry Pratchett: dry humour, sharp politics and a narrator you root for.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Murderbot_Diaries",
+    "https://en.wikipedia.org/wiki/All_Systems_Red"
+   ],
+   "amazonUrl": "https://www.amazon.com/s?k=All+Systems+Red+Martha+Wells&i=digital-text",
+   "coverFile": "recommendations/covers/all-systems-red.jpg",
+   "coverGenerated": false
+  },
+  {
+   "author": "Ann Leckie",
+   "series": "Imperial Radch",
+   "book": "Ancillary Justice",
+   "year": 2013,
+   "genre": "Space Opera",
+   "desc": "Breq, the last surviving fragment of a starship's artificial mind, seeks revenge on the ruler of an empire that treats conquered people as raw material. The Hugo, Nebula and Arthur C. Clarke winner that begins a trilogy and later books.",
+   "because": "Iain M. Banks's Culture (which you own) and Peter F. Hamilton: big-idea, AI-minded space opera.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ancillary_Justice",
+    "https://en.wikipedia.org/wiki/Ann_Leckie"
+   ],
+   "amazonUrl": "https://www.amazon.com/s?k=Ancillary+Justice+Ann+Leckie&i=digital-text",
+   "coverFile": "recommendations/covers/ancillary-justice.jpg",
+   "coverGenerated": false
+  },
+  {
+   "author": "Dan Simmons",
+   "series": "Hyperion Cantos",
+   "book": "Hyperion",
+   "year": 1989,
+   "genre": "Space Opera",
+   "desc": "Seven pilgrims travel to the Time Tombs on Hyperion, each telling their story in a structure borrowed from The Canterbury Tales. The Hugo-winning first novel of a four-book space opera.",
+   "because": "Peter F. Hamilton, Alastair Reynolds and Frank Herbert's Dune: sweeping, literary, far-future SF.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyperion_Cantos",
+    "https://en.wikipedia.org/wiki/Hyperion_(Simmons_novel)"
+   ],
+   "amazonUrl": "https://www.amazon.com/s?k=Hyperion+Dan+Simmons&i=digital-text",
+   "coverFile": "recommendations/covers/hyperion.jpg",
+   "coverGenerated": false
+  },
+  {
+   "author": "Neal Asher",
+   "series": "Polity",
+   "book": "Gridlinked",
+   "year": 2001,
+   "genre": "Space Opera",
+   "desc": "Earth Central Security agent Ian Cormac investigates the destruction of a runcible, a matter-transmission gate, on a remote world. Neal Asher's first novel, mixing hard-SF inventiveness with a thriller plot, set in a universe run by AIs.",
+   "because": "Alastair Reynolds (Poseidon's Children) and Peter F. Hamilton: dark, high-tech space opera with big machines and bigger ideas.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gridlinked"
+   ],
+   "amazonUrl": "https://www.amazon.com/s?k=Gridlinked+Neal+Asher&i=digital-text",
+   "coverFile": "recommendations/covers/gridlinked.jpg",
+   "coverGenerated": false
+  },
+  {
+   "author": "Robin Hobb",
+   "series": "Realm of the Elderlings (Farseer)",
+   "book": "Assassin's Apprentice",
+   "year": 1995,
+   "genre": "Epic Fantasy",
+   "desc": "FitzChivalry, the royal bastard, grows up in the stables of Buckkeep and is trained in secret as the king's assassin. The first of the Farseer Trilogy and of the Realm of the Elderlings, told as a long, character-driven first-person account.",
+   "because": "Stephen R. Donaldson's Covenant and Melanie Rawn: emotionally rich fantasy with deep character work.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Assassin%27s_Apprentice"
+   ],
+   "amazonUrl": "https://www.amazon.com/s?k=Assassin%27s+Apprentice+Robin+Hobb&i=digital-text",
+   "coverFile": "recommendations/covers/assassin-s-apprentice.jpg",
+   "coverGenerated": false
+  },
+  {
+   "author": "Joe Abercrombie",
+   "series": "The First Law",
+   "book": "The Blade Itself",
+   "year": 2006,
+   "genre": "Epic Fantasy",
+   "desc": "A barbarian warrior, a crippled torturer and a vain young nobleman are pulled together as a mage sets out on a dangerous errand. A cynical, funny, grim trilogy (2006 to 2008) followed by three standalone novels and the Age of Madness trilogy.",
+   "because": "Terry Goodkind and Donaldson's darker epic fantasy, with some Pratchett-style dryness.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_First_Law",
+    "https://isfdb.org/cgi-bin/title.cgi?351961="
+   ],
+   "amazonUrl": "https://www.amazon.com/s?k=The+Blade+Itself+Joe+Abercrombie&i=digital-text",
+   "coverFile": "recommendations/covers/the-blade-itself.jpg",
+   "coverGenerated": false
+  },
+  {
+   "author": "Ben Aaronovitch",
+   "series": "Rivers of London",
+   "book": "Midnight Riot",
+   "year": 2011,
+   "genre": "Fantasy Humour",
+   "desc": "Probationary police constable Peter Grant discovers he can see ghosts and is taken on as an apprentice by the Metropolitan Police's last wizard. Funny police-procedural urban fantasy, published in the UK as Rivers of London.",
+   "because": "Terry Pratchett's Night Watch books in Discworld: a London copper, magic and a dry sense of humour.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Midnight_Riot"
+   ],
+   "amazonUrl": "https://www.amazon.com/s?k=Midnight+Riot+Ben+Aaronovitch&i=digital-text",
+   "coverFile": "recommendations/covers/midnight-riot.jpg",
+   "coverGenerated": false
+  }
+ ]
 }

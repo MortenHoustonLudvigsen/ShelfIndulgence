@@ -1,0 +1,62 @@
+{
+ "series": "Star Soldiers",
+ "slug": "star-soldiers",
+ "author": "Andre Norton",
+ "authorSlug": "andre-norton",
+ "coAuthorSlugs": [],
+ "genre": "Science Fiction",
+ "description": "Military science fiction in the Central Control universe, also published as Star Rangers (The Last Planet) and Star Guard. The Baen Star Soldiers omnibus collects both novels.",
+ "firstYear": 1953,
+ "maps": [],
+ "sources": [
+  "Wikipedia",
+  "ISFDB",
+  "Baen Books",
+  "The Encyclopedia of Science Fiction"
+ ],
+ "amazonSeriesUrl": null,
+ "books": [
+  {
+   "n": "1",
+   "title": "Star Rangers",
+   "year": 1953,
+   "firstEditionDate": "1953",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": "Owned as part of the Baen Star Soldiers omnibus (Star Rangers and Star Guard).",
+   "summary": "A patrol ship of mixed human and non-human rangers is stranded on a forgotten world at the edge of a collapsing stellar empire. Also published as The Last Planet.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "andre-norton/covers/star-soldiers/01-star-rangers.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/5542647-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Star+Rangers+Andre+Norton&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9780449240762"
+  },
+  {
+   "n": "2",
+   "title": "Star Guard",
+   "year": 1955,
+   "firstEditionDate": "1955",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": "Owned as part of the Baen Star Soldiers omnibus (Star Rangers and Star Guard).",
+   "summary": "Earthmen are allowed into the stars only as mercenaries, until a young soldier begins to see how Central Control really uses them.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "andre-norton/covers/star-soldiers/02-star-guard.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/5542975-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Star+Guard+Andre+Norton&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9780441781331"
+  }
+ ]
+}

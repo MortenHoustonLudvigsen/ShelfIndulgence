@@ -1,0 +1,62 @@
+{
+ "series": "Astra",
+ "slug": "astra",
+ "author": "Andre Norton",
+ "authorSlug": "andre-norton",
+ "coAuthorSlugs": [],
+ "genre": "Science Fiction",
+ "description": "Two early novels about Earth's first interstellar flight and the colony that comes of it, sometimes filed under Pax.",
+ "firstYear": 1954,
+ "maps": [],
+ "sources": [
+  "Wikipedia",
+  "ISFDB",
+  "Baen Books",
+  "The Encyclopedia of Science Fiction"
+ ],
+ "amazonSeriesUrl": null,
+ "books": [
+  {
+   "n": "1",
+   "title": "The Stars Are Ours!",
+   "year": 1954,
+   "firstEditionDate": "1954",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A band of scientists flees a tyrannical Earth and makes the first human voyage to another star.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "andre-norton/covers/astra/01-the-stars-are-ours.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/9821972-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Stars+Are+Ours%21+Andre+Norton&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9780441784349"
+  },
+  {
+   "n": "2",
+   "title": "Star Born",
+   "year": 1957,
+   "firstEditionDate": "1957",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Generations later, the colonists' descendants meet both a native people and a new ship from an unrepentant Earth.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "andre-norton/covers/astra/02-star-born.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/5542954-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Star+Born+Andre+Norton&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781679682735"
+  }
+ ]
+}

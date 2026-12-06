@@ -1,0 +1,62 @@
+{
+ "series": "Janus",
+ "slug": "janus",
+ "author": "Andre Norton",
+ "authorSlug": "andre-norton",
+ "coAuthorSlugs": [],
+ "genre": "Science Fiction",
+ "description": "A Dipple refugee is remade by the forest world of Janus and has to defend it from the men who still claim it.",
+ "firstYear": 1963,
+ "maps": [],
+ "sources": [
+  "Wikipedia",
+  "ISFDB",
+  "Baen Books",
+  "The Encyclopedia of Science Fiction"
+ ],
+ "amazonSeriesUrl": null,
+ "books": [
+  {
+   "n": "1",
+   "title": "Judgment on Janus",
+   "year": 1963,
+   "firstEditionDate": "1963",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Dipple refugee Naill Renfro is changed by a green forest world and by the alien memory that comes with it. Also published as Judgement on Janus.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "andre-norton/covers/janus/01-judgment-on-janus.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/5542636-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Judgment+on+Janus+Andre+Norton&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "0152409505"
+  },
+  {
+   "n": "2",
+   "title": "Victory on Janus",
+   "year": 1966,
+   "firstEditionDate": "1966",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The changed people of Janus have to defend their world from the off-worlders who still claim it.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "andre-norton/covers/janus/02-victory-on-janus.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/5543077-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Victory+on+Janus+Andre+Norton&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9780685089156"
+  }
+ ]
+}

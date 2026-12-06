@@ -1,0 +1,41 @@
+{
+ "series": "Moon Called",
+ "slug": "moon-called",
+ "author": "Andre Norton",
+ "authorSlug": "andre-norton",
+ "coAuthorSlugs": [],
+ "genre": "Fantasy",
+ "description": "A standalone 1982 novel, listed as its own page: a Moon-chosen priestess on a fallen, far-future Earth.",
+ "firstYear": 1982,
+ "maps": [],
+ "sources": [
+  "Wikipedia",
+  "ISFDB",
+  "Baen Books",
+  "The Encyclopedia of Science Fiction"
+ ],
+ "amazonSeriesUrl": null,
+ "books": [
+  {
+   "n": "1",
+   "title": "Moon Called",
+   "year": 1982,
+   "firstEditionDate": "1982",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "After raiders destroy her home, Thora — a Moon-chosen priestess with a sacred jewel — wanders a fallen, far-future land with her hound. She meets a furred companion and a warrior who carries an old sword, and is drawn into a fight against a spreading Dark.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "andre-norton/covers/moon-called/01-moon-called.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/5542742-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Moon+Called+Andre+Norton&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9780671457167"
+  }
+ ]
+}

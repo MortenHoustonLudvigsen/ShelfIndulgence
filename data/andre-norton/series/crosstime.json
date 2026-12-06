@@ -1,0 +1,62 @@
+{
+ "series": "Crosstime",
+ "slug": "crosstime",
+ "author": "Andre Norton",
+ "authorSlug": "andre-norton",
+ "coAuthorSlugs": [],
+ "genre": "Science Fiction",
+ "description": "Blake Walker is recruited by a patrol that polices travel between alternate histories.",
+ "firstYear": 1956,
+ "maps": [],
+ "sources": [
+  "Wikipedia",
+  "ISFDB",
+  "Baen Books",
+  "The Encyclopedia of Science Fiction"
+ ],
+ "amazonSeriesUrl": null,
+ "books": [
+  {
+   "n": "1",
+   "title": "The Crossroads of Time",
+   "year": 1956,
+   "firstEditionDate": "1956",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Blake Walker falls in with a patrol that polices travel between alternate histories, and has to stop a tyrant from jumping worlds.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "andre-norton/covers/crosstime/01-the-crossroads-of-time.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/4417810-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Crossroads+of+Time+Andre+Norton&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9780441123117"
+  },
+  {
+   "n": "2",
+   "title": "Quest Crosstime",
+   "year": 1965,
+   "firstEditionDate": "1965",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Walker is sent across timelines to find a missing agent and keep one world's conquistador empire from spreading. Also published as Crosstime Agent.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "andre-norton/covers/crosstime/02-quest-crosstime.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/5542833-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Quest+Crosstime+Andre+Norton&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9780670584420"
+  }
+ ]
+}

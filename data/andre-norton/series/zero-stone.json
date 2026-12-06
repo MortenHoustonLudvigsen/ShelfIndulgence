@@ -1,0 +1,62 @@
+{
+ "series": "Zero Stone",
+ "slug": "zero-stone",
+ "author": "Andre Norton",
+ "authorSlug": "andre-norton",
+ "coAuthorSlugs": [],
+ "genre": "Science Fiction",
+ "description": "Murdoc Jern and the mutant Eet are hunted across space for a gem that is a Forerunner zero stone.",
+ "firstYear": 1968,
+ "maps": [],
+ "sources": [
+  "Wikipedia",
+  "ISFDB",
+  "Baen Books",
+  "The Encyclopedia of Science Fiction"
+ ],
+ "amazonSeriesUrl": null,
+ "books": [
+  {
+   "n": "1",
+   "title": "The Zero Stone",
+   "year": 1968,
+   "firstEditionDate": "1968",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Gem trader Murdoc Jern inherits a ring his enemies will kill for, and is hunted from port to port with a strange shipmate.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "andre-norton/covers/zero-stone/01-the-zero-stone.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/5543375-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Zero+Stone+Andre+Norton&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "0670796522"
+  },
+  {
+   "n": "2",
+   "title": "Uncharted Stars",
+   "year": 1969,
+   "firstEditionDate": "1969",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Jern and the mutant Eet go looking for the source of the zero stones, and for a life that is not only flight.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "andre-norton/covers/zero-stone/02-uncharted-stars.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/5543057-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Uncharted+Stars+Andre+Norton&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "0670738956"
+  }
+ ]
+}
