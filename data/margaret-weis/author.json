@@ -1,0 +1,37 @@
+{
+ "name": "Margaret Weis",
+ "slug": "margaret-weis",
+ "authorSort": "Weis, Margaret",
+ "primaryGenre": "Epic Fantasy",
+ "description": "American fantasy and science fiction author (born 1948), best known for the Dragonlance novels written with Tracy Hickman, and for original series such as the Death Gate Cycle, Darksword, and Star of the Guardians.",
+ "about": [
+  "Series where Weis is the sole author or a co-lead are included. The long run of Dragonlance novels she wrote with Tracy Hickman is listed on both author pages, with covers stored under Margaret Weis, the same pattern as Bowl of Heaven (Niven and Benford).",
+  "Left out: Dragonlance anthologies and story collections (including The Second Generation), reference and sourcebooks, the young-adult split editions of the Chronicles, gamebooks such as Endless Quest and Darksword Adventures, shared-world Dragonlance novels by other authors, and the Angel series (Warrior Angel and Fallen Angel), which is romance.",
+  "Single-book work is gathered on the Single-Book Series page. The Aeronne books are split into The Dragon Brigade and The Dragon Corsairs, as ISFDB groups them."
+ ],
+ "standalones": [],
+ "series": [
+  "dragonlance-chronicles",
+  "dragonlance-legends",
+  "dragonlance-lost-chronicles",
+  "dragonlance-war-of-souls",
+  "dragonlance-destinies",
+  "dragonlance-war-wizard",
+  "darksword",
+  "rose-of-the-prophet",
+  "the-death-gate-cycle",
+  "sovereign-stone",
+  "starshield",
+  "dragonships-of-vindras",
+  "star-of-the-guardians",
+  "mag-force-7",
+  "dragonvarld",
+  "raistlin-chronicles",
+  "dark-disciple",
+  "kangs-regiment",
+  "the-dragon-brigade",
+  "the-dragon-corsairs",
+  "weis-single-book-series"
+ ],
+ "amazonAuthorUrl": "https://www.amazon.com/stores/author/B000AP5YPQ"
+}

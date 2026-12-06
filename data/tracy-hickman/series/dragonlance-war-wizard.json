@@ -1,0 +1,49 @@
+{
+ "series": "Dragonlance: War Wizard",
+ "slug": "dragonlance-war-wizard",
+ "author": "Margaret Weis",
+ "authorSlug": "margaret-weis",
+ "coAuthorSlugs": [
+  "tracy-hickman"
+ ],
+ "genre": "Epic Fantasy",
+ "description": "The opening volume of a new Dragonlance trilogy by Margaret Weis and Tracy Hickman, set on Krynn and published by Random House Worlds.",
+ "firstYear": 2026,
+ "maps": [],
+ "sources": [
+  "https://www.penguinrandomhouse.com/books/786619/dragonlance-war-wizard-by-margaret-weis-and-tracy-hickman/",
+  "https://www.isfdb.org/cgi-bin/ea.cgi?671",
+  "https://en.wikipedia.org/wiki/Margaret_Weis_bibliography",
+  "https://en.wikipedia.org/wiki/Tracy_Hickman_bibliography",
+  "https://openlibrary.org (cover scans, ISBNs)",
+  "Owned ebooks among the Chronicles (books 1–2): Kindle device copy, source kindle-device, recorded in ownership-overrides.json."
+ ],
+ "amazonSeriesUrl": null,
+ "books": [
+  {
+   "n": "1",
+   "title": "War Wizard",
+   "year": 2026,
+   "firstEditionDate": "2026-08-04",
+   "publisher": "Random House Worlds hardcover",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The first volume of a new epic trilogy set in the world of Krynn, by the original Dragonlance novelists. A story of magic, honor, and the old tension between wizardry and the Solamnic code.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from Wikipedia, ISFDB and publisher descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/s?k=War%20Wizard%20Margaret%20Weis&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; no ISBN-10 on hand",
+   "coverFile": "tracy-hickman/covers/dragonlance-war-wizard/01-war-wizard.jpg",
+   "coverSource": "typographic stand-in; no cover scan found",
+   "coverGenerated": true,
+   "author": "Margaret Weis and Tracy Hickman"
+  }
+ ],
+ "notes": [
+  "Announced as the first book of a new trilogy. Later volumes had not been listed with titles when this page was built."
+ ]
+}

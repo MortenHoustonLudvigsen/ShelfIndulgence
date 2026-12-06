@@ -1,0 +1,67 @@
+{
+ "series": "The Nightbirds",
+ "slug": "the-nightbirds",
+ "author": "Tracy Hickman",
+ "authorSlug": "tracy-hickman",
+ "coAuthorSlugs": [],
+ "genre": "Fantasy",
+ "description": "A gothic fantasy about a young woman in a decaying coastal house, memory, and a family secret that will not stay buried. Written by Tracy Hickman with Laura Hickman. A third volume has not been published.",
+ "firstYear": 2014,
+ "maps": [],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tracy_Hickman_bibliography",
+  "https://www.isfdb.org/cgi-bin/ea.cgi?671",
+  "https://en.wikipedia.org/wiki/Margaret_Weis_bibliography",
+  "https://en.wikipedia.org/wiki/Tracy_Hickman_bibliography",
+  "https://openlibrary.org (cover scans, ISBNs)",
+  "Owned ebooks among the Chronicles (books 1–2): Kindle device copy, source kindle-device, recorded in ownership-overrides.json."
+ ],
+ "amazonSeriesUrl": null,
+ "books": [
+  {
+   "n": "1",
+   "title": "Unwept",
+   "year": 2014,
+   "firstEditionDate": "July 2014",
+   "publisher": "Tor hardcover",
+   "coauthor": "Laura Hickman",
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Ellis Harkness comes to herself on a train with little memory, and is taken to a seaside house and a college where the other young women seem to know her better than she does. The town of Gamin keeps its dead close.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from Wikipedia, ISFDB and publisher descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/0765332035",
+   "amazonUrlType": "dp",
+   "amazonSource": "ISBN-10 0765332035 (Open Library / ISFDB / bibliography; not fetched from amazon.com)",
+   "coverFile": "tracy-hickman/covers/the-nightbirds/01-unwept.jpg",
+   "coverSource": "Open Library cover (https://covers.openlibrary.org/b/id/8311676-L.jpg)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Unhonored",
+   "year": 2016,
+   "firstEditionDate": "October 2016",
+   "publisher": "Tor hardcover",
+   "coauthor": "Laura Hickman",
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Ellis's lost past and the secrets of the house are no longer only her own problem, and the line between the living and the remembered grows thinner. What the Nightbirds owe, and to whom, comes due.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from Wikipedia, ISFDB and publisher descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/0765332043",
+   "amazonUrlType": "dp",
+   "amazonSource": "ISBN-10 0765332043 (Open Library / ISFDB / bibliography; not fetched from amazon.com)",
+   "coverFile": "tracy-hickman/covers/the-nightbirds/02-unhonored.jpg",
+   "coverSource": "Open Library cover (https://covers.openlibrary.org/b/id/11173245-L.jpg)",
+   "coverGenerated": false
+  }
+ ],
+ "notes": [
+  "Two novels were published (2014 and 2016). A further volume has not appeared."
+ ]
+}

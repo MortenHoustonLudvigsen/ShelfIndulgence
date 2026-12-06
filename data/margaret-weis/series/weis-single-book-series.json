@@ -1,0 +1,46 @@
+{
+ "series": "Margaret Weis: Single-Book Series",
+ "slug": "weis-single-book-series",
+ "author": "Margaret Weis",
+ "authorSlug": "margaret-weis",
+ "coAuthorSlugs": [],
+ "genre": "Epic Fantasy",
+ "description": "One-book stories by Margaret Weis that are not part of a longer novel series on this site.",
+ "firstYear": 1998,
+ "maps": [],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Margaret_Weis_bibliography",
+  "https://www.isfdb.org/cgi-bin/ea.cgi?671",
+  "https://en.wikipedia.org/wiki/Margaret_Weis_bibliography",
+  "https://en.wikipedia.org/wiki/Tracy_Hickman_bibliography",
+  "https://openlibrary.org (cover scans, ISBNs)",
+  "Owned ebooks among the Chronicles (books 1–2): Kindle device copy, source kindle-device, recorded in ownership-overrides.json."
+ ],
+ "amazonSeriesUrl": null,
+ "books": [
+  {
+   "n": "1",
+   "title": "Dark Heart",
+   "year": 1998,
+   "firstEditionDate": "1998",
+   "publisher": "HarperPrism paperback",
+   "coauthor": "David Baldwin",
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A standalone (and uncontinued) dark-fantasy novel about a warrior whose fate is bound to a dragon's bloodline and a heart that is not only her own. Written with David Baldwin.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from Wikipedia, ISFDB and publisher descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/006105688X",
+   "amazonUrlType": "dp",
+   "amazonSource": "ISBN-10 006105688X (Open Library / ISFDB / bibliography; not fetched from amazon.com)",
+   "coverFile": "margaret-weis/covers/weis-single-book-series/01-dark-heart.jpg",
+   "coverSource": "Open Library cover (https://covers.openlibrary.org/b/id/44045-L.jpg)",
+   "coverGenerated": false
+  }
+ ],
+ "notes": [
+  "Dark Heart is the only published novel of the planned Dragon's Disciple sequence, written with her son David Baldwin."
+ ]
+}

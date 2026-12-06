@@ -1,0 +1,71 @@
+{
+ "series": "Starshield",
+ "slug": "starshield",
+ "author": "Margaret Weis",
+ "authorSlug": "margaret-weis",
+ "coAuthorSlugs": [
+  "tracy-hickman"
+ ],
+ "genre": "Science Fantasy",
+ "description": "A science-fantasy series in which the laws of physics can change from place to place, and a ship's crew is caught in a struggle over a power that can rewrite those laws. Written by Margaret Weis and Tracy Hickman. The planned later volumes were not published.",
+ "firstYear": 1996,
+ "maps": [],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Starshield_(fiction)",
+  "https://www.isfdb.org/cgi-bin/ea.cgi?671",
+  "https://en.wikipedia.org/wiki/Margaret_Weis_bibliography",
+  "https://en.wikipedia.org/wiki/Tracy_Hickman_bibliography",
+  "https://openlibrary.org (cover scans, ISBNs)",
+  "Owned ebooks among the Chronicles (books 1–2): Kindle device copy, source kindle-device, recorded in ownership-overrides.json."
+ ],
+ "amazonSeriesUrl": null,
+ "books": [
+  {
+   "n": "1",
+   "title": "Starshield: Sentinels",
+   "year": 1996,
+   "firstEditionDate": "November 1996",
+   "publisher": "Del Rey hardcover",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A starship from a scientific culture is thrown into a region of space where the rules of the universe are not fixed, and local powers already know how to use that fact. The crew has to survive first and understand the Starshield later.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from Wikipedia, ISFDB and publisher descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/0345397606",
+   "amazonUrlType": "dp",
+   "amazonSource": "ISBN-10 0345397606 (Open Library / ISFDB / bibliography; not fetched from amazon.com)",
+   "coverFile": "margaret-weis/covers/starshield/01-starshield-sentinels.jpg",
+   "coverSource": "Open Library cover (https://covers.openlibrary.org/b/id/14811738-L.jpg)",
+   "coverGenerated": false,
+   "author": "Margaret Weis and Tracy Hickman"
+  },
+  {
+   "n": "2",
+   "title": "Nightsword",
+   "year": 1998,
+   "firstEditionDate": "May 1998",
+   "publisher": "Del Rey hardcover",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The search for the Nightsword, a weapon that can change the laws of reality, pulls the survivors deeper into the politics of the galactic senior powers. What they find is as dangerous as the people hunting it.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from Wikipedia, ISFDB and publisher descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/0345397622",
+   "amazonUrlType": "dp",
+   "amazonSource": "ISBN-10 0345397622 (Open Library / ISFDB / bibliography; not fetched from amazon.com)",
+   "coverFile": "margaret-weis/covers/starshield/02-nightsword.jpg",
+   "coverSource": "Open Library cover (https://covers.openlibrary.org/b/id/208398-L.jpg)",
+   "coverGenerated": false,
+   "author": "Margaret Weis and Tracy Hickman"
+  }
+ ],
+ "notes": [
+  "Only the two published novels are listed. Dedrak's Quest is omitted (not part of the main novel sequence)."
+ ]
+}

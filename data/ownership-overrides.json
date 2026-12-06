@@ -29,6 +29,30 @@
       "paperback": true,
       "date": "2026-12-05",
       "issue": 24
+    },
+    "margaret-weis/dragonlance-chronicles/1": {
+      "kindle": true,
+      "date": "2026-12-06",
+      "issue": null,
+      "source": "kindle-device"
+    },
+    "margaret-weis/dragonlance-chronicles/2": {
+      "kindle": true,
+      "date": "2026-12-06",
+      "issue": null,
+      "source": "kindle-device"
+    },
+    "tracy-hickman/dragonlance-chronicles/1": {
+      "kindle": true,
+      "date": "2026-12-06",
+      "issue": null,
+      "source": "kindle-device"
+    },
+    "tracy-hickman/dragonlance-chronicles/2": {
+      "kindle": true,
+      "date": "2026-12-06",
+      "issue": null,
+      "source": "kindle-device"
     }
   }
 }

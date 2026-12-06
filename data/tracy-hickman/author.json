@@ -1,0 +1,35 @@
+{
+ "name": "Tracy Hickman",
+ "slug": "tracy-hickman",
+ "authorSort": "Hickman, Tracy",
+ "primaryGenre": "Epic Fantasy",
+ "description": "American fantasy author and game designer (born 1955), co-creator with Margaret Weis of the Dragonlance novels, and author of later series of his own and with Laura Hickman, including the Bronze Canticles and the Annals of Drakis.",
+ "about": [
+  "Series written with Margaret Weis are listed on both author pages (covers live with Weis). Series written with Laura Hickman, and Hickman's own novel sequences, are listed only here.",
+  "Left out: Dragonlance anthologies and collections, reference books, role-playing modules, the young-adult Chronicles split, game tie-ins (StarCraft, Shroud of the Avatar / Blade of the Avatar, Fireborn), the licensed Batman novel Wayne of Gotham, and the short romantic fairy tale Swept Up by the Sea.",
+  "One-book novels (Requiem of the Stars, The Immortals, Lincoln's Wizard) are gathered on the Single-Book Series page. St. Nicholas and the Dragon is a related Christmas tale, listed below rather than with Tales of the Dragon's Bard."
+ ],
+ "standalones": [
+  "St. Nicholas and the Dragon (2012, with Laura Hickman)"
+ ],
+ "series": [
+  "dragonlance-chronicles",
+  "dragonlance-legends",
+  "dragonlance-lost-chronicles",
+  "dragonlance-war-of-souls",
+  "dragonlance-destinies",
+  "dragonlance-war-wizard",
+  "darksword",
+  "rose-of-the-prophet",
+  "the-death-gate-cycle",
+  "sovereign-stone",
+  "starshield",
+  "dragonships-of-vindras",
+  "bronze-canticles",
+  "the-annals-of-drakis",
+  "the-nightbirds",
+  "dragons-bard",
+  "hickman-single-book-series"
+ ],
+ "amazonAuthorUrl": "https://www.amazon.com/stores/author/B000APYSXU"
+}
