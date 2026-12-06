@@ -268,6 +268,29 @@
    "summaryWritten": true,
    "amazonUrl": "https://www.amazon.com/s?k=Gryphon%27s+Valor+Mercedes+Lackey&i=digital-text",
    "amazonUrlType": "search"
+  },
+  {
+   "n": "43",
+   "title": "Vanyel and Vixen",
+   "year": 2027,
+   "firstEditionDate": "2027-08-31",
+   "publisher": "DAW hardcover",
+   "edition": "DAW hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Herald-Mage Vanyel partners with the sharp-tongued Healer Vixen to investigate a string of physical and magical attacks in the unclaimed lands between Valdemar and Rethwellan. The long mission tests their magic and spycraft, and raises the fear that it is a trap to keep Vanyel away from the Crown.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0FTFDLSDV",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle ASIN from the amazon.com listing found via web search (not opened)",
+   "coverFile": "mercedes-lackey/covers/lackey-valdemar-3/17-vanyel-and-vixen.jpg",
+   "coverSource": "publisher cover (Penguin Random House / DAW)",
+   "coverGenerated": false,
+   "group": null,
+   "upcoming": true
   }
  ],
  "sources": [

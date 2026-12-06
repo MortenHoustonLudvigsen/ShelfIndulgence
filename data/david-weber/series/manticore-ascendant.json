@@ -86,6 +86,29 @@
    "amazonUrl": "https://www.amazon.com/dp/B09PZ8M4D1",
    "amazonUrlType": "dp",
    "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
+  },
+  {
+   "n": "5",
+   "title": "A Call to Deception",
+   "year": 2027,
+   "firstEditionDate": "2027-02-02",
+   "publisher": "Baen hardcover",
+   "edition": "Baen hardcover",
+   "coauthor": "Timothy Zahn and Thomas Pope",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Queen Elizabeth II and her advisers start to piece together who has been striking at Manticore and undermining its alliances. The hidden enemy answers with an all-out attempt to decapitate the young Star Kingdom, and deception meets counter-deception as the fleets close in. Originally due in July 2026, it was delayed to February 2027.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/1668073315",
+   "amazonUrlType": "dp",
+   "amazonSource": "print ISBN-10 from the publisher (Simon & Schuster/Baen) listing",
+   "coverFile": "david-weber/covers/manticore-ascendant/05-a-call-to-deception.jpg",
+   "coverSource": "publisher cover (Baen)",
+   "coverGenerated": false,
+   "group": null,
+   "upcoming": true
   }
  ],
  "sources": [

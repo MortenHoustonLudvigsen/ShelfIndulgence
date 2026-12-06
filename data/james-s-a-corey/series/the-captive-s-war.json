@@ -44,6 +44,29 @@
    "group": null,
    "coverFile": "james-s-a-corey/covers/the-captive-s-war/02-the-faith-of-beasts.jpg",
    "coverSource": "Open Library scan of an early edition"
+  },
+  {
+   "n": "3",
+   "title": "The Captive's War, Book 3 (title to be announced)",
+   "year": 2027,
+   "firstEditionDate": "2027-10-12",
+   "publisher": "Orbit (UK) hardcover",
+   "edition": "Orbit (UK) hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The third novel of The Captive's War, following The Faith of Beasts. The publisher has scheduled it but has not yet announced its title or description.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/s?k=Captive%27s+War+3+James+S.+A.+Corey&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback (no verified amazon.com product page yet; UK ISBN 9780356517872)",
+   "coverFile": "james-s-a-corey/covers/the-captive-s-war/03-the-captive-s-war-book-3-title-to-be-announced.jpg",
+   "coverSource": "generated with tools/make_cover.py (no real cover published yet)",
+   "coverGenerated": true,
+   "group": null,
+   "upcoming": true
   }
  ],
  "sources": [

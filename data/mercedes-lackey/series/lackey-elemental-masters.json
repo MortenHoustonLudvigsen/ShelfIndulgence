@@ -323,6 +323,29 @@
    "summaryWritten": true,
    "amazonUrl": "https://www.amazon.com/s?k=The+Cyprian+Mercedes+Lackey&i=digital-text",
    "amazonUrlType": "search"
+  },
+  {
+   "n": "19",
+   "title": "A Wind Turned Dark with Burning",
+   "year": 2027,
+   "firstEditionDate": "2027-07-06",
+   "publisher": "DAW ebook",
+   "edition": "DAW ebook",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A Regency retelling of Cinderella in which the 'ugly' stepsisters are secretly Water and Earth mages acting as her protectors. They shield her from their dangerous mother while quietly seeking the truth about her father's death.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/s?k=A+Wind+Turned+Dark+with+Burning+Mercedes+Lackey&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback (no verified product page)",
+   "coverFile": "mercedes-lackey/covers/lackey-elemental-masters/20-a-wind-turned-dark-with-burning.jpg",
+   "coverSource": "generated with tools/make_cover.py (no real cover published yet)",
+   "coverGenerated": true,
+   "group": null,
+   "upcoming": true
   }
  ],
  "sources": [

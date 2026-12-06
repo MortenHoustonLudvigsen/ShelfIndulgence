@@ -1,0 +1,159 @@
+{
+ "_comment": "Amazon ebook (Kindle) orders found by the nightly routine in morten@2ps.dk (from:digital-no-reply@amazon.com). One entry per purchased title: title, asin, orderDate (YYYY-MM-DD), gmailMessageId, bookId (author-slug/series-slug/<n or title-slug>, null when unmatched; the build then tries ASIN matching). The build marks the matched book as owned in the ebook format; ownership-overrides.json wins.",
+ "purchases": [
+  {
+   "title": "Wings of Pegasus: A Blood on the Stars Adventure (Andromeda Chronicles Book 2)",
+   "asin": "B07VP8NS4K",
+   "orderDate": "2026-11-23",
+   "gmailMessageId": "1a209a0b1e2cef58",
+   "bookId": "jay-allan/andromeda-chronicles/2"
+  },
+  {
+   "title": "Andromeda Rising: A Blood on the Stars Adventure (Andromeda Chronicles Book 1)",
+   "asin": "B07P8JF7D2",
+   "orderDate": "2026-11-23",
+   "gmailMessageId": "1a209a0b1e2cef58",
+   "bookId": "jay-allan/andromeda-chronicles/1"
+  },
+  {
+   "title": "Hero's Trials (Heroes of Britannia Book 8)",
+   "asin": "B0GZ5LN1H8",
+   "orderDate": "2026-10-01",
+   "gmailMessageId": "1a0f83caa61c5900",
+   "bookId": "fred-hughes/heroes-of-britannia/8"
+  },
+  {
+   "title": "Victory on Terra (Book 12 of The Empire of Bones Saga)",
+   "asin": "B0878L289K",
+   "orderDate": "2026-10-01",
+   "gmailMessageId": "1a0f6f5baba97db4",
+   "bookId": "terry-mixon/the-empire-of-bones-saga/12"
+  },
+  {
+   "title": "Command Decisions (Book 3 of The Empire of Bones Saga)",
+   "asin": "B00UTNRZJC",
+   "orderDate": "2026-10-01",
+   "gmailMessageId": "1a0f6f5baba97db4",
+   "bookId": "terry-mixon/the-empire-of-bones-saga/3"
+  },
+  {
+   "title": "Race to Terra (Book 10 of The Empire of Bones Saga)",
+   "asin": "B07P1FR76M",
+   "orderDate": "2026-10-01",
+   "gmailMessageId": "1a0f6f5baba97db4",
+   "bookId": "terry-mixon/the-empire-of-bones-saga/10"
+  },
+  {
+   "title": "Ruined Terra (Book 11 of The Empire of Bones Saga)",
+   "asin": "B0815C3JGR",
+   "orderDate": "2026-10-01",
+   "gmailMessageId": "1a0f6f5baba97db4",
+   "bookId": "terry-mixon/the-empire-of-bones-saga/11"
+  },
+  {
+   "title": "Paying the Price (Book 5 of The Empire of Bones Saga)",
+   "asin": "B01GY2HANM",
+   "orderDate": "2026-10-01",
+   "gmailMessageId": "1a0f6f5baba97db4",
+   "bookId": "terry-mixon/the-empire-of-bones-saga/5"
+  },
+  {
+   "title": "Veil of Shadows (Book 2 of The Empire of Bones Saga)",
+   "asin": "B00O75RKGQ",
+   "orderDate": "2026-10-01",
+   "gmailMessageId": "1a0f6f5baba97db4",
+   "bookId": "terry-mixon/the-empire-of-bones-saga/2"
+  },
+  {
+   "title": "Empire Reborn (Book 15 of The Empire of Bones Saga)",
+   "asin": "B0FY47TW9X",
+   "orderDate": "2026-10-01",
+   "gmailMessageId": "1a0f6f5baba97db4",
+   "bookId": "terry-mixon/the-empire-of-bones-saga/15"
+  },
+  {
+   "title": "Recon in Force (Book 6 of The Empire of Bones Saga)",
+   "asin": "B01MRT53AG",
+   "orderDate": "2026-10-01",
+   "gmailMessageId": "1a0f6f5baba97db4",
+   "bookId": "terry-mixon/the-empire-of-bones-saga/6"
+  },
+  {
+   "title": "Hidden Enemies (Book 9 of The Empire of Bones Saga)",
+   "asin": "B07GTBHP35",
+   "orderDate": "2026-10-01",
+   "gmailMessageId": "1a0f6f5baba97db4",
+   "bookId": "terry-mixon/the-empire-of-bones-saga/9"
+  },
+  {
+   "title": "Ghosts of Empire (Book 4 of The Empire of Bones Saga)",
+   "asin": "B019BSOF0C",
+   "orderDate": "2026-10-01",
+   "gmailMessageId": "1a0f6f5baba97db4",
+   "bookId": "terry-mixon/the-empire-of-bones-saga/4"
+  },
+  {
+   "title": "The Terra Gambit (Book 8 of The Empire of Bones Saga)",
+   "asin": "B07B1NFRTX",
+   "orderDate": "2026-10-01",
+   "gmailMessageId": "1a0f6f5baba97db4",
+   "bookId": "terry-mixon/the-empire-of-bones-saga/8"
+  },
+  {
+   "title": "Gunboat Diplomacy (Book 14 of The Empire of Bones Saga)",
+   "asin": "B09DB37BLK",
+   "orderDate": "2026-10-01",
+   "gmailMessageId": "1a0f6f5baba97db4",
+   "bookId": "terry-mixon/the-empire-of-bones-saga/14"
+  },
+  {
+   "title": "When Luck Runs Out (Book 13 of The Empire of Bones Saga)",
+   "asin": "B08MZ2T431",
+   "orderDate": "2026-10-01",
+   "gmailMessageId": "1a0f6f5baba97db4",
+   "bookId": "terry-mixon/the-empire-of-bones-saga/13"
+  },
+  {
+   "title": "Empire of Bones (Book 1 of The Empire of Bones Saga)",
+   "asin": "B00M5KESGA",
+   "orderDate": "2026-10-01",
+   "gmailMessageId": "1a0f6f5baba97db4",
+   "bookId": "terry-mixon/the-empire-of-bones-saga/1"
+  },
+  {
+   "title": "Behind Enemy Lines (Book 7 of The Empire of Bones Saga)",
+   "asin": "B07112PM4L",
+   "orderDate": "2026-10-01",
+   "gmailMessageId": "1a0f6f5baba97db4",
+   "bookId": "terry-mixon/the-empire-of-bones-saga/7"
+  },
+  {
+   "title": "Roadside Assistance",
+   "asin": "B0CRY8B8LR",
+   "orderDate": "2026-09-26",
+   "gmailMessageId": "1a0df9e9c2500ee7",
+   "bookId": "alastair-mayer/t-space-alpha-centauri/roadside-assistance"
+  },
+  {
+   "title": "Kakuloa: The Downhill Slide",
+   "asin": "B0DFR8WNJP",
+   "orderDate": "2026-09-26",
+   "gmailMessageId": "1a0df9e9c2500ee7",
+   "bookId": "alastair-mayer/kakuloa/2"
+  },
+  {
+   "title": "Shakeup: A T-Space Short Adventure",
+   "asin": "B0BRR7Z81X",
+   "orderDate": "2026-09-26",
+   "gmailMessageId": "1a0df9e9c2500ee7",
+   "bookId": "alastair-mayer/t-space-alpha-centauri/shakeup"
+  },
+  {
+   "title": "Winds of Defiance (Secession War Book 5)",
+   "asin": "B0HHNBRRJS",
+   "orderDate": "2026-09-13",
+   "gmailMessageId": "1a09b6f1c1e342f8",
+   "bookId": "d-j-holmes/holmes-secession-war/5"
+  }
+ ]
+}

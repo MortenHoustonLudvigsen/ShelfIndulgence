@@ -1,0 +1,40 @@
+{
+ "series": "Extinct",
+ "author": "Orson Scott Card",
+ "authorSlug": "orson-scott-card",
+ "genre": "Science Fiction",
+ "description": "A new science fiction series from Tor, set on an Earth restored centuries after humanity was wiped out in an alien war.",
+ "firstYear": 2027,
+ "maps": [],
+ "sources": [
+  "https://torpublishinggroup.com/series/extinct/",
+  "https://www.goodreads.com/book/show/255977115-burning-water"
+ ],
+ "slug": "extinct",
+ "amazonSeriesUrl": null,
+ "books": [
+  {
+   "n": "1",
+   "title": "Burning Water",
+   "year": 2027,
+   "firstEditionDate": "2027-05-18",
+   "publisher": "Tor hardcover",
+   "edition": "Tor hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Four centuries after humanity was wiped out in a war between alien civilizations, a restored Earth sees a small group of humans brought back to life. Their purpose is unclear, but it is tied to a weapon one alien faction left behind in the hope of ending the war.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/1250754380",
+   "amazonUrlType": "dp",
+   "amazonSource": "print ISBN-10 from the amazon.com listing found via web search (not opened)",
+   "coverFile": "orson-scott-card/covers/extinct/01-burning-water.jpg",
+   "coverSource": "generated with tools/make_cover.py (no real cover published yet)",
+   "coverGenerated": true,
+   "group": null,
+   "upcoming": true
+  }
+ ]
+}

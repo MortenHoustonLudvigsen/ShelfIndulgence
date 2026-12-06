@@ -533,6 +533,28 @@
    "coverFile": "vaughn-heppner/covers/the-lost-starship/25-the-lost-maddox.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
+  },
+  {
+   "n": "26",
+   "title": "The Lost Time",
+   "year": 2026,
+   "firstEditionDate": "2026-11-18",
+   "publisher": "Independently published Kindle Edition",
+   "edition": "Independently published Kindle Edition",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Captain Maddox is sent after Ulmoch and its hyper-spatial-tube technology, on a mission that hides a plot against his life. When it goes wrong he wakes on a debris-strewn planet with weeks missing from his memory, and sets out after the creature that took Meta.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0HN65XRKC",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle ASIN from the Amazon listing found via web search (not opened on amazon.com)",
+   "coverFile": "vaughn-heppner/covers/the-lost-starship/26-the-lost-time.jpg",
+   "coverSource": "generated with tools/make_cover.py (no real cover published yet)",
+   "coverGenerated": true,
+   "group": null
   }
  ],
  "coverStack": "vaughn-heppner/stacks/the-lost-starship.png",
