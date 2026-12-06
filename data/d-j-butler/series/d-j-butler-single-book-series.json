@@ -1,0 +1,57 @@
+{
+ "series": "D. J. Butler: Single-Book Series",
+ "slug": "d-j-butler-single-book-series",
+ "author": "D. J. Butler",
+ "authorSlug": "d-j-butler",
+ "genre": "Science Fiction",
+ "description": "Standalone novels: a private-eye job around a haunted probate, and a colony-world thriller about a company man trying to keep his family alive.",
+ "firstYear": 2020,
+ "maps": [],
+ "sources": [
+  "https://sf-encyclopedia.com/entry/butler_d_j",
+  "https://www.isfdb.org/cgi-bin/title.cgi?2851480"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Wilding Probate",
+   "year": 2020,
+   "firstEditionDate": "2020",
+   "publisher": "Immortal Works",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Bucky McCrae, a working private investigator in a slightly stranger America, is hired to help settle a will, and finds that the Wilding family fortune is guarded by more than lawyers.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "d-j-butler/covers/d-j-butler-single-book-series/01-the-wilding-probate.jpg",
+   "coverSource": "typographic stand-in; no English-language cover scan found",
+   "coverGenerated": true,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Wilding+Probate+D.+J.+Butler&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened"
+  },
+  {
+   "n": "2",
+   "title": "Abbott in Darkness",
+   "year": 2022,
+   "firstEditionDate": "2022",
+   "publisher": "Baen Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "John Abbott takes a corporate posting on a distant, barely settled world, and has to keep his family alive when the company, the colony and the planet itself start to go wrong.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "d-j-butler/covers/d-j-butler-single-book-series/02-abbott-in-darkness.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781982126094-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Abbott+in+Darkness+D.+J.+Butler&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781982126094"
+  }
+ ]
+}

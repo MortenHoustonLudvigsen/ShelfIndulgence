@@ -1,0 +1,17 @@
+{
+ "name": "Marc Stiegler",
+ "slug": "marc-stiegler",
+ "authorSort": "Stiegler, Marc",
+ "primaryGenre": "Science Fiction",
+ "description": "American software developer and science fiction writer, known for near-future stories about information, AI and networks, including the Baen novels David's Sling and Earthweb.",
+ "standalones": [],
+ "series": [
+  "marc-stiegler-single-book-series",
+  "the-brains-trust"
+ ],
+ "amazonAuthorUrl": null,
+ "about": [
+  "The later indie thrillers from 2021 onward (Triple Cross, Double Tap, Power Play, and Ignited with Michael Anderle) look like a separate thriller sequence and are left out of this pass; they can be added if Morten wants them.",
+  "The short-story collection The Gentle Seduction (1990) is omitted, as are individual stories."
+ ]
+}

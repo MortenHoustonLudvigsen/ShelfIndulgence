@@ -1,0 +1,57 @@
+{
+ "series": "Time Trials",
+ "slug": "time-trials",
+ "author": "D. J. Butler",
+ "authorSlug": "d-j-butler",
+ "genre": "Science Fiction",
+ "description": "Adventure time-travel, written with M. A. Rothman, that drops a modern archaeologist into a deep past already at war with something from outside the world.",
+ "firstYear": 2023,
+ "maps": [],
+ "sources": [
+  "https://sf-encyclopedia.com/entry/butler_d_j"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "Time Trials",
+   "year": 2023,
+   "firstEditionDate": "2023",
+   "publisher": "Baen Books",
+   "coauthor": "M. A. Rothman",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "An archaeologist is thrown into a distant past at the edge of pre-dynastic Egypt, where human beings are close to being wiped out and something not human is already hunting them. Written with M. A. Rothman.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "d-j-butler/covers/time-trials/01-time-trials.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781982192488-lg_1.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Time+Trials+D.+J.+Butler&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781982192488"
+  },
+  {
+   "n": "2",
+   "title": "Ice Trials",
+   "year": 2024,
+   "firstEditionDate": "2024",
+   "publisher": "Baen Books",
+   "coauthor": "M. A. Rothman",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The Time Trials story continues as the survivors are carried through a portal to a harsh new place and have to fight again to stay alive. Written with M. A. Rothman.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "d-j-butler/covers/time-trials/02-ice-trials.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781982193805-lg_1.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Ice+Trials+D.+J.+Butler&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781982193805"
+  }
+ ]
+}

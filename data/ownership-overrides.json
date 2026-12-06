@@ -388,6 +388,36 @@
    "date": "2026-12-06",
    "issue": null,
    "source": "baen"
+  },
+  "howard-l-myers/howard-l-myers-single-book-series/2": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "marc-stiegler/marc-stiegler-single-book-series/3": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "scott-g-gier/genellan/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "les-johnson/les-johnson-edited-anthologies/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "d-j-butler/witchy-war/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
   }
  }
 }

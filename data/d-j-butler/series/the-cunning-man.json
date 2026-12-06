@@ -1,0 +1,57 @@
+{
+ "series": "The Cunning Man",
+ "slug": "the-cunning-man",
+ "author": "D. J. Butler",
+ "authorSlug": "d-j-butler",
+ "genre": "Fantasy",
+ "description": "Mid-century American fantasies, written with Aaron Michael Ritchey, about a working cunning man who takes cases in a country where the old magic never quite died.",
+ "firstYear": 2019,
+ "maps": [],
+ "sources": [
+  "https://www.simonandschuster.com/authors/D-J-Butler/2102319137"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Cunning Man",
+   "year": 2019,
+   "firstEditionDate": "2019",
+   "publisher": "Baen Books",
+   "coauthor": "Aaron Michael Ritchey",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In a mid-twentieth-century America where folk magic still works, a practitioner who calls himself a cunning man is hired into a mystery that will not stay ordinary. Written with Aaron Michael Ritchey.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "d-j-butler/covers/the-cunning-man/01-the-cunning-man.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781982124168-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Cunning+Man+D.+J.+Butler&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781982124168"
+  },
+  {
+   "n": "2",
+   "title": "The Jupiter Knife",
+   "year": 2020,
+   "firstEditionDate": "2020",
+   "publisher": "Baen Books",
+   "coauthor": "Aaron Michael Ritchey",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The cunning man is drawn into another case, this one tied to a weapon and a secret that people will kill to keep. Written with Aaron Michael Ritchey.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "d-j-butler/covers/the-cunning-man/02-the-jupiter-knife.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781982125189-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Jupiter+Knife+D.+J.+Butler&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781982125189"
+  }
+ ]
+}

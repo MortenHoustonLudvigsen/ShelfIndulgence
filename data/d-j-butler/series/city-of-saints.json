@@ -1,0 +1,37 @@
+{
+ "series": "City of Saints",
+ "slug": "city-of-saints",
+ "author": "D. J. Butler",
+ "authorSlug": "d-j-butler",
+ "genre": "Alternate History",
+ "description": "A steampunk Civil War adventure in which secret agents ride into the American West and find airships, gadgets and a very different Deseret.",
+ "firstYear": 2013,
+ "maps": [],
+ "sources": [
+  "https://sf-encyclopedia.com/entry/butler_d_j",
+  "https://www.simonandschuster.com/authors/D-J-Butler/2102319137"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "City of the Saints",
+   "year": 2013,
+   "firstEditionDate": "2013",
+   "publisher": "WordFire Press",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In a steampunk American Civil War, agents including a version of Edgar Allan Poe and Sam Clemens are sent west into Mormon country, where airships and odd science change the shape of the fight. A 2013 novel built from earlier self-published parts.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "d-j-butler/covers/city-of-saints/01-city-of-the-saints.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/8920201-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=City+of+the+Saints+D.+J.+Butler&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781614753483"
+  }
+ ]
+}

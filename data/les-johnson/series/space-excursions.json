@@ -1,0 +1,58 @@
+{
+ "series": "Space Excursions",
+ "slug": "space-excursions",
+ "author": "Les Johnson",
+ "authorSlug": "les-johnson",
+ "genre": "Hard Science Fiction",
+ "description": "Near-future missions into cislunar space and the asteroids, written with Travis S. Taylor, in which private industry and NASA share the risks of going back out.",
+ "firstYear": 2010,
+ "maps": [],
+ "sources": [
+  "https://sf-encyclopedia.com/entry/johnson_les",
+  "https://www.lesjohnsonauthor.com/books.html",
+  "https://www.isfdb.org/cgi-bin/ea.cgi?Les_Johnson"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "Back to the Moon",
+   "year": 2010,
+   "firstEditionDate": "2010",
+   "publisher": "Baen Books",
+   "coauthor": "Travis S. Taylor",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The United States tries to return to the Moon with private partners, and the first mission becomes a rescue as well as a landing. Written with Travis S. Taylor.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "les-johnson/covers/space-excursions/01-back-to-the-moon.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/8621318-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Back+to+the+Moon+Les+Johnson&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened"
+  },
+  {
+   "n": "2",
+   "title": "On to the Asteroid",
+   "year": 2016,
+   "firstEditionDate": "2016",
+   "publisher": "Baen Books",
+   "coauthor": "Travis S. Taylor",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A follow-up spaceflight adventure in which a mission into the solar system goes badly wrong and has to be saved with the tools of a new commercial space age. Written with Travis S. Taylor.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "les-johnson/covers/space-excursions/02-on-to-the-asteroid.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/8861547-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=On+to+the+Asteroid+Les+Johnson&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "148148267X"
+  }
+ ]
+}

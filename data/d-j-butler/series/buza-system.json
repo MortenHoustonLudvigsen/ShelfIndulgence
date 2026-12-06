@@ -1,0 +1,57 @@
+{
+ "series": "Buza System",
+ "slug": "buza-system",
+ "author": "D. J. Butler",
+ "authorSlug": "d-j-butler",
+ "genre": "Science Fiction",
+ "description": "A far-future coming-of-age story in a managed community in the American West, and what happens when its young people look hard at the system that raised them.",
+ "firstYear": 2014,
+ "maps": [],
+ "sources": [
+  "https://sf-encyclopedia.com/entry/butler_d_j"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "Crecheling",
+   "year": 2014,
+   "firstEditionDate": "2014",
+   "publisher": "WordFire Press",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In a carefully managed future community in the American West, a young woman coming of age has to decide whether the world that raised her is as finished and kind as it claims to be.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "d-j-butler/covers/buza-system/01-crecheling.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/9152584-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Crecheling+D.+J.+Butler&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "1614753032"
+  },
+  {
+   "n": "2",
+   "title": "Urbane",
+   "year": 2014,
+   "firstEditionDate": "2014",
+   "publisher": "WordFire Press",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The sequel to Crecheling, following the same ruined-earth setting as its heroine walks out into a wider and less protected world.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "d-j-butler/covers/buza-system/02-urbane.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/8450640-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Urbane+D.+J.+Butler&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "1614754268"
+  }
+ ]
+}

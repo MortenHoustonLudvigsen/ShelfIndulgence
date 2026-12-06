@@ -1,0 +1,58 @@
+{
+ "series": "Orion's Arm",
+ "slug": "orions-arm",
+ "author": "Les Johnson",
+ "authorSlug": "les-johnson",
+ "genre": "Hard Science Fiction",
+ "description": "Expeditions to the Proxima Centauri system, written with Travis S. Taylor, in which first contact may be with something that was already there in the local myths.",
+ "firstYear": 2021,
+ "maps": [],
+ "sources": [
+  "https://www.lesjohnsonauthor.com/books.html",
+  "https://sf-encyclopedia.com/entry/johnson_les"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "Saving Proxima",
+   "year": 2021,
+   "firstEditionDate": "2021",
+   "publisher": "Baen Books",
+   "coauthor": "Travis S. Taylor",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A message from the Proxima system sends a twenty-first-century expedition to our nearest stellar neighbour, where the explorers have to decide what is waiting for them — and what it wants. Written with Travis S. Taylor.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "les-johnson/covers/orions-arm/01-saving-proxima.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781982125509-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Saving+Proxima+Les+Johnson&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781982125509"
+  },
+  {
+   "n": "2",
+   "title": "Crisis at Proxima",
+   "year": 2024,
+   "firstEditionDate": "2024",
+   "publisher": "Baen Books",
+   "coauthor": "Travis S. Taylor",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The sequel to Saving Proxima, in which discoveries around Proxima raise a harder question: what if the old stories of dangerous gods in that system were remembering something real? Written with Travis S. Taylor.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "les-johnson/covers/orions-arm/02-crisis-at-proxima.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/14800711-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Crisis+at+Proxima+Les+Johnson&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "1982193751"
+  }
+ ]
+}
