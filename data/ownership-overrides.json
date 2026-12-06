@@ -78,11 +78,16 @@
       "paperback": true,
       "date": "2026-12-06",
       "issue": 27
+    },
+    "margaret-weis/dragonlance-legends/1": {
+      "paperback": true,
+      "date": "2026-12-06",
+      "issue": 28
+    },
+    "david-brin/uplift-storm-trilogy/3": {
+      "paperback": true,
+      "date": "2026-12-06",
+      "issue": 22
     }
-  },
-  "margaret-weis/dragonlance-legends/1": {
-    "paperback": true,
-    "date": "2026-12-06",
-    "issue": 28
   }
 }

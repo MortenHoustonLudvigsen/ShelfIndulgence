@@ -39,7 +39,7 @@
    "amazonUrlType": "dp",
    "amazonSource": "ISBN-10 0880382651 (Open Library / ISFDB / bibliography; not fetched from amazon.com)",
    "coverFile": "margaret-weis/covers/dragonlance-legends/01-time-of-the-twins.jpg",
-   "coverSource": "Open Library cover (https://covers.openlibrary.org/b/id/3106802-L.jpg)",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/14409357-L.jpg)",
    "coverGenerated": false,
    "author": "Margaret Weis and Tracy Hickman"
   },
@@ -61,7 +61,7 @@
    "amazonUrlType": "dp",
    "amazonSource": "ISBN-10 088038266X (Open Library / ISFDB / bibliography; not fetched from amazon.com)",
    "coverFile": "margaret-weis/covers/dragonlance-legends/02-war-of-the-twins.jpg",
-   "coverSource": "Open Library cover (https://covers.openlibrary.org/b/id/4152195-L.jpg)",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/547039-L.jpg)",
    "coverGenerated": false,
    "author": "Margaret Weis and Tracy Hickman"
   },

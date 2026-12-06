@@ -36,7 +36,7 @@
    "amazonUrlType": "dp",
    "amazonSource": "ISBN-10 0786937424 from Open Library (not fetched from amazon.com)",
    "coverFile": "margaret-weis/covers/dark-disciple/01-amber-and-ashes.jpg",
-   "coverSource": "Open Library cover (https://covers.openlibrary.org/b/id/4247526-L.jpg)",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/14811722-L.jpg)",
    "coverGenerated": false
   },
   {
@@ -78,7 +78,7 @@
    "amazonUrlType": "dp",
    "amazonSource": "ISBN-10 0786950668 from Open Library (not fetched from amazon.com)",
    "coverFile": "margaret-weis/covers/dark-disciple/03-amber-and-blood.jpg",
-   "coverSource": "Open Library cover (https://covers.openlibrary.org/b/id/5094774-L.jpg)",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/14811704-L.jpg)",
    "coverGenerated": false
   }
  ]

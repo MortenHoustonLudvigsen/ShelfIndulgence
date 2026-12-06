@@ -189,6 +189,7 @@ def main():
     for f in ("build_site.py", "stacks.py", "style.css", "check_links.py", "shots.sh", "assemble_repo.py", "export_mccaffrey_mixon.py", "actions.js", "actions_test.js", "search.js", "search_test.js", "view.js", "view_test.js", "formats_test.py"):
         if (HERE / f).exists(): shutil.copy2(HERE / f, tools / f)
     shutil.copy2(LIB / "tools" / "make_cover.py", tools / "make_cover.py")
+    shutil.copy2(LIB / "tools" / "fetch_cover.py", tools / "fetch_cover.py")
     icons_src, icons_dst = HERE / "icons", tools / "icons"
     if icons_src.is_dir():
         if icons_dst.exists(): shutil.rmtree(icons_dst)
