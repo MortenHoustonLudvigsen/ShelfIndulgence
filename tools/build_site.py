@@ -307,9 +307,12 @@ def ownership_link(a, s, b, fmt="kindle"):
     want = not have
     text, prefix = ui["mark"] if want else ui["unmark"]
     title = f'{prefix}: {b["title"]} ({s["series"]})'
+    author = b.get("_ownAuthor") or a["slug"]
+    series = b.get("_ownSeries") or s["slug"]
+    book = b.get("_ownBook") or book_field(b)
     return issue_link("own", title, {
-        "type": "book", "author": a["slug"], "series": s["slug"],
-        "book": book_field(b), "format": fmt, "owned": want,
+        "type": "book", "author": author, "series": series,
+        "book": book, "format": fmt, "owned": want,
     }, css="own-toggle", text=text,
         extra=f' data-own="{esc(rec_id_next(a, s, b))}" data-fmt="{fmt}" data-want="{1 if want else 0}"')
 
@@ -352,7 +355,8 @@ def series_overlay(s, size=""):
     return fmt_overlay(ks > 0, ps > 0, size, tip)
 
 def rec_id_next(a, s, b):
-    return f'{a["slug"]}/{s["slug"]}/{book_key(b)}'
+    """Stable book id. Co-authored listings share the canonical id set by apply_formats."""
+    return b.get("_ownId") or f'{a["slug"]}/{s["slug"]}/{book_key(b)}'
 
 def rec_id_unstarted(p):
     return p.get("id") or f'{p["author"]}/{p["series"]}'
@@ -482,33 +486,177 @@ def amazon_asin(b):
     m = re.search(r"/dp/([A-Z0-9]{10})", b.get("amazonUrl") or "", re.I)
     return m.group(1).upper() if m else None
 
+def norm_book_title(t):
+    s = (t or "").casefold().replace("\u2019", "'").replace("\u2018", "'").replace("`", "'")
+    s = re.sub(r"[^a-z0-9]+", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+def series_parties(a, s):
+    """Author slugs that belong to this listing: the page, authorSlug, and coAuthorSlugs."""
+    parties = {a["slug"]}
+    if s.get("authorSlug"):
+        parties.add(s["authorSlug"])
+    for c in s.get("coAuthorSlugs") or []:
+        if c:
+            parties.add(c)
+    return parties
+
+def listing_book_titles(s):
+    return {norm_book_title(b.get("title")) for b in s.get("books") or [] if b.get("title")}
+
+def is_coauthor_listing(a, s):
+    """True if this listing is (or belongs to) a co-authored series, not a solo work on one page."""
+    if s.get("coAuthorSlugs"):
+        return True
+    return bool(s.get("authorSlug") and s["authorSlug"] != a["slug"])
+
+def listings_same_series(a1, s1, a2, s2):
+    """True when two author listings are the same co-authored series, not merely the same slug."""
+    # Two series on the same author page are distinct, even if a title coincides.
+    if a1["slug"] == a2["slug"]:
+        return False
+    if not (series_parties(a1, s1) & series_parties(a2, s2)):
+        return False
+    if not (is_coauthor_listing(a1, s1) or is_coauthor_listing(a2, s2)):
+        return False
+    if s1.get("slug") and s1["slug"] == s2.get("slug"):
+        return True
+    t1, t2 = norm_book_title(s1.get("series")), norm_book_title(s2.get("series"))
+    if t1 and t1 == t2:
+        return True
+    A, B = listing_book_titles(s1), listing_book_titles(s2)
+    if not A or not B:
+        return False
+    inter = A & B
+    if not inter:
+        return False
+    smaller = min(len(A), len(B))
+    return len(inter) == smaller or len(inter) / smaller >= 0.5
+
+def group_series_listings(authors):
+    """Union-find groups of (author, series) that are the same co-authored series."""
+    nodes = [(a, s) for a in authors for s in a.get("seriesData") or []]
+    parent = list(range(len(nodes)))
+
+    def find(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+
+    def union(i, j):
+        ri, rj = find(i), find(j)
+        if ri != rj:
+            parent[rj] = ri
+
+    for i in range(len(nodes)):
+        for j in range(i + 1, len(nodes)):
+            if listings_same_series(*nodes[i], *nodes[j]):
+                union(i, j)
+    groups = {}
+    for i, node in enumerate(nodes):
+        groups.setdefault(find(i), []).append(node)
+    return list(groups.values())
+
+def cluster_books(listings):
+    """Within a series group, cluster listings of the same book by normalised title."""
+    buckets = {}
+    for a, s in listings:
+        for b in s.get("books") or []:
+            key = norm_book_title(b.get("title")) or f"{a['slug']}/{s['slug']}/{book_key(b)}"
+            buckets.setdefault(key, []).append((a, s, b))
+    return list(buckets.values())
+
+def canonical_listing(cluster):
+    """Prefer the primary authorSlug listing that has this book, else the fullest series, then slug."""
+    def sort_key(item):
+        a, s, b = item
+        primary = 0 if a["slug"] == (s.get("authorSlug") or a["slug"]) else 1
+        return (primary, -len(s.get("books") or []), a["slug"], s["slug"], book_key(b))
+    return sorted(cluster, key=sort_key)[0]
+
+def all_book_keys(cluster, canon=None):
+    keys = []
+    seen = set()
+    for a, s, b in cluster + (([canon] if canon else [])):
+        for k in book_id_keys(a, s, b):
+            if k not in seen:
+                seen.add(k)
+                keys.append(k)
+    return keys
+
 def apply_formats(authors):
     """Per book, which formats are owned. Precedence, per format (later wins):
     Kindle (= Kindle or any other ebook): series JSON 'owned' (Kindle library) < kindle-purchases.json < ownership-overrides kindle.
     Paperback: paperback-purchases.json < ownership-overrides paperback.
-    Then b['owned'] = Kindle or paperback, so every 'owned' on the site means any format."""
-    for a in authors:
-        for s in a["seriesData"]:
-            for b in s["books"]:
-                keys = book_id_keys(a, s, b)
-                asin = amazon_asin(b)
-                have = {"kindle": bool(b.get("owned")), "paperback": False}
-                ksrc = ["library"] if have["kindle"] else []
-                for fmt in FORMATS:
-                    if any(k in PURCH[fmt] for k in keys) or (asin and asin in PURCH_ASIN[fmt]):
-                        have[fmt] = True
-                        if fmt == "kindle": ksrc.append("purchase")
-                hit = next((OWN[k] for k in keys if k in OWN), None)
-                if hit:
-                    for fmt in FORMATS:
-                        if hit.get(fmt) is not None:
-                            have[fmt] = bool(hit[fmt])
-                            if fmt == "kindle":
-                                ksrc = ["override"] if hit[fmt] else []
-                    b["_ownedOverride"] = True
-                b["_ksrc"] = ksrc
-                b["_fmt"] = {"k": have["kindle"], "p": have["paperback"]}
-                b["owned"] = have["kindle"] or have["paperback"]
+    Then b['owned'] = Kindle or paperback, so every 'owned' on the site means any format.
+
+    Co-authored listings of the same book share one canonical id (primary author / series / book)
+    and one ownership result. An override, purchase, or Kindle-library flag on any listing's key
+    applies to every listing of that book. The build fails if two listings of the same book
+    would still disagree after that merge.
+    """
+    for cluster in (book for group in group_series_listings(authors) for book in cluster_books(group)):
+        canon_a, canon_s, canon_b = canonical_listing(cluster)
+        canon_id = f'{canon_a["slug"]}/{canon_s["slug"]}/{book_key(canon_b)}'
+        canon_book = book_field(canon_b)
+        keys = all_book_keys(cluster, (canon_a, canon_s, canon_b))
+        asins = {amazon_asin(b) for _a, _s, b in cluster if amazon_asin(b)}
+        have = {"kindle": any(bool(b.get("owned")) for _a, _s, b in cluster), "paperback": False}
+        ksrc = ["library"] if have["kindle"] else []
+        for fmt in FORMATS:
+            if any(k in PURCH[fmt] for k in keys) or any(asin in PURCH_ASIN[fmt] for asin in asins):
+                have[fmt] = True
+                if fmt == "kindle":
+                    ksrc.append("purchase")
+        hits = [(k, OWN[k]) for k in keys if k in OWN]
+        if hits:
+            for fmt in FORMATS:
+                vals = [(hit.get("date") or "", k == canon_id, k, hit[fmt]) for k, hit in hits if hit.get(fmt) is not None]
+                if not vals:
+                    continue
+                uniq = {v[3] for v in vals}
+                if len(uniq) > 1:
+                    shown = ", ".join(f"{k}={val}" for _d, _c, k, val in vals)
+                    warnings.append(
+                        f"ownership: conflicting {fmt} overrides for {canon_id} ({shown}); "
+                        "using the latest dated value, canonical key first on a tie"
+                    )
+                # latest date wins; on a tie, prefer the canonical key (True sorts after False... we want canonical first so reverse c)
+                vals.sort(key=lambda x: (x[0], x[1]))
+                have[fmt] = bool(vals[-1][3])
+                if fmt == "kindle":
+                    ksrc = ["override"] if have[fmt] else []
+        for a, s, b in cluster:
+            if hits:
+                b["_ownedOverride"] = True
+            b["_ksrc"] = list(ksrc)
+            b["_fmt"] = {"k": have["kindle"], "p": have["paperback"]}
+            b["owned"] = have["kindle"] or have["paperback"]
+            b["_ownId"] = canon_id
+            b["_ownAuthor"] = canon_a["slug"]
+            b["_ownSeries"] = canon_s["slug"]
+            b["_ownBook"] = canon_book
+    check_shared_ownership(authors)
+
+def check_shared_ownership(authors):
+    """Fail the build if co-author listings of the same book still have different ownership."""
+    for group in group_series_listings(authors):
+        if len(group) < 2:
+            continue
+        for cluster in cluster_books(group):
+            if len(cluster) < 2:
+                continue
+            states = []
+            for a, s, b in cluster:
+                states.append(((a["slug"], s["slug"], book_key(b)), book_fmt(b), bool(b.get("owned"))))
+            fmts = {st[1] for st in states}
+            owns = {st[2] for st in states}
+            if len(fmts) > 1 or len(owns) > 1:
+                detail = ", ".join(f"{i[0][0]}/{i[0][1]}/{i[0][2]} k={i[1][0]} p={i[1][1]} owned={i[2]}" for i in states)
+                errors.append(
+                    f"ownership: co-author listings of the same book disagree ({detail})"
+                )
 
 def load():
     load_exclusions()
