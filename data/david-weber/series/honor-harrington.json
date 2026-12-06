@@ -454,6 +454,27 @@
    "coverFile": "david-weber/covers/honor-harrington/23-challenges.jpg",
    "coverGenerated": false,
    "amazonUrl": "https://www.amazon.com/s?k=Challenges+David+Weber&i=digital-text"
+  },
+  {
+   "n": "C1",
+   "title": "House of Steel",
+   "year": "2013",
+   "publisher": "Baen Books",
+   "edition": "Baen Books hardcover",
+   "coauthor": "BuNine",
+   "coverArtist": null,
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/isbn/1451638930-L.jpg)",
+   "group": "Honorverse companion",
+   "owned": false,
+   "ownedNote": "",
+   "summary": "A companion to the Honor Harrington novels. It combines a long story of Roger Winton's early life and the founding years of the Star Kingdom's navy with a detailed reference to the ships, weapons and history of the Honorverse, put together with the BuNine consultancy.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "coverFile": "david-weber/covers/honor-harrington/24-house-of-steel.jpg",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/dp/1451638930",
+   "amazonUrlType": "dp",
+   "amazonSource": "print edition ISBN-10 from Open Library (title and author matched; not opened on Amazon)"
   }
  ],
  "sources": [

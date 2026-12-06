@@ -19,9 +19,25 @@
   "Bridgehead (1986)",
   "Kill Ratio (1987, with Janet Morris)",
   "Target (1989, with Janet Morris)",
-  "Starliner (1992)",
+  {
+   "title": "Old Nathan",
+   "year": 1991,
+   "owned": true,
+   "source": "baen"
+  },
+  {
+   "title": "Starliner",
+   "year": 1992,
+   "owned": true,
+   "source": "baen"
+  },
   "Enemy of My Enemy (1995, with Ben Ohlander)",
-  "Redliners (1996)",
+  {
+   "title": "Redliners",
+   "year": 1996,
+   "owned": true,
+   "source": "baen"
+  },
   "Patriots (1996)"
  ],
  "series": [

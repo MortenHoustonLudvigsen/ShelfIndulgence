@@ -1,93 +1,393 @@
 {
-  "_comment": "Manual ownership toggles from the site, per format. Keys are author-slug/series-slug/<book n or title-slug>. Each value is an object with optional 'kindle' and 'paperback' (true or false; a missing key means no override for that format), 'date' (YYYY-MM-DD) and 'issue' (GitHub issue number or null). Overrides are applied last, per format, and always win over the Kindle library data, kindle-purchases.json and paperback-purchases.json. Legacy {\"owned\": x} values are read as {\"kindle\": x}. Time Scout 1-4 (issues 4-7) were migrated on 2026-12-05 as paperback only: Morten confirmed they are not on Kindle.",
-  "overrides": {
-    "robert-asprin/time-scout/1": {
-      "kindle": false,
-      "paperback": true,
-      "date": "2026-12-05",
-      "issue": 4
-    },
-    "robert-asprin/time-scout/2": {
-      "kindle": false,
-      "paperback": true,
-      "date": "2026-12-05",
-      "issue": 5
-    },
-    "robert-asprin/time-scout/4": {
-      "kindle": false,
-      "paperback": true,
-      "date": "2026-12-05",
-      "issue": 7
-    },
-    "robert-asprin/time-scout/3": {
-      "kindle": false,
-      "paperback": true,
-      "date": "2026-12-05",
-      "issue": 6
-    },
-    "david-brin/uplift-storm-trilogy/1": {
-      "paperback": true,
-      "date": "2026-12-05",
-      "issue": 24
-    },
-    "margaret-weis/dragonlance-chronicles/1": {
-      "kindle": true,
-      "date": "2026-12-06",
-      "issue": null,
-      "source": "kindle-device"
-    },
-    "margaret-weis/dragonlance-chronicles/2": {
-      "kindle": true,
-      "date": "2026-12-06",
-      "issue": null,
-      "source": "kindle-device"
-    },
-    "tracy-hickman/dragonlance-chronicles/1": {
-      "kindle": true,
-      "date": "2026-12-06",
-      "issue": null,
-      "source": "kindle-device"
-    },
-    "tracy-hickman/dragonlance-chronicles/2": {
-      "kindle": true,
-      "date": "2026-12-06",
-      "issue": null,
-      "source": "kindle-device"
-    },
-    "margaret-weis/rose-of-the-prophet/1": {
-      "paperback": true,
-      "date": "2026-12-06",
-      "issue": 25
-    },
-    "margaret-weis/dragonlance-legends/3": {
-      "paperback": true,
-      "date": "2026-12-06",
-      "issue": 30
-    },
-    "margaret-weis/rose-of-the-prophet/2": {
-      "paperback": true,
-      "date": "2026-12-06",
-      "issue": 26
-    },
-    "margaret-weis/dragonlance-legends/2": {
-      "paperback": true,
-      "date": "2026-12-06",
-      "issue": 29
-    },
-    "margaret-weis/rose-of-the-prophet/3": {
-      "paperback": true,
-      "date": "2026-12-06",
-      "issue": 27
-    },
-    "margaret-weis/dragonlance-legends/1": {
-      "paperback": true,
-      "date": "2026-12-06",
-      "issue": 28
-    },
-    "david-brin/uplift-storm-trilogy/3": {
-      "paperback": true,
-      "date": "2026-12-06",
-      "issue": 22
-    }
+ "_comment": "Manual ownership toggles from the site, per format. Keys are author-slug/series-slug/<book n or title-slug>. Each value is an object with optional 'kindle' and 'paperback' (true or false; a missing key means no override for that format), 'date' (YYYY-MM-DD) and 'issue' (GitHub issue number or null). Overrides are applied last, per format, and always win over the Kindle library data, kindle-purchases.json and paperback-purchases.json. Legacy {\"owned\": x} values are read as {\"kindle\": x}. Time Scout 1-4 (issues 4-7) were migrated on 2026-12-05 as paperback only: Morten confirmed they are not on Kindle.",
+ "overrides": {
+  "robert-asprin/time-scout/1": {
+   "kindle": false,
+   "paperback": true,
+   "date": "2026-12-05",
+   "issue": 4
+  },
+  "robert-asprin/time-scout/2": {
+   "kindle": false,
+   "paperback": true,
+   "date": "2026-12-05",
+   "issue": 5
+  },
+  "robert-asprin/time-scout/4": {
+   "kindle": false,
+   "paperback": true,
+   "date": "2026-12-05",
+   "issue": 7
+  },
+  "robert-asprin/time-scout/3": {
+   "kindle": false,
+   "paperback": true,
+   "date": "2026-12-05",
+   "issue": 6
+  },
+  "david-brin/uplift-storm-trilogy/1": {
+   "paperback": true,
+   "date": "2026-12-05",
+   "issue": 24
+  },
+  "margaret-weis/dragonlance-chronicles/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "kindle-device"
+  },
+  "margaret-weis/dragonlance-chronicles/2": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "kindle-device"
+  },
+  "tracy-hickman/dragonlance-chronicles/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "kindle-device"
+  },
+  "tracy-hickman/dragonlance-chronicles/2": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "kindle-device"
+  },
+  "margaret-weis/rose-of-the-prophet/1": {
+   "paperback": true,
+   "date": "2026-12-06",
+   "issue": 25
+  },
+  "margaret-weis/dragonlance-legends/3": {
+   "paperback": true,
+   "date": "2026-12-06",
+   "issue": 30
+  },
+  "margaret-weis/rose-of-the-prophet/2": {
+   "paperback": true,
+   "date": "2026-12-06",
+   "issue": 26
+  },
+  "margaret-weis/dragonlance-legends/2": {
+   "paperback": true,
+   "date": "2026-12-06",
+   "issue": 29
+  },
+  "margaret-weis/rose-of-the-prophet/3": {
+   "paperback": true,
+   "date": "2026-12-06",
+   "issue": 27
+  },
+  "margaret-weis/dragonlance-legends/1": {
+   "paperback": true,
+   "date": "2026-12-06",
+   "issue": 28
+  },
+  "david-brin/uplift-storm-trilogy/3": {
+   "paperback": true,
+   "date": "2026-12-06",
+   "issue": 22
+  },
+  "david-weber/honor-harrington/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/2": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/3": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/4": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/5": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/6": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/7": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/8": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/9": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/10": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/11": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/12": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/13": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/A1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/A2": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/A4": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/A5": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/A6": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/honor-harrington/C1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/saganami-island/2": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/saganami-island/3": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/crown-of-slaves-wages-of-sin/2": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/crown-of-slaves-wages-of-sin/3": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/star-kingdom/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/star-kingdom/2": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/star-kingdom/3": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/manticore-ascendant/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/war-god-bahzell/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/hells-gate-multiverse/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/hells-gate-multiverse/2": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/empire-of-man/3": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/empire-of-man/4": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/dahak-empire-from-the-ashes/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/dahak-empire-from-the-ashes/2": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/dahak-empire-from-the-ashes/3": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/starfire/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/starfire/2": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/starfire/3": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/starfire/4": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/david-weber-shared-universes/6": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-weber/david-weber-shared-universes/the-excalibur-alternative": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-drake/rcn/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-drake/hammers-slammers/9": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-drake/northworld/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-drake/northworld/2": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-drake/northworld/3": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-drake/venus/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-drake/venus/2": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "david-drake/david-drake-single-book-series/1": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
+  },
+  "mercedes-lackey/lackey-bedlams-bard/3": {
+   "kindle": true,
+   "date": "2026-12-06",
+   "issue": null,
+   "source": "baen"
   }
+ }
 }
