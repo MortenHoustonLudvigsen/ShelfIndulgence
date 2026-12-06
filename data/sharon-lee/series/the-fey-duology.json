@@ -1,0 +1,58 @@
+{
+ "series": "The Fey Duology",
+ "slug": "the-fey-duology",
+ "author": "Sharon Lee",
+ "authorSlug": "sharon-lee",
+ "coAuthorSlugs": [
+  "steve-miller"
+ ],
+ "genre": "Fantasy",
+ "description": "A two-book fantasy, written by Sharon Lee and Steve Miller, about a crossing between a human world and a land of the Fey where old bargains are still in force.",
+ "firstYear": 2008,
+ "maps": [],
+ "sources": [
+  "https://sf-encyclopedia.com/entry/lee_sharon"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "Duainfey",
+   "year": 2008,
+   "firstEditionDate": "2008",
+   "publisher": "Baen Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A man from a neighbour world is drawn into a land of the Fey, where the old bargains still hold and a crossing can cost more than a life. The first book of the Fey Duology, written with Steve Miller.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "sharon-lee/covers/the-fey-duology/01-duainfey.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/1/4/1416555528-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Duainfey+Sharon+Lee+and+Steve+Miller&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened"
+  },
+  {
+   "n": "2",
+   "title": "Longeye",
+   "year": 2009,
+   "firstEditionDate": "2009",
+   "publisher": "Baen Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The Fey Duology continues as the two worlds, and the people caught between them, have to live with what the first crossing set in motion. Written with Steve Miller.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "sharon-lee/covers/the-fey-duology/02-longeye.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/1/4/1416591532-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Longeye+Sharon+Lee+and+Steve+Miller&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened"
+  }
+ ]
+}

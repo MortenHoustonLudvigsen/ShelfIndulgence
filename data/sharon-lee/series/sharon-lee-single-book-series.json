@@ -1,0 +1,58 @@
+{
+ "series": "Sharon Lee: Single-Book Series",
+ "slug": "sharon-lee-single-book-series",
+ "author": "Sharon Lee",
+ "authorSlug": "sharon-lee",
+ "coAuthorSlugs": [
+  "steve-miller"
+ ],
+ "genre": "Science Fiction",
+ "description": "Standalone novels written by Sharon Lee and Steve Miller: the thief story The Tomorrow Log, and Sword of Orion.",
+ "firstYear": 2003,
+ "maps": [],
+ "sources": [
+  "https://sf-encyclopedia.com/entry/lee_sharon"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Tomorrow Log",
+   "year": 2003,
+   "firstEditionDate": "2003",
+   "publisher": "Meisha Merlin",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Gem ser'Edreth, a professional thief, takes a job that looks like a simple lift and turns into a chase across a future that keeps better books than he does. Written with Steve Miller.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "sharon-lee/covers/sharon-lee-single-book-series/01-the-tomorrow-log.jpg",
+   "coverSource": "typographic stand-in; no English-language cover scan found",
+   "coverGenerated": true,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Tomorrow+Log+Sharon+Lee+and+Steve+Miller&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened"
+  },
+  {
+   "n": "2",
+   "title": "Sword of Orion",
+   "year": 2005,
+   "firstEditionDate": "2005",
+   "publisher": "Phobos Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A standalone science-fiction adventure written with Steve Miller, in which a sword, a ship and a family name pull the characters into a fight they did not plan to inherit.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "sharon-lee/covers/sharon-lee-single-book-series/02-sword-of-orion.jpg",
+   "coverSource": "typographic stand-in; no English-language cover scan found",
+   "coverGenerated": true,
+   "amazonUrl": "https://www.amazon.com/s?k=Sword+of+Orion+Sharon+Lee+and+Steve+Miller&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened"
+  }
+ ]
+}
