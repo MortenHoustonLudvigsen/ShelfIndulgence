@@ -1,0 +1,79 @@
+{
+ "series": "Witches of Karres",
+ "slug": "witches-of-karres",
+ "author": "Dave Freer",
+ "authorSlug": "dave-freer",
+ "coAuthorSlugs": [
+  "eric-flint"
+ ],
+ "genre": "Science Fiction",
+ "description": "Sequels by other hands to James H. Schmitz's The Witches of Karres, written with Eric Flint (and, on the first book, Mercedes Lackey), following Captain Pausert and the witches into new trouble.",
+ "firstYear": 2004,
+ "maps": [],
+ "sources": [
+  "https://sf-encyclopedia.com/entry/freer_dave"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Wizard of Karres",
+   "year": 2004,
+   "firstEditionDate": "2004",
+   "publisher": "Baen Books",
+   "coauthor": "Eric Flint and Mercedes Lackey",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A sequel to James H. Schmitz's The Witches of Karres, in which Captain Pausert and the witches are pulled into a new kind of trouble among the stars. Written with Eric Flint and Mercedes Lackey.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "eric-flint/covers/witches-of-karres/01-the-wizard-of-karres.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/0/7/0743488393-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Wizard+of+Karres+Dave+Freer&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened"
+  },
+  {
+   "n": "2",
+   "title": "The Sorceress of Karres",
+   "year": 2009,
+   "firstEditionDate": "2009",
+   "publisher": "Baen Books",
+   "coauthor": "Eric Flint",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The Karres story continues as Pausert and the witches face a fresh set of enemies and a sorcery that is not on their side. Written with Eric Flint.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "eric-flint/covers/witches-of-karres/02-the-sorceress-of-karres.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/1/4/1439133077-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Sorceress+of+Karres+Dave+Freer&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened"
+  },
+  {
+   "n": "3",
+   "title": "The Shaman of Karres",
+   "year": 2020,
+   "firstEditionDate": "2020",
+   "publisher": "Baen Books",
+   "coauthor": "Eric Flint",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Captain Pausert and the witches of Karres are back for another voyage, this time with shamanic magic in the mix. Written with Eric Flint.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "eric-flint/covers/witches-of-karres/03-the-shaman-of-karres.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781982124564-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Shaman+of+Karres+Dave+Freer&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781982124564"
+  }
+ ]
+}

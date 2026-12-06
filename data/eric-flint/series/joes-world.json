@@ -1,0 +1,62 @@
+{
+ "series": "Joe's World",
+ "slug": "joes-world",
+ "author": "Eric Flint",
+ "authorSlug": "eric-flint",
+ "coAuthorSlugs": [],
+ "genre": "Fantasy",
+ "description": "Comic fantasy about the strangler Greyboar and his brother in a disorderly magical world. The second book is written with Richard Roach.",
+ "firstYear": 2001,
+ "maps": [],
+ "sources": [
+  "Wikipedia",
+  "ISFDB",
+  "Baen Books",
+  "The Encyclopedia of Science Fiction"
+ ],
+ "amazonSeriesUrl": "https://www.amazon.com/s?k=Joe%27s+World+Eric+Flint&i=digital-text",
+ "books": [
+  {
+   "n": "1",
+   "title": "The Philosophical Strangler",
+   "year": 2001,
+   "firstEditionDate": "2001",
+   "publisher": "Baen Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A comic fantasy about a professional strangler who develops an inconvenient taste for philosophy.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "eric-flint/covers/joes-world/01-the-philosophical-strangler.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/405588-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Philosophical+Strangler+Eric+Flint&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "0671319868"
+  },
+  {
+   "n": "2",
+   "title": "Forward the Mage",
+   "year": 2002,
+   "firstEditionDate": "2002",
+   "publisher": "Baen Books",
+   "coauthor": "Richard Roach",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A further Joe's World misadventure, following Greyboar and his poet brother through a disorderly magical city. Written with Richard Roach.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "eric-flint/covers/joes-world/02-forward-the-mage.jpg",
+   "coverSource": "Open Library English edition cover (https://covers.openlibrary.org/b/id/476786-L.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=Forward+the+Mage+Eric+Flint&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9780743435246"
+  }
+ ]
+}

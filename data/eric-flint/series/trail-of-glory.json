@@ -1,0 +1,61 @@
+{
+ "series": "Trail of Glory",
+ "slug": "trail-of-glory",
+ "author": "Eric Flint",
+ "authorSlug": "eric-flint",
+ "coAuthorSlugs": [],
+ "genre": "Alternate History",
+ "description": "An alternate nineteenth-century United States beginning from a different War of 1812, originally published by Del Rey.",
+ "firstYear": 2005,
+ "maps": [],
+ "sources": [
+  "Wikipedia",
+  "ISFDB",
+  "Baen Books",
+  "The Encyclopedia of Science Fiction"
+ ],
+ "amazonSeriesUrl": "https://www.amazon.com/s?k=Trail+of+Glory+Eric+Flint&i=digital-text",
+ "books": [
+  {
+   "n": "1",
+   "title": "1812: The Rivers of War",
+   "year": 2005,
+   "firstEditionDate": "2005",
+   "publisher": "Del Rey",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "An alternate War of 1812 in which the defence of Washington and the career of Sam Houston take a different turning.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "eric-flint/covers/trail-of-glory/01-1812-the-rivers-of-war.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/0/3/0345465687-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=1812%3A+The+Rivers+of+War+Eric+Flint&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened"
+  },
+  {
+   "n": "2",
+   "title": "1824: The Arkansas War",
+   "year": 2006,
+   "firstEditionDate": "2006",
+   "publisher": "Del Rey",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The sequel follows a free Indian-and-escaped-slave confederacy on the Arkansas and a crisis in American politics.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "eric-flint/covers/trail-of-glory/02-1824-the-arkansas-war.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781982192174-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=1824%3A+The+Arkansas+War+Eric+Flint&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781982192174"
+  }
+ ]
+}
