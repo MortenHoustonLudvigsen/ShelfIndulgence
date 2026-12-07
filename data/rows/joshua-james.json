@@ -2,14 +2,14 @@
  "name": "Joshua James",
  "authorSort": "James, Joshua",
  "primaryGenre": "Military Science Fiction",
- "description": "Indie military-SF author whose books are fast, serial space adventures, many written with Daniel Young or Scott Bartlett: Lucky's Marines, Oblivion, Outcast Starship, Stars Dark and Fleet Ops, along with the ENIGMA Files treasure-hunt trilogy that Morten owns as Relic World.",
+ "description": "Indie military-SF author whose books are fast, serial space adventures, many written with Daniel Young or Scott Bartlett: Lucky's Marines, Oblivion, Outcast Starship, Stars Dark, Fleet Ops and Starship Omega, along with Lost Starship, Heartland Aliens, Thunderstrike, and the ENIGMA Files treasure-hunt trilogy that Morten owns as Relic World.",
  "genres": [
   "Military Science Fiction",
   "Science Fiction"
  ],
- "seriesCount": 11,
- "seriesPages": 11,
- "booksTotal": 60,
+ "seriesCount": 15,
+ "seriesPages": 15,
+ "booksTotal": 76,
  "booksOwned": 3,
  "thumbnailAsset": "joshua-james/stacks/lucky-s-marines.png",
  "url": null,
@@ -53,6 +53,26 @@
     "joshua-james/covers/fleet-ops-1-trapped.jpg",
     "joshua-james/covers/fleet-ops-2-counterstrike.jpg",
     "joshua-james/covers/fleet-ops-3-relentless.jpg"
+   ]
+  },
+  {
+   "name": "Lost Starship",
+   "slug": "lost-starship",
+   "firstYear": 2019,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "joshua-james/covers/lost-starship-1-elixr.jpg",
+    "joshua-james/covers/lost-starship-2-redeemr.jpg",
+    "joshua-james/covers/lost-starship-3-destroyr.jpg"
    ]
   },
   {
@@ -195,6 +215,46 @@
    ]
   },
   {
+   "name": "Heartland Aliens",
+   "slug": "heartland-aliens",
+   "firstYear": 2022,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "joshua-james/covers/heartland-aliens-1-invasion.jpg",
+    "joshua-james/covers/heartland-aliens-2-uprising.jpg",
+    "joshua-james/covers/heartland-aliens-3-judgment.jpg"
+   ]
+  },
+  {
+   "name": "Saturn's Legacy",
+   "slug": "saturns-legacy",
+   "firstYear": 2022,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 7,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "joshua-james/covers/saturns-legacy-1-artifact.jpg",
+    "joshua-james/covers/saturns-legacy-2-cascade.jpg",
+    "joshua-james/covers/saturns-legacy-3-lineage.jpg"
+   ]
+  },
+  {
    "name": "ENIGMA Files (Relic World)",
    "slug": "enigma-files",
    "firstYear": 2023,
@@ -215,9 +275,9 @@
    ]
   },
   {
-   "name": "Joshua James: Single-Book Series",
-   "slug": "joshua-james-single-book-series",
-   "firstYear": 2024,
+   "name": "Thunderstrike",
+   "slug": "thunderstrike",
+   "firstYear": 2023,
    "url": null,
    "canvasId": null,
    "booksTotal": 1,
@@ -225,11 +285,31 @@
    "coverStack": {
     "asset": null,
     "assetCanvasId": null,
-    "file": "joshua-james/stacks/joshua-james-single-book-series.png",
-    "path": "joshua-james/stacks/joshua-james-single-book-series.png"
+    "file": null,
+    "path": null
    },
    "covers": [
-    "joshua-james/covers/joshua-james-single-book-series-1-the-forever-ship.jpg"
+    "joshua-james/covers/thunderstrike-1-thunderstrike.jpg"
+   ]
+  },
+  {
+   "name": "Starship Omega",
+   "slug": "starship-omega",
+   "firstYear": 2024,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "joshua-james/covers/starship-omega-1-the-forever-ship.jpg",
+    "joshua-james/covers/starship-omega-2-eternity-s-battleship.jpg",
+    "joshua-james/covers/starship-omega-3-infinite-warship.jpg"
    ]
   }
  ]

@@ -1,0 +1,42 @@
+{
+ "series": "Thunderstrike",
+ "slug": "thunderstrike",
+ "author": "Joshua James",
+ "authorSlug": "joshua-james",
+ "genre": "Science Fiction",
+ "description": "A pulp space adventure, written with Daniel Young, about a crew of former alien conscripts framed by Earth's military and forced to clear their names. Joshua James is credited on the first book; later volumes continue under Daniel Young alone and are not listed here.",
+ "firstYear": 2023,
+ "years": "2023",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Thunderstrike",
+   "year": 2023,
+   "firstEditionDate": "July 2023",
+   "publisher": "Independently published Kindle Edition",
+   "edition": "Independently published Kindle Edition",
+   "coauthor": "Daniel Young",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In a universe where humanity rules and alien lives are treated as expendable, a crew of former conscripts known as Thunderstrike have earned their freedom fighting for Earth's military. After a botched mission they are framed for a crime they did not commit and hunted as scapegoats. On the run, they have to find the real culprits and clear their names.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from Goodreads and publisher descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0CCH7CVJS",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
+   "coverFile": "joshua-james/covers/thunderstrike/01-thunderstrike.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ],
+ "sources": [
+  "https://www.fantasticfiction.com/j/joshua-james/",
+  "https://www.fantasticfiction.com/j/joshua-james/thunderstrike.htm",
+  "https://www.fantasticfiction.com/y/daniel-young/thunderstrike/",
+  "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
+  "Owned status: my Kindle library (amazon.com), as of 7 December 2026."
+ ],
+ "amazonSeriesUrl": null
+}
