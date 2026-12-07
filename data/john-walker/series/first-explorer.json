@@ -1,0 +1,61 @@
+{
+ "series": "First Explorer",
+ "slug": "first-explorer",
+ "author": "John Walker",
+ "authorSlug": "john-walker",
+ "genre": "Science Fiction",
+ "description": "A would-be Mars colonist is sent instead to investigate an alien warning and ends up stranded far from home.",
+ "firstYear": 2026,
+ "years": "2026",
+ "maps": [],
+ "sources": [
+  "https://www.fantasticfiction.com/w/john-walker/",
+  "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
+  "Owned status: my Kindle library (amazon.com), as of 7 December 2026."
+ ],
+ "amazonSeriesUrl": null,
+ "books": [
+  {
+   "n": "1",
+   "title": "First Explorer",
+   "year": 2026,
+   "firstEditionDate": "October 2026",
+   "publisher": "Independently published Kindle Edition",
+   "edition": "Independently published Kindle Edition",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Kyle Russ volunteered to help colonise Mars, but once twenty-seven ships leave Earth the Explorer Program reveals its real aim: investigate an alien warning before whatever sent it reaches humanity. His mission goes wrong almost at once, leaving him stranded on an alien world with no way home.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from Goodreads and publisher descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0HN76S2C3",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
+   "coverFile": "john-walker/covers/first-explorer/01-first-explorer.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Fallen Beacon",
+   "year": 2026,
+   "firstEditionDate": "November 2026",
+   "publisher": "Independently published Kindle Edition",
+   "edition": "Independently published Kindle Edition",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A fight at the next set of coordinates leaves Kyle's ship, the Delve, barely holding together, and the crew limp into the frontier settlement of Calipus Four for repairs. Criminals want the colony's rare ore, and Kyle must choose between keeping his head down and standing with strangers.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from Goodreads and publisher descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0HRL63ZRY",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
+   "coverFile": "john-walker/covers/first-explorer/02-fallen-beacon.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ]
+}

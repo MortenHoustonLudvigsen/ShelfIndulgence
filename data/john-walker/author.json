@@ -3,7 +3,7 @@
  "slug": "john-walker",
  "authorSort": "Walker, John",
  "primaryGenre": "Military Science Fiction",
- "description": "Indie military and space-adventure author: the Rise of Mankind, Legacy War, Liberation War, Descendants War and Too Old to Die series, along with Alpha Colony, Owning a Spacebar, Old Colony and a run of newer shorter series.",
+ "description": "Indie military and space-adventure author: the Rise of Mankind, Legacy War, Liberation War, Descendants War and Too Old to Die series, along with Alpha Colony, Veterans Code, Accidental Conscript, Owning a Spacebar, Old Colony and a run of newer shorter series, several co-written (Graduation Day, Unwanted Starship, Dawn of Mankind, Artifacts, First Explorer and Ordinary Man's War).",
  "about": [
   "This is the indie science-fiction John Walker credited at ISFDB and Goodreads (Rise of Mankind, Old Colony and the series listed here). Goodreads merges several authors with this name, so check a book if one looks wrong.",
   "Left out: box sets and omnibus editions."
@@ -18,13 +18,19 @@
   "alpha-colony",
   "too-old-to-die",
   "far-from-home",
+  "veterans-code",
+  "accidental-conscript",
   "owning-a-spacebar",
   "old-mans-comeback",
-  "john-walker-single-book-series",
+  "graduation-day",
+  "ordinary-mans-war",
   "old-colony",
+  "unwanted-starship",
+  "dawn-of-mankind",
   "starship-express",
+  "artifacts",
   "unexpected-visitor",
-  "unwanted-starship"
+  "first-explorer"
  ],
  "amazonAuthorUrl": "https://www.amazon.com/stores/author/B01L7SQQB0"
 }
