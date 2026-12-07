@@ -3,6 +3,9 @@
  "slug": "outcast-starship",
  "author": "Joshua James",
  "authorSlug": "joshua-james",
+ "coAuthorSlugs": [
+  "daniel-young"
+ ],
  "genre": "Military Science Fiction",
  "description": "Disgraced officers on a ship nobody wants fight an enemy the fleet does not understand, written with Daniel Young.",
  "firstYear": 2020,
@@ -199,7 +202,6 @@
    "coverGenerated": false
   }
  ],
- "coverStack": "joshua-james/stacks/outcast-starship.png",
  "sources": [
   "https://www.isfdb.org/cgi-bin/ea.cgi?Joshua_James",
   "https://www.goodreads.com/series/319601",

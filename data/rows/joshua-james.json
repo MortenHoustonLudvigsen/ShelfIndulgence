@@ -7,9 +7,9 @@
   "Military Science Fiction",
   "Science Fiction"
  ],
- "seriesCount": 15,
- "seriesPages": 15,
- "booksTotal": 76,
+ "seriesCount": 16,
+ "seriesPages": 16,
+ "booksTotal": 86,
  "booksOwned": 3,
  "thumbnailAsset": "joshua-james/stacks/lucky-s-marines.png",
  "url": null,
@@ -156,6 +156,26 @@
    ]
   },
   {
+   "name": "War Fleet",
+   "slug": "war-fleet",
+   "firstYear": 2020,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "daniel-young/covers/war-fleet-1-resistance.jpg",
+    "daniel-young/covers/war-fleet-2-planet-siege.jpg",
+    "daniel-young/covers/war-fleet-3-fugitives.jpg"
+   ]
+  },
+  {
    "name": "Gunn & Salvo",
    "slug": "gunn-and-salvo",
    "firstYear": 2021,
@@ -181,7 +201,7 @@
    "firstYear": 2021,
    "url": null,
    "canvasId": null,
-   "booksTotal": 2,
+   "booksTotal": 3,
    "booksOwned": 0,
    "coverStack": {
     "asset": null,
@@ -191,7 +211,8 @@
    },
    "covers": [
     "joshua-james/covers/heritage-of-war-1-incoming.jpg",
-    "joshua-james/covers/heritage-of-war-2-outbound.jpg"
+    "joshua-james/covers/heritage-of-war-2-outbound.jpg",
+    "joshua-james/covers/heritage-of-war-3-terminus.jpg"
    ]
   },
   {
@@ -280,7 +301,7 @@
    "firstYear": 2023,
    "url": null,
    "canvasId": null,
-   "booksTotal": 1,
+   "booksTotal": 5,
    "booksOwned": 0,
    "coverStack": {
     "asset": null,
@@ -289,7 +310,9 @@
     "path": null
    },
    "covers": [
-    "joshua-james/covers/thunderstrike-1-thunderstrike.jpg"
+    "daniel-young/covers/thunderstrike-1-thunderstrike.jpg",
+    "daniel-young/covers/thunderstrike-2-lost-stars.jpg",
+    "daniel-young/covers/thunderstrike-3-frontier-beyond.jpg"
    ]
   },
   {

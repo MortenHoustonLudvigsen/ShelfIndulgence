@@ -1,0 +1,61 @@
+{
+ "series": "Grid Wars",
+ "slug": "grid-wars",
+ "author": "Daniel Young",
+ "authorSlug": "daniel-young",
+ "genre": "Science Fiction",
+ "description": "An ongoing space-opera series, beginning with Broken and Hunted, in which the fight has already moved onto a larger grid of worlds and pursuers.",
+ "firstYear": 2025,
+ "years": "2025",
+ "maps": [],
+ "books": [
+  {
+   "n": "1",
+   "title": "Broken",
+   "year": 2025,
+   "firstEditionDate": "November 2025",
+   "publisher": "Independently published Kindle Edition",
+   "edition": "Independently published Kindle Edition",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "SOME RESCUES CHANGE EVERYTHING. Sinclair Hobbes came to steal a jewel worth a fortune. He left with something far more a man too broken to walk, who shoots like no human should be able to, and who whispers the name of a planet that doesn't exist. Standard operating procedure says leave him.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from Goodreads and publisher descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0FYLM6W4K",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
+   "coverFile": "daniel-young/covers/grid-wars/01-broken.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Hunted",
+   "year": 2025,
+   "firstEditionDate": "December 2025",
+   "publisher": "Independently published Kindle Edition",
+   "edition": "Independently published Kindle Edition",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Hobbes delivered the evidence. The Regular Companies refused to investigate. Political pressure from the Hidrion Syndicate—humanity's most powerful trade partners—makes every document \"inconclusive.\" The Regional Authority won't risk the alliance over one contractor's accusations. And with Arden safely hidden on a Khamana world, Hobbes has no leverage to force their hand.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from Goodreads and publisher descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0FYLNGLFM",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page (title and author matched; not opened on Amazon)",
+   "coverFile": "daniel-young/covers/grid-wars/02-hunted.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "coverGenerated": false
+  }
+ ],
+ "sources": [
+  "https://www.fantasticfiction.com/y/daniel-young/",
+  "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
+  "Owned status: my Kindle library (amazon.com), as of 7 December 2026."
+ ],
+ "amazonSeriesUrl": null
+}

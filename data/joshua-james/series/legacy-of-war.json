@@ -3,6 +3,9 @@
  "slug": "legacy-of-war",
  "author": "Joshua James",
  "authorSlug": "joshua-james",
+ "coAuthorSlugs": [
+  "daniel-young"
+ ],
  "genre": "Military Science Fiction",
  "description": "First contact turns into an alien invasion, in a three-book arc written with Daniel Young.",
  "firstYear": 2020,
@@ -73,7 +76,6 @@
    "coverGenerated": false
   }
  ],
- "coverStack": "joshua-james/stacks/legacy-of-war.png",
  "sources": [
   "https://www.isfdb.org/cgi-bin/ea.cgi?Joshua_James",
   "https://www.goodreads.com/series/304199",

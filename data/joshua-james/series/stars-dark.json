@@ -3,6 +3,9 @@
  "slug": "stars-dark",
  "author": "Joshua James",
  "authorSlug": "joshua-james",
+ "coAuthorSlugs": [
+  "daniel-young"
+ ],
  "genre": "Military Science Fiction",
  "description": "Survivors of a catastrophic jump struggle home through hostile space and an alien war, written with Daniel Young.",
  "firstYear": 2021,
@@ -178,7 +181,6 @@
    "coverGenerated": false
   }
  ],
- "coverStack": "joshua-james/stacks/stars-dark.png",
  "sources": [
   "https://www.isfdb.org/cgi-bin/ea.cgi?Joshua_James",
   "https://www.goodreads.com/series/320710",

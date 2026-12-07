@@ -3,6 +3,9 @@
  "slug": "oblivion",
  "author": "Joshua James",
  "authorSlug": "joshua-james",
+ "coAuthorSlugs": [
+  "daniel-young"
+ ],
  "genre": "Military Science Fiction",
  "description": "A lost-mission crew in a war with an invading alien force, written with Daniel Young: nine books of escalating fleet action.",
  "firstYear": 2019,
@@ -199,7 +202,6 @@
    "coverGenerated": false
   }
  ],
- "coverStack": "joshua-james/stacks/oblivion.png",
  "sources": [
   "https://www.isfdb.org/cgi-bin/ea.cgi?Joshua_James",
   "https://www.goodreads.com/series/282767",

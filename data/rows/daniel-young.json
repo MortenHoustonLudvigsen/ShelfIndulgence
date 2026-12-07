@@ -1,0 +1,358 @@
+{
+ "name": "Daniel Young",
+ "authorSort": "Young, Daniel",
+ "primaryGenre": "Science Fiction",
+ "description": "Prolific pulp space-opera author of fast, serialized starship adventures — Blackout, Marathon, Emberling, Firestorm and many others — including military-SF collaborations with Joshua James such as Oblivion, Outcast Starship, War Fleet and Thunderstrike.",
+ "genres": [
+  "Military Science Fiction",
+  "Science Fiction"
+ ],
+ "seriesCount": 17,
+ "seriesPages": 17,
+ "booksTotal": 111,
+ "booksOwned": 0,
+ "thumbnailAsset": null,
+ "url": null,
+ "canvasId": null,
+ "series": [
+  {
+   "name": "Oblivion",
+   "slug": "oblivion",
+   "firstYear": 2019,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 9,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "joshua-james/covers/oblivion-1-lost-mission.jpg",
+    "joshua-james/covers/oblivion-2-first-contact.jpg",
+    "joshua-james/covers/oblivion-3-final-invasion.jpg"
+   ]
+  },
+  {
+   "name": "Legacy of War",
+   "slug": "legacy-of-war",
+   "firstYear": 2020,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "joshua-james/covers/legacy-of-war-1-first-encounter.jpg",
+    "joshua-james/covers/legacy-of-war-2-enemy-lines.jpg",
+    "joshua-james/covers/legacy-of-war-3-invasion-force.jpg"
+   ]
+  },
+  {
+   "name": "Outcast Starship",
+   "slug": "outcast-starship",
+   "firstYear": 2020,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 9,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "joshua-james/covers/outcast-starship-1-annihilation.jpg",
+    "joshua-james/covers/outcast-starship-2-vengeance.jpg",
+    "joshua-james/covers/outcast-starship-3-deception.jpg"
+   ]
+  },
+  {
+   "name": "War Fleet",
+   "slug": "war-fleet",
+   "firstYear": 2020,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "daniel-young/covers/war-fleet-1-resistance.jpg",
+    "daniel-young/covers/war-fleet-2-planet-siege.jpg",
+    "daniel-young/covers/war-fleet-3-fugitives.jpg"
+   ]
+  },
+  {
+   "name": "ARK",
+   "slug": "ark",
+   "firstYear": 2021,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 4,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "daniel-young/covers/ark-1-lost-earth.jpg",
+    "daniel-young/covers/ark-2-not-alone.jpg",
+    "daniel-young/covers/ark-3-forgotten.jpg"
+   ]
+  },
+  {
+   "name": "Blackout",
+   "slug": "blackout",
+   "firstYear": 2021,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 9,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "daniel-young/covers/blackout-1-ignite.jpg",
+    "daniel-young/covers/blackout-2-escape.jpg",
+    "daniel-young/covers/blackout-3-disperse.jpg"
+   ]
+  },
+  {
+   "name": "Heritage of War",
+   "slug": "heritage-of-war",
+   "firstYear": 2021,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 3,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "joshua-james/covers/heritage-of-war-1-incoming.jpg",
+    "joshua-james/covers/heritage-of-war-2-outbound.jpg",
+    "joshua-james/covers/heritage-of-war-3-terminus.jpg"
+   ]
+  },
+  {
+   "name": "Stars Dark",
+   "slug": "stars-dark",
+   "firstYear": 2021,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 8,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "joshua-james/covers/stars-dark-1-marooned.jpg",
+    "joshua-james/covers/stars-dark-2-last-run.jpg",
+    "joshua-james/covers/stars-dark-3-forsaken.jpg"
+   ]
+  },
+  {
+   "name": "Lost Galaxy",
+   "slug": "lost-galaxy",
+   "firstYear": 2022,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 6,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "daniel-young/covers/lost-galaxy-1-the-last-enemy.jpg",
+    "daniel-young/covers/lost-galaxy-2-beyond-revolt.jpg",
+    "daniel-young/covers/lost-galaxy-3-shadowland.jpg"
+   ]
+  },
+  {
+   "name": "Marathon",
+   "slug": "marathon",
+   "firstYear": 2022,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 9,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "daniel-young/covers/marathon-1-bad-cargo.jpg",
+    "daniel-young/covers/marathon-2-hidden-world.jpg",
+    "daniel-young/covers/marathon-3-trapped.jpg"
+   ]
+  },
+  {
+   "name": "Emberling",
+   "slug": "emberling",
+   "firstYear": 2023,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 7,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "daniel-young/covers/emberling-1-exiled.jpg",
+    "daniel-young/covers/emberling-2-recoil.jpg",
+    "daniel-young/covers/emberling-3-surge.jpg"
+   ]
+  },
+  {
+   "name": "Thunderstrike",
+   "slug": "thunderstrike",
+   "firstYear": 2023,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "daniel-young/covers/thunderstrike-1-thunderstrike.jpg",
+    "daniel-young/covers/thunderstrike-2-lost-stars.jpg",
+    "daniel-young/covers/thunderstrike-3-frontier-beyond.jpg"
+   ]
+  },
+  {
+   "name": "Beyond Honor",
+   "slug": "beyond-honor",
+   "firstYear": 2024,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 5,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "daniel-young/covers/beyond-honor-1-galaxy-at-war.jpg",
+    "daniel-young/covers/beyond-honor-2-double-cross.jpg",
+    "daniel-young/covers/beyond-honor-3-no-lost-causes.jpg"
+   ]
+  },
+  {
+   "name": "Firestorm",
+   "slug": "firestorm",
+   "firstYear": 2024,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 9,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "daniel-young/covers/firestorm-1-beyond-the-void.jpg",
+    "daniel-young/covers/firestorm-2-attack.jpg",
+    "daniel-young/covers/firestorm-3-betrayal.jpg"
+   ]
+  },
+  {
+   "name": "Arena",
+   "slug": "arena",
+   "firstYear": 2025,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 9,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "daniel-young/covers/arena-1-arena-death-space.jpg",
+    "daniel-young/covers/arena-2-arena-escape-point.jpg",
+    "daniel-young/covers/arena-3-arena-annihilation.jpg"
+   ]
+  },
+  {
+   "name": "First Wave",
+   "slug": "first-wave",
+   "firstYear": 2025,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 9,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "daniel-young/covers/first-wave-1-the-derelict.jpg",
+    "daniel-young/covers/first-wave-2-space-raiders.jpg",
+    "daniel-young/covers/first-wave-3-powerless.jpg"
+   ]
+  },
+  {
+   "name": "Grid Wars",
+   "slug": "grid-wars",
+   "firstYear": 2025,
+   "url": null,
+   "canvasId": null,
+   "booksTotal": 2,
+   "booksOwned": 0,
+   "coverStack": {
+    "asset": null,
+    "assetCanvasId": null,
+    "file": null,
+    "path": null
+   },
+   "covers": [
+    "daniel-young/covers/grid-wars-1-broken.jpg",
+    "daniel-young/covers/grid-wars-2-hunted.jpg"
+   ]
+  }
+ ]
+}

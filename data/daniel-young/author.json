@@ -1,0 +1,36 @@
+{
+ "name": "Daniel Young",
+ "slug": "daniel-young",
+ "authorSort": "Young, Daniel",
+ "primaryGenre": "Science Fiction",
+ "description": "Prolific pulp space-opera author of fast, serialized starship adventures — Blackout, Marathon, Emberling, Firestorm and many others — including military-SF collaborations with Joshua James such as Oblivion, Outcast Starship, War Fleet and Thunderstrike.",
+ "about": [
+  "Series written with Joshua James are listed on both author pages. Covers for Oblivion, Outcast Starship, Legacy of War, Heritage of War and Stars Dark live with James; covers for War Fleet and Thunderstrike live here. Ownership is shared through the canonical co-author key.",
+  "Heritage of War is listed in full through Terminus (2023), which had been missing from the Joshua James page.",
+  "Thunderstrike lists all five books under both authors: book 1 is co-authored with Joshua James; books 2–5 are by Daniel Young alone.",
+  "War Fleet is co-authored with Joshua James (he announced it as a series they wrote together) even though Fantastic Fiction lists it only under Young, so it appears on both pages.",
+  "Left out: omnibus and box-set packages; Battlecry, Earthman Adrift, Starship Renegade, Dead Men Don't Die, Humanity's Last Stand and Starship Frontrunner (Fantastic Fiction lists them only as omnibuses, not as numbered series); the Stars Dark bonus story Home, which appears only in the complete box set; and ARK book Stars Fade (2025), credited to SD King alone. No romance-core books or licensed tie-ins were found.",
+  "No separate author pages were added for co-authors SD King or Douglas Scott."
+ ],
+ "standalones": [],
+ "series": [
+  "oblivion",
+  "legacy-of-war",
+  "outcast-starship",
+  "war-fleet",
+  "ark",
+  "blackout",
+  "heritage-of-war",
+  "stars-dark",
+  "lost-galaxy",
+  "marathon",
+  "emberling",
+  "thunderstrike",
+  "beyond-honor",
+  "firestorm",
+  "arena",
+  "first-wave",
+  "grid-wars"
+ ],
+ "amazonAuthorUrl": "https://www.amazon.com/stores/author/B07Y7KJQN5"
+}
