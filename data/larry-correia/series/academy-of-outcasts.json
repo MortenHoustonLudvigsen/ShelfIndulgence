@@ -8,7 +8,9 @@
  "firstYear": 2025,
  "maps": [],
  "sources": [
-  "https://en.wikipedia.org/wiki/Larry_Correia_bibliography"
+  "https://en.wikipedia.org/wiki/Larry_Correia_bibliography",
+  "https://aethonbooks.com/book/reap-the-whirlwind/",
+  "https://www.simonandschuster.com/books/Reap-the-Whirlwind-(Academy-of-Outcasts-Book-3)/Larry-Correia/Academy-of-Outcasts/9781638493822"
  ],
  "books": [
   {
@@ -50,6 +52,27 @@
    "amazonUrl": "https://www.amazon.com/s?k=Magic+and+Bullets+Larry+Correia&i=digital-text",
    "amazonUrlType": "search",
    "amazonSource": "Kindle search fallback; amazon.com pages were not opened"
+  },
+  {
+   "n": "3",
+   "title": "Reap the Whirlwind",
+   "year": 2027,
+   "firstEditionDate": "2027-04-13",
+   "upcoming": true,
+   "publisher": "Aethon Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The third Academy of Outcasts novel, due from Aethon Books in April 2027. It continues the progression-fantasy story of the misfit students no other academy would take, in a D&D-flavoured world split by portals into elemental realms, as their slow climb in power keeps pace with the war they are being trained for.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Aethon Books and Simon & Schuster listings (paraphrase)",
+   "coverFile": "larry-correia/covers/academy-of-outcasts/03-reap-the-whirlwind.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/1638493820",
+   "amazonUrlType": "dp",
+   "amazonSource": "ISBN-10 of the Aethon paperback (ISBN-13 9781638493822); amazon.com pages were not opened",
+   "coverSource": "publisher cover from the Aethon Books page (English edition), fetched with tools/fetch_cover.py download_cover",
+   "coverGenerated": false
   }
  ]
 }
