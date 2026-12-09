@@ -13,7 +13,8 @@
  "sources": [
   "https://sharonleewriter.com/liaden-universe-correct-reading-order/",
   "https://en.wikipedia.org/wiki/Liaden_universe",
-  "https://sf-encyclopedia.com/entry/lee_sharon"
+  "https://sf-encyclopedia.com/entry/lee_sharon",
+  "https://www.simonandschuster.com/books/Kin-Right/Sharon-Lee/Liaden-Universe/9781668073742"
  ],
  "books": [
   {
@@ -598,6 +599,28 @@
    "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
    "group": "Surebleak",
    "_coverIsbn": "9781668072523"
+  },
+  {
+   "n": "28",
+   "title": "Kin Right",
+   "year": 2027,
+   "firstEditionDate": "2027-04-06",
+   "upcoming": true,
+   "publisher": "Baen Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The twenty-eighth Liaden Universe novel, due from Baen in April 2027. Val Con's field judgment has struck down the Complex Logic Laws, and now the Scouts, Clan Korval and the long-hunted independent intelligences must all work out what that means in practice. Korval's newly salvaged space station turns out to be a person in its own right, raising the question of whether the clan owns it, works for it, or counts it as kin.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Simon & Schuster / Baen listing (paraphrase)",
+   "coverFile": "sharon-lee/covers/liaden-universe/28-kin-right.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781668073742-lg_1.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/dp/1668073749",
+   "amazonUrlType": "dp",
+   "amazonSource": "ISBN-10 of the Baen hardcover (ISBN-13 9781668073742); amazon.com pages were not opened",
+   "group": "Surebleak"
   }
  ]
 }

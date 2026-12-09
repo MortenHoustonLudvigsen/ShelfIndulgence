@@ -4,7 +4,7 @@
  "author": "Daniel Young",
  "authorSlug": "daniel-young",
  "genre": "Science Fiction",
- "description": "An ongoing space-opera series, beginning with Broken and Hunted, in which the fight has already moved onto a larger grid of worlds and pursuers.",
+ "description": "An ongoing space-opera series (three books so far) following contractor Sinclair Hobbes and the broken man he rescued, as a conspiracy around the Hidrion Syndicate draws in a widening grid of worlds and pursuers.",
  "firstYear": 2025,
  "years": "2025",
  "maps": [],
@@ -50,12 +50,34 @@
    "coverFile": "daniel-young/covers/grid-wars/02-hunted.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
+  },
+  {
+   "n": "3",
+   "title": "Conspiracy",
+   "year": 2025,
+   "firstEditionDate": "2025-12-30",
+   "publisher": "Independently published Kindle Edition",
+   "edition": "Independently published Kindle Edition",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The third Grid Wars book, a short novel. Hobbes's prison break leaves him with an unlikely crew, but his evidence still isn't enough, and the Companies are about to hand him to the Hidrion Syndicate. Forced to hide Arden on a criminal colony, he finds the war widening as unknown alien warships strike and quiet allies inside the Companies start to move.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Amazon and Book Notification descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0FYLMNSPZ",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN B0FYLMNSPZ (Book 3 of 3: The Grid Wars, published 30 December 2025)",
+   "coverFile": "daniel-young/covers/grid-wars/03-conspiracy.jpg",
+   "coverSource": "generated typographic cover (tools/make_cover.py); no English cover fetchable outside Amazon's CDN",
+   "coverGenerated": true
   }
  ],
  "sources": [
   "https://www.fantasticfiction.com/y/daniel-young/",
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
-  "Owned status: my Kindle library (amazon.com), as of 7 December 2026."
+  "Owned status: my Kindle library (amazon.com), as of 7 December 2026.",
+  "https://www.booknotification.com/authors/daniel-young/"
  ],
  "amazonSeriesUrl": null
 }

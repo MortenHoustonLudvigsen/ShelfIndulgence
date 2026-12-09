@@ -4,11 +4,12 @@
  "author": "John Ringo",
  "authorSlug": "john-ringo",
  "genre": "Military Science Fiction",
- "description": "Standalone novels: a Bolo story with Linda Evans, Von Neumann's War with Travis S. Taylor, The Last Centurion, the opening Last Judgement's Fire book Gunpowder and Embers, and Beyond the Ranges.",
+ "description": "Standalone novels: a Bolo story with Linda Evans, Von Neumann's War with Travis S. Taylor, The Last Centurion, the opening Last Judgement's Fire book Gunpowder and Embers, Beyond the Ranges, and Starry Starry Knight (2027), the first book of a new series.",
  "firstYear": 2005,
  "maps": [],
  "sources": [
-  "https://sf-encyclopedia.com/entry/ringo_john"
+  "https://sf-encyclopedia.com/entry/ringo_john",
+  "https://www.baen.com/starry-starry-knight.html"
  ],
  "books": [
   {
@@ -113,6 +114,27 @@
    "amazonUrlType": "search",
    "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
    "_coverIsbn": "9781982193379"
+  },
+  {
+   "n": "6",
+   "title": "Starry Starry Knight",
+   "year": 2027,
+   "firstEditionDate": "2027-02-02",
+   "upcoming": true,
+   "publisher": "Baen Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The opening book of a new Ringo series, due from Baen in February 2027 (a partial eARC is already out). Joe Smith goes to sleep in 2025 and wakes up young again in the year 3128, in the heavily armed and lightly governed Union of Free Worlds. With a slaving empire next door, he starts rescuing captives from pirates one raid at a time, while also trying to bring decent pizza to the galaxy.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Baen Books listing (paraphrase)",
+   "coverFile": "john-ringo/covers/john-ringo-single-book-series/06-starry-starry-knight.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781668073780-lg_1.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/dp/1668073781",
+   "amazonUrlType": "dp",
+   "amazonSource": "ISBN-10 of the Baen hardcover (ISBN-13 9781668073780); amazon.com pages were not opened"
   }
  ]
 }
