@@ -42,13 +42,33 @@
    "coverFile": "ryk-brown/covers/leviathan/02-desperation.jpg",
    "coverGenerated": true,
    "amazonUrl": "https://www.amazon.com/s?k=Desperation+Ryk+Brown&i=digital-text"
+  },
+  {
+   "n": "3",
+   "title": "Roundup",
+   "year": "2026",
+   "publisher": "Frontiers Saga Publishing",
+   "edition": "Frontiers Saga Publishing ebook",
+   "coauthor": "",
+   "coverArtist": "",
+   "coverSource": "generated typographic cover (no scan found)",
+   "group": null,
+   "owned": false,
+   "ownedNote": "",
+   "summary": "The third Leviathan episode of The Frontiers Saga. With a new and overwhelming threat bearing down, Captain Nathan Scott and the Aurora's crew look far beyond familiar space, even to other galaxies, for somewhere humanity can survive. The stakes rise to the fate of whole populations as the Free Fleet tries to stay ahead of its enemies.",
+   "summaryWritten": true,
+   "coverFile": "ryk-brown/covers/leviathan/03-roundup.jpg",
+   "coverGenerated": true,
+   "amazonUrl": "https://www.amazon.com/dp/B0HV2SY277",
+   "summarySource": "Amazon Kindle listing description (via search) and Fantastic Fiction (https://www.fantasticfiction.com/b/ryk-brown/ep-43--roundup.htm); released 7 December 2026"
   }
  ],
  "sources": [
   "ISFDB (https://www.isfdb.org) for series lists, first editions and cover artists",
   "Goodreads (https://www.goodreads.com) for series lists, descriptions and ebook covers",
   "https://www.isfdb.org/cgi-bin/ea.cgi?246730",
-  "Ownership: Kindle library (amazon.com) as of 5 December 2026"
+  "Ownership: Kindle library (amazon.com) as of 5 December 2026",
+  "https://www.fantasticfiction.com/b/ryk-brown/frontiers-saga-part-4-leviathan/"
  ],
  "amazonSeriesUrl": null
 }
