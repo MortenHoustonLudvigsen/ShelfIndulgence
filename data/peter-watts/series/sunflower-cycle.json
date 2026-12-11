@@ -6,7 +6,7 @@
  "genre": "Hard Science Fiction",
  "description": "A very long voyage through space, a crew woken one at a time, and a mission whose true purpose slowly comes into focus.",
  "firstYear": 2018,
- "years": "2018",
+ "years": "2018-2027",
  "maps": [],
  "books": [
   {
@@ -29,11 +29,34 @@
    "coverFile": "peter-watts/covers/sunflower-cycle/01-the-freeze-frame-revolution.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Gremlin",
+   "year": 2027,
+   "firstEditionDate": "2027-06-15",
+   "publisher": "Tachyon Publications",
+   "edition": "Tachyon Publications trade paperback and ebook",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "upcoming": true,
+   "summary": "Long after the Freeze-Frame Revolution, the wormhole-building ship Eriophora comes across Araneus, another gate-builder from Earth, drifting derelict and far off its course. Viktor Heinwald and the crew find something alive aboard it, and when that creature persuades the ship's AI, Chimp, that it is human, the crew must work out who, or what, is really among them.",
+   "summaryWritten": true,
+   "summarySource": "paraphrased from the Tachyon Publications product page (https://tachyonpublications.com/product/gremlin/)",
+   "coverFile": "peter-watts/covers/sunflower-cycle/02-gremlin.jpg",
+   "coverGenerated": false,
+   "coverSource": "publisher cover (Tachyon Publications)",
+   "amazonUrl": "https://www.amazon.com/dp/1616964774",
+   "amazonUrlType": "dp",
+   "amazonSource": "ISBN-10 of the Tachyon trade paperback (ISBN 9781616964771)"
   }
  ],
  "coverStack": "peter-watts/stacks/sunflower-cycle.png",
  "sources": [
   "https://www.isfdb.org/cgi-bin/ea.cgi?Peter_Watts",
+  "https://tachyonpublications.com/product/gremlin/",
   "https://www.goodreads.com/series/168556",
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
   "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
