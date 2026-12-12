@@ -6,7 +6,7 @@
  "genre": "Hard Science Fiction",
  "description": "A hard-SF climate-change saga, set against the birth of the solar system, of vast machines that remake worlds and the parallel Earths whose people are caught up in them.",
  "firstYear": 2019,
- "years": "2019–2020",
+ "years": "2019–2027",
  "maps": [],
  "books": [
   {
@@ -48,6 +48,27 @@
    "coverFile": "stephen-baxter/covers/world-engines/02-creator.jpg",
    "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)",
    "coverGenerated": false
+  },
+  {
+   "n": "3",
+   "title": "Galaxy Engines",
+   "year": 2027,
+   "firstEditionDate": "2027-06-24",
+   "publisher": "Gollancz",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "upcoming": true,
+   "summary": "Greggson Deirdra once tried to save Earth from a planet-shaping collision engineered by the mysterious World Engineers, then vanished with her crew. Far in the future, ancient AIs reconstruct a version of her from every surviving scrap of information, because an even greater crisis now threatens not one world but the whole Galaxy.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Goodreads/publisher description (paraphrase) https://www.goodreads.com/book/show/256683902-galaxy-engines",
+   "coverFile": "stephen-baxter/covers/world-engines/03-galaxy-engines.jpg",
+   "coverGenerated": false,
+   "coverSource": "Goodreads cover (https://www.goodreads.com/book/show/256683902-galaxy-engines)",
+   "amazonUrl": "https://www.amazon.com/dp/B0HDM4SML1",
+   "amazonUrlType": "dp",
+   "amazonSource": "ASIN from the Goodreads edition page and Book Notification listing (not opened on Amazon)"
   }
  ],
  "coverStack": "stephen-baxter/stacks/world-engines.png",

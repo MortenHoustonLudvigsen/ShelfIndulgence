@@ -1,0 +1,37 @@
+{
+ "series": "Goddess of Cats",
+ "author": "Jack Campbell",
+ "authorSlug": "jack-campbell",
+ "genre": "Fantasy",
+ "description": "A LitRPG and progression-fantasy series in which a mortal man becomes champion to a rebellious goddess in a world where gods walk among people.",
+ "firstYear": 2027,
+ "maps": [],
+ "sources": [
+  "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
+  "https://www.booknotification.com (series lists and release dates)"
+ ],
+ "slug": "campbell-goddess-of-cats",
+ "books": [
+  {
+   "n": "1",
+   "title": "Champion",
+   "year": 2027,
+   "firstEditionDate": "2027-06-24",
+   "publisher": "Gollancz",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "upcoming": true,
+   "summary": "Anyiafelis, the rebellious Goddess of Cats, has spent twenty-seven years imprisoned on a remote island, guarded by a giant serpent, for defying the tyrant god of gods. When Ulises Carter stumbles into her world and kills the serpent, she makes him her champion as she gathers a force to overthrow the god of gods. Campbell's first LitRPG adventure.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Goodreads/publisher description (paraphrase) https://www.goodreads.com/book/show/258229328-champion",
+   "coverFile": "jack-campbell/covers/campbell-goddess-of-cats/01-champion.jpg",
+   "coverGenerated": true,
+   "coverSource": "typographic stand-in (tools/make_cover.py)",
+   "amazonUrl": "https://www.amazon.com/dp/B0HHH1GSJS",
+   "amazonUrlType": "dp",
+   "amazonSource": "ASIN from the Goodreads edition page and Book Notification listing (not opened on Amazon)"
+  }
+ ]
+}

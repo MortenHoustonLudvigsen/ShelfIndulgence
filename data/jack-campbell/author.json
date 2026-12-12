@@ -3,7 +3,9 @@
  "authorSort": "Campbell, Jack",
  "primaryGenre": "Military Science Fiction",
  "description": "Military science fiction about 'Black Jack' Geary and the Alliance fleet, plus fantasy set on the world of Dematr. Also writes as John G. Hemry.",
- "standalones": [],
+ "standalones": [
+  "Squad Kill (2026)"
+ ],
  "series": [
   "campbell-starks-war",
   "campbell-jag",
@@ -15,7 +17,8 @@
   "campbell-legacy-dragons",
   "campbell-empress",
   "campbell-outlands",
-  "campbell-doomed-earth"
+  "campbell-doomed-earth",
+  "campbell-goddess-of-cats"
  ],
  "amazonAuthorUrl": "https://www.amazon.com/stores/author/B001H6W4PU"
 }

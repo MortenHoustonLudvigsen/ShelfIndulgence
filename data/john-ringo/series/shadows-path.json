@@ -52,6 +52,26 @@
    "amazonUrlType": "search",
    "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
    "_coverIsbn": "9781668072899"
+  },
+  {
+   "n": "3",
+   "title": "Tides of Ruin",
+   "year": 2026,
+   "firstEditionDate": "2026-11-03",
+   "publisher": "Baen Books",
+   "coauthor": "Casey Moores",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Teenage superhero Mike Edwards, alias Stone Tactical, finally learns what the long-feared Storm is when city-sized sea monsters appear in oceans all over the world and ravage the coasts. He races to save as many people as he can and find a way to stop the Kraken, but the battle that follows may matter even more. Written with Casey Moores.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Goodreads/publisher description (paraphrase) https://www.goodreads.com/book/show/254286658-tides-of-ruin",
+   "coverFile": "john-ringo/covers/shadows-path/03-tides-of-ruin.jpg",
+   "coverGenerated": false,
+   "coverSource": "Goodreads cover (https://www.goodreads.com/book/show/254286658-tides-of-ruin)",
+   "amazonUrl": "https://www.amazon.com/dp/B0H63H7PS5",
+   "amazonUrlType": "dp",
+   "amazonSource": "ASIN from the Goodreads edition page and Book Notification listing (not opened on Amazon)"
   }
  ]
 }

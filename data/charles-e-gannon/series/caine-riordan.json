@@ -200,6 +200,26 @@
    "amazonUrlType": "search",
    "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
    "_coverIsbn": "9781982193331"
+  },
+  {
+   "n": "10",
+   "title": "Homefront",
+   "year": 2026,
+   "firstEditionDate": "2026-12-01",
+   "publisher": "Baen Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The series returns to Earth in 2121, two years after the failed Arat Kur invasion, where news of the aliens' defeat unleashes long-suppressed grudges, greed and factional conflict that threaten the young Consolidated Terran Republic. Veteran heroes Ira Silverstein and David Weber are called back to investigate and defang the militant groups exploiting post-war resentment.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Goodreads/publisher description (paraphrase) https://www.goodreads.com/book/show/254466861-homefront",
+   "coverFile": "charles-e-gannon/covers/caine-riordan/10-homefront.jpg",
+   "coverGenerated": false,
+   "coverSource": "Goodreads cover (https://www.goodreads.com/book/show/254466861-homefront)",
+   "amazonUrl": "https://www.amazon.com/dp/B0GZJ54B56",
+   "amazonUrlType": "dp",
+   "amazonSource": "ASIN from the Goodreads edition page and Book Notification listing (not opened on Amazon)"
   }
  ]
 }

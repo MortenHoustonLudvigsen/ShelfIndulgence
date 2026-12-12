@@ -137,6 +137,26 @@
    "summaryWritten": true,
    "amazonUrl": "https://www.amazon.com/s?k=Blade+of+Empire+Mercedes+Lackey&i=digital-text",
    "amazonUrlType": "search"
+  },
+  {
+   "n": "9",
+   "title": "Deliverance of Dragons",
+   "year": 2025,
+   "firstEditionDate": "2025-05-27",
+   "publisher": "Tor Books",
+   "coauthor": "James Mallory",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The conclusion of the first War of the Endarkened, and the third Dragon Prophecy novel. Vieliessar Farcarinon, anointed by the stars and with a dragon at her side, must lead a retreating Elvenkind against overwhelming demonic attacks, while her bitter rival Runacarendalur Caerthalien remains a thorn in her side. Written with James Mallory.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Goodreads/publisher description (paraphrase) https://www.goodreads.com/book/show/217582941-deliverance-of-dragons",
+   "coverFile": "mercedes-lackey/covers/lackey-obsidian/09-deliverance-of-dragons.jpg",
+   "coverGenerated": false,
+   "coverSource": "Goodreads cover (https://www.goodreads.com/book/show/217582941-deliverance-of-dragons)",
+   "amazonUrl": "https://www.amazon.com/dp/B0DDJBYCHW",
+   "amazonUrlType": "dp",
+   "amazonSource": "ASIN from the Goodreads edition page and Book Notification listing (not opened on Amazon)"
   }
  ],
  "sources": [

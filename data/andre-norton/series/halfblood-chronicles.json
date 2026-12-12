@@ -55,6 +55,26 @@
    "summaryWritten": true,
    "amazonUrl": "https://www.amazon.com/s?k=Elvenborn+Mercedes+Lackey&i=digital-text",
    "amazonUrlType": "search"
+  },
+  {
+   "n": "4",
+   "title": "Elvenbred",
+   "year": 2026,
+   "firstEditionDate": "2026-09-17",
+   "publisher": "CAEZIK SF & Fantasy",
+   "coauthor": "Mercedes Lackey and Ben Ohlander",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "More than twenty years after Elvenborn, the saga of half-elven wizards, dragons and humans enslaved by the Elvenlords reaches its finale, completed by Mercedes Lackey and Ben Ohlander in memory of co-creator Andre Norton. Portal magic, monstrous warfare and forbidden experiments drive the rebellion to its conclusion. Ebook first; the paperback follows in March 2027.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Goodreads/publisher description (paraphrase) https://www.goodreads.com/book/show/240624561-elvenbred",
+   "coverFile": "andre-norton/covers/halfblood-chronicles/04-elvenbred.jpg",
+   "coverGenerated": false,
+   "coverSource": "Goodreads cover (https://www.goodreads.com/book/show/240624561-elvenbred)",
+   "amazonUrl": "https://www.amazon.com/dp/B0FNNDRVVF",
+   "amazonUrlType": "dp",
+   "amazonSource": "ASIN from the Goodreads edition page and Book Notification listing (not opened on Amazon)"
   }
  ],
  "sources": [

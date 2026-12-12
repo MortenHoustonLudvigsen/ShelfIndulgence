@@ -107,6 +107,26 @@
    "amazonUrl": "https://www.amazon.com/dp/B0106BQLM8",
    "amazonUrlType": "dp",
    "amazonSource": "Kindle edition ASIN from Goodreads (title and author matched; not opened on Amazon)"
+  },
+  {
+   "n": "7",
+   "title": "The Shattering Peace",
+   "year": 2025,
+   "firstEditionDate": "2025-09-16",
+   "publisher": "Tor Books",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A decade of peace between the Colonial Union, Earth and the alien Conclave comes under threat when the Consu, the most advanced species humans have met, edge towards a civil war that drags everyone else in. Mid-level Colonial Union diplomat Gretchen Trujillo is sent on a secret mission with representatives of every major power, and what she finds could remake the future of humans and aliens alike. The first Old Man's War novel in ten years.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Goodreads/publisher description (paraphrase) https://www.goodreads.com/book/show/222616608-the-shattering-peace",
+   "coverFile": "john-scalzi/covers/scalzi-old-mans-war/07-the-shattering-peace.jpg",
+   "coverGenerated": false,
+   "coverSource": "Goodreads cover (https://www.goodreads.com/book/show/222616608-the-shattering-peace)",
+   "amazonUrl": "https://www.amazon.com/dp/B0DQJ643QT",
+   "amazonUrlType": "dp",
+   "amazonSource": "ASIN from the Goodreads edition page and Book Notification listing (not opened on Amazon)"
   }
  ],
  "sources": [

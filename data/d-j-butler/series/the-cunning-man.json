@@ -52,6 +52,26 @@
    "amazonUrlType": "search",
    "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
    "_coverIsbn": "9781982125189"
+  },
+  {
+   "n": "3",
+   "title": "The Familiar Spirit",
+   "year": 2025,
+   "firstEditionDate": "2025-10-07",
+   "publisher": "Baen Books",
+   "coauthor": "Aaron Michael Ritchey",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Hiram Woolley and his son Michael carry a travelling preacher into Mexico, to the Mormon colonies near Nuevo Casas Grandes, the country Hiram's father fled to when he abandoned him. Haunted by dreams of a bloody-faced man, Hiram is drawn into an impossible murder and tracks the killer across a land scarred by revolution and older conflicts. Written with Aaron Michael Ritchey.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Goodreads/publisher description (paraphrase) https://www.goodreads.com/book/show/235613118-the-familiar-spirit",
+   "coverFile": "d-j-butler/covers/the-cunning-man/03-the-familiar-spirit.jpg",
+   "coverGenerated": false,
+   "coverSource": "Goodreads cover (https://www.goodreads.com/book/show/235613118-the-familiar-spirit)",
+   "amazonUrl": "https://www.amazon.com/dp/B0FBNSK8CY",
+   "amazonUrlType": "dp",
+   "amazonSource": "ASIN from the Goodreads edition page and Book Notification listing (not opened on Amazon)"
   }
  ]
 }

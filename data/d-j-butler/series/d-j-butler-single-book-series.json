@@ -52,6 +52,26 @@
    "amazonUrlType": "search",
    "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
    "_coverIsbn": "9781982126094"
+  },
+  {
+   "n": "3",
+   "title": "Hell on Wheels",
+   "year": 2026,
+   "firstEditionDate": "2026-06-02",
+   "publisher": "Baen Books",
+   "coauthor": "David J. West",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "In 1975, across the fractured, magical land of Other America, courier and sometime spy Silas Danger drives a red Pontiac GTO carrying his sister's ghost and half of the demon that killed her. If he stays three days in one place, the other half will catch him and drag her to hell, so he keeps running past trolls, grays and stranger things while he looks for a way to save her. Written with David J. West.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Goodreads/publisher description (paraphrase) https://www.goodreads.com/book/show/245133308-hell-on-wheels",
+   "coverFile": "d-j-butler/covers/d-j-butler-single-book-series/03-hell-on-wheels.jpg",
+   "coverGenerated": false,
+   "coverSource": "Goodreads cover (https://www.goodreads.com/book/show/245133308-hell-on-wheels)",
+   "amazonUrl": "https://www.amazon.com/dp/1668073293",
+   "amazonUrlType": "dp",
+   "amazonSource": "ISBN-10 of the Baen hardcover (ISBN 9781668073292)"
   }
  ]
 }

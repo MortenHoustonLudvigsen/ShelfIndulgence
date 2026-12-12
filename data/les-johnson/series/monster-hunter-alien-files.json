@@ -1,0 +1,40 @@
+{
+ "series": "Monster Hunter Alien Files",
+ "author": "Larry Correia",
+ "authorSlug": "larry-correia",
+ "coAuthorSlugs": [
+  "les-johnson"
+ ],
+ "genre": "Urban Fantasy",
+ "description": "Les Johnson's collaboration with Larry Correia in the Monster Hunter International world, about the secret hunters who deal with alien visitors. Covers stay under Correia.",
+ "firstYear": 2026,
+ "maps": [],
+ "sources": [
+  "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
+  "https://www.booknotification.com (series lists and release dates)",
+  "https://www.baen.com"
+ ],
+ "slug": "monster-hunter-alien-files",
+ "books": [
+  {
+   "n": "1",
+   "title": "Monster Hunter Alien Files: First Contact",
+   "year": 2026,
+   "firstEditionDate": "2026-12-01",
+   "publisher": "Baen Books",
+   "coauthor": "Les Johnson",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Missile engineer Peter Peterson survives a lake monster and is recruited by Monster Hunter International into a branch so secret it will never be disclosed: the one that protects humanity from aliens. Armed with the case files of a retiring alien hunter, he learns that hostile visitors have been slipping onto Earth for centuries, and they are not finished. A new Monster Hunter International spin-off, written with Les Johnson.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Goodreads/publisher description (paraphrase) https://www.goodreads.com/book/show/254433552-monster-hunter-alien-files",
+   "coverFile": "les-johnson/covers/monster-hunter-alien-files/01-monster-hunter-alien-files-first-contact.jpg",
+   "coverGenerated": false,
+   "coverSource": "Goodreads cover (https://www.goodreads.com/book/show/254433552-monster-hunter-alien-files)",
+   "amazonUrl": "https://www.amazon.com/dp/B0H63D7W1V",
+   "amazonUrlType": "dp",
+   "amazonSource": "ASIN from the Goodreads edition page and Book Notification listing (not opened on Amazon)"
+  }
+ ]
+}

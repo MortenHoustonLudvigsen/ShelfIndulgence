@@ -73,6 +73,26 @@
    "amazonUrlType": "search",
    "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
    "_coverIsbn": "9781668072783"
+  },
+  {
+   "n": "4",
+   "title": "Beyond the Rift",
+   "year": 2026,
+   "firstEditionDate": "2026-02-03",
+   "publisher": "Baen Books",
+   "coauthor": "Lydia Sherrer",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "With the threat identified and the TransDimensional Counterforce assembled, gamer-turned-hunter Lynn Raven realises she is fighting not for glory and fortune but for humanity's survival, against an enemy no one can see or understand. She has to find her place in the war effort and bring her real self and her bold online persona together. Written with Lydia Sherrer.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Goodreads/publisher description (paraphrase) https://www.goodreads.com/book/show/240139071-beyond-the-rift",
+   "coverFile": "john-ringo/covers/transdimensional-hunter/04-beyond-the-rift.jpg",
+   "coverGenerated": false,
+   "coverSource": "Goodreads cover (https://www.goodreads.com/book/show/240139071-beyond-the-rift)",
+   "amazonUrl": "https://www.amazon.com/dp/B0FMGL5TB6",
+   "amazonUrlType": "dp",
+   "amazonSource": "ASIN from the Goodreads edition page and Book Notification listing (not opened on Amazon)"
   }
  ]
 }

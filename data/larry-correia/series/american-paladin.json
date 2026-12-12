@@ -1,0 +1,58 @@
+{
+ "series": "American Paladin",
+ "author": "Larry Correia",
+ "authorSlug": "larry-correia",
+ "genre": "Urban Fantasy",
+ "description": "Contemporary fantasy about Mike Spears, a drifter who hunts monsters where mythic worlds bleed into the modern American West.",
+ "firstYear": 2026,
+ "maps": [],
+ "sources": [
+  "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
+  "https://www.booknotification.com (series lists and release dates)",
+  "https://ark.press/products/american-paladin-standard-edition"
+ ],
+ "slug": "american-paladin",
+ "books": [
+  {
+   "n": "1",
+   "title": "American Paladin",
+   "year": 2026,
+   "firstEditionDate": "2026-06-23",
+   "publisher": "Ark Press",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Drifter and vigilante Mike Spears hunts evil, human and otherwise, across a modern American West where mythic worlds drift over the land like weather fronts and leave horror behind when they collide. Working anonymously and by his own hard code, he steps into the darkness when no one else will. The first book of Correia's contemporary fantasy series.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Goodreads/publisher description (paraphrase) https://www.goodreads.com/book/show/243089543-american-paladin",
+   "coverFile": "larry-correia/covers/american-paladin/01-american-paladin.jpg",
+   "coverGenerated": false,
+   "coverSource": "Goodreads cover (https://www.goodreads.com/book/show/243089543-american-paladin)",
+   "amazonUrl": "https://www.amazon.com/dp/1945649550",
+   "amazonUrlType": "dp",
+   "amazonSource": "ISBN-10 of the Ark Press hardcover (ISBN 9781945649554)"
+  },
+  {
+   "n": "2",
+   "title": "The Dark Trail",
+   "year": 2027,
+   "firstEditionDate": "2027-06-01",
+   "publisher": "Ark Press",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "upcoming": true,
+   "summary": "Rumours of murdered witnesses draw Mike Spears north into the mountains of Idaho and Montana, where a corrupt lawman seems to be doing a drug cartel's bloody work. What looks like ordinary human evil grows stranger with a world-walking techno-Aztec hit squad and a cunning cryptid who may be his match.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Goodreads/publisher description (paraphrase) https://www.goodreads.com/book/show/255436863-the-dark-trail",
+   "coverFile": "larry-correia/covers/american-paladin/02-the-dark-trail.jpg",
+   "coverGenerated": false,
+   "coverSource": "Goodreads cover (https://www.goodreads.com/book/show/255436863-the-dark-trail)",
+   "amazonUrl": "https://www.amazon.com/dp/B0H8WZ6K1C",
+   "amazonUrlType": "dp",
+   "amazonSource": "ASIN from the Goodreads edition page and Book Notification listing (not opened on Amazon)"
+  }
+ ]
+}
