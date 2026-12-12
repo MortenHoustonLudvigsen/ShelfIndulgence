@@ -1,0 +1,60 @@
+{
+ "series": "The Romanov Reign",
+ "slug": "the-romanov-reign",
+ "author": "Tom Kratman",
+ "authorSlug": "tom-kratman",
+ "genre": "Military Science Fiction",
+ "description": "Alternate-history series by Tom Kratman with Justin Watson and Kacey Ezell: in a changed 1918, the Romanovs are rescued, and the fight to save Russia from the Bolsheviks continues.",
+ "firstYear": 2021,
+ "maps": [],
+ "sources": [
+  "https://www.simonandschuster.com/series/The-Romanov-Reign",
+  "https://www.isfdb.org/cgi-bin/pe.cgi?75153",
+  "https://www.baen.com/1919-the-romanov-rising.html"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "The Romanov Rescue",
+   "year": 2021,
+   "firstEditionDate": "2021",
+   "publisher": "Baen Books",
+   "coauthor": "Justin Watson and Kacey Ezell",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A Baen alternate-history adventure in which a mission is mounted to save the Romanovs from execution, written with Justin Watson and Kacey Ezell.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher descriptions, Wikipedia and ISFDB (paraphrase)",
+   "coverFile": "tom-kratman/covers/the-romanov-reign/01-the-romanov-rescue.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781982125707-lg.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/s?k=The+Romanov+Rescue+Tom+Kratman&i=digital-text",
+   "amazonUrlType": "search",
+   "amazonSource": "Kindle search fallback; amazon.com pages were not opened",
+   "_coverIsbn": "9781982125707"
+  },
+  {
+   "n": "2",
+   "title": "1919: The Romanov Rising",
+   "year": 2024,
+   "firstEditionDate": "2024-12-03",
+   "publisher": "Baen Books",
+   "coauthor": "Justin Watson and Kacey Ezell",
+   "coverArtist": "Sam Kennedy",
+   "owned": false,
+   "ownedNote": null,
+   "summary": "After the rescue, the imperial family cannot count on safety in remote Tobolsk, and Tsarina Tatiana strikes out to win a stronger position. With only a handful of men, the loyalists must hold Siberia, take rich Yekaterinburg to fund the war, rescue Grand Duchess Elisabeth and her companions, and unite the fractious anti-Bolshevik forces under the Crown, while two possible heirs are sent to safety abroad. Book 2 of The Romanov Reign, published by Baen on 3 December 2024.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Baen publisher description (paraphrase)",
+   "coverFile": "tom-kratman/covers/the-romanov-reign/02-1919-the-romanov-rising.jpg",
+   "coverSource": "Baen Books English edition cover (https://www.baen.com/media/catalog/product/9/7/9781982193812-lg_1.jpg)",
+   "coverGenerated": false,
+   "amazonUrl": "https://www.amazon.com/dp/B0D63HTQRB",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the co-author's book page (kaceyezell.net) and search-result listing (not opened on Amazon)",
+   "_coverIsbn": "9781982193812"
+  }
+ ],
+ "coverStack": "tom-kratman/stacks/the-romanov-reign.png"
+}
