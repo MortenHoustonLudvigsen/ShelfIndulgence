@@ -16,7 +16,8 @@
   "https://en.wikipedia.org/wiki/Margaret_Weis_bibliography",
   "https://en.wikipedia.org/wiki/Tracy_Hickman_bibliography",
   "https://openlibrary.org (cover scans, ISBNs)",
-  "Owned ebooks among the Chronicles (books 1–2): Kindle device copy, source kindle-device, recorded in ownership-overrides.json."
+  "Owned ebooks among the Chronicles (books 1–2): Kindle device copy, source kindle-device, recorded in ownership-overrides.json.",
+  "https://www.penguinrandomhouse.com/books/786620/dragonlance-war-wizard-2-by-margaret-weis-and-tracy-hickman/"
  ],
  "amazonSeriesUrl": null,
  "books": [
@@ -38,6 +39,29 @@
    "amazonUrlType": "search",
    "amazonSource": "Kindle search fallback; no ISBN-10 on hand",
    "coverFile": "margaret-weis/covers/dragonlance-war-wizard/01-war-wizard.jpg",
+   "coverSource": "typographic stand-in; no cover scan found",
+   "coverGenerated": true,
+   "author": "Margaret Weis and Tracy Hickman"
+  },
+  {
+   "n": "2",
+   "title": "War Wizard 2",
+   "year": 2027,
+   "firstEditionDate": "2027-08-03",
+   "publisher": "Random House Worlds hardcover",
+   "coauthor": null,
+   "translator": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "upcoming": true,
+   "summary": "The second volume of Weis and Hickman's new Dragonlance trilogy set on Krynn, continuing the story begun in War Wizard. The publisher has announced it under the working title Dragonlance War Wizard 2; plot details have not yet been released.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Penguin Random House product page (paraphrase) https://www.penguinrandomhouse.com/books/786620/dragonlance-war-wizard-2-by-margaret-weis-and-tracy-hickman/",
+   "amazonUrl": "https://www.amazon.com/dp/B0HTHSX45V",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle ASIN from the Goodreads edition page (https://www.goodreads.com/book/show/268014800-dragonlance-war-wizard-2); amazon.com not opened",
+   "coverFile": "margaret-weis/covers/dragonlance-war-wizard/02-war-wizard-2.jpg",
    "coverSource": "typographic stand-in; no cover scan found",
    "coverGenerated": true,
    "author": "Margaret Weis and Tracy Hickman"

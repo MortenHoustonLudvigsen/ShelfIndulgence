@@ -5,11 +5,12 @@
  "genre": "Urban Fantasy",
  "description": "Urban fantasy written with Michael Anderle: a Las Vegas gambler with sudden magic and a disgraced physicist who treats sorcery as science.",
  "firstYear": 2025,
- "years": "2025",
+ "years": "2025-2027",
  "maps": [],
  "sources": [
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
-  "https://www.booknotification.com (series lists and release dates)"
+  "https://www.booknotification.com (series lists and release dates)",
+  "https://www.fantasticfiction.com/s/marc-stiegler/quantum-sorcery/"
  ],
  "slug": "quantum-sorcery",
  "books": [
@@ -92,6 +93,27 @@
    "amazonUrl": "https://www.amazon.com/dp/B0FDLDHQ7N",
    "amazonUrlType": "dp",
    "amazonSource": "ASIN from the Goodreads edition page and Book Notification listing (not opened on Amazon)"
+  },
+  {
+   "n": "5",
+   "title": "BloodSpell",
+   "year": 2027,
+   "firstEditionDate": "2027-01-13",
+   "publisher": "LMBPN Publishing",
+   "coauthor": "Michael Anderle",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "upcoming": true,
+   "summary": "A sorceress hunting the ancient Book of Horus casts a blood-powered spell to free her people, and it works far too well: power plants fail, cities go dark and every sorceress on Earth is struck down. Aisling, Virgil and their allies must find the caster before rival sorceresses claim the grimoire, and to understand the threat they first have to win over the world's oldest sorceress.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Goodreads/publisher description (paraphrase) https://www.goodreads.com/book/show/266144348-bloodspell",
+   "coverFile": "marc-stiegler/covers/quantum-sorcery/05-bloodspell.jpg",
+   "coverGenerated": true,
+   "coverSource": "typographic stand-in (tools/make_cover.py); no cover scan found",
+   "amazonUrl": "https://www.amazon.com/dp/B0HS6CG7N2",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle ASIN from the Goodreads edition page and Book Notification listing (release date 13 January 2027 from the Amazon UK Kindle listing; amazon.com not opened)"
   }
  ]
 }
