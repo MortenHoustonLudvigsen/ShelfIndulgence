@@ -1,0 +1,37 @@
+{
+ "series": "Rachel Houston: Single-Book Series",
+ "slug": "rachel-houston-single-book-series",
+ "author": "Rachel Houston",
+ "authorSlug": "rachel-houston",
+ "genre": "Fantasy",
+ "description": "Rachel Houston's standalone books, gathered on one page. So far it holds Beyond (2026), a short fantasy with a touch of fairytale.",
+ "firstYear": 2026,
+ "maps": [],
+ "sources": [
+  "https://www.goodreads.com/author/list/8042742.Rachel_Houston",
+  "https://www.goodreads.com/book/show/269094991"
+ ],
+ "books": [
+  {
+   "n": "1",
+   "title": "Beyond",
+   "year": 2026,
+   "firstEditionDate": "2026-12-12",
+   "publisher": "Independently published",
+   "edition": "Kindle Edition; paperback 10 December 2026",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A short, sweet fantasy with a touch of British fairytale, written for readers who want neither epic romance nor horror. Its magic is real, but not the kind anyone would wish for, and a little nonsense turns out to make a lot of sense. It is Rachel Houston's first published book.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Goodreads and Amazon UK descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0HVQMX5QW",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Amazon.com order email of 12 December 2026 and the Goodreads edition data (amazon.com not opened)",
+   "coverFile": "rachel-houston/covers/rachel-houston-single-book-series/01-beyond.jpg",
+   "coverSource": "Goodreads cover of the English Kindle edition (https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1797070421l/269094991.jpg), fetched with tools/fetch_cover.py download_cover",
+   "coverGenerated": false
+  }
+ ]
+}
