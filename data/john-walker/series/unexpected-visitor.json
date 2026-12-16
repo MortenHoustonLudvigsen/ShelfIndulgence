@@ -70,8 +70,8 @@
    "amazonUrlType": "dp",
    "amazonSource": "Kindle ASIN from Goodreads and Book Notification (amazon.com not opened)",
    "coverFile": "john-walker/covers/unexpected-visitor/03-pillars-of-ruin.jpg",
-   "coverSource": "typographic stand-in (tools/make_cover.py); no cover scan found",
-   "coverGenerated": true
+   "coverSource": "Goodreads cover (https://www.goodreads.com/book/show/268860843-pillars-of-ruin)",
+   "coverGenerated": false
   }
  ],
  "coverStack": "john-walker/stacks/unexpected-visitor.png",
