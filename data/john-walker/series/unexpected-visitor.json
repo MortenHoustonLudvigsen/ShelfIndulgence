@@ -51,6 +51,27 @@
    "coverFile": "john-walker/covers/unexpected-visitor/02-unexpected-visitor.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Pillars of Ruin",
+   "year": 2026,
+   "firstEditionDate": "2026-12-13",
+   "publisher": "Independently published Kindle Edition",
+   "edition": "Independently published Kindle Edition",
+   "coauthor": "Jack Dawson",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Stranded and hunted on the Builders' homeworld, Mur taps a million-year-old machine for the power to escape, only for Cleo to realise it is one of the pillars holding the universe together. Its release sends a beam of light racing across the galaxy, waking ancient structures along its path, and the next one lies close to Earth. As a trusted family friend urges them onward one machine at a time, Cleo keeps wondering why her parents chose to leave it alone.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from publisher and library descriptions (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0HVFZB25Y",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle ASIN from Goodreads and Book Notification (amazon.com not opened)",
+   "coverFile": "john-walker/covers/unexpected-visitor/03-pillars-of-ruin.jpg",
+   "coverSource": "typographic stand-in (tools/make_cover.py); no cover scan found",
+   "coverGenerated": true
   }
  ],
  "coverStack": "john-walker/stacks/unexpected-visitor.png",
