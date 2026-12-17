@@ -4,9 +4,9 @@
  "author": "Adrian Tchaikovsky",
  "authorSlug": "adrian-tchaikovsky",
  "genre": "Science Fantasy",
- "description": "Two linked novellas set in a far-future society where an 'expert system' reasons about humans: a story of outlaw AI, bio-tech and diplomacy.",
+ "description": "A trilogy of linked novellas set in a far-future society where an 'expert system' reasons about humans: a story of outlaw AI, bio-tech and diplomacy.",
  "firstYear": 2018,
- "years": "2018–2021",
+ "years": "2018–2027",
  "maps": [],
  "books": [
   {
@@ -50,6 +50,28 @@
    "coverFile": "adrian-tchaikovsky/covers/the-expert-system/02-the-expert-system-s-champion.jpg",
    "coverSource": "Open Library scan of an edition",
    "coverGenerated": false
+  },
+  {
+   "n": "3",
+   "title": "The Expert System's Fall",
+   "year": 2027,
+   "firstEditionDate": "28 September 2027",
+   "upcoming": true,
+   "publisher": "Tor Publishing Group (Tordotcom) hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "kind": "novella",
+   "summary": "The closing novella of the Expert System trilogy. Handry of Cain has spent years keeping an uneasy peace between the villages, the Order and the beasts, but now the Brakkers are leaving their lands, the Deniers are marking villages for destruction, and the great living hill called Mother finally summons him. As everything he has built starts to break apart, he must discover what is ending his world.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the publisher description on Goodreads and Apple Books (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0HW33FZB9",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Book Notification listing (not opened on Amazon)",
+   "coverFile": "adrian-tchaikovsky/covers/the-expert-system/03-the-expert-system-s-fall.jpg",
+   "coverSource": "Goodreads cover (publisher pre-release image)",
+   "coverGenerated": false
   }
  ],
  "coverStack": "adrian-tchaikovsky/stacks/the-expert-system.png",
@@ -58,7 +80,8 @@
   "https://www.isfdb.org (title pages: first editions, publishers, cover artists)",
   "https://www.goodreads.com (series lists, cover scans)",
   "https://openlibrary.org (cover scans, descriptions)",
-  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026.",
+  "https://www.goodreads.com/book/show/268581116-the-expert-system-s-fall (book 3 release date and description); Apple Books listing (Tor Publishing Group, 28 September 2027)"
  ],
  "amazonSeriesUrl": "https://www.amazon.com/dp/B08C5D7MTQ"
 }

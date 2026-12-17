@@ -56,6 +56,27 @@
    "coverFile": "john-walker/covers/first-explorer/02-fallen-beacon.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
+  },
+  {
+   "n": "3",
+   "title": "Buried Signal",
+   "year": 2026,
+   "firstEditionDate": "17 December 2026",
+   "publisher": "Independently published Kindle Edition",
+   "edition": "Independently published Kindle Edition",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "Needing answers for their mission, Kyle Russ and his crew step outside the law to steal some vital data, but the job goes badly wrong and alerts a hidden enemy who wants their investigation stopped. The trail leads to an abandoned research facility on a bleak world whose missing owner may have left clues to the threat facing Earth.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Goodreads description (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0HVTS4MHQ",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Book Notification listing, matching the Goodreads Kindle edition (not opened on Amazon)",
+   "coverFile": "john-walker/covers/first-explorer/03-buried-signal.jpg",
+   "coverSource": "Goodreads cover (Kindle edition)",
+   "coverGenerated": false
   }
  ]
 }
