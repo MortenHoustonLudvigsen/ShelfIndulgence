@@ -6,7 +6,7 @@
  "genre": "Science Fiction",
  "description": "Tchaikovsky's novella project, grouped in themed trios: Destinations, Revolutions, Innovations and Transformations.",
  "firstYear": 2017,
- "years": "2017–2026",
+ "years": "2017–2027",
  "maps": [],
  "books": [
   {
@@ -164,6 +164,29 @@
    "coverGenerated": false
   },
   {
+   "n": "I2",
+   "title": "Reynard Triumphant",
+   "year": 2027,
+   "firstEditionDate": "5 August 2027",
+   "upcoming": true,
+   "publisher": "Profile Books hardcover",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "subseries": "Innovations",
+   "kind": "novella",
+   "summary": "Reynard the Fox is the cleverest rogue in the Wood until an encounter with old friends leads him through a tear at the edge of his world into a realm of towering beings and strange technology. There he discovers he is a genetically engineered performer in a cancelled television show whose creators have left his home to decay and destruction. To save the Wood, Reynard must pull off the boldest heist of his life.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the publisher description on Apple Books (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0HQQ5B9VW",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Book Notification listing (not opened on Amazon)",
+   "coverFile": "adrian-tchaikovsky/covers/terrible-worlds/08-reynard-triumphant.jpg",
+   "coverSource": "Apple Books publisher pre-release cover (Profile Books Ltd.)",
+   "coverGenerated": false
+  },
+  {
    "n": "T1",
    "title": "Saturation Point",
    "year": 2024,
@@ -181,7 +204,7 @@
    "amazonUrl": "https://www.amazon.com/dp/B0H6XPDT8Q",
    "amazonUrlType": "dp",
    "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
-   "coverFile": "adrian-tchaikovsky/covers/terrible-worlds/08-saturation-point.jpg",
+   "coverFile": "adrian-tchaikovsky/covers/terrible-worlds/09-saturation-point.jpg",
    "coverSource": "first-edition scan (Amazon image of the ISFDB first-edition ISBN)",
    "coverGenerated": false
   },
@@ -203,7 +226,7 @@
    "amazonUrl": "https://www.amazon.com/dp/B0H6X9KD15",
    "amazonUrlType": "dp",
    "amazonSource": "Kindle edition, linked from the verified amazon.com page of the ISBN",
-   "coverFile": "adrian-tchaikovsky/covers/terrible-worlds/09-preaching-to-the-choir.jpg",
+   "coverFile": "adrian-tchaikovsky/covers/terrible-worlds/10-preaching-to-the-choir.jpg",
    "coverSource": "early-edition scan (Amazon image of an ISFDB ISBN)",
    "coverGenerated": false
   }
@@ -214,7 +237,8 @@
   "https://www.isfdb.org (title pages: first editions, publishers, cover artists)",
   "https://www.goodreads.com (series lists, cover scans)",
   "https://openlibrary.org (cover scans, descriptions)",
-  "Owned status: my Kindle library (amazon.com), as of 5 December 2026."
+  "Owned status: my Kindle library (amazon.com), as of 5 December 2026.",
+  "https://books.apple.com/us/book/reynard-triumphant/id6831746181 (I2 release date, publisher, description and pre-release cover); https://imusic.uk/books/9781806493814 (Profile Books hardcover ISBN 9781806493814, 5 August 2027)"
  ],
  "amazonSeriesUrl": null
 }
