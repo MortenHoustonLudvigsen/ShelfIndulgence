@@ -5,7 +5,7 @@
  "genre": "Science Fiction",
  "description": "An ex-soldier from Earth inherits a ring, a starship and a place in the Galactic Patrol, and finds himself policing a dangerous galaxy.",
  "firstYear": 2026,
- "years": "2026",
+ "years": "2026–2027",
  "maps": [],
  "sources": [
   "https://www.goodreads.com (series lists, descriptions, covers, Kindle ASINs)",
@@ -73,6 +73,27 @@
    "amazonUrl": "https://www.amazon.com/dp/B0H91ZD33F",
    "amazonUrlType": "dp",
    "amazonSource": "ASIN from the Goodreads edition page and Book Notification listing (not opened on Amazon)"
+  },
+  {
+   "n": "4",
+   "title": "The Doomsday Engine",
+   "year": 2027,
+   "firstEditionDate": "2027-01-12",
+   "upcoming": true,
+   "publisher": "Independently published",
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The fourth novel in Vaughn Heppner’s Undercover Starship series, continuing the adventures of ex-soldier and Galactic Patrol lawman John Tanner and his starship. Scheduled for release on 12 January 2027; a full publisher synopsis has not yet been posted outside Amazon.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Book Notification upcoming listing and series premise (no non-Amazon synopsis posted yet)",
+   "coverFile": "vaughn-heppner/covers/undercover-starship/04-the-doomsday-engine.jpg",
+   "coverGenerated": true,
+   "coverSource": "typographic stand-in (tools/fetch_cover.py / tools/make_cover.py); no English-language cover scan found",
+   "amazonUrl": "https://www.amazon.com/dp/B0HVN49DT7",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Book Notification listing (not opened on Amazon)"
   }
  ]
 }
