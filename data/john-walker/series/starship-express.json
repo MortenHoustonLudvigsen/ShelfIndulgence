@@ -93,6 +93,27 @@
    "coverFile": "john-walker/covers/starship-express/04-sender-unknown.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
+  },
+  {
+   "n": "4",
+   "title": "Dead Letter",
+   "year": 2026,
+   "firstEditionDate": "December 2026",
+   "publisher": "Independently published Kindle Edition",
+   "edition": "Independently published Kindle Edition",
+   "coauthor": "Ethan Kramer",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A package bearing Nelson Tuckey's registry number awaits Reed on an unplanned stop, with seventy hours to deliver it to a name on Tuckey's own warning list. Meanwhile, someone is paying the Lost Princess's docking fees in advance, a shadowing ship mirrors their every move, and Orik has unexpectedly gone silent. Reed must choose whether to abandon the delivery to search for his friend or follow the dead man's route to uncover who has been anticipating their every step.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Goodreads publisher description (paraphrase)",
+   "amazonUrl": "https://www.amazon.com/dp/B0HTXD381J",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Goodreads edition page and Book Notification (title and author matched; not opened on Amazon)",
+   "coverFile": "john-walker/covers/starship-express/05-dead-letter.jpg",
+   "coverSource": "Goodreads cover (not necessarily the first edition)",
+   "coverGenerated": false
   }
  ],
  "coverStack": "john-walker/stacks/starship-express.png",
