@@ -78,6 +78,27 @@
    "coverFile": "john-walker/covers/artifacts/03-derelict.jpg",
    "coverSource": "Goodreads cover (not necessarily the first edition)",
    "coverGenerated": false
+  },
+  {
+   "n": "4",
+   "title": "The Vault",
+   "year": 2026,
+   "firstEditionDate": "December 2026",
+   "publisher": "Independently published Kindle Edition",
+   "edition": "Independently published Kindle Edition",
+   "coauthor": "Grant Carson",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The fourth novel in John Walker and Grant Carson's Artifacts series, continuing the adventures of Able Monroe and the crew of the Sycorax across a galaxy of rival relic hunters. Released on 24 December 2026; a full publisher synopsis has not yet been posted outside Amazon.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Book Notification listing and series premise (no non-Amazon synopsis posted yet)",
+   "amazonUrl": "https://www.amazon.com/dp/B0HX2MKWKN",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Book Notification listing (not opened on Amazon)",
+   "coverFile": "john-walker/covers/artifacts/04-the-vault.jpg",
+   "coverSource": "typographic stand-in (tools/fetch_cover.py / tools/make_cover.py); no English-language cover scan found",
+   "coverGenerated": true
   }
  ]
 }
