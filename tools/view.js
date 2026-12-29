@@ -37,9 +37,53 @@
     root.classList.toggle("hide-done", !!prefs.hideDone);
   }
 
+
+  /* ---------- light / dark theme ----------
+     Until the reader picks a theme the device setting (prefers-color-scheme) decides.
+     A click stores "light" or "dark" in localStorage (shelfIndulgenceTheme); the choice is
+     written to <html data-theme> and style.css keys every dark rule off that attribute. */
+  var THEME_KEY = "shelfIndulgenceTheme";
+  var THEME_COLORS = { light: "#fbfaf8", dark: "#111114" };
+  function readTheme(storage) {
+    var t = sget(storage, THEME_KEY);
+    return t === "light" || t === "dark" ? t : "";
+  }
+  function writeTheme(storage, choice) {
+    if (choice === "light" || choice === "dark") sset(storage, THEME_KEY, choice);
+    else sdel(storage, THEME_KEY);
+  }
+  function systemDark(win) {
+    try { return !!(win.matchMedia && win.matchMedia("(prefers-color-scheme: dark)").matches); } catch (e) { return false; }
+  }
+  function effectiveTheme(choice, dark) {
+    return choice === "light" || choice === "dark" ? choice : (dark ? "dark" : "light");
+  }
+  function applyTheme(doc, choice, dark) {
+    var root = doc.documentElement;
+    if (choice === "light" || choice === "dark") root.setAttribute("data-theme", choice);
+    else root.removeAttribute("data-theme");
+    var eff = effectiveTheme(choice, dark);
+    try { root.style.colorScheme = eff; } catch (e) { /* ignore */ }
+    var meta = doc.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", THEME_COLORS[eff]);
+    var cs = doc.querySelector('meta[name="color-scheme"]');
+    if (cs) cs.setAttribute("content", choice === "light" || choice === "dark" ? choice : "light dark");
+    return eff;
+  }
+  function themeButtonLabel(eff) { return eff === "dark" ? "Switch to light mode" : "Switch to dark mode"; }
+  function paintThemeButton(doc, eff) {
+    var b = doc.getElementById("theme-toggle");
+    if (!b) return;
+    var label = themeButtonLabel(eff);
+    b.setAttribute("aria-label", label);
+    b.setAttribute("title", label);
+    b.hidden = false;
+  }
+
   /* Runs immediately (script is in <head>, not deferred): set the classes before the body paints. */
   if (typeof document !== "undefined") {
     try { applyClasses(document.documentElement, readPrefs(global.localStorage)); } catch (e) { /* ignore */ }
+    try { applyTheme(document, readTheme(global.localStorage), systemDark(global)); } catch (e) { /* ignore */ }
   }
 
   /* ---------- pure model: visibility, sorting, counts ---------- */
@@ -693,6 +737,28 @@
       });
     }
     paintToggle();
+    // ----- light / dark switch (icon fixed top right) -----
+    var themeMq = null;
+    try { themeMq = win.matchMedia ? win.matchMedia("(prefers-color-scheme: dark)") : null; } catch (e) { themeMq = null; }
+    function refreshTheme() {
+      var eff = applyTheme(doc, readTheme(storage), !!(themeMq && themeMq.matches));
+      paintThemeButton(doc, eff);
+      return eff;
+    }
+    var themeBtn = doc.getElementById("theme-toggle");
+    if (themeBtn) {
+      themeBtn.addEventListener("click", function () {
+        var eff = effectiveTheme(readTheme(storage), !!(themeMq && themeMq.matches));
+        writeTheme(storage, eff === "dark" ? "light" : "dark");
+        refreshTheme();
+      });
+    }
+    if (themeMq) {
+      var onScheme = function () { refreshTheme(); };
+      if (themeMq.addEventListener) themeMq.addEventListener("change", onScheme);
+      else if (themeMq.addListener) themeMq.addListener(onScheme);
+    }
+    refreshTheme();
     if (page) page.bind(onPref);
     applyPending(doc, storage, Date.now());
     var target = revealHash(doc, win.location);
@@ -700,6 +766,7 @@
     if (target && target.scrollIntoView && target.offsetParent !== null) target.scrollIntoView({ block: "start" });
     win.addEventListener("storage", function (ev) {
       if (!ev.key || ev.key.indexOf("shelfIndulgence") !== 0) return;
+      if (ev.key === THEME_KEY) refreshTheme();
       prefs = readPrefs(storage);
       applyClasses(doc.documentElement, prefs);
       paintToggle();
@@ -764,6 +831,8 @@
   var api = {
     KEYS: KEYS, SKEYS: SKEYS, POLL_MS: POLL_MS,
     readPrefs: readPrefs, writePref: writePref, applyClasses: applyClasses,
+    THEME_KEY: THEME_KEY, THEME_COLORS: THEME_COLORS, readTheme: readTheme, writeTheme: writeTheme,
+    systemDark: systemDark, effectiveTheme: effectiveTheme, applyTheme: applyTheme, themeButtonLabel: themeButtonLabel, paintThemeButton: paintThemeButton,
     isDone: isDone, seriesVisible: seriesVisible, authorVisible: authorVisible, sortAuthors: sortAuthors,
     NEXT_SORTS: NEXT_SORTS, readNextPrefs: readNextPrefs, writeNextPref: writeNextPref,
     sortNextRows: sortNextRows, sortComingSoon: sortComingSoon, nextVisible: nextVisible,
