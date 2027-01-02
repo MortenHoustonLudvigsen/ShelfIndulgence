@@ -6,7 +6,7 @@
  "genre": "Science Fiction",
  "description": "Three friends from Earth are swept into a galaxy of relic hunters after digging up something impossible in the Nevada desert. Written with Grant Carson.",
  "firstYear": 2026,
- "years": "2026",
+ "years": "2026–2027",
  "maps": [],
  "sources": [
   "https://www.fantasticfiction.com/w/john-walker/",
@@ -99,6 +99,27 @@
    "coverFile": "john-walker/covers/artifacts/04-the-vault.jpg",
    "coverSource": "typographic stand-in (tools/fetch_cover.py / tools/make_cover.py); no English-language cover scan found",
    "coverGenerated": true
+  },
+  {
+   "n": "5",
+   "title": "The Makers",
+   "year": 2027,
+   "firstEditionDate": "2027-01-21",
+   "publisher": "Independently published Kindle Edition",
+   "coauthor": "Grant Carson",
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The fifth book in John Walker and Grant Carson's Artifacts series, following The Vault (2026). The series follows three friends from Earth who are drawn into a galaxy of relic hunters after an impossible discovery in the Nevada desert. Detailed plot information for this instalment was not available from the sources checked.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from https://www.booknotification.com/authors/john-walker/ and the series description",
+   "amazonUrl": "https://www.amazon.com/dp/B0HTSDVLFP",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Book Notification listing (not opened on Amazon)",
+   "coverFile": "john-walker/covers/artifacts/05-the-makers.jpg",
+   "coverSource": "typographic stand-in (tools/fetch_cover.py / tools/make_cover.py); no English-language cover scan found",
+   "coverGenerated": true,
+   "upcoming": true
   }
  ]
 }

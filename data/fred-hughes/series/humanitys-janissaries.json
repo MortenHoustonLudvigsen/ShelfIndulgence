@@ -91,6 +91,26 @@
    "amazonUrl": "https://www.amazon.com/dp/B0H9XRBF2F",
    "amazonUrlType": "dp",
    "amazonSource": "ASIN from the Goodreads edition page and Book Notification listing (not opened on Amazon)"
+  },
+  {
+   "n": "5",
+   "title": "Janissaries in Peril",
+   "year": 2027,
+   "firstEditionDate": "2027-01-01",
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "The fifth book in Fred Hughes's Humanity's Janissaries, following Emperor's Janissary (2026). It continues this LitRPG military science-fiction series about Tammy Escobar, a Marine resurrected in a synthetic body. Detailed plot information was not available from the sources checked.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from https://www.booknotification.com/authors/fred-hughes/ and the series description",
+   "amazonUrl": "https://www.amazon.com/dp/B0HYDJVJFZ",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Book Notification listing (not opened on Amazon)",
+   "coverFile": "fred-hughes/covers/humanitys-janissaries/05-janissaries-in-peril.jpg",
+   "coverSource": "typographic stand-in (tools/fetch_cover.py / tools/make_cover.py); no English-language cover scan found",
+   "coverGenerated": true
   }
  ]
 }

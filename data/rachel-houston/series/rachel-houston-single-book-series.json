@@ -4,7 +4,7 @@
  "author": "Rachel Houston",
  "authorSlug": "rachel-houston",
  "genre": "Fantasy",
- "description": "Rachel Houston's standalone books, gathered on one page. So far it holds Beyond (2026), a short fantasy with a touch of fairytale.",
+ "description": "Rachel Houston's standalone books, gathered on one page: Beyond (2026), a short fantasy with a touch of fairytale, and Against Your Wishes (2027).",
  "firstYear": 2026,
  "maps": [],
  "sources": [
@@ -32,6 +32,25 @@
    "coverFile": "rachel-houston/covers/rachel-houston-single-book-series/01-beyond.jpg",
    "coverSource": "Goodreads cover of the English Kindle edition (https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1797070421l/269094991.jpg), fetched with tools/fetch_cover.py download_cover",
    "coverGenerated": false
+  },
+  {
+   "n": "2",
+   "title": "Against Your Wishes",
+   "year": 2027,
+   "publisher": null,
+   "coauthor": null,
+   "coverArtist": null,
+   "owned": false,
+   "ownedNote": null,
+   "summary": "A book by Rachel Houston, published after her first book, Beyond (2026). It was available as a Kindle edition by 1 January 2027. No description of its story was available from the sources checked.",
+   "summaryWritten": true,
+   "summarySource": "written for this library from the Kindle purchase record and the book's cover; no synopsis found",
+   "amazonUrl": "https://www.amazon.com/dp/B0HYNVPM3V",
+   "amazonUrlType": "dp",
+   "amazonSource": "Kindle edition ASIN from the Amazon.com order email of 1 January 2027 (Amazon not opened)",
+   "coverFile": "rachel-houston/covers/rachel-houston-single-book-series/02-against-your-wishes.jpg",
+   "coverSource": "typographic stand-in (tools/fetch_cover.py / tools/make_cover.py); no English-language cover scan found",
+   "coverGenerated": true
   }
  ]
 }

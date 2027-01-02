@@ -1,6 +1,6 @@
 {
  "note": "Curated recommendations. unstarted = series with no owned books by authors already on the site (the build fails if a pick is missing or any book in it is owned, ebook or paperback). newAuthors = authors not on the site; they appear only on the Recommendations page and are never added to the library without Morten's approval. No romance or erotica. Amazon links use the Kindle search fallback unless an ASIN was verified.",
- "reviewed": "2026-12-26",
+ "reviewed": "2027-01-02",
  "newBookYears": 2,
  "maxMissingShown": 40,
  "unstarted": [
@@ -32,7 +32,7 @@
   {
    "author": "terry-mixon",
    "series": "the-last-hunter",
-   "reason": "You own 15 of The Empire of Bones. Mixon's longest series (18 books, the 18th due February 2027) follows a crew of rejects restoring a legendary warship."
+   "reason": "You own 15 of The Empire of Bones. Mixon's longest series (the 18th book is due February 2027) follows a crew of rejects restoring a legendary warship."
   },
   {
    "author": "eric-thomson",
